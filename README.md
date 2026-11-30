@@ -4,6 +4,17 @@
 
 把一份 Markdown 放進 [inbox/](inbox/)，就建立一個獨立研究題目。Astra 查證來稿的主張、追查反例與台灣資料，每個題目的報告、來源、證據與進度都寫進獨立的 [result/](result/) 子目錄。在 [Actions](https://github.com/clarencechien/gptresearch/actions/workflows/research.yml) 開啟成功的執行，下載 `research-results`，解壓縮後開啟 `index.html` 即可瀏覽全部文章。也可以從 repo 下載單篇 HTML，離線開啟或分享。
 
+## 給下一個 Codex 工作階段
+
+先讀根目錄的 [AGENTS.md](AGENTS.md)。從 repo 根目錄執行 `python scripts/research.py pending` 可列出新稿、改稿及到期題目。若使用者說「待補證據接著跑」，依交接指南列出所有 `evidence_limited` 題目，即使還沒到期也接續查證。每篇最新的缺口和進度都在 Git 裡，新工作階段可以直接接手。
+
+| 執行時要查什麼 | 文件 |
+|---|---|
+| 如何選題、接手舊稿、提交並確認上線 | [Agent 交接指南](AGENTS.md) |
+| 如何用已登入的 Astra 查證、記錄新輪次 | [工作階段研究步驟](prompts/session.md) |
+| 如何選來源、寫台灣讀者版、判定收斂 | [研究編輯規則](prompts/program.md) |
+| 草稿 JSON 的欄位、圖表和引用格式 | [報告資料格式](prompts/report-format.md) |
+
 ## 首批報告
 
 | 來稿 | HTML 原始碼 | 可稽核的資料 |
