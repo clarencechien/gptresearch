@@ -520,7 +520,10 @@ def index():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("action", choices=["run", "render", "check", "pending"])
+    ap.add_argument(
+        "action",
+        choices=["run", "api-run", "render", "check", "check-published", "pending"],
+    )
     ap.add_argument("--input", type=Path)
     ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
@@ -537,12 +540,13 @@ def main():
     for p in files:
         d = destination(p)
         try:
-            if args.action == "run":
+            if args.action == "api-run":
                 run(p, args.force)
-            elif args.action == "pending":
+            elif args.action in ("run", "pending"):
                 s = read(d / "state.json") if (d / "state.json").exists() else {}
                 if (
-                    s.get("input_sha256") != hashfile(p)
+                    args.force
+                    or s.get("input_sha256") != hashfile(p)
                     or s.get("status") not in STATUSES
                     or revisit_due(s)
                     or (d / "checkpoint.json").exists()
@@ -558,9 +562,23 @@ def main():
                 ):
                     print(p.relative_to(ROOT))
             else:
+                if args.action == "check-published" and not (d / "state.json").exists():
+                    if any(
+                        (d / f).exists()
+                        for f in (
+                            "report.json",
+                            "index.html",
+                            "sources.json",
+                            "rounds.jsonl",
+                        )
+                    ):
+                        raise ValueError("Published bundle missing state")
+                    continue
                 r = read(d / "report.json")
                 s = read(d / "state.json")
-                if s.get("input_sha256") != hashfile(p):
+                if args.action != "check-published" and s.get(
+                    "input_sha256"
+                ) != hashfile(p):
                     raise ValueError("Report belongs to an older input")
                 if args.action == "render":
                     deliver(p, r, s, completed=False)
@@ -578,7 +596,12 @@ def main():
         except Exception as e:
             print(f"{p.name}: {e}", file=sys.stderr)
             failures.append(p.name)
-    if args.action in ("run", "render"):
+    if args.action == "run":
+        print(
+            "Use Astra in this Codex session to research the listed inputs (see prompts/session.md).",
+            file=sys.stderr,
+        )
+    if args.action in ("api-run", "render"):
         index()
     return bool(failures)
 

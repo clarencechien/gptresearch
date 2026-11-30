@@ -10,35 +10,29 @@
 | 智慧、壓縮與關聯 | [讀取 HTML](result/intelligence_compression_session/index.html) | [來源](result/intelligence_compression_session/sources.json) · [查證紀錄](result/intelligence_compression_session/rounds.jsonl) |
 | Character.AI 與 C3.ai | [讀取 HTML](result/character-ai-c3-ai-session-summary/index.html) | [來源](result/character-ai-c3-ai-session-summary/sources.json) · [查證紀錄](result/character-ai-c3-ai-session-summary/rounds.jsonl) |
 
-三份首發報告由 Codex 工作階段指定的 `gpt-6.2-astra` 逐篇上網研究。各篇的 `state.json` 記錄來源為工作階段研究。下列 GitHub Actions 流程適用於後續來稿與重查，另存 Responses API 的搜尋憑據及模型識別碼。
+## 用工作階段裡的 Astra 研究
 
-## 啟用自動研究
+首批三篇與後續研究都可以直接使用已登入 Codex 工作階段的 `gpt-6.2-astra` 與網路搜尋，不需要設定模型 API key。每份來稿獨立進入佇列。將檔案放入 `main` 的 `inbox/` 後，可以在有本 repo 存取權的 Codex 對話說「用 session 裡的 Astra 研究 gptresearch 的待辦」。也可指定要重查的單一檔案。
 
-1. 到本 repo 的 **Settings → Secrets and variables → Actions**，將可使用 Astra 和網路搜尋的 API 金鑰存為 `RESEARCH_API_KEY` repository secret。
-2. 預設端點為 `https://api.openai.com/v1`，模型為 `gpt-6.2-astra`。若使用自有閘道，可用 repository variables 設定 `ASTRA_BASE_URL` 和對應的 `ASTRA_MODEL`。服務需支援 Responses API、`web_search`、來源清單和回傳實際模型名稱。研究器會檢查回應，模型或搜尋服務失敗時保留進度。
-3. 將檔案提交至 `main` 的 `inbox/`（支援子目錄）。新增或修改來稿會觸發 **Research incoming Markdown**。Actions 必須能讀取 repo，發布 job 需要對預設分支的 Contents 寫入權。原稿、來源與報告會保存在本公開 repo。
-4. 手動重查可至 **Actions → Research incoming Markdown → Run workflow**。輸入可選的單檔路徑，例如 `inbox/新的題目.md`。勾選 `refresh` 會重新蒐證；留空路徑且勾選會重查全部來稿。
+Codex 排程可以定期打開工作階段、讀取最新 main 並執行同一份[工作階段研究說明](prompts/session.md)。排程屬於 Codex 帳號；複製此 repo 的使用者可在自己的 Codex 建立任務。GitHub 收到 push 時會列出待辦、驗證已出版的 HTML 和資料，再提供下載檔。GitHub runner 自身無法喚醒或繼承你的登入工作階段。
 
 ## 怎樣算查到收斂
 
-第一次檢索把來稿拆成三至七個可查證的問題，標出能改變主結論的關鍵問題。每輪保存資料期間、口徑、數值、引文網址、查詢路徑和仍待追查的反例。後續輪次讀取同一題的證據，保留可反駁的問題。附件與網頁內容都是待驗證資料。
+每題先拆成三至七個可核對的問題，逐輪記下查過的來源、資料期間、反例、台灣資料與仍待釐清的缺口。連續兩輪分別透過不同路徑核對後，只要關鍵問題均有證據，且結論及數字穩定，才標記 `converged`。每次至多做六個新輪次。仍有實質缺口的題目發布目前答案，標記 `evidence_limited`，接下來分別等一、二、四、八週再列入待辦。每週檢查時處理已到期的題目。
 
-API 流程要求連續兩輪各有新的搜尋路徑或來源，關鍵問題有交代，證據沒有造成重大改判，而且各題判斷與數字保持穩定，才標記 `converged`。這表示在記載的範圍與日期內得到穩定答案。每一批最多接受六輪；證據不足時也會發布目前答案，標記 `evidence_limited` 並記下缺口。排程在第一、二、四、八週的退避間隔後重查，往後間隔最多八週。新增證據可直接更新原來的 Markdown 觸發新研究。無須等排程。
+佇列用 SHA-256 識別輸入。來稿更新會重新列入待辦。已收斂且原稿未變的題目會略過。先查證、寫暫存草稿並核對原稿，再產生單篇所有檔案、更新索引並寫回 Git。研究進度可從各篇的 Git 歷史追查。
 
-每週一台北時間 09:17 檢查佇列，接續到期或中斷的工作。輸入內容以 SHA-256 識別。已收斂且來稿未變的題目會略過模型呼叫。中途失敗保留 `checkpoint.json` 和上一份完成的報告。發布前重新比對目前 main 的來稿內容，避免用舊稿的研究結果覆蓋新稿。Responses API 的搜尋與模型依所用帳號計費。
+## 執行與輸出
 
-## 獨立執行與輸出
-
-需要 Python 3.11 以上，執行器只使用標準函式庫。在 repo 根目錄執行。金鑰從環境變數讀取。
+需要 Python 3.11 以上，僅使用標準函式庫。
 
 ```sh
 python scripts/research.py pending
-python scripts/research.py run --input inbox/intelligence_compression_session.md
-python scripts/research.py run
-python scripts/research.py render
-python scripts/research.py check
+python scripts/research.py check-published
 python -m unittest discover -s tests -v
 ```
+
+`pending` 列出待查題目，接著由工作階段上網研究。`scripts/session.py` 接收 Astra 完成的研究草稿、核對原稿並產生 HTML。工作階段的實際操作與參數見[研究說明](prompts/session.md)。另保留獨立的 Responses API 入口 `python scripts/research.py api-run`，僅這個選用命令讀取 `RESEARCH_API_KEY`。
 
 | 檔案 | 用途 |
 |---|---|
