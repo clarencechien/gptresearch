@@ -13,3 +13,6 @@
 {"question": "用貼文識別碼、圖說、兩筆金額能找到帳務或原圖嗎？", "checked": ["N11", "N17", "N21", "N24"], "finding": "社群兩鏡像再核，媒體入口未提供可核圖檔；原廠另一組近似數字屬工具定義。", "changed": false}
 {"question": "是否有受控實驗可判斷省詞元就一定省時間與維持品質？", "checked": ["N22", "N23"], "finding": "兩個獨立設計顯示執行時間可能增加、保留較少內容可能降低任務成功，補上因果反例。", "changed": true}
 {"question": "能用該實驗還原附件的兩輪費用嗎？", "checked": ["N19", "N20", "N22", "N23"], "finding": "受測模型、題庫與計費系統不同；學術實驗與台灣用戶實測都不能填補作者帳務。", "changed": false}
+{"question": "能否從精確數字、社群或媒體端點取得原件？", "checked": ["N11", "N17", "N21"], "finding": "未取回兩筆美元的原始帳務或 13,887 的圖說，鏡像只確認貼文文字。", "changed": false}
+{"question": "固定測驗、切換框架，模型間的差距改變多少？", "checked": ["N25", "N2"], "finding": "同一找錯測驗上，兩模型差距由自家框架的 30.7 點降至共同框架的 1.2 點。", "changed": true}
+{"question": "第三方只更換框架，能否反證 Antigravity 必然占優？", "checked": ["N26"], "finding": "固定 Neon High 的多輪情境中，修正測試污染後，Antigravity 成本較高，分數差太小，不宜排行。", "changed": true}

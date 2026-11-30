@@ -166,5 +166,19 @@
     "url": "https://www.anthropic.com/research/code-execution-with-mcp",
     "period": "2025-11-04",
     "kind": "供應商工程示範"
+  },
+  {
+    "id": "N25",
+    "title": "Google DeepMind 的 Neon 模型卡與 SWE-sweep 兩種設定分數",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+    "period": "2026-11 模型發布",
+    "kind": "原廠評測表"
+  },
+  {
+    "id": "N26",
+    "title": "Flint 固定 Neon High、更換三種外層程式的測試與更正",
+    "url": "https://flint.fountain.network/blog/2026-11-24-same-model-three-harnesses/",
+    "period": "2026-11-24 發表、11-25 更正",
+    "kind": "第三方自行實測"
   }
 ]
