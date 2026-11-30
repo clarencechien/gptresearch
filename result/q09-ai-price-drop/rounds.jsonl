@@ -1,3 +1,5 @@
 {"question": "舊趨勢量哪個門檻？", "checked": ["E", "S", "A"], "finding": "固定能力、型號與輸出價格要分列。", "changed": true}
 {"question": "較新研究支持多少年降？", "checked": ["N"], "finding": "新版區分配對模型與能力校正，撤回每任務降價推論。", "changed": true}
 {"question": "臺灣成本和補貼可由牌價識別嗎？", "checked": ["T", "A", "N"], "finding": "僅能算牌價，單位成本與機構實際投入仍缺。", "changed": false}
+{"question": "有無 11 月底可核的價格終點？", "checked": ["F", "N"], "finding": "找到報價發布者的 11/30 固定混合價與週比較，屬不同籃子，不能補年度能力指數。", "changed": true}
+{"question": "供應商曾否公開足以推算真實毛利的原始帳？", "checked": ["G"], "finding": "公布了 V3/R1 單日節點與定價假設，明載實收較低，還不足以歸因跨廠補貼。", "changed": false}

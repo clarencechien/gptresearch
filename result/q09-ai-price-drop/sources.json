@@ -40,5 +40,19 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q09-ai-price-drop.md",
     "period": "2026-11-30 來稿",
     "kind": "使用者提供的舊稿，不作獨立證據"
+  },
+  {
+    "id": "F",
+    "title": "InferIndex 當週市場指數與同模型比較",
+    "url": "https://inferindex.dev/index",
+    "period": "2026-11-30，對照 11-23",
+    "kind": "獨立報價資料發布者"
+  },
+  {
+    "id": "G",
+    "title": "DeepSeek 公開單日上線推論用量與成本假設",
+    "url": "https://raw.githubusercontent.com/deepseek-ai/open-infra-index/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md",
+    "period": "2025-02-27 中午至 02-28 中午，UTC+8",
+    "kind": "供應商營運技術資料"
   }
 ]
