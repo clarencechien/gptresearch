@@ -1,0 +1,3 @@
+{"question": "最新可用月份與總指數？", "checked": ["A"], "finding": "11 月底能核對 10 月全國資料。", "changed": true}
+{"question": "分項與家庭算例能否說明實際落差？", "checked": ["B"], "finding": "固定籃子可重算，個別帳單仍需數量。", "changed": false}
+{"question": "不同地區是否使此解釋失效？", "checked": ["C", "A", "B"], "finding": "臺中數字不同，支持須對齊地區與權重。", "changed": false}

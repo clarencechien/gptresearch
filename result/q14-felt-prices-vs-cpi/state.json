@@ -1,0 +1,11 @@
+{
+  "input": "q14-felt-prices-vs-cpi.md",
+  "input_sha256": "64ec8007d89ee79ebdd32070b01345e71a541e2c35523919ac46dd6e9a4870fa",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "converged",
+  "finished_at": "2026-11-30T11:44:27+00:00",
+  "active_seconds": 98,
+  "batch": 1,
+  "next_review_at": null
+}

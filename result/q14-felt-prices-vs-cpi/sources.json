@@ -1,0 +1,30 @@
+[
+  {
+    "id": "A",
+    "title": "主計總處 115 年 10 月份物價變動概況",
+    "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236836",
+    "period": "2026-10",
+    "kind": "一手資料"
+  },
+  {
+    "id": "B",
+    "title": "主計總處十月物價新聞稿完整統計與家庭試算",
+    "url": "https://ws.dgbas.gov.tw/Download.ashx?icon=..pdf&n=bmV3c3RvdGFsMTE1MTAucGRm&u=LzAwMS9VcGxvYWQvNDYzL3JlbGZpbGUvMTA5ODAvMjM2ODM2L25ld3N0b3RhbDExNTEwLnBkZg%3D%3D",
+    "period": "2026-10，表及附錄",
+    "kind": "一手資料"
+  },
+  {
+    "id": "C",
+    "title": "臺中市政府公布十月市級物價",
+    "url": "https://www.taichung.gov.tw/3408686/post",
+    "period": "2026-10",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q14-felt-prices-vs-cpi.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]
