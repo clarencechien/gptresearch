@@ -5,3 +5,6 @@
 {"question": "可否算出 11 月市占或判定感測器勝負？", "checked": ["T", "C", "I", "E", "D"], "finding": "缺同週載客與同口徑事故資料，台灣規範也不能由美國推導。", "changed": false}
 {"question": "州政府是否有同日同地正式車數？", "checked": ["K", "L", "R"], "finding": "核對 10/29、11/16 兩份原表；11/16 兩公司相差 15 輛，補證德州登記數子問題。", "changed": true}
 {"question": "監管載客申報可否還原兩家 11 月同週？", "checked": ["P", "T", "W"], "finding": "加州有分季監管申報但部分遮蔽；名冊與不同地區的季報不能提供 Tesla 全區付費週趟。", "changed": false}
+{"question": "2025 年 5 月「數十萬甚至百萬」涵蓋私人車嗎？", "checked": ["Z", "AA"], "finding": "核對主持人追問與回答，母體是 Level 4 無監督 Tesla，可含私家車。", "changed": true}
+{"question": "監管申報能否證實真實付費載客？", "checked": ["P", "AD", "AC", "R"], "finding": "取得季度原檔位置、九月加州趟次的公開彙算；不能重算壓縮檔，也沒有德州同週付費資料。", "changed": true}
+{"question": "與安全硬體不同的營運因素有沒有直接個案？", "checked": ["AB", "N"], "finding": "NTSB 記載遠端支援誤答，未就總體技術路線定因。", "changed": true}

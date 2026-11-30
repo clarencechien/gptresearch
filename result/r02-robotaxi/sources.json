@@ -138,5 +138,40 @@
     "url": "https://www.txdmv.gov/AVprogram",
     "period": "2026-05-28 起執行",
     "kind": "主管機關制度說明"
+  },
+  {
+    "id": "Z",
+    "title": "CNBC 播出的 2025 年 5 月專訪影片",
+    "url": "https://www.youtube.com/watch?v=uIDeiiy1PWI",
+    "period": "2025-05-20",
+    "kind": "原始訪談影片"
+  },
+  {
+    "id": "AA",
+    "title": "Musk Archive 收錄 Faber 與馬斯克的逐字對答",
+    "url": "https://elonmuskarchive.org/video/cnbc-faber-musk-2025",
+    "period": "2025-05-20 訪談",
+    "kind": "訪談文字存檔"
+  },
+  {
+    "id": "AB",
+    "title": "NTSB 奧斯汀停靠校車案 HWY26FH007",
+    "url": "https://www.ntsb.gov/investigations/Pages/HWY26FH007.aspx",
+    "period": "2026-01-12 事故，11 月查閱",
+    "kind": "聯邦安全調查"
+  },
+  {
+    "id": "AC",
+    "title": "The Inference 依監管申報彙算加州九月載客",
+    "url": "https://theinference.org/article/waymo-drove-13-1-million-california-miles-in-september-and-nearly-half-carried-no-passenger",
+    "period": "2026-09 活動，11-21 報導",
+    "kind": "媒體整理申報"
+  },
+  {
+    "id": "AD",
+    "title": "加州公用事業委員會公開 Waymo 第三季部署原檔",
+    "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/consumer-protection-and-enforcement-division/documents/tlab/av-programs/waymo-deployment-2026q3.zip",
+    "period": "2026 年第三季",
+    "kind": "監理原始申報下載"
   }
 ]
