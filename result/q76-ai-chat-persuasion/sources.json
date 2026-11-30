@@ -187,5 +187,47 @@
     "url": "https://reali.work/zh-tw/research/2026-six-city/report/",
     "period": "2026-11-13 研究整理；11-15 發布",
     "kind": "台灣在地模型輸出觀測，非選民調查"
+  },
+  {
+    "id": "初稿",
+    "title": "Costello 等｜突發事件研究初版，供核對樣本排除與版本差異",
+    "url": "https://arxiv.org/html/2608.06151v1",
+    "period": "2026 年 8 月作者初版，主結論以修訂版及期刊為準",
+    "kind": "作者初版，與「全」同一研究"
+  },
+  {
+    "id": "官警",
+    "title": "內政部警政署刑事警察局｜選前十天公布選舉假訊息案件查處成果",
+    "url": "https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=60109b88-39e8-4afb-ac79-9dbb5dcd98d8",
+    "period": "資料為 2026-01-01 至 11-16；11-18 公告",
+    "kind": "警政機關正式統計，廣義選舉假訊息"
+  },
+  {
+    "id": "影音",
+    "title": "《政治學期刊》｜實驗比較政治深偽影片與其他不實媒體的可信度",
+    "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/732990",
+    "period": "2025-03-13 線上刊登",
+    "kind": "同儕審查實驗研究"
+  },
+  {
+    "id": "影文",
+    "title": "Wittenberg 等｜隨機比較政治影片與文字的說服差異",
+    "url": "https://dspace.mit.edu/entities/publication/a0974ec4-554c-4c3c-8601-5aec1e0c83e1",
+    "period": "2021 年 PNAS 論文",
+    "kind": "同儕審查研究，MIT 典藏"
+  },
+  {
+    "id": "半年",
+    "title": "南非 WhatsApp 田野實驗｜連續六個月收到查核資訊的效果",
+    "url": "https://www.cambridge.org/core/journals/american-political-science-review/article/sustaining-exposure-to-factchecks-misinformation-discernment-media-consumption-and-its-political-implications/C9CC3A0C7BAF7BADBEF0DA6350A875C8",
+    "period": "2025-02-20 線上刊登；持續六個月介入",
+    "kind": "同儕審查田野實驗，非 AI 對話"
+  },
+  {
+    "id": "辨偽",
+    "title": "台灣民主基金會｜台灣深偽知識、搜尋與辨識原始調查的研究簡報摘要",
+    "url": "https://www.tfd.org.tw/backend/upload/publish/7540543c9c7d96aaf6c4c9e74232e951.pdf",
+    "period": "2025-12-29 報告；Google Trends 期間為 2017–2025 年",
+    "kind": "該研究於資助機構公布的發表摘要"
   }
 ]
