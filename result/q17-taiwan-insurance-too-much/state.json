@@ -1,0 +1,11 @@
+{
+  "input": "q17-taiwan-insurance-too-much.md",
+  "input_sha256": "971724d64c84e3ef5fb51f295a6b37af22bcbcbb604dcce188785c9e0e715f53",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "converged",
+  "finished_at": "2026-11-30T11:48:55+00:00",
+  "active_seconds": 116,
+  "batch": 1,
+  "next_review_at": null
+}

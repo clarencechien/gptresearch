@@ -1,0 +1,4 @@
+{"question": "用滲透度能回答多寡嗎？", "checked": ["I", "S"], "finding": "須拆分市場規模和家庭需要。", "changed": true}
+{"question": "平均死亡給付能否補足家戶資料？", "checked": ["D"], "finding": "給付人數大於總死亡人數，不能視作逐戶資料。", "changed": true}
+{"question": "不同研究版本可直接拼接嗎？", "checked": ["I", "S"], "finding": "同版表 3 與表 30 分開，比較才可重現。", "changed": false}
+{"question": "商品分類能否識別每戶缺口？", "checked": ["L", "I"], "finding": "制度與總量資料均缺家戶責任；識別限制穩定。", "changed": false}
