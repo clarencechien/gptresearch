@@ -1,0 +1,3 @@
+{"question": "查核下游事件與產品保留天數。", "checked": ["O", "A", "B"], "finding": "確認事件範圍與個人、組織不同起算。", "changed": true}
+{"question": "以另兩家個人或企業產品反查不訓練等於不留存嗎？", "checked": ["C", "D", "G"], "finding": "各有安全保留，關閉歷史也有例外。", "changed": false}
+{"question": "臺灣法規與 Google 現行說明會更改判讀嗎？", "checked": ["T", "G"], "finding": "法律與產品目的分開；公開承諾仍不足以定位單筆請求。", "changed": false}

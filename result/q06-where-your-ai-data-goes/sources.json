@@ -1,0 +1,58 @@
+[
+  {
+    "id": "A",
+    "title": "Anthropic 個人版保留政策",
+    "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "B",
+    "title": "Anthropic 組織資料與 API 保留政策",
+    "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "G",
+    "title": "Google Gemini 隱私權中心",
+    "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "O",
+    "title": "OpenRouter 對下游事件的調查公告",
+    "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+    "period": "2026-11-22",
+    "kind": "一手資料"
+  },
+  {
+    "id": "C",
+    "title": "OpenAI 個人版控制選項",
+    "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "D",
+    "title": "OpenAI 企業隱私承諾",
+    "url": "https://openai.com/enterprise-privacy/",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "全國法規資料庫：個人資料保護法",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q06-where-your-ai-data-goes.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]

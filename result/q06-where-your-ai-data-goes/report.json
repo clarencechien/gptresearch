@@ -1,0 +1,383 @@
+{
+  "title": "給 AI 的資料會留多久？先分清楚是哪種帳戶",
+  "thesis": "訓練授權、帳戶紀錄、後端安全留存與轉送服務商各自有條件。",
+  "lead": "關閉 Gemini History 後，Google 的現行說明仍載明往後對話約保留兩個月；Claude 商業 API 則原則上在收到或產生資料後 30 天內刪除。這是兩種不同產品。",
+  "lead_sources": [
+    "G",
+    "B"
+  ],
+  "answer": [
+    "同一段提示詞可能依序經過應用程式、代轉平台與實際執行模型的供應商。查「會不會訓練」之外，還應核對是否寫入聊天紀錄、何時刪除、能否人工檢閱，以及下游端點的承諾。",
+    "對臺灣組織，供應商提供刪除設定，只解決資料流程的一部分。蒐集、處理及利用個資仍須對應原來的目的與法律依據。"
+  ],
+  "answer_sources": [
+    "B",
+    "G",
+    "O",
+    "T"
+  ],
+  "cards": [
+    {
+      "value": "約 2 個月",
+      "label": "Google 關閉 Gemini History 後往後聊天的留存",
+      "source": "G",
+      "period": "查閱 2026-11-30"
+    },
+    {
+      "value": "最長 5 年",
+      "label": "Claude 個人用戶允許改善模型後的去識別訓練資料",
+      "source": "A",
+      "period": "查閱 2026-11-30"
+    },
+    {
+      "value": "125 個",
+      "label": "OpenRouter 移除零留存資格的端點數",
+      "source": "O",
+      "period": "2026-11-22"
+    }
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "title": "Anthropic 個人版保留政策",
+      "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "B",
+      "title": "Anthropic 組織資料與 API 保留政策",
+      "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "G",
+      "title": "Google Gemini 隱私權中心",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "O",
+      "title": "OpenRouter 對下游事件的調查公告",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "period": "2026-11-22",
+      "kind": "一手資料"
+    },
+    {
+      "id": "C",
+      "title": "OpenAI 個人版控制選項",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "D",
+      "title": "OpenAI 企業隱私承諾",
+      "url": "https://openai.com/enterprise-privacy/",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "T",
+      "title": "全國法規資料庫：個人資料保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "稿",
+      "title": "本題來稿與待查說法",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q06-where-your-ai-data-goes.md",
+      "period": "2026-11-30 來稿",
+      "kind": "使用者提供的舊稿，不作獨立證據"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "保留天數要和起算點一起讀",
+      "paragraphs": [
+        "Claude 個人帳戶刪除聊天後，後端一般在 30 天內清除；若同意改善模型，新聊天或恢復的聊天可在訓練流程去識別保留最長五年。Claude API 的一般期限，則以收到輸入或產生輸出起算，有另訂協議、法令、安全等例外。個人 ChatGPT 可控制改善模型；暫時聊天通常不進歷史且不供模型訓練，安全用途最長可留 30 天。OpenAI 商用產品預設不拿商業資料訓練。"
+      ],
+      "sources": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "takeaway": "先辨識個人、組織或 API 帳戶，才有可比較的保留期限。"
+    },
+    {
+      "heading": "刪掉歷史，仍可能有獨立的安全或人工審查紀錄",
+      "paragraphs": [
+        "Google 的 Gemini History 自動刪除原始預設為 18 個月，可改為 3 或 36 個月、或不自動刪除。Google 也說，服務人員審閱的對話會脫離帳戶保存最長三年；關閉記錄後，往後聊天仍可因回應、意見回饋與安全而保存約兩個月。各期限對應不同資料，不可相加。"
+      ],
+      "sources": [
+        "G"
+      ],
+      "takeaway": "使用者看不見的對話，仍可能依其他目的保存。"
+    },
+    {
+      "heading": "代轉平台必須核對下游；臺灣仍要檢查資料用途",
+      "paragraphs": [
+        "OpenRouter 在 2026 年 11 月 22 日表示下架三個供應商，並取消 125 個端點的零資料留存資格，範圍包括預防性調整。公司說調查未發現 OpenRouter 本身遭未授權存取；不能將全部端點當作已確認外洩。",
+        "臺灣非公務機關應依個資法第 19、20 條區分蒐集處理的合法依據、特定目的內與目的外利用。自訂契約、接收者、原有告知與資料種類會影響判斷，無法單靠產品行銷名稱推斷合規。"
+      ],
+      "sources": [
+        "O",
+        "T"
+      ],
+      "takeaway": "內部清冊要記下實際接收資料的服務，以及將資料送去的目的。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "不訓練等於不留存。",
+      "verdict": "不成立",
+      "reason": "安全保留與改善模型有不同目的。",
+      "sources": [
+        "B",
+        "C",
+        "G"
+      ]
+    },
+    {
+      "claim": "125 個端點都已證實外洩。",
+      "verdict": "誤讀事件數量",
+      "reason": "公告包含預防性撤銷資格。",
+      "sources": [
+        "O"
+      ]
+    },
+    {
+      "claim": "企業預設條款能直接套到私人帳戶。",
+      "verdict": "須區分入口",
+      "reason": "商用預設和個人控制選項各有文件。",
+      "sources": [
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "產品條款把刪除、訓練及安全分列，能對照實際產品。",
+        "sources": [
+          "A",
+          "B",
+          "G"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "代管承諾可能和下游實務有落差，事件資料不能反推出所有客戶狀況。",
+        "sources": [
+          "O"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "特定臺灣用戶的一次請求送到哪個機房？",
+      "searched": "核對產品政策、OpenRouter 事件與個資法。",
+      "answer": "需該次路由、組織合約及稽核紀錄；公版文件不足以定位個人資料。",
+      "sources": [
+        "O",
+        "B",
+        "T"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "個人版的刪除與訓練有不同時計",
+      "unit": "目的",
+      "note": "各列均有適用條件。",
+      "rows": [
+        {
+          "label": "刪除聊天",
+          "value": "後端通常 30 天內移除",
+          "source": "A",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "同意改善模型",
+          "value": "去識別訓練資料最長五年",
+          "source": "A",
+          "period": "查閱 2026-11-30"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "聊天與 API 的保留起點不同",
+      "unit": "起算點",
+      "note": "比較起算，不把期限視作絕對。",
+      "rows": [
+        {
+          "label": "個人聊天",
+          "value": "從使用者刪除起算",
+          "source": "A",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "組織 API",
+          "value": "從收到或產生內容起算",
+          "source": "B",
+          "period": "查閱 2026-11-30"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "Gemini 自動刪除提供三個有限期間",
+      "unit": "月",
+      "note": "另外可以選無限期。",
+      "rows": [
+        {
+          "label": "較短",
+          "value": 3,
+          "source": "G",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "預設",
+          "value": 18,
+          "source": "G",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "較長",
+          "value": 36,
+          "source": "G",
+          "period": "查閱 2026-11-30"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "Google 分別處理帳戶歷史與審閱副本",
+      "unit": "保留規則",
+      "note": "人工審閱資料另存。",
+      "rows": [
+        {
+          "label": "關閉歷史",
+          "value": "往後對話約兩個月",
+          "source": "G",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "已經人工審閱",
+          "value": "脫離帳戶，最長三年",
+          "source": "G",
+          "period": "查閱 2026-11-30"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "事件公告採取了兩種範圍不同的行動",
+      "unit": "措施",
+      "note": "供應商與端點單位不同。",
+      "rows": [
+        {
+          "label": "供應商",
+          "value": "下架三家",
+          "source": "O",
+          "period": "2026-11-22"
+        },
+        {
+          "label": "端點",
+          "value": "撤銷 125 個零留存資格",
+          "source": "O",
+          "period": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "臺灣法律要先檢查目的與處理依據",
+      "unit": "法律問題",
+      "note": "以非公務機關一般個資為例。",
+      "rows": [
+        {
+          "label": "取得與處理",
+          "value": "第 19 條所列依據",
+          "source": "T",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "利用",
+          "value": "第 20 條特定目的與例外",
+          "source": "T",
+          "period": "查閱 2026-11-30"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "較短",
+      "value": 3,
+      "source": "G",
+      "period": "查閱 2026-11-30",
+      "unit": "月",
+      "note": "另外可以選無限期。"
+    },
+    {
+      "label": "預設",
+      "value": 18,
+      "source": "G",
+      "period": "查閱 2026-11-30",
+      "unit": "月",
+      "note": "另外可以選無限期。"
+    },
+    {
+      "label": "較長",
+      "value": 36,
+      "source": "G",
+      "period": "查閱 2026-11-30",
+      "unit": "月",
+      "note": "另外可以選無限期。"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "查核下游事件與產品保留天數。",
+      "checked": [
+        "O",
+        "A",
+        "B"
+      ],
+      "finding": "確認事件範圍與個人、組織不同起算。",
+      "changed": true
+    },
+    {
+      "question": "以另兩家個人或企業產品反查不訓練等於不留存嗎？",
+      "checked": [
+        "C",
+        "D",
+        "G"
+      ],
+      "finding": "各有安全保留，關閉歷史也有例外。",
+      "changed": false
+    },
+    {
+      "question": "臺灣法規與 Google 現行說明會更改判讀嗎？",
+      "checked": [
+        "T",
+        "G"
+      ],
+      "finding": "法律與產品目的分開；公開承諾仍不足以定位單筆請求。",
+      "changed": false
+    }
+  ],
+  "as_of": "2026-11-30",
+  "status": "converged",
+  "elapsed_seconds": 113
+}
