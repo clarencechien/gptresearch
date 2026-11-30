@@ -110,5 +110,40 @@
     "url": "https://ai.google.dev/gemini-api/docs/caching",
     "period": "查閱 2026-11-30",
     "kind": "原廠開發文件"
+  },
+  {
+    "id": "N17",
+    "title": "Hanako 的 50 步上下文壓縮貼文（含發文時間與引用文章）",
+    "url": "https://www.nitter.cf/hanakoxbt/status/2124586324401254538",
+    "period": "2026-11-22 19:30 UTC",
+    "kind": "社群貼文鏡像，記錄作者說法"
+  },
+  {
+    "id": "N18",
+    "title": "Hanako 引用的迴圈與工作流程圖教學",
+    "url": "https://teapawt.org/hanakoxbt/article/2091515787366306154",
+    "period": "2026-11 貼文引用，查閱 2026-11-30",
+    "kind": "原作者教學的公開鏡像"
+  },
+  {
+    "id": "N19",
+    "title": "CyberQ 以相同隔離條件比較 Neon High 與 Hydrogen High",
+    "url": "https://cyberq.tw/2026/11/19/real-world-testing-with-gemini-4-neon/",
+    "period": "2026-11-19",
+    "kind": "臺灣作者獨立實測；用量按 API 牌價估算"
+  },
+  {
+    "id": "N20",
+    "title": "Anthropic 的組織用量與費用分析文件",
+    "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api",
+    "period": "查閱 2026-11-30",
+    "kind": "原廠開發與帳務文件"
+  },
+  {
+    "id": "N21",
+    "title": "Hanako 原貼的第二個公開鏡像",
+    "url": "https://zamantika.com/hanakoxbt/status/2124586324401254538",
+    "period": "2026-11 發文，查閱 2026-11-30",
+    "kind": "同一篇貼文的另一鏡像，並非另一場實驗"
   }
 ]

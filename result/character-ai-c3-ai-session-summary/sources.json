@@ -236,5 +236,61 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526442624/tem-20260930.htm",
     "period": "截至 2026-09-30 的季報",
     "kind": "公司監理申報"
+  },
+  {
+    "id": "C35",
+    "title": "各州向法院提出的利益通知與權利保留，第 24 頁",
+    "url": "https://ag.ny.gov/sites/default/files/court-filings/alaska-et-al-v-characters-technologies-inc-notice-of-interest-2026.pdf",
+    "period": "2026-10-14，卷宗 33",
+    "kind": "州政府公開法院收件原件"
+  },
+  {
+    "id": "C36",
+    "title": "美國聯邦破產監督官對出售動議的異議，法院原件入口",
+    "url": "https://ecf.deb.uscourts.gov/doc1/042023318899?caseid=203004&de_seq_num=866&pdf_header=",
+    "period": "2026-11-24，卷宗 232",
+    "kind": "聯邦法院 ECF 定位頁；本次僅取得索引，另以雙來源核對內容"
+  },
+  {
+    "id": "C37",
+    "title": "依卷宗及頁碼整理的案情與註腳",
+    "url": "https://keepmychats.com/press/",
+    "period": "更新 2026-11-26",
+    "kind": "第三方卷宗導讀；競業經營，據引文與另一路報導互核"
+  },
+  {
+    "id": "C38",
+    "title": "PPC Land 對卷宗 232 及 Disney 協議的報導",
+    "url": "https://ppc.land/disneys-20m-character-ai-deal-faces-objection-from-us-bankruptcy-watchdog/",
+    "period": "2026-11-24 卷宗",
+    "kind": "獨立卷宗報導"
+  },
+  {
+    "id": "C39",
+    "title": "華爾街日報報導法官允許 Smirks 作起標方",
+    "url": "https://www.wsj.com/pro/bankruptcy/judge-oks-bidder-for-character-ai-dataafter-its-backer-is-revealed-a09776fd",
+    "period": "2026-11-24 庭訊",
+    "kind": "法院新聞；核對公開導言"
+  },
+  {
+    "id": "C40",
+    "title": "彭博法律報導平台起標方獲准",
+    "url": "https://news.bloomberglaw.com/tech-and-telecom-law/character-ai-consumer-platform-bidder-cleared-after-backer-named",
+    "period": "2026-11-25",
+    "kind": "獨立法院新聞；核對公開摘要"
+  },
+  {
+    "id": "C41",
+    "title": "德拉瓦州聯邦破產案件的公開卷宗索引，案號 26-11603",
+    "url": "https://www.open-public-records.com/court/delaware-17485273.htm",
+    "period": "索引標示更新至 2026-11-27",
+    "kind": "第三方案件索引，附美國法院 ECF 原件定位"
+  },
+  {
+    "id": "C42",
+    "title": "債務人律師的證明文件，法院原件入口",
+    "url": "https://ecf.deb.uscourts.gov/doc1/042023322892?caseid=203004&de_seq_num=944&pdf_header=",
+    "period": "2026-11-25，卷宗 255",
+    "kind": "聯邦法院 ECF 定位頁；本次未取得完整原件"
   }
 ]
