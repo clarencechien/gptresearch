@@ -2,3 +2,5 @@
 {"question": "以閉卷與廠商同題評測反駁單方向趨勢。", "checked": ["A", "B", "C"], "finding": "拒答及版本改動使方向不能一概而論。", "changed": true}
 {"question": "臺灣土地判決是否有原件？", "checked": ["F"], "finding": "用媒體所載案號回查到地院原判決，範圍限於法官提醒。", "changed": true}
 {"question": "能把法院累計解釋成發生率嗎？", "checked": ["E", "F"], "finding": "兩者都未提供全體使用次數，仍無年度總體結論。", "changed": false}
+{"question": "實際使用對話有沒有現成分母？", "checked": ["G"], "finding": "系統卡明列三種困難題來源，原文否認可作整體流量發生率。", "changed": true}
+{"question": "是否有廠商以外的法律實測可驗證？", "checked": ["H", "I"], "finding": "兩組獨立法律研究有分母，但時間、法域與題目不同，不能補跨年母體。", "changed": false}

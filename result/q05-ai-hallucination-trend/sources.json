@@ -47,5 +47,26 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q05-ai-hallucination-trend.md",
     "period": "2026-11-30 來稿",
     "kind": "使用者提供的舊稿，不作獨立證據"
+  },
+  {
+    "id": "G",
+    "title": "OpenAI：GPT-5.5 Instant 事實性評估與抽樣限制",
+    "url": "https://deploymentsafety.openai.com/gpt-5-5-instant/hallucinations",
+    "period": "2026 年 5 月",
+    "kind": "廠商系統卡"
+  },
+  {
+    "id": "H",
+    "title": "法律檢索系統在兩套法規語料的比較研究",
+    "url": "https://arxiv.org/abs/2608.14210",
+    "period": "2026-08-14",
+    "kind": "原始研究預印本"
+  },
+  {
+    "id": "I",
+    "title": "史丹佛團隊比較商用法律研究工具",
+    "url": "https://law.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools/",
+    "period": "已發表實證研究，查閱 2026-11-30",
+    "kind": "原始研究"
   }
 ]
