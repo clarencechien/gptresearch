@@ -313,5 +313,33 @@
     "url": "https://elevenflo.com/api/search/open/de6844e3-d4de-4bc5-8568-b84017c3cd20/?page=2",
     "period": "2026-11-17；全文需額外存取",
     "kind": "法院文件入口，非已閱全文"
+  },
+  {
+    "id": "C46",
+    "title": "州方反對 Disney 交易之卷宗 194、195 與宣誓證詞報導",
+    "url": "https://ppc.land/39-states-and-dc-ask-court-to-deny-disneys-20m-character-ai-deal/",
+    "period": "2026-11-18 文件、11-19 報導",
+    "kind": "具頁碼的卷宗報導"
+  },
+  {
+    "id": "C47",
+    "title": "11 月 23 日庭錄對不可退訂金與出售費適用範圍的說明",
+    "url": "https://ppc.land/character-ais-banker-wins-court-approval-for-its-1-75m-sale-fee/",
+    "period": "2026-11-23 庭訊，11-24 報導",
+    "kind": "法院錄音報導"
+  },
+  {
+    "id": "C48",
+    "title": "財政部財政資訊中心全國營業中稅籍資料與下載說明",
+    "url": "https://data.gov.tw/dataset/9400",
+    "period": "2026-11-30 查閱",
+    "kind": "政府原始資料目錄"
+  },
+  {
+    "id": "C49",
+    "title": "經濟部公司登記關鍵字查詢欄位與單位",
+    "url": "https://data.gov.tw/dataset/84876",
+    "period": "2026-11-30 查閱",
+    "kind": "政府原始資料目錄"
   }
 ]
