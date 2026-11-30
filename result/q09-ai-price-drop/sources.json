@@ -54,5 +54,26 @@
     "url": "https://raw.githubusercontent.com/deepseek-ai/open-infra-index/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md",
     "period": "2025-02-27 中午至 02-28 中午，UTC+8",
     "kind": "供應商營運技術資料"
+  },
+  {
+    "id": "P",
+    "title": "TPI 公開資料頁與十二個月變動",
+    "url": "https://tokenpriceindex.com/data",
+    "period": "截至 2026-11-27",
+    "kind": "指數發布者"
+  },
+  {
+    "id": "M",
+    "title": "TPI 計價權重與模型納入規則",
+    "url": "https://tokenpriceindex.com/methodology",
+    "period": "2026-11 查閱",
+    "kind": "指數方法"
+  },
+  {
+    "id": "H",
+    "title": "MiniMax 2026 年中期財務報告，第 8 頁",
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002173.pdf",
+    "period": "2025、2026 年各上半年",
+    "kind": "港交所公司申報"
   }
 ]

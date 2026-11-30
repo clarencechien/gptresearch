@@ -3,3 +3,5 @@
 {"question": "臺灣成本和補貼可由牌價識別嗎？", "checked": ["T", "A", "N"], "finding": "僅能算牌價，單位成本與機構實際投入仍缺。", "changed": false}
 {"question": "有無 11 月底可核的價格終點？", "checked": ["F", "N"], "finding": "找到報價發布者的 11/30 固定混合價與週比較，屬不同籃子，不能補年度能力指數。", "changed": true}
 {"question": "供應商曾否公開足以推算真實毛利的原始帳？", "checked": ["G"], "finding": "公布了 V3/R1 單日節點與定價假設，明載實收較低，還不足以歸因跨廠補貼。", "changed": false}
+{"question": "是否已有涵蓋整年的市場報價？", "checked": ["P", "M"], "finding": "有，年漲 20%；新模型可加入，因此測到的是變動籃子的行情。", "changed": true}
+{"question": "公開發行公司的帳能否反證一律虧售？", "checked": ["H", "G"], "finding": "MiniMax 集團有正毛利，無特定 API 淨收入成本，原題仍受限。", "changed": true}
