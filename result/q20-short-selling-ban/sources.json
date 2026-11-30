@@ -96,5 +96,26 @@
     "url": "https://money.udn.com/money/story/5613/9875202",
     "period": "2026-11-12",
     "kind": "主管機關數字轉述"
+  },
+  {
+    "id": "H",
+    "title": "金管會 11 月 23 日函及造市、避險例外",
+    "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004362",
+    "period": "2026-11-23，金管證券字第1150385699號",
+    "kind": "主管機關函釋"
+  },
+  {
+    "id": "Q",
+    "title": "臺灣六次放空限制變動的一分鐘實證研究",
+    "url": "https://www.mdpi.com/2227-7390/13/5/816",
+    "period": "研究期間 2002–2009，2025 年發表",
+    "kind": "原始研究"
+  },
+  {
+    "id": "U",
+    "title": "Yeh、Chen：放空限制和異常價格跳動",
+    "url": "https://ideas.repec.org/a/eee/finlet/v11y2014i3p238-246.html",
+    "period": "研究期間 2002–2009，2014 年發表",
+    "kind": "原始研究摘要"
   }
 ]

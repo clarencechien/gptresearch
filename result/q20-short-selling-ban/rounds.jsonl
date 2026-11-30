@@ -4,3 +4,6 @@
 {"question": "既有台灣事件與後續觀察能否填補？", "checked": ["T", "E", "W"], "finding": "可借研究設計，當期解除後窗口未齊。", "changed": false}
 {"question": "第一波是否有不同於股價的即時成效？", "checked": ["J", "L", "R"], "finding": "原命令可核，主管機關報導顯示前三日借券占比低於實施前。", "changed": true}
 {"question": "台灣歷史研究與當期解除資料能補當期反事實嗎？", "checked": ["K", "L", "W"], "finding": "台灣舊研究的波動不顯著；仍缺當期完整解除及對照資料。", "changed": false}
+{"question": "本次函令究竟排除哪些交易，有無正式解除日？", "checked": ["H", "W"], "finding": "補明報價、避險例外；未取得全面解除的新函。", "changed": true}
+{"question": "臺灣高頻研究能否同時檢驗流動性和價格穩定？", "checked": ["Q"], "finding": "急售可能減少但下檔風險提高，拆開兩種常被混用的結果。", "changed": true}
+{"question": "另一種下跌衡量方式是否推翻方向？", "checked": ["U", "Q"], "finding": "異常下跳結果同樣不支持必然少跌，歷史樣本不能外推這次的點數。", "changed": false}
