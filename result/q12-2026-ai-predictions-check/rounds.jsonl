@@ -2,3 +2,5 @@
 {"question": "今年的能力與採用有什麼原件？", "checked": ["M", "I", "D", "W"], "finding": "數學有明確例子，內部目標和普及不能混評。", "changed": true}
 {"question": "產品與產業更新是最後實績嗎？", "checked": ["P", "A", "U"], "finding": "補入停用日期與最新出貨預估，仍未到年底。", "changed": true}
 {"question": "能用企業問卷或較早預測代替驗收嗎？", "checked": ["K", "G", "V", "U"], "finding": "分母不符，維持一項有實例、兩項未定。", "changed": false}
+{"question": "Gartner 的門檻能由實際代理流量證實嗎？", "checked": ["H", "G"], "finding": "找到連續用戶產出的實測，補實際使用子問題，但樣本排除未採用者。", "changed": true}
+{"question": "有沒有已交付、可在年底前核驗的全球數據？", "checked": ["J", "L", "T"], "finding": "另有季度基建支出原始統計，屬金額而非整年伺服器台數；11 月公報也早於年底。", "changed": false}

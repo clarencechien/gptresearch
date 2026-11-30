@@ -96,5 +96,26 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q12-2026-ai-predictions-check.md",
     "period": "2026-11-30 來稿",
     "kind": "使用者提供的舊稿，不作獨立證據"
+  },
+  {
+    "id": "H",
+    "title": "Salesforce 代理採用指數的實際使用資料與樣本限定",
+    "url": "https://www.salesforce.com/news/stories/agentic-enterprise-index-insights-2026/",
+    "period": "2025 年 2 月至 2026 年 4 月",
+    "kind": "平台實測"
+  },
+  {
+    "id": "J",
+    "title": "IDC 全球 AI 基礎設施季度支出追蹤",
+    "url": "https://www.idc.com/resource-center/blog/ai-infrastructure-spending-jumps-to-121-billion-in-q2-2026/",
+    "period": "2026 年第二季",
+    "kind": "研究機構原始統計"
+  },
+  {
+    "id": "L",
+    "title": "集邦伺服器市場雙週更新公開目錄",
+    "url": "https://www.trendforce.com/research/download/RP261119RL3",
+    "period": "2026-11-19",
+    "kind": "發布者研究目錄"
   }
 ]
