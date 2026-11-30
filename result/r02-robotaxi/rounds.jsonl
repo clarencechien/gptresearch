@@ -1,0 +1,5 @@
+{"question": "兩家實際運行多少？", "checked": ["C", "I", "T", "S"], "finding": "找到 Tesla 正式安全報告的三城里程、占比、遠端協助定義。", "changed": true}
+{"question": "年底一半人口是否確為本人承諾？", "checked": ["Q", "Y"], "finding": "逐字稿顯示有監管條件，年底與次年 1 月公司的揭露可比。", "changed": true}
+{"question": "舊稿中的城市、個人購車能否直接核對？", "checked": ["S", "G", "V", "J"], "finding": "確認官網服務區及選定買家；邀請不等於所有車主車輛無人。", "changed": true}
+{"question": "Waymo 舊數字及監管近況有無更新？", "checked": ["G", "W", "H", "U", "N"], "finding": "確認 15 城、逾 3 億英里，並找到 11 月的施工召回與加州限制。", "changed": true}
+{"question": "可否算出 11 月市占或判定感測器勝負？", "checked": ["T", "C", "I", "E", "D"], "finding": "缺同週載客與同口徑事故資料，台灣規範也不能由美國推導。", "changed": false}

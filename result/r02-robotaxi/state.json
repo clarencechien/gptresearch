@@ -1,0 +1,11 @@
+{
+  "input": "r02-robotaxi.md",
+  "input_sha256": "39b84bc8942b9799c506663b038c3e66906a92719c1c98c52466c05cd7bf7953",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-11-30T11:58:35+00:00",
+  "active_seconds": 229,
+  "batch": 1,
+  "next_review_at": "2026-12-07T11:58:35+00:00"
+}
