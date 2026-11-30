@@ -1,0 +1,93 @@
+[
+  {
+    "id": "W",
+    "title": "Simon Willison 原文：AI 代理的三項風險條件",
+    "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+    "period": "2025-06-16",
+    "kind": "一手資料"
+  },
+  {
+    "id": "F",
+    "title": "Martin Fowler 的短文引述 Korny Sietsma 的權限拆分建議",
+    "url": "https://martinfowler.com/fragments/2026-02-25.html",
+    "period": "2026-02-25",
+    "kind": "一手資料"
+  },
+  {
+    "id": "K",
+    "title": "Korny Sietsma 的代理式 AI 安全架構文章",
+    "url": "https://martinfowler.com/articles/agentic-ai-security.html",
+    "period": "2025-10-28",
+    "kind": "一手資料"
+  },
+  {
+    "id": "P",
+    "title": "Anthropic 的 Claude 瀏覽器試辦評估",
+    "url": "https://claude.com/resources/articles/claude-for-chrome",
+    "period": "2025 年 8 月試辦",
+    "kind": "一手資料"
+  },
+  {
+    "id": "A",
+    "title": "Anthropic 的瀏覽器提示注入防禦評估",
+    "url": "https://www.anthropic.com/research/prompt-injection-defenses",
+    "period": "2025-11-24",
+    "kind": "一手資料"
+  },
+  {
+    "id": "C",
+    "title": "Anthropic 的 Claude Opus 5 系統卡",
+    "url": "https://assets.claude.com/b514064af1408018e64b1ad24e7d5e75850b4ffd.pdf",
+    "period": "2026 年系統卡修訂版",
+    "kind": "一手資料"
+  },
+  {
+    "id": "H",
+    "title": "Opus 5 系統卡逐頁文字鏡像，可核對條件與表格",
+    "url": "https://systemcards.org/docs/anthropic-claude-opus-5-system-card",
+    "period": "2026 年系統卡修訂版",
+    "kind": "原件的可搜尋鏡像"
+  },
+  {
+    "id": "O",
+    "title": "OpenAI 的 ChatGPT 鎖定模式設計說明",
+    "url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt/",
+    "period": "2026-02-13",
+    "kind": "一手資料"
+  },
+  {
+    "id": "B",
+    "title": "Barracuda 觀察到同時影響人與助理的電子郵件",
+    "url": "https://blog.barracuda.com/2026/10/07/email-attacks-target-both-humans-ai-assistants",
+    "period": "2026-10-07",
+    "kind": "一手資料"
+  },
+  {
+    "id": "Q",
+    "title": "AWS 關於 Amazon Q 開發工具擴充套件的安全公告",
+    "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-015/",
+    "period": "2025 年 7 月",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "台灣環境部及所屬機關文件資料使用 AI 管理原則",
+    "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007973",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "M",
+    "title": "Meta 的代理權限設計原則",
+    "url": "https://ai.meta.com/blog/practical-ai-agent-security/",
+    "period": "2025-10-31",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/r01-lethal-trifecta.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]

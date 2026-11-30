@@ -1,0 +1,5 @@
+{"question": "三要素與作者歸屬是否正確？", "checked": ["W", "K", "F"], "finding": "核實 Fowler 本人在 2026 年引用 Sietsma。", "changed": true}
+{"question": "台灣與平台如何在權限層設限？", "checked": ["T", "O", "M"], "finding": "產品功能與文件分級可各自限制暴露。", "changed": false}
+{"question": "舊稿的 23.6% 至零是否同一測試？", "checked": ["P", "A", "C", "H"], "finding": "分開三個評估，補足每次嘗試與按情境計的分母。", "changed": true}
+{"question": "實際收到郵件是否等於受害？", "checked": ["B", "Q"], "finding": "實際郵件和供應鏈事件皆不足以估計本架構實際事故率。", "changed": false}
+{"question": "系統卡原表能否推翻有限樣本的結論？", "checked": ["C", "H", "F"], "finding": "與鏡像表核對 11／129、0／129 及 3.70%，權限層結論維持。", "changed": false}

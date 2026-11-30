@@ -1,0 +1,11 @@
+{
+  "input": "r01-lethal-trifecta.md",
+  "input_sha256": "5c7d9871d48c6e2fb06bf3482f02877bfb200d8f982117f2854cb5ee69e398b3",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "converged",
+  "finished_at": "2026-11-30T11:54:35+00:00",
+  "active_seconds": 162,
+  "batch": 1,
+  "next_review_at": null
+}
