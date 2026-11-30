@@ -1,0 +1,11 @@
+{
+  "input": "q76-ai-chat-persuasion.md",
+  "input_sha256": "d617f7d8baec35b5a1ded3a938d8ea02881d0bb0cda2c5fd626e9a0015ba0a88",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-11-30T13:37:48+00:00",
+  "active_seconds": 893,
+  "batch": 1,
+  "next_review_at": "2026-12-07T13:37:48+00:00"
+}

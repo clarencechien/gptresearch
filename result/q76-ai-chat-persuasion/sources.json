@@ -1,0 +1,142 @@
+[
+  {
+    "id": "急",
+    "title": "PNAS｜突發事件發生時，大型語言模型能否降低陰謀信念",
+    "url": "https://www.pnas.org/doi/10.1073/pnas.2628011123",
+    "period": "2024 年 7 月與 2025 年 9 月事件；2026-11-23 刊出",
+    "kind": "同儕審查研究"
+  },
+  {
+    "id": "全",
+    "title": "Costello 等｜突發事件實驗全文、方法與補充表（作者第二版）",
+    "url": "https://arxiv.org/html/2608.06151v2",
+    "period": "2024–2025 年實驗及追蹤；2026 年修訂",
+    "kind": "作者全文與補充資料"
+  },
+  {
+    "id": "校",
+    "title": "康乃爾大學｜研究團隊訪談與「15%」「五到七倍」的出處",
+    "url": "https://news.cornell.edu/stories/2026/11/chatbots-can-quash-emerging-conspiracy-theories",
+    "period": "2026 年 11 月",
+    "kind": "研究機構新聞稿"
+  },
+  {
+    "id": "舊",
+    "title": "MIT Sloan｜Science 研究團隊解釋既有陰謀論的兩個月追蹤",
+    "url": "https://mitsloan.mit.edu/ideas-made-to-matter/mit-study-ai-chatbot-can-reduce-belief-conspiracy-theories",
+    "period": "2024 年 Science 研究",
+    "kind": "研究機構研究報導"
+  },
+  {
+    "id": "逆初",
+    "title": "Costello 等｜雙向改變信念的初版預印本",
+    "url": "https://arxiv.org/abs/2601.05050v1",
+    "period": "2026-01-08 初版",
+    "kind": "作者初版"
+  },
+  {
+    "id": "逆",
+    "title": "Costello 等｜雙向改變信念的四場實驗及模型差異",
+    "url": "https://arxiv.org/html/2601.05050v3",
+    "period": "2026-07-15 第三版",
+    "kind": "作者研究預印本"
+  },
+  {
+    "id": "選",
+    "title": "Lin 等｜美國、加拿大與波蘭的聊天實驗與候選人偏好",
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/9/583/files/2026/01/persuadingvoters_2025.pdf",
+    "period": "2024–2025 年選舉；2025 年刊於 Nature",
+    "kind": "同儕審查研究，作者提供全文"
+  },
+  {
+    "id": "英",
+    "title": "Hackenburg 等｜AI 對真實連署和慈善款分配的隨機實驗",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13684214/",
+    "period": "2026-10-16 刊於 PNAS",
+    "kind": "同儕審查研究"
+  },
+  {
+    "id": "規",
+    "title": "Hackenburg 等｜模型規模與靜態政治訊息說服力",
+    "url": "https://arxiv.org/abs/2406.14508",
+    "period": "2024 年公開研究；24 個模型、10 項美國議題",
+    "kind": "作者研究論文"
+  },
+  {
+    "id": "曝",
+    "title": "Budak 等｜線上假訊息的接觸、選擇與因果推論",
+    "url": "https://researchdmr.com/files/MisunderstandingHarms.pdf",
+    "period": "2024 年 Nature 綜述；含 2016 年美國大選社群研究",
+    "kind": "同儕審查綜述，作者提供全文"
+  },
+  {
+    "id": "法",
+    "title": "全國法規資料庫｜公職人員選舉罷免法第 51 條之 3",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010",
+    "period": "截至 2026-11-30",
+    "kind": "現行法律"
+  },
+  {
+    "id": "政",
+    "title": "中央選舉委員會｜115 年地方公職人員選舉防制深偽規範與程序",
+    "url": "https://info.cec.gov.tw/vote2026/static/file/f5c96ab66227471eaafd91c895cdb944.pdf",
+    "period": "2026 年地方選舉；鑑識申請期間 8/20–11/27",
+    "kind": "主管機關文件"
+  },
+  {
+    "id": "警",
+    "title": "原視新聞網｜刑事局公布選前選舉假訊息受理及移送數",
+    "url": "https://news.ipcf.org.tw/215741",
+    "period": "2026-11-18 報導；統計至 11/16",
+    "kind": "引述警政機關統計"
+  },
+  {
+    "id": "報",
+    "title": "中國時報林郁平報導｜選舉 AI 深偽通報網全國僅 2 件（時報轉載全文）",
+    "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?pu=News_0050_3&sn=6374757001",
+    "period": "2026-11-29 全文轉載；警政數截至 11/27、自費申請至 11/28",
+    "kind": "具名採訪，含警方說明"
+  },
+  {
+    "id": "查",
+    "title": "台灣事實查核中心｜2026 地方選舉與公投查核專區",
+    "url": "https://tfc-taiwan.org.tw/election2026/",
+    "period": "2026 地方選舉，查至 11/30",
+    "kind": "查核機構專區"
+  },
+  {
+    "id": "民",
+    "title": "MyGoPen｜台北市唱票與計票不同步影片的查核",
+    "url": "https://www.mygopen.com/2026/11/vote-1744.html",
+    "period": "2026 年 11 月地方選舉",
+    "kind": "查核機構個案，題名及摘要可查"
+  },
+  {
+    "id": "卡",
+    "title": "OpenAI｜GPT-4o 系統卡，文字與語音的說服力實驗",
+    "url": "https://cdn.openai.com/gpt-4o-system-card.pdf",
+    "period": "2024 年 8 月，限 GPT-4o 與當時測試",
+    "kind": "廠商系統卡"
+  },
+  {
+    "id": "安",
+    "title": "Anthropic｜2026 美國期中選舉的政策與外部測試",
+    "url": "https://www.anthropic.com/news/2026-us-midterms",
+    "period": "2026 年美國期中選舉前",
+    "kind": "廠商試驗及政策說明"
+  },
+  {
+    "id": "谷",
+    "title": "Google DeepMind｜Gemini 3.1 Pro 模型卡",
+    "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-1-Pro-Model-Card.pdf",
+    "period": "2026 年 2 月；著重 Deep Think 模式",
+    "kind": "廠商模型卡"
+  },
+  {
+    "id": "基",
+    "title": "全國法規資料庫｜人工智慧基本法",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
+    "period": "截至 2026-11-30",
+    "kind": "現行法律"
+  }
+]
