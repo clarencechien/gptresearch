@@ -1,0 +1,11 @@
+{
+  "input": "r10-overseas-broker-inheritance.md",
+  "input_sha256": "ddeedbc2977a9182540ece6e669b3db4e2517b1dd656c897fd3a6b4f265f9244",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "converged",
+  "finished_at": "2026-11-30T12:02:02+00:00",
+  "active_seconds": 195,
+  "batch": 1,
+  "next_review_at": null
+}

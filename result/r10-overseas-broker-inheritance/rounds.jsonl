@@ -1,0 +1,5 @@
+{"question": "舊計算機的最高稅率和門檻可直接相乘嗎？", "checked": ["A", "B", "U"], "finding": "核回 Table A 與統一抵免，修正 50 萬美元算例。", "changed": true}
+{"question": "六萬以下何時可能等一年？", "checked": ["X", "L", "S"], "finding": "核對收件起算及回覆不發證之信，不能推為全體等待時間。", "changed": true}
+{"question": "海外券商 TOD 有正式資格依據嗎？", "checked": ["F", "I", "J", "S"], "finding": "找到第一證券新客服頁與盈透居民資格明文。", "changed": true}
+{"question": "台灣是否全額抵掉海外稅，複委託是否改變結果？", "checked": ["T", "M", "U", "R"], "finding": "台灣有增額上限，美國規則未見券商所在地豁免。", "changed": false}
+{"question": "次年度估計會推翻本例或產生統一時程嗎？", "checked": ["C", "M", "X", "A"], "finding": "只採死亡年度正式金額；沒有建立各券商共同工期的證據。", "changed": false}
