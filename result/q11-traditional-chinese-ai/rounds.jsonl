@@ -4,3 +4,6 @@
 {"question": "產品卡或榜單能給人數嗎？", "checked": ["G", "T", "R"], "finding": "沒有一致的活躍人數，保留缺口。", "changed": false}
 {"question": "能否從採用單位取得實務證據？", "checked": ["J"], "finding": "書面答覆列試用起始、機關與回饋，補上公部門實際採用的子問題。", "changed": true}
 {"question": "公眾盲選與新在地考題能否代表公文正確率？", "checked": ["K", "L"], "finding": "競技場記錄偏好，考題榜列出格式與選題規則，均非實際承辦業務之正確率。", "changed": false}
+{"question": "政府審計是否獨立計過模型散布規模？", "checked": ["U"], "finding": "有六版合計逾 18 萬次下載，統計單位是次數。", "changed": true}
+{"question": "確實有人用，還是只有開放申請？", "checked": ["W", "J"], "finding": "課堂有實際操作，政府有試用回饋；兩路資料皆未列全體或期間人數。", "changed": false}
+{"question": "實際部署者有無可點算的原始紀錄？", "checked": ["V"], "finding": "確認校內 13B 平台、十件決賽作品及具名團隊；此屬局部參與者，仍不能推全臺使用人數。", "changed": true}

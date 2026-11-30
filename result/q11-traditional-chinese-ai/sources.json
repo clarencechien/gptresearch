@@ -68,5 +68,26 @@
     "url": "https://opentwbench.ai/",
     "period": "查閱 2026-11-30",
     "kind": "評測發布者"
+  },
+  {
+    "id": "U",
+    "title": "審計部查核 TAIDE 開源版本及下載次數，第 7 頁",
+    "url": "https://auditreport.audit.gov.tw/ServerFile/Get/638883491669132463730636904afc4068bcb71356db8af64d",
+    "period": "截至 2025-03-31",
+    "kind": "政府審計"
+  },
+  {
+    "id": "V",
+    "title": "長庚大學 2024 競賽平台版本、決選及作品名單",
+    "url": "https://www.cgu.edu.tw/aic/ContentSection?nodeId=13022",
+    "period": "2024-03 至 06",
+    "kind": "實際部署單位"
+  },
+  {
+    "id": "W",
+    "title": "臺南仁德國小示範場域與 TAIDE 團隊訪談",
+    "url": "https://scitechvista.nat.gov.tw/Article/C000009/detail?ID=19d06a4b-6dfe-4a22-8cf1-197be0a4ac82",
+    "period": "科學傳播專訪，2026-11 查閱",
+    "kind": "場域與開發者訪談"
   }
 ]
