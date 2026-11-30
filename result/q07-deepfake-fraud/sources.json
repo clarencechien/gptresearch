@@ -1,0 +1,44 @@
+[
+  {
+    "id": "A",
+    "title": "FTC 年度冒名詐騙統計",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+    "period": "2024、2025 通報",
+    "kind": "一手資料"
+  },
+  {
+    "id": "B",
+    "title": "FBI IC3 年報：AI 標記與通報限制",
+    "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+    "period": "2025 年",
+    "kind": "一手資料"
+  },
+  {
+    "id": "C",
+    "title": "FBI 對 AI 輔助金融詐騙的辨識建議",
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "period": "2024-12-03",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "刑事局引 165 儀錶板公布 10 月案件",
+    "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=8cf75c96-b24a-48e4-a6b2-f322d81b413b",
+    "period": "2026-10",
+    "kind": "一手資料"
+  },
+  {
+    "id": "U",
+    "title": "內政部第 36 週統計通報",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=9&s=340735&sms=9009",
+    "period": "2025、2026 上半年",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q07-deepfake-fraud.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]

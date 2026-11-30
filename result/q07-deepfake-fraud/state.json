@@ -1,0 +1,11 @@
+{
+  "input": "q07-deepfake-fraud.md",
+  "input_sha256": "700fd42567e0cba4eae32fe56f98e1a3cec457c84b6f446b2943668ff8e6f5a5",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-11-30T11:32:54+00:00",
+  "active_seconds": 104,
+  "batch": 1,
+  "next_review_at": "2026-12-07T11:32:54+00:00"
+}

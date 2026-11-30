@@ -1,0 +1,3 @@
+{"question": "美國通報有沒有單列深偽？", "checked": ["A", "B"], "finding": "找到冒名財損與較廣 AI 標記。", "changed": true}
+{"question": "臺灣官方統計是否呈相同趨勢？", "checked": ["U", "T"], "finding": "掌握整體下跌與手法分化，不能推算深偽增量。", "changed": true}
+{"question": "防詐公告是否提供可用的鑑識分母？", "checked": ["C", "B"], "finding": "只支持查證方法及存在風險，沒有年度發生率。", "changed": false}

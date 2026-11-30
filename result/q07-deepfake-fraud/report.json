@@ -1,0 +1,397 @@
+{
+  "title": "美國冒名詐騙財損上升，有多少是深偽造成的？",
+  "thesis": "冒名是詐騙身分，深偽是使用的媒介；目前通報資料不能把兩者畫上等號。",
+  "lead": "FTC 記錄 2025 年美國冒名詐騙通報損失約 35 億美元。FBI 同年記錄 22,364 件提及 AI 的投訴，但 AI 涉及文字、影像等多種用途，兩數無法相除。",
+  "lead_sources": [
+    "A",
+    "B"
+  ],
+  "answer": [
+    "冒充政府或企業的通報財損確實比上一年高。公開數據無法估出當中由合成聲音、人臉造成的增量，也不能證明沒有這類損害。",
+    "聽起來像親友、視訊看起來像主管，都無法取代授權。遇到緊急匯款要求，先中斷來電，改用自己原已保存的號碼或機構官方管道確認。"
+  ],
+  "answer_sources": [
+    "A",
+    "B",
+    "C",
+    "T"
+  ],
+  "cards": [
+    {
+      "value": "35 億美元",
+      "label": "FTC 收到的冒名類損失通報",
+      "source": "A",
+      "period": "2025 年"
+    },
+    {
+      "value": "22,364 件",
+      "label": "IC3 含 AI 線索的投訴",
+      "source": "B",
+      "period": "2025 年"
+    },
+    {
+      "value": "10,627 件",
+      "label": "臺灣當月受理電信網路詐欺",
+      "source": "T",
+      "period": "2026-10"
+    }
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "title": "FTC 年度冒名詐騙統計",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+      "period": "2024、2025 通報",
+      "kind": "一手資料"
+    },
+    {
+      "id": "B",
+      "title": "FBI IC3 年報：AI 標記與通報限制",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+      "period": "2025 年",
+      "kind": "一手資料"
+    },
+    {
+      "id": "C",
+      "title": "FBI 對 AI 輔助金融詐騙的辨識建議",
+      "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+      "period": "2024-12-03",
+      "kind": "一手資料"
+    },
+    {
+      "id": "T",
+      "title": "刑事局引 165 儀錶板公布 10 月案件",
+      "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=8cf75c96-b24a-48e4-a6b2-f322d81b413b",
+      "period": "2026-10",
+      "kind": "一手資料"
+    },
+    {
+      "id": "U",
+      "title": "內政部第 36 週統計通報",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=9&s=340735&sms=9009",
+      "period": "2025、2026 上半年",
+      "kind": "一手資料"
+    },
+    {
+      "id": "稿",
+      "title": "本題來稿與待查說法",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q07-deepfake-fraud.md",
+      "period": "2026-11-30 來稿",
+      "kind": "使用者提供的舊稿，不作獨立證據"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "冒充政府的報案損失從 7.89 億升到約 9.20 億美元",
+      "paragraphs": [
+        "FTC 按歹徒冒充的身分分類。2025 年政府與企業冒名財損均增，但簡訊、電子郵件和一般電話都可能犯案。FBI 的 AI 標籤範圍更廣；年報也指出當事人未必知道有無使用 AI。資料既可能漏標深偽，也可能包含只有文字生成的案件。"
+      ],
+      "sources": [
+        "A",
+        "B"
+      ],
+      "takeaway": "比較年度前先固定通報管道、身分類別及技術標記。"
+    },
+    {
+      "heading": "臺灣 165 的整體數字下降，部分手法卻增加",
+      "paragraphs": [
+        "刑事局公布 2026 年 10 月受理電信網路詐欺 10,627 件，財損約 39.60 億元，分別較上年同期減 12% 與 20%。內政部的另一統計則是上半年全體詐欺發生數 81,407 件，較上年同期減 19,469 件；其中假網拍增加。不能拼接兩種警政口徑來估深偽比重。"
+      ],
+      "sources": [
+        "T",
+        "U"
+      ],
+      "takeaway": "臺灣受理數可看案件負擔；沒有媒介欄位的統計回答不了深偽的變化。"
+    },
+    {
+      "heading": "付款前另開驗證管道，比辨認音色穩妥",
+      "paragraphs": [
+        "FBI 提醒從獨立管道確認來電者身分；刑事局也要求遇到訂單異常時直接向官方網站或客服查證。對來電提出的緊急付款要求，即使聽起來熟悉，也先掛斷並用已有聯絡方式找當事人。若已付款，及時聯絡金融機構並保留往來紀錄，臺灣可透過 165 查證。"
+      ],
+      "sources": [
+        "C",
+        "T"
+      ],
+      "takeaway": "查核的是對方是否真的授權這筆交易。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "AI 投訴都屬聲音或人臉深偽。",
+      "verdict": "分類過廣",
+      "reason": "可能僅使用生成文字等技術。",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "claim": "美國冒名財損和臺灣案件可以直接對比。",
+      "verdict": "母體不同",
+      "reason": "通報機構、計量單位與詐騙類型均不同。",
+      "sources": [
+        "A",
+        "T"
+      ]
+    },
+    {
+      "claim": "視訊能證實授權。",
+      "verdict": "證據不足",
+      "reason": "應用原先可信的獨立管道確認。",
+      "sources": [
+        "C"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "美國同類別通報確見冒名損失上升。",
+        "sources": [
+          "A"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "臺灣部分整體指標下降，全球也缺統一的深偽辨識與漏報率。",
+        "sources": [
+          "T",
+          "B"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "深偽造成的額外損失是多少？",
+      "searched": "查 IC3 年報 AI 章、FTC 冒名類、165 月報與內政部統計。",
+      "answer": "缺逐案鑑識的影音欄位、每年一致分母與排除其他因素的比較。以後應分開保存深偽已驗證、疑似與未知。",
+      "sources": [
+        "A",
+        "B",
+        "T",
+        "U"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "美國政府冒名財損通報上升",
+      "unit": "百萬美元",
+      "note": "FTC 同類別，2025 為約數。",
+      "rows": [
+        {
+          "label": "2024",
+          "value": 789,
+          "source": "A",
+          "period": "2024、2025 通報"
+        },
+        {
+          "label": "2025",
+          "value": 920,
+          "source": "A",
+          "period": "2024、2025 通報"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "企業冒名財損也增加",
+      "unit": "百萬美元",
+      "note": "2025 年原文為接近十億，以文字保留近似值。",
+      "rows": [
+        {
+          "label": "2024",
+          "value": "866 百萬",
+          "source": "A",
+          "period": "2024、2025 通報"
+        },
+        {
+          "label": "2025",
+          "value": "接近 1,000 百萬",
+          "source": "A",
+          "period": "2024、2025 通報"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "機構記錄的是兩種不同標籤",
+      "unit": "分類",
+      "note": "兩個資料庫不能合併去重。",
+      "rows": [
+        {
+          "label": "FTC",
+          "value": "冒充對象與財損",
+          "source": "A",
+          "period": "2024、2025 通報"
+        },
+        {
+          "label": "IC3",
+          "value": "投訴中出現 AI 關聯",
+          "source": "B",
+          "period": "2025 年"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "上半年全體詐欺發生數下降",
+      "unit": "件",
+      "note": "2025 年由 81,407＋19,469 回算。",
+      "rows": [
+        {
+          "label": "2025 上半年",
+          "value": 100876,
+          "source": "U",
+          "period": "2025、2026 上半年"
+        },
+        {
+          "label": "2026 上半年",
+          "value": 81407,
+          "source": "U",
+          "period": "2025、2026 上半年"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "同一期間不同手法方向相反",
+      "unit": "件數年增減",
+      "note": "2026 上半年對 2025 上半年。",
+      "rows": [
+        {
+          "label": "投資詐欺",
+          "value": -19803,
+          "source": "U",
+          "period": "2025、2026 上半年"
+        },
+        {
+          "label": "假網拍",
+          "value": 10065,
+          "source": "U",
+          "period": "2025、2026 上半年"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "改走獨立管道再確認付款",
+      "unit": "步驟",
+      "note": "不以聲音或臉部單獨認證身分。",
+      "rows": [
+        {
+          "label": "來電要求付款",
+          "value": "先中斷，不依對方指示操作",
+          "source": "C",
+          "period": "2024-12-03"
+        },
+        {
+          "label": "重新查證",
+          "value": "從官方或原有聯絡管道確認",
+          "source": "T",
+          "period": "2026-10"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "2024",
+      "value": 789,
+      "source": "A",
+      "period": "2024、2025 通報",
+      "unit": "百萬美元",
+      "note": "FTC 同類別，2025 為約數。"
+    },
+    {
+      "label": "2025",
+      "value": 920,
+      "source": "A",
+      "period": "2024、2025 通報",
+      "unit": "百萬美元",
+      "note": "FTC 同類別，2025 為約數。"
+    },
+    {
+      "label": "2025 上半年",
+      "value": 100876,
+      "source": "U",
+      "period": "2025、2026 上半年",
+      "unit": "件",
+      "note": "2025 年由 81,407＋19,469 回算。"
+    },
+    {
+      "label": "2026 上半年",
+      "value": 81407,
+      "source": "U",
+      "period": "2025、2026 上半年",
+      "unit": "件",
+      "note": "2025 年由 81,407＋19,469 回算。"
+    },
+    {
+      "label": "投資詐欺",
+      "value": -19803,
+      "source": "U",
+      "period": "2025、2026 上半年",
+      "unit": "件數年增減",
+      "note": "2026 上半年對 2025 上半年。"
+    },
+    {
+      "label": "假網拍",
+      "value": 10065,
+      "source": "U",
+      "period": "2025、2026 上半年",
+      "unit": "件數年增減",
+      "note": "2026 上半年對 2025 上半年。"
+    },
+    {
+      "label": "10 月電信詐欺財損",
+      "value": 39.6,
+      "unit": "億新臺幣",
+      "source": "T",
+      "period": "2026-10",
+      "note": "約數；同期降 20%"
+    },
+    {
+      "label": "10 月受理件數年變動",
+      "value": -12,
+      "unit": "%",
+      "source": "T",
+      "period": "2026-10",
+      "note": "與上年同月相比"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "美國通報有沒有單列深偽？",
+      "checked": [
+        "A",
+        "B"
+      ],
+      "finding": "找到冒名財損與較廣 AI 標記。",
+      "changed": true
+    },
+    {
+      "question": "臺灣官方統計是否呈相同趨勢？",
+      "checked": [
+        "U",
+        "T"
+      ],
+      "finding": "掌握整體下跌與手法分化，不能推算深偽增量。",
+      "changed": true
+    },
+    {
+      "question": "防詐公告是否提供可用的鑑識分母？",
+      "checked": [
+        "C",
+        "B"
+      ],
+      "finding": "只支持查證方法及存在風險，沒有年度發生率。",
+      "changed": false
+    }
+  ],
+  "as_of": "2026-11-30",
+  "status": "evidence_limited",
+  "elapsed_seconds": 104
+}
