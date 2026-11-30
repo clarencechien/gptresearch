@@ -47,5 +47,26 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q11-traditional-chinese-ai.md",
     "period": "2026-11-30 來稿",
     "kind": "使用者提供的舊稿，不作獨立證據"
+  },
+  {
+    "id": "J",
+    "title": "國科會答立法委員公開 G-TAIDE 機關試用與回饋",
+    "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026042129/24300531632008120004.pdf",
+    "period": "2026 年 4 月書面答覆",
+    "kind": "計畫主管機關文件"
+  },
+  {
+    "id": "K",
+    "title": "台灣聊天機器人競技場開放偏好資料集",
+    "url": "https://huggingface.co/datasets/aigrant/tw_chatbot_arena",
+    "period": "早期繁中競技場公開資料；查閱 2026-11-30",
+    "kind": "資料建立者發布"
+  },
+  {
+    "id": "L",
+    "title": "OpenTWBench 在地知識測評、題目篩選及計分方式",
+    "url": "https://opentwbench.ai/",
+    "period": "查閱 2026-11-30",
+    "kind": "評測發布者"
   }
 ]

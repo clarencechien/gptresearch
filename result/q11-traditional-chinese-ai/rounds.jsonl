@@ -2,3 +2,5 @@
 {"question": "不同原始評測能否構成共同排名？", "checked": ["P", "R"], "finding": "同場舊資料有反例，題庫不可混合。", "changed": true}
 {"question": "最近發布是否改變結論？", "checked": ["F"], "finding": "補進 11/27 v2.1 三項成績，限定當期名單。", "changed": true}
 {"question": "產品卡或榜單能給人數嗎？", "checked": ["G", "T", "R"], "finding": "沒有一致的活躍人數，保留缺口。", "changed": false}
+{"question": "能否從採用單位取得實務證據？", "checked": ["J"], "finding": "書面答覆列試用起始、機關與回饋，補上公部門實際採用的子問題。", "changed": true}
+{"question": "公眾盲選與新在地考題能否代表公文正確率？", "checked": ["K", "L"], "finding": "競技場記錄偏好，考題榜列出格式與選題規則，均非實際承辦業務之正確率。", "changed": false}
