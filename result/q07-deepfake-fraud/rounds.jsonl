@@ -3,3 +3,5 @@
 {"question": "防詐公告是否提供可用的鑑識分母？", "checked": ["C", "B"], "finding": "只支持查證方法及存在風險，沒有年度發生率。", "changed": false}
 {"question": "有沒有台灣警方實際查獲，而非宣導？", "checked": ["V", "W"], "finding": "核實假交友深偽案件；另查到 2024 年 9 月案件計數改制。", "changed": true}
 {"question": "美國金融情報或香港警方有沒有逐案實損比較？", "checked": ["X", "Y"], "finding": "找到疑似通報增加與警方未依 AI 分類的官方答覆，仍沒有經鑑識的跨年實損分母。", "changed": false}
+{"question": "有無相同機關兩年度的冒名件數與金額？", "checked": ["D", "E", "F"], "finding": "核實 845,806 與逾 100 萬兩個件數、29.5 億與 35 億美元兩筆金額。", "changed": true}
+{"question": "別的政府機關如何檢驗這個分母？", "checked": ["G", "X"], "finding": "審計查明漏報與定義不一，金融疑似案件也無法補上深偽的因果分母。", "changed": false}

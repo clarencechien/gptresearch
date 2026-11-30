@@ -68,5 +68,33 @@
     "url": "https://www.info.gov.hk/gia/general/202607/15/P2026071500328p.htm",
     "period": "2026-07-15",
     "kind": "議會書面答覆"
+  },
+  {
+    "id": "D",
+    "title": "FTC Consumer Sentinel 2024 年資料手冊",
+    "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/csn-annual-data-book-2024.pdf",
+    "period": "2024 年資料",
+    "kind": "主管機關原表"
+  },
+  {
+    "id": "E",
+    "title": "FTC 2024 年度各類詐騙財損公告",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024",
+    "period": "2025-03，回顧 2024 年",
+    "kind": "主管機關公告"
+  },
+  {
+    "id": "F",
+    "title": "FTC 消費者公告列出 2025 冒名通報及損失",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2026/05/new-trends-reports-imposter-scams",
+    "period": "2026-05，回顧 2025 年",
+    "kind": "主管機關公告"
+  },
+  {
+    "id": "G",
+    "title": "美國政府問責署對詐騙漏報及跨機關可比性的稽核",
+    "url": "https://files.gao.gov/reports/GAO-25-107088/index.html",
+    "period": "GAO-25-107088",
+    "kind": "政府審計"
   }
 ]
