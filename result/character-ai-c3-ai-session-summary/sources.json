@@ -292,5 +292,26 @@
     "url": "https://ecf.deb.uscourts.gov/doc1/042023322892?caseid=203004&de_seq_num=944&pdf_header=",
     "period": "2026-11-25，卷宗 255",
     "kind": "聯邦法院 ECF 定位頁；本次未取得完整原件"
+  },
+  {
+    "id": "C43",
+    "title": "俄勒岡州司法部說明獨立隱私監察人的任務及事前報告",
+    "url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-protects-kids-privacy-in-character-ai-bankruptcy/",
+    "period": "2026-11-20",
+    "kind": "州方一手公告"
+  },
+  {
+    "id": "C44",
+    "title": "PPC Land 逐項整理公司代表訊問通知卷宗 199",
+    "url": "https://ppc.land/character-ai-faces-35-states-questions-under-oath-on-users-data/",
+    "period": "2026 年 11 月，通知排 11-30 訊問",
+    "kind": "法院文件的具名新聞報導"
+  },
+  {
+    "id": "C45",
+    "title": "法院卷宗 181 第 2 頁之文件定位頁",
+    "url": "https://elevenflo.com/api/search/open/de6844e3-d4de-4bc5-8568-b84017c3cd20/?page=2",
+    "period": "2026-11-17；全文需額外存取",
+    "kind": "法院文件入口，非已閱全文"
   }
 ]
