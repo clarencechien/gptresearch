@@ -1,0 +1,452 @@
+{
+  "title": "臺灣自己的語言模型，在什麼題目上表現好？",
+  "thesis": "TAIDE、FoxBrain 與 Taiwan-LLM 有不同底座、版本與任務；在地題庫的正確率能核對，實際活躍用戶另需資料。",
+  "lead": "2026 年 11 月 27 日，鴻海研究院公布 FoxBrain v2.1 在 AIEC 指標的國學 96.20%、公民 91.37%。這是公司依當時彙整模型名單報告的結果，只代表指定題型。",
+  "lead_sources": [
+    "F"
+  ],
+  "answer": [
+    "國科會推動的 TAIDE 在公開底座上做臺灣資料訓練，FoxBrain 是鴻海研究院的模型；較早的 Taiwan-LLM、Breeze 也出現在獨立學術比較。評量要寫出模型版本、題庫、提示和時間。",
+    "會打繁體字、熟悉臺灣公民知識、能寫出可用公文，是三種能力。試題正確率可以比較同場模型，不能拿來推估在臺灣真的有多少人在用。"
+  ],
+  "answer_sources": [
+    "T",
+    "F",
+    "R",
+    "P"
+  ],
+  "cards": [
+    {
+      "value": "12.4B",
+      "label": "Gemma-3-TAIDE-12b-Chat-2602 的參數量",
+      "source": "G",
+      "period": "2026 年 2602 版"
+    },
+    {
+      "value": "31B",
+      "label": "FoxBrain v2.1 的參數量",
+      "source": "F",
+      "period": "2026-11-27，模型開發者報告"
+    },
+    {
+      "value": "66 科",
+      "label": "TMMLU+ 的選擇題範圍",
+      "source": "R",
+      "period": "2024 原研究"
+    }
+  ],
+  "sources": [
+    {
+      "id": "F",
+      "title": "鴻海研究院公布 FoxBrain v2.1 的 AIEC 成績",
+      "url": "https://hhri.foxconn.com/news/679",
+      "period": "2026-11-27，模型開發者報告",
+      "kind": "一手資料"
+    },
+    {
+      "id": "T",
+      "title": "TAIDE 計畫模型發展與用途",
+      "url": "https://www.taide.tw/",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "G",
+      "title": "TAIDE 2602 版模型卡",
+      "url": "https://huggingface.co/taide/Gemma-3-TAIDE-12b-Chat-2602/blob/main/README.md",
+      "period": "2026 年 2602 版",
+      "kind": "一手資料"
+    },
+    {
+      "id": "P",
+      "title": "TMLU 作者發表的臺灣華語理解研究",
+      "url": "https://arxiv.org/abs/2403.20180",
+      "period": "2024",
+      "kind": "一手資料"
+    },
+    {
+      "id": "R",
+      "title": "TMMLU+ 原研究與表 14",
+      "url": "https://arxiv.org/html/2403.01858",
+      "period": "2024 原研究",
+      "kind": "一手資料"
+    },
+    {
+      "id": "I",
+      "title": "鴻海研究院第一代 FoxBrain 公告",
+      "url": "https://www.foxconn.com/zh-tw/press-center/press-releases/latest-news/1548",
+      "period": "2025 原版發布",
+      "kind": "一手資料"
+    },
+    {
+      "id": "稿",
+      "title": "本題來稿與待查說法",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q11-traditional-chinese-ai.md",
+      "period": "2026-11-30 來稿",
+      "kind": "使用者提供的舊稿，不作獨立證據"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "臺灣訓練的是在地能力，底座與版本仍要標明",
+      "paragraphs": [
+        "TAIDE 2602 版以 Gemma-3-12b-pt 為底座，經持續預訓練、中期訓練、指令微調，目標包括辦公與多輪問答。FoxBrain 第一版基於 Llama 3.1、規模 70B；2026 年 11 月報告的 v2.1 是 31B。B 表示十億個參數。規模只是部署的條件之一，不等於繁中能力。"
+      ],
+      "sources": [
+        "T",
+        "G",
+        "F",
+        "I"
+      ],
+      "takeaway": "比較同名模型前，先看完整型號與日期。"
+    },
+    {
+      "heading": "本地模型有單項佳績，舊版跨模型評測也有反例",
+      "paragraphs": [
+        "鴻海依 AIEC 當期彙整資料稱 v2.1 整體第二，並列出三項正確率。這不是全世界所有模型的普查。另一路獨立證據是 TMMLU+ 論文表 14：早期 Breeze-7B-Instruct-v1.0 在 TMMLU+ 的準確率為 28.6%，Qwen-14B 為 51.4%。這是 2024 年的舊模型及同表結果，不能用來推論新版 TAIDE 或 FoxBrain 得分。"
+      ],
+      "sources": [
+        "F",
+        "R"
+      ],
+      "takeaway": "可說某一款在特定時點與題庫答得好，不宜跨榜排出全體名次。"
+    },
+    {
+      "heading": "臺灣採購可以用考題初篩，再用實際公文驗收",
+      "paragraphs": [
+        "TMLU 涵蓋 37 科，提供少量帶推理示例的提示；TMMLU+ 有 66 科，包含從初等到專業的選擇題。辦公助理若需要遵守在地用語、引用最新辦法或摘要長文件，應用不曾公開的新任務盲評，另列引文錯誤與人工修訂時間。下載、合作單位與當月實際活躍人數是不同母體。"
+      ],
+      "sources": [
+        "P",
+        "R",
+        "T"
+      ],
+      "takeaway": "下一版對帳應固定同一私有測試集，另記真正上線的使用者和任務量。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "國產模型一律勝過國際模型。",
+      "verdict": "證據不足",
+      "reason": "獨立研究在舊版也觀察到相反案例。",
+      "sources": [
+        "R",
+        "P"
+      ]
+    },
+    {
+      "claim": "全球第二代表所有用途第二。",
+      "verdict": "超出統計範圍",
+      "reason": "開發者指出排名限當時彙整名單與指標。",
+      "sources": [
+        "F"
+      ]
+    },
+    {
+      "claim": "模型會繁體字即懂在地制度。",
+      "verdict": "無此保證",
+      "reason": "不同領域及輸出格式須分別驗證。",
+      "sources": [
+        "P",
+        "R"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "原廠公開型號、訓練路徑及可核對的分項成績。",
+        "sources": [
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "公開考題可能和真實辦公任務差異很大，且跨版本與題庫不同。",
+        "sources": [
+          "P",
+          "R"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "各模型臺灣的月活躍人數、辦公正確率是多少？",
+      "searched": "查官方模型卡、計畫公告與兩種原始評測。",
+      "answer": "未取得同一期間、排除重複使用者的統計，以及盲評本地實務任務的同場結果。",
+      "sources": [
+        "T",
+        "F",
+        "P",
+        "R"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "FoxBrain 的型號更新也改變參數規模",
+      "unit": "十億個參數",
+      "note": "跨代尺寸，沒有直接表示速度或品質。",
+      "rows": [
+        {
+          "label": "第一版",
+          "value": 70,
+          "source": "I",
+          "period": "2025 原版發布"
+        },
+        {
+          "label": "v2.1",
+          "value": 31,
+          "source": "F",
+          "period": "2026-11-27，模型開發者報告"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "TAIDE 2602 把在地資料加入既有底座",
+      "unit": "訓練階段",
+      "note": "來自官方模型卡。",
+      "rows": [
+        {
+          "label": "底座",
+          "value": "Gemma-3-12b-pt",
+          "source": "G",
+          "period": "2026 年 2602 版"
+        },
+        {
+          "label": "中期訓練",
+          "value": "加入臺灣知識與用語",
+          "source": "T",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "指令微調",
+          "value": "辦公與多輪任務",
+          "source": "G",
+          "period": "2026 年 2602 版"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "FoxBrain v2.1 在三類本地題型得分各異",
+      "unit": "正確率 %",
+      "note": "鴻海公告引 AIEC 當期評測，不與其他榜混算。",
+      "rows": [
+        {
+          "label": "國學",
+          "value": 96.2,
+          "source": "F",
+          "period": "2026-11-27，模型開發者報告"
+        },
+        {
+          "label": "公民",
+          "value": 91.37,
+          "source": "F",
+          "period": "2026-11-27，模型開發者報告"
+        },
+        {
+          "label": "臺灣核心價值觀",
+          "value": 98,
+          "source": "F",
+          "period": "2026-11-27，模型開發者報告"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "較早的同場測試不能支持在地模型全面領先",
+      "unit": "TMMLU+ 正確率 %",
+      "note": "論文表 14，比例乘 100；2024 舊版。",
+      "rows": [
+        {
+          "label": "Breeze 7B v1",
+          "value": 28.6,
+          "source": "R",
+          "period": "2024 原研究"
+        },
+        {
+          "label": "Qwen 14B",
+          "value": 51.4,
+          "source": "R",
+          "period": "2024 原研究"
+        },
+        {
+          "label": "Taiwan-LLM 13B v2",
+          "value": 22.3,
+          "source": "R",
+          "period": "2024 原研究"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "兩個常混用的題庫科目數不同",
+      "unit": "科目數",
+      "note": "科目切分由各自作者定義。",
+      "rows": [
+        {
+          "label": "TMLU",
+          "value": 37,
+          "source": "P",
+          "period": "2024"
+        },
+        {
+          "label": "TMMLU+",
+          "value": 66,
+          "source": "R",
+          "period": "2024 原研究"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "題庫與使用規模要各做驗收",
+      "unit": "證據來源",
+      "note": "公開評測與採用狀況不能相互代替。",
+      "rows": [
+        {
+          "label": "知識與推理",
+          "value": "同題同版本正確率",
+          "source": "R",
+          "period": "2024 原研究"
+        },
+        {
+          "label": "辦公用途",
+          "value": "實際任務的使用者評量",
+          "source": "G",
+          "period": "2026 年 2602 版"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "第一版",
+      "value": 70,
+      "source": "I",
+      "period": "2025 原版發布",
+      "unit": "十億個參數",
+      "note": "跨代尺寸，沒有直接表示速度或品質。"
+    },
+    {
+      "label": "v2.1",
+      "value": 31,
+      "source": "F",
+      "period": "2026-11-27，模型開發者報告",
+      "unit": "十億個參數",
+      "note": "跨代尺寸，沒有直接表示速度或品質。"
+    },
+    {
+      "label": "國學",
+      "value": 96.2,
+      "source": "F",
+      "period": "2026-11-27，模型開發者報告",
+      "unit": "正確率 %",
+      "note": "鴻海公告引 AIEC 當期評測，不與其他榜混算。"
+    },
+    {
+      "label": "公民",
+      "value": 91.37,
+      "source": "F",
+      "period": "2026-11-27，模型開發者報告",
+      "unit": "正確率 %",
+      "note": "鴻海公告引 AIEC 當期評測，不與其他榜混算。"
+    },
+    {
+      "label": "臺灣核心價值觀",
+      "value": 98,
+      "source": "F",
+      "period": "2026-11-27，模型開發者報告",
+      "unit": "正確率 %",
+      "note": "鴻海公告引 AIEC 當期評測，不與其他榜混算。"
+    },
+    {
+      "label": "Breeze 7B v1",
+      "value": 28.6,
+      "source": "R",
+      "period": "2024 原研究",
+      "unit": "TMMLU+ 正確率 %",
+      "note": "論文表 14，比例乘 100；2024 舊版。"
+    },
+    {
+      "label": "Qwen 14B",
+      "value": 51.4,
+      "source": "R",
+      "period": "2024 原研究",
+      "unit": "TMMLU+ 正確率 %",
+      "note": "論文表 14，比例乘 100；2024 舊版。"
+    },
+    {
+      "label": "Taiwan-LLM 13B v2",
+      "value": 22.3,
+      "source": "R",
+      "period": "2024 原研究",
+      "unit": "TMMLU+ 正確率 %",
+      "note": "論文表 14，比例乘 100；2024 舊版。"
+    },
+    {
+      "label": "TMLU",
+      "value": 37,
+      "source": "P",
+      "period": "2024",
+      "unit": "科目數",
+      "note": "科目切分由各自作者定義。"
+    },
+    {
+      "label": "TMMLU+",
+      "value": 66,
+      "source": "R",
+      "period": "2024 原研究",
+      "unit": "科目數",
+      "note": "科目切分由各自作者定義。"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "哪些開發者與模型能查到正式版本？",
+      "checked": [
+        "T",
+        "G",
+        "I"
+      ],
+      "finding": "確認訓練途徑與第一版規模。",
+      "changed": true
+    },
+    {
+      "question": "不同原始評測能否構成共同排名？",
+      "checked": [
+        "P",
+        "R"
+      ],
+      "finding": "同場舊資料有反例，題庫不可混合。",
+      "changed": true
+    },
+    {
+      "question": "最近發布是否改變結論？",
+      "checked": [
+        "F"
+      ],
+      "finding": "補進 11/27 v2.1 三項成績，限定當期名單。",
+      "changed": true
+    },
+    {
+      "question": "產品卡或榜單能給人數嗎？",
+      "checked": [
+        "G",
+        "T",
+        "R"
+      ],
+      "finding": "沒有一致的活躍人數，保留缺口。",
+      "changed": false
+    }
+  ],
+  "as_of": "2026-11-30",
+  "status": "evidence_limited",
+  "elapsed_seconds": 142
+}

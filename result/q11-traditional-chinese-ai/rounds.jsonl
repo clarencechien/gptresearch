@@ -1,0 +1,4 @@
+{"question": "哪些開發者與模型能查到正式版本？", "checked": ["T", "G", "I"], "finding": "確認訓練途徑與第一版規模。", "changed": true}
+{"question": "不同原始評測能否構成共同排名？", "checked": ["P", "R"], "finding": "同場舊資料有反例，題庫不可混合。", "changed": true}
+{"question": "最近發布是否改變結論？", "checked": ["F"], "finding": "補進 11/27 v2.1 三項成績，限定當期名單。", "changed": true}
+{"question": "產品卡或榜單能給人數嗎？", "checked": ["G", "T", "R"], "finding": "沒有一致的活躍人數，保留缺口。", "changed": false}

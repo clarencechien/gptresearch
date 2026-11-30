@@ -1,0 +1,51 @@
+[
+  {
+    "id": "F",
+    "title": "鴻海研究院公布 FoxBrain v2.1 的 AIEC 成績",
+    "url": "https://hhri.foxconn.com/news/679",
+    "period": "2026-11-27，模型開發者報告",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "TAIDE 計畫模型發展與用途",
+    "url": "https://www.taide.tw/",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "G",
+    "title": "TAIDE 2602 版模型卡",
+    "url": "https://huggingface.co/taide/Gemma-3-TAIDE-12b-Chat-2602/blob/main/README.md",
+    "period": "2026 年 2602 版",
+    "kind": "一手資料"
+  },
+  {
+    "id": "P",
+    "title": "TMLU 作者發表的臺灣華語理解研究",
+    "url": "https://arxiv.org/abs/2403.20180",
+    "period": "2024",
+    "kind": "一手資料"
+  },
+  {
+    "id": "R",
+    "title": "TMMLU+ 原研究與表 14",
+    "url": "https://arxiv.org/html/2403.01858",
+    "period": "2024 原研究",
+    "kind": "一手資料"
+  },
+  {
+    "id": "I",
+    "title": "鴻海研究院第一代 FoxBrain 公告",
+    "url": "https://www.foxconn.com/zh-tw/press-center/press-releases/latest-news/1548",
+    "period": "2025 原版發布",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q11-traditional-chinese-ai.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]
