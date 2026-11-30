@@ -1,0 +1,44 @@
+[
+  {
+    "id": "N",
+    "title": "品質調整後的 AI 價格指數，第二版",
+    "url": "https://arxiv.org/abs/2608.29843",
+    "period": "2025-01 至 2026-07；作者預印本",
+    "kind": "一手資料"
+  },
+  {
+    "id": "E",
+    "title": "Epoch AI 不同能力門檻的價格趨勢",
+    "url": "https://epoch.ai/data-insights/llm-inference-price-trends",
+    "period": "2025 研究",
+    "kind": "一手資料"
+  },
+  {
+    "id": "S",
+    "title": "Stanford AI Index 的 MMLU 歷史對照",
+    "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+    "period": "2022-11 至 2024-10",
+    "kind": "一手資料"
+  },
+  {
+    "id": "A",
+    "title": "OpenAI 發布結構化輸出與新版 GPT-4o 價目",
+    "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/",
+    "period": "2024-08-06",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "臺灣 AI 雲企業促銷價與計費例",
+    "url": "https://docs.twcloud.ai/docs/pricing/",
+    "period": "查閱 2026-11-30，臺灣業者牌價",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q09-ai-price-drop.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]
