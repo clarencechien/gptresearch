@@ -1,0 +1,4 @@
+{"question": "找出 2025 事前措辭與台灣機構原預測。", "checked": ["S", "G", "T"], "finding": "區分已發生、很可能、可能與具體門檻。", "changed": true}
+{"question": "今年的能力與採用有什麼原件？", "checked": ["M", "I", "D", "W"], "finding": "數學有明確例子，內部目標和普及不能混評。", "changed": true}
+{"question": "產品與產業更新是最後實績嗎？", "checked": ["P", "A", "U"], "finding": "補入停用日期與最新出貨預估，仍未到年底。", "changed": true}
+{"question": "能用企業問卷或較早預測代替驗收嗎？", "checked": ["K", "G", "V", "U"], "finding": "分母不符，維持一項有實例、兩項未定。", "changed": false}

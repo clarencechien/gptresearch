@@ -1,0 +1,100 @@
+[
+  {
+    "id": "S",
+    "title": "Altman：溫和的奇點",
+    "url": "https://blog.samaltman.com/the-gentle-singularity",
+    "period": "2025-06-10",
+    "kind": "一手資料"
+  },
+  {
+    "id": "M",
+    "title": "OpenAI 發表離散幾何反例與外部伴隨論文",
+    "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+    "period": "2026-05-20",
+    "kind": "一手資料"
+  },
+  {
+    "id": "G",
+    "title": "Gartner 對企業應用內建代理的預測",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025",
+    "period": "2025-08-26",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "集邦原始全球 AI 伺服器預估",
+    "url": "https://www.trendforce.com/presscenter/news/20251030-12762.html",
+    "period": "2025-10-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "U",
+    "title": "集邦十月更新 2026 出貨預估",
+    "url": "https://www.trendforce.com/presscenter/news/20261014-13269.html",
+    "period": "2026-10-14",
+    "kind": "一手資料"
+  },
+  {
+    "id": "V",
+    "title": "集邦一月更新",
+    "url": "https://www.trendforce.com/presscenter/news/20260120-12887.html",
+    "period": "2026-01-20",
+    "kind": "一手資料"
+  },
+  {
+    "id": "C",
+    "title": "OpenAI 發布 Codex",
+    "url": "https://openai.com/index/introducing-codex/",
+    "period": "2025-05",
+    "kind": "一手資料"
+  },
+  {
+    "id": "I",
+    "title": "OpenAI 自評內部研究自動化",
+    "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
+    "period": "2026-09",
+    "kind": "一手資料"
+  },
+  {
+    "id": "D",
+    "title": "Senra 訪問 Altman",
+    "url": "https://www.davidsenra.com/episode/sam-altman",
+    "period": "2026-08-23",
+    "kind": "一手資料"
+  },
+  {
+    "id": "K",
+    "title": "McKinsey 對企業採用的全球調查",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+    "period": "2026",
+    "kind": "一手資料"
+  },
+  {
+    "id": "P",
+    "title": "OpenAI 公布 Sora 停用日期",
+    "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "period": "2026",
+    "kind": "一手資料"
+  },
+  {
+    "id": "W",
+    "title": "OpenAI DevDay 公布週用戶數",
+    "url": "https://openai.com/index/devday-2026-recap/",
+    "period": "2026-09-29",
+    "kind": "一手資料"
+  },
+  {
+    "id": "A",
+    "title": "OpenAI 對廣告服務與回答獨立的說明",
+    "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+    "period": "2026-08-31",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q12-2026-ai-predictions-check.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]

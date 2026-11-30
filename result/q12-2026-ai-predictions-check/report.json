@@ -1,0 +1,478 @@
+{
+  "title": "去年對 2026 年 AI 的預測，現在能判定幾項？",
+  "thesis": "事前寫下的時間、母體與門檻才是判定標準；新一輪預測不能代替年底實績。",
+  "lead": "抽查三個 2025 年提出、明指 2026 的例子，截至 11 月 30 日，一項有支持其最低門檻的實例，兩項尚缺同口徑的全年實績。這是選取三例的對帳，不是所有專家的命中率。",
+  "lead_sources": [
+    "S",
+    "M",
+    "G",
+    "T",
+    "U"
+  ],
+  "answer": [
+    "Altman 說「很可能」出現能帶來新洞見的系統。OpenAI 公布平面單位距離猜想的反例構造、證明及外部數學家的分析，足以支持至少一例。這沒有證明研究者的平均產出翻倍。",
+    "Gartner 的門檻是年底企業應用程式有多少內建特定任務代理；臺灣 TrendForce 預測全球 AI 伺服器全年出貨年增。兩者都有日期與分母，但截至十一月底均不宜因後續估計樂觀就先算命中。"
+  ],
+  "answer_sources": [
+    "S",
+    "M",
+    "G",
+    "T",
+    "U"
+  ],
+  "cards": [
+    {
+      "value": "1／3 項",
+      "label": "本文三個 2026 樣本中，已有實例支持最低門檻者",
+      "source": "M",
+      "period": "截至 2026-11-30，按文中規則計算"
+    },
+    {
+      "value": "40%",
+      "label": "Gartner 的年底預測，分母為企業應用程式",
+      "source": "G",
+      "period": "2025-08-26"
+    },
+    {
+      "value": "32.2%",
+      "label": "集邦十月估計全年 AI 伺服器出貨年增幅",
+      "source": "U",
+      "period": "2026-10-14"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S",
+      "title": "Altman：溫和的奇點",
+      "url": "https://blog.samaltman.com/the-gentle-singularity",
+      "period": "2025-06-10",
+      "kind": "一手資料"
+    },
+    {
+      "id": "M",
+      "title": "OpenAI 發表離散幾何反例與外部伴隨論文",
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "period": "2026-05-20",
+      "kind": "一手資料"
+    },
+    {
+      "id": "G",
+      "title": "Gartner 對企業應用內建代理的預測",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025",
+      "period": "2025-08-26",
+      "kind": "一手資料"
+    },
+    {
+      "id": "T",
+      "title": "集邦原始全球 AI 伺服器預估",
+      "url": "https://www.trendforce.com/presscenter/news/20251030-12762.html",
+      "period": "2025-10-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "U",
+      "title": "集邦十月更新 2026 出貨預估",
+      "url": "https://www.trendforce.com/presscenter/news/20261014-13269.html",
+      "period": "2026-10-14",
+      "kind": "一手資料"
+    },
+    {
+      "id": "V",
+      "title": "集邦一月更新",
+      "url": "https://www.trendforce.com/presscenter/news/20260120-12887.html",
+      "period": "2026-01-20",
+      "kind": "一手資料"
+    },
+    {
+      "id": "C",
+      "title": "OpenAI 發布 Codex",
+      "url": "https://openai.com/index/introducing-codex/",
+      "period": "2025-05",
+      "kind": "一手資料"
+    },
+    {
+      "id": "I",
+      "title": "OpenAI 自評內部研究自動化",
+      "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
+      "period": "2026-09",
+      "kind": "一手資料"
+    },
+    {
+      "id": "D",
+      "title": "Senra 訪問 Altman",
+      "url": "https://www.davidsenra.com/episode/sam-altman",
+      "period": "2026-08-23",
+      "kind": "一手資料"
+    },
+    {
+      "id": "K",
+      "title": "McKinsey 對企業採用的全球調查",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+      "period": "2026",
+      "kind": "一手資料"
+    },
+    {
+      "id": "P",
+      "title": "OpenAI 公布 Sora 停用日期",
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+      "period": "2026",
+      "kind": "一手資料"
+    },
+    {
+      "id": "W",
+      "title": "OpenAI DevDay 公布週用戶數",
+      "url": "https://openai.com/index/devday-2026-recap/",
+      "period": "2026-09-29",
+      "kind": "一手資料"
+    },
+    {
+      "id": "A",
+      "title": "OpenAI 對廣告服務與回答獨立的說明",
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+      "period": "2026-08-31",
+      "kind": "一手資料"
+    },
+    {
+      "id": "稿",
+      "title": "本題來稿與待查說法",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q12-2026-ai-predictions-check.md",
+      "period": "2026-11-30 來稿",
+      "kind": "使用者提供的舊稿，不作獨立證據"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "一個數學新發現可以驗證存在，無法驗證普遍生產力",
+      "paragraphs": [
+        "Altman 2025 年 6 月文章其實稱程式代理「已經」出現。5 月已發布的 Codex 是同期證據，不能把這句當成事前猜中 2026。對 2026 的新洞見則是概率性預測：OpenAI 在 5 月釋出可檢驗的數學構造與外部評論，符合「出現一例」的低限。至於 2027 年機器人，原文本來就用「可能」，也尚未到期。"
+      ],
+      "sources": [
+        "S",
+        "C",
+        "M"
+      ],
+      "takeaway": "時間線中只有 2026 新洞見納入本次三例的分母。"
+    },
+    {
+      "heading": "內部研究實習生與跨企業普及，有不同的驗收標準",
+      "paragraphs": [
+        "OpenAI 自評達成人類指導下完成明確研究任務的「實習生」目標，將完整自動研究員另外放在 2028。Senra 的專訪另談組織改變工作及更換供應商的速度。公司在 DevDay 提到 12 億週用戶；這是公司口徑，無法量出企業流程被代理替代多少。Gartner 的 40% 指的是企業應用，不是採用 AI 的受訪企業占比，不能拿 McKinsey 的組織問卷代替。",
+        "Sora 官網及 App 實際在 4 月 26 日停用，API 在 9 月 24 日停用。廣告方在 8 月公告其年化收入率已達 10 億美元；公司宣稱廣告和核心回答分開，收入里程碑不足以證明競價改變回答。這些是產品紀錄，也不直接判定整套經濟預言。"
+      ],
+      "sources": [
+        "I",
+        "D",
+        "W",
+        "G",
+        "K",
+        "P",
+        "A"
+      ],
+      "takeaway": "產品、內部研究和經濟採用各有證據，不能互相代考。"
+    },
+    {
+      "heading": "臺灣研調機構一路上修，但十一月底仍是預估",
+      "paragraphs": [
+        "集邦 2025 年 10 月預測 2026 全球 AI 伺服器出貨年增超過 20%；2026 年 1 月改估超過 28%，10 月公布 32.2%。各次都是對同一年度的估計。出貨量不同於營收，全球不同於臺灣製造商的單季營收，也不同於臺灣境內採購台數。"
+      ],
+      "sources": [
+        "T",
+        "V",
+        "U"
+      ],
+      "takeaway": "待全年台數實績公布，再拿 2025 年的原始門檻對帳。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "三個年份等於三個成功預測。",
+      "verdict": "不成立",
+      "reason": "同時包含當下觀察、今年預測與未來可能。",
+      "sources": [
+        "S",
+        "C",
+        "M"
+      ]
+    },
+    {
+      "claim": "12 億週用戶證明企業代理達 40%。",
+      "verdict": "不同母體",
+      "reason": "用戶、公司及應用程式是不同單位。",
+      "sources": [
+        "G",
+        "W",
+        "K"
+      ]
+    },
+    {
+      "claim": "集邦已證實增長 32.2%。",
+      "verdict": "仍屬估計",
+      "reason": "十月原文稱為預測。",
+      "sources": [
+        "U"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "數學證明、可用產品與逐期公開估值使部分時間線可查。",
+        "sources": [
+          "M",
+          "C",
+          "T"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "公司自評、願景與預測值不足以驗收企業普及或整年出貨。",
+        "sources": [
+          "S",
+          "I",
+          "G",
+          "U"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "兩個年底指標能否達標？",
+      "searched": "讀 Gartner 原公告、McKinsey 機構問卷、集邦前後期公告。",
+      "answer": "須補年底同母體的應用盤點與全年出貨台數；未列樣本的預言不參與分母。未取得全市場版權方授權或有代表性的科學家生產力追蹤，暫不評分。",
+      "sources": [
+        "G",
+        "K",
+        "T",
+        "U",
+        "S"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "Altman 的三個年份有三種語氣",
+      "unit": "事前措辭",
+      "note": "由原文判定。",
+      "rows": [
+        {
+          "label": "2025",
+          "value": "已看到代理出現",
+          "source": "S",
+          "period": "2025-06-10"
+        },
+        {
+          "label": "2026",
+          "value": "很可能出現新洞見",
+          "source": "S",
+          "period": "2025-06-10"
+        },
+        {
+          "label": "2027",
+          "value": "機器人可能做實體任務",
+          "source": "S",
+          "period": "2025-06-10"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "幾何猜想的支持來自可檢查的實例",
+      "unit": "查核路徑",
+      "note": "僅驗證存在性。",
+      "rows": [
+        {
+          "label": "主張",
+          "value": "系統能找出新洞見",
+          "source": "S",
+          "period": "2025-06-10"
+        },
+        {
+          "label": "原始工作",
+          "value": "發布反例構造與證明",
+          "source": "M",
+          "period": "2026-05-20"
+        },
+        {
+          "label": "外部查核",
+          "value": "伴隨論文與數學家評論",
+          "source": "M",
+          "period": "2026-05-20"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "企業應用、研究員與用戶不能混成一個採用率",
+      "unit": "分母",
+      "note": "三項資料各量不同。",
+      "rows": [
+        {
+          "label": "Gartner",
+          "value": "企業應用程式",
+          "source": "G",
+          "period": "2025-08-26"
+        },
+        {
+          "label": "McKinsey",
+          "value": "受訪組織／人員",
+          "source": "K",
+          "period": "2026"
+        },
+        {
+          "label": "OpenAI",
+          "value": "每週用戶",
+          "source": "W",
+          "period": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "Sora 的應用與 API 不同日停用",
+      "unit": "日期",
+      "note": "同一產品的不同服務。",
+      "rows": [
+        {
+          "label": "網頁與 App",
+          "value": "2026-04-26",
+          "source": "P",
+          "period": "2026"
+        },
+        {
+          "label": "API",
+          "value": "2026-09-24",
+          "source": "P",
+          "period": "2026"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "同年度出貨預測從超過兩成上修到三成以上",
+      "unit": "2026 年出貨年增預估",
+      "note": "前兩次是下限，故保留文字。",
+      "rows": [
+        {
+          "label": "2025 年 10 月",
+          "value": "超過 20%",
+          "source": "T",
+          "period": "2025-10-30"
+        },
+        {
+          "label": "2026 年 1 月",
+          "value": "超過 28%",
+          "source": "V",
+          "period": "2026-01-20"
+        },
+        {
+          "label": "2026 年 10 月",
+          "value": "32.2%",
+          "source": "U",
+          "period": "2026-10-14"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "三個 2026 主張目前只有一個有可驗實例",
+      "unit": "查核結果",
+      "note": "選樣比較，無統計代表性。",
+      "rows": [
+        {
+          "label": "新洞見",
+          "value": "有一項可查反例構造",
+          "source": "M",
+          "period": "2026-05-20"
+        },
+        {
+          "label": "企業代理滲透率",
+          "value": "年底同母體實績待補",
+          "source": "G",
+          "period": "2025-08-26"
+        },
+        {
+          "label": "AI 伺服器",
+          "value": "全年出貨待補",
+          "source": "U",
+          "period": "2026-10-14"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "年底企業應用預測",
+      "value": 40,
+      "unit": "%",
+      "source": "G",
+      "period": "2025-08-26",
+      "note": "2025 基期為低於 5%"
+    },
+    {
+      "label": "週用戶數公司口徑",
+      "value": 12,
+      "unit": "億",
+      "source": "W",
+      "period": "2026-09-29",
+      "note": "不同於企業應用滲透率"
+    },
+    {
+      "label": "廣告年化收入率",
+      "value": 10,
+      "unit": "億美元",
+      "source": "A",
+      "period": "2026-08-31",
+      "note": "不是全年已認列收入"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "找出 2025 事前措辭與台灣機構原預測。",
+      "checked": [
+        "S",
+        "G",
+        "T"
+      ],
+      "finding": "區分已發生、很可能、可能與具體門檻。",
+      "changed": true
+    },
+    {
+      "question": "今年的能力與採用有什麼原件？",
+      "checked": [
+        "M",
+        "I",
+        "D",
+        "W"
+      ],
+      "finding": "數學有明確例子，內部目標和普及不能混評。",
+      "changed": true
+    },
+    {
+      "question": "產品與產業更新是最後實績嗎？",
+      "checked": [
+        "P",
+        "A",
+        "U"
+      ],
+      "finding": "補入停用日期與最新出貨預估，仍未到年底。",
+      "changed": true
+    },
+    {
+      "question": "能用企業問卷或較早預測代替驗收嗎？",
+      "checked": [
+        "K",
+        "G",
+        "V",
+        "U"
+      ],
+      "finding": "分母不符，維持一項有實例、兩項未定。",
+      "changed": false
+    }
+  ],
+  "as_of": "2026-11-30",
+  "status": "evidence_limited",
+  "elapsed_seconds": 135
+}
