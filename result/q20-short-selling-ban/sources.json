@@ -68,5 +68,33 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q20-short-selling-ban.md",
     "period": "2026-11-30 來稿",
     "kind": "使用者提供的舊稿，不作獨立證據"
+  },
+  {
+    "id": "J",
+    "title": "行政院公報：11 月 9 日生效的金管證交字第 1150385446 號令",
+    "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032206%2Fch04%2Ftype2%2Fgov36%2Fnum7%2FEg.htm&metaid=169340",
+    "period": "2026-11-09",
+    "kind": "主管機關命令"
+  },
+  {
+    "id": "K",
+    "title": "台大典藏：平盤以下放空限制與台灣股票報酬分布研究",
+    "url": "https://scholars.lib.ntu.edu.tw/entities/publication/2d136eba-6054-4417-8720-f5e717df61f2",
+    "period": "台灣歷史樣本，查閱 2026-11-30",
+    "kind": "研究作者摘要"
+  },
+  {
+    "id": "L",
+    "title": "證交所借券與借券賣出揭露項目",
+    "url": "https://www.twse.com.tw/zh/products/sbl/disclosures/info.html",
+    "period": "逐交易日發布，查閱 2026-11-30",
+    "kind": "交易所資料說明"
+  },
+  {
+    "id": "R",
+    "title": "經濟日報引金管會第一波生效前後的借券賣出占比",
+    "url": "https://money.udn.com/money/story/5613/9875202",
+    "period": "2026-11-12",
+    "kind": "主管機關數字轉述"
   }
 ]
