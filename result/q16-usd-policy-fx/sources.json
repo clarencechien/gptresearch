@@ -1,0 +1,44 @@
+[
+  {
+    "id": "B",
+    "title": "臺灣銀行的即期與現金買賣報價",
+    "url": "https://rate.bot.com.tw/xrt?lang=zh-TW",
+    "period": "查閱 2026-11-30，成交依實際交易",
+    "kind": "一手資料"
+  },
+  {
+    "id": "F",
+    "title": "金管會外幣收付非投資型人身保險業務規範",
+    "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL043962",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "C",
+    "title": "央行美元銀行間收盤匯率月平均",
+    "url": "https://www.cbc.gov.tw/tw/cp-863-179993-ab64e-1.html",
+    "period": "2025 年",
+    "kind": "一手資料"
+  },
+  {
+    "id": "R",
+    "title": "金管會人身保險業外匯價格變動準備金應注意事項",
+    "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000393",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "M",
+    "title": "經濟日報引述金管會保險局前三季公布數字",
+    "url": "https://money.udn.com/money/amp/story/122377/9904445",
+    "period": "2026 年 1 至 9 月累計",
+    "kind": "主管機關統計之新聞轉述"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q16-usd-policy-fx.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]

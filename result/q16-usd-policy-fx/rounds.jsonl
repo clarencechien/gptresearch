@@ -1,0 +1,4 @@
+{"question": "匯率走一圈如何核算？", "checked": ["C", "F"], "finding": "區分契約給付與匯率。", "changed": true}
+{"question": "監理是否替保戶吸收價差？", "checked": ["R", "F"], "finding": "準備金規範的主體為公司，需另看保戶帳務。", "changed": true}
+{"question": "銀行牌價能否支持相同公式？", "checked": ["B"], "finding": "買入與賣出方向確認，保戶仍需實際明細。", "changed": false}
+{"question": "市場占比會改變單張保單計算嗎？", "checked": ["M", "C"], "finding": "核對公布數字與月均口徑，公式不隨市場規模變動。", "changed": false}
