@@ -138,5 +138,54 @@
     "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
     "period": "截至 2026-11-30",
     "kind": "現行法律"
+  },
+  {
+    "id": "資",
+    "title": "Costello 等｜PNAS 指定的突發事件分析程式與資料存放處",
+    "url": "https://osf.io/dmu9k/overview",
+    "period": "期刊載明 2026-10-22 存放",
+    "kind": "研究資料登錄，逐人檔未能取回"
+  },
+  {
+    "id": "複",
+    "title": "Ballot 等｜預先登記的健康陰謀論實驗：確信度與跨越中點的人數",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13482579/",
+    "period": "2026 年 8 月，Scientific Reports；即時前後測",
+    "kind": "獨立團隊同儕審查研究"
+  },
+  {
+    "id": "實",
+    "title": "Costello 等｜事實內容與對話形式的兩場實驗",
+    "url": "https://arxiv.org/abs/2611.05572",
+    "period": "2026 年 11 月預印本；美國線上樣本",
+    "kind": "原研究團隊另組實驗"
+  },
+  {
+    "id": "鑑",
+    "title": "法務部調查局｜台北市長候選人音檔案的鑑識結論與移送偵查",
+    "url": "https://www.mjib.gov.tw/news/Details/1/1224",
+    "period": "2026-10-30 查獲；2026-11-02 公布",
+    "kind": "偵辦機關原始聲明"
+  },
+  {
+    "id": "訴",
+    "title": "中央社｜桃園地檢署說明深偽音檔案偵結起訴",
+    "url": "https://www.cna.com.tw/news/asoc/202611200179.aspx",
+    "period": "2026-11-19 起訴；11-20 報導",
+    "kind": "具名記者採訪，檢方說明"
+  },
+  {
+    "id": "跡",
+    "title": "沃草｜以保存的公開貼文資料追查同一音檔的分享與互動",
+    "url": "https://watchout.tw/reports/RRcwF5J3bXMmawu4WKZS",
+    "period": "2026-10-29 貼文；10-30 發布、11-04 更新",
+    "kind": "記者自行觀察公開貼文並保存紀錄"
+  },
+  {
+    "id": "測",
+    "title": "REALI｜2026 六都選舉 AI 回答觀測的資料與方法",
+    "url": "https://reali.work/zh-tw/research/2026-six-city/report/",
+    "period": "2026-11-13 研究整理；11-15 發布",
+    "kind": "台灣在地模型輸出觀測，非選民調查"
   }
 ]
