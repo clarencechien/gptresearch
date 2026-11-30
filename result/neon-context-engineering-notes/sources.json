@@ -145,5 +145,26 @@
     "url": "https://zamantika.com/hanakoxbt/status/2124586324401254538",
     "period": "2026-11 發文，查閱 2026-11-30",
     "kind": "同一篇貼文的另一鏡像，並非另一場實驗"
+  },
+  {
+    "id": "N22",
+    "title": "跨模型、任務的脈絡壓縮效能研究",
+    "url": "https://arxiv.org/abs/2609.32961",
+    "period": "2026 年 9 月預印本",
+    "kind": "研究作者量測"
+  },
+  {
+    "id": "N23",
+    "title": "CompAct-Bench 作者公開的長程任務壓縮基準",
+    "url": "https://compaction-eval.github.io/CompAct-Bench/",
+    "period": "2026 年 11 月，查閱 11-30",
+    "kind": "原研究及資料方法"
+  },
+  {
+    "id": "N24",
+    "title": "Anthropic 載入工具定義與詞元用量範例",
+    "url": "https://www.anthropic.com/research/code-execution-with-mcp",
+    "period": "2025-11-04",
+    "kind": "供應商工程示範"
   }
 ]
