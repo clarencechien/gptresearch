@@ -68,5 +68,19 @@
     "url": "https://law.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools/",
     "period": "已發表實證研究，查閱 2026-11-30",
     "kind": "原始研究"
+  },
+  {
+    "id": "J",
+    "title": "柏克萊法學院典藏的 2025 年專利訴訟倫理講義，投影片 3",
+    "url": "https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/APLI-2025-Litigation-Panel-Ethical-Issues-in-Patent-Litigation.pptx.pdf",
+    "period": "2025 年講義，12 月典藏；原擷取日未載",
+    "kind": "講者當時記錄的資料庫數字"
+  },
+  {
+    "id": "K",
+    "title": "Vectara 說明新版榜單的文章數、拒答與計分方法",
+    "url": "https://www.vectara.com/blog/introducing-the-next-generation-of-vectaras-hallucination-leaderboard",
+    "period": "新版評測方法；查閱 2026-11-30",
+    "kind": "評測發布者"
   }
 ]
