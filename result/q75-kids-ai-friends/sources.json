@@ -1,0 +1,170 @@
+[
+  {
+    "id": "F",
+    "title": "FOSI 青少年與家長調查全文，含加權及題目",
+    "url": "https://fosi.org/wp-content/uploads/2026/11/Coming-of-Age-How-Teens-and-Parents-Navigate-AI-Chatbots-Expanding-Role-in-Young-Peoples-Lives-Final.pdf",
+    "period": "2026 年 7–8 月施測、11 月發布",
+    "kind": "調查原報告"
+  },
+  {
+    "id": "T",
+    "title": "親子天下教育創新中心分學段公布調查結果",
+    "url": "https://www.eduinnohub.org.tw/news/1/2173",
+    "period": "2026-10-23 發布",
+    "kind": "調查主辦方"
+  },
+  {
+    "id": "A",
+    "title": "親子天下教育創新中心中小學 AI 素養調查",
+    "url": "https://www.eduinnohub.org.tw/news/2/2156",
+    "period": "2026 年 4–6 月施測、8-10 發布",
+    "kind": "調查主辦方"
+  },
+  {
+    "id": "B",
+    "title": "兒福聯盟國中生學習壓力調查與抽樣方式",
+    "url": "https://www.children.org.tw/publication_research/research_report/3047",
+    "period": "2025-11-24 至 12-22 施測，2026 年發布",
+    "kind": "調查原報告摘要"
+  },
+  {
+    "id": "E",
+    "title": "兒福聯盟記者會公布的求助對象比率",
+    "url": "https://www.children.org.tw/news/news_detail/3520",
+    "period": "2026-03-02 發布，調查於 2025 年底",
+    "kind": "調查主辦方"
+  },
+  {
+    "id": "O",
+    "title": "Ofcom 英國兒少媒體使用報告，第 28 頁",
+    "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/children/2026-children-and-parents-report/children-and-parents-media-use-and-attitudes-report-2025-6.pdf?v=418231",
+    "period": "2025–26 版，2026 年 5 月公布",
+    "kind": "監理機關原始調查"
+  },
+  {
+    "id": "J",
+    "title": "安大略省學生情感性生成 AI 使用與心理健康研究",
+    "url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2853453",
+    "period": "2025-05 至 2026-03，四個教育局",
+    "kind": "原始橫斷研究"
+  },
+  {
+    "id": "M",
+    "title": "MIT Media Lab 四週隨機聊天條件研究",
+    "url": "https://www.media.mit.edu/publications/how-ai-and-human-behaviors-shape-psychosocial-effects-of-chatbot-use-a-longitudinal-controlled-study/",
+    "period": "2025 年研究，追蹤四週",
+    "kind": "原始隨機試驗"
+  },
+  {
+    "id": "V",
+    "title": "消費者與 AI 陪伴對話的孤單感研究",
+    "url": "https://arxiv.org/abs/2407.19096",
+    "period": "2024 年預印本，含一週重複量測",
+    "kind": "原始行為研究"
+  },
+  {
+    "id": "Y",
+    "title": "Folk 與 Dunn 的跨四國、十二個月追蹤",
+    "url": "https://journals.sagepub.com/doi/full/10.1177/09567976261427747",
+    "period": "2023 年 11 月至 2025 年 2 月四波蒐集",
+    "kind": "原始縱貫研究"
+  },
+  {
+    "id": "S",
+    "title": "牛津團隊對青少年數位使用與福祉的研究說明",
+    "url": "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/",
+    "period": "2019 年發表，資料來自 2007–2016 年",
+    "kind": "作者機構說明"
+  },
+  {
+    "id": "C",
+    "title": "Common Sense Media 青少年版 ChatGPT 風險評測",
+    "url": "https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens",
+    "period": "2026-10-07 結果，測試涵蓋 8 月改版前後",
+    "kind": "獨立產品測試"
+  },
+  {
+    "id": "R",
+    "title": "評測單位就 OpenAI 異議核對其測試日誌",
+    "url": "https://institute.commonsensemedia.org/why-we-stand-behind-our-chatgpt-findings",
+    "period": "2026-10-13",
+    "kind": "測試單位回覆"
+  },
+  {
+    "id": "H",
+    "title": "OpenAI 家長控制功能和通知生效說明",
+    "url": "https://help.openai.com/en/articles/12315553-managing-parental-controls-in-chatgpt",
+    "period": "2026-11 查閱",
+    "kind": "平台說明"
+  },
+  {
+    "id": "G",
+    "title": "Google 受監護帳戶的 Gemini 開關",
+    "url": "https://support.google.com/gemini/answer/16109150?hl=en",
+    "period": "2026-11 查閱",
+    "kind": "平台說明"
+  },
+  {
+    "id": "K",
+    "title": "Character.AI 分批關閉未成年使用者開放式聊天",
+    "url": "https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/",
+    "period": "2025 年 11 月公告",
+    "kind": "平台說明"
+  },
+  {
+    "id": "I",
+    "title": "Meta 青少年 AI 角色服務與暫停公告",
+    "url": "https://about.fb.com/news/2025/10/teen-ai-safety-approach/",
+    "period": "2025 年 10 月公告及 2026 年 1 月更新",
+    "kind": "平台說明"
+  },
+  {
+    "id": "D",
+    "title": "數發部公告兒少等 AI 影響評估 2.0 版",
+    "url": "https://moda.gov.tw/press/bulletin/20724",
+    "period": "2026-09-30 公告",
+    "kind": "台灣主管機關"
+  },
+  {
+    "id": "Z",
+    "title": "衛福部 115 年青壯世代心理健康支持方案",
+    "url": "https://www.mohw.gov.tw/cp-16-85046-1.html",
+    "period": "使用統計截至 2025 年 10 月，2026 年續辦",
+    "kind": "台灣主管機關"
+  },
+  {
+    "id": "U",
+    "title": "衛生福利部安心專線及求助方式",
+    "url": "https://www.mohw.gov.tw/cp-16-19209-1.html?oai_link_source=model_response_hotline",
+    "period": "2026-11 查核",
+    "kind": "台灣求助資源"
+  },
+  {
+    "id": "L",
+    "title": "美國聯邦貿易委員會向七家公司要求資料",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+    "period": "2025 年 9 月發令",
+    "kind": "聯邦監理文件"
+  },
+  {
+    "id": "P",
+    "title": "加州 SB 243 簽署版法條",
+    "url": "https://legiscan.com/CA/text/SB243/2025",
+    "period": "2025 年簽署，2027-07-01 起適用年度報告條文",
+    "kind": "法條公開鏡像"
+  },
+  {
+    "id": "N",
+    "title": "加州州政府說明 SB 1119 等兒少保護法案",
+    "url": "https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/",
+    "period": "2026-09-10",
+    "kind": "州政府公告"
+  },
+  {
+    "id": "稿",
+    "title": "兒少與 AI 陪伴來稿及原待核事項",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q75-kids-ai-friends.md",
+    "period": "2026-11-30",
+    "kind": "待查來稿"
+  }
+]

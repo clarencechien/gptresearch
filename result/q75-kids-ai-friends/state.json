@@ -1,0 +1,11 @@
+{
+  "input": "q75-kids-ai-friends.md",
+  "input_sha256": "45e68b550a4715439a33669a4c5fe175acabe92498bb8d02e33029a371a2eb0a",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-11-30T13:22:42+00:00",
+  "active_seconds": 501,
+  "batch": 1,
+  "next_review_at": "2026-12-07T13:22:42+00:00"
+}

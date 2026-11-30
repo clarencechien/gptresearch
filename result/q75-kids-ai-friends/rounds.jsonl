@@ -1,0 +1,6 @@
+{"question": "美國報告的分母與用途是否被轉述混用？", "checked": ["F", "O"], "finding": "取得 FOSI 完整 PDF、問卷及加權註腳；英國 11% 的分母亦回到 AI 使用者。", "changed": true}
+{"question": "台灣三個百分比與壓力求助出自哪幾份資料？", "checked": ["T", "A", "B", "E"], "finding": "核實主辦方發布，分清不同學段、題目及招募；1.9% 仍未核。", "changed": true}
+{"question": "跨期或隨機研究是否支持「越用越孤單」？", "checked": ["J", "M", "V", "Y", "S"], "finding": "找到兒少大型橫斷、成人短期改善及雙向縱貫結果，相關與因果須分開。", "changed": true}
+{"question": "產品真的保護到誰？是否有人實測並回應業者的異議？", "checked": ["C", "R", "H", "G", "I", "K"], "finding": "有公開獨立測試與時點爭議，另三家以平台公告為主。", "changed": true}
+{"question": "法規及數發部報告有沒有獨立證實防護成效？", "checked": ["D", "L", "P", "N"], "finding": "台灣已出 2.0，政策與調查仍無使用者層級的查齡成功分母。", "changed": false}
+{"question": "現有真人資源的使用量能否解釋孩子選 AI 的原因？", "checked": ["Z", "E", "Y"], "finding": "諮商件數含成人，問卷沒有候位或先後順序，重要缺口未改。", "changed": false}
