@@ -1,0 +1,44 @@
+[
+  {
+    "id": "M",
+    "title": "MASAI 隨機試驗：間隔癌及診斷正確性",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41620232/",
+    "period": "2026 刊登；2021–2022 收案",
+    "kind": "一手資料"
+  },
+  {
+    "id": "J",
+    "title": "Goh 等：語言模型輔助醫師診斷推理的隨機試驗",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39466245/",
+    "period": "2024",
+    "kind": "一手資料"
+  },
+  {
+    "id": "U",
+    "title": "美國 FDA AI 醫療器材名單與收錄方式",
+    "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "臺灣食藥署 109 至 114 年 AI／ML 醫材清單",
+    "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=42528&sid=310",
+    "period": "2020–2025 核准資料",
+    "kind": "一手資料"
+  },
+  {
+    "id": "H",
+    "title": "衛福部擴大癌症篩檢服務",
+    "url": "https://mohw.gov.tw/cp-6644-80948-1.html",
+    "period": "2025 年起",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q10-ai-medical-accuracy.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]

@@ -1,0 +1,3 @@
+{"question": "大型新試驗直接量到什麼？", "checked": ["M"], "finding": "確認敏感度提高、主要終點達不劣。", "changed": true}
+{"question": "換成另一科別工作會否推翻限定結論？", "checked": ["J"], "finding": "病例推理未見顯著提升，不能泛化。", "changed": false}
+{"question": "在地核准與篩檢給付能否替代臨床結果？", "checked": ["T", "U", "H"], "finding": "均不能，仍可確認限定流程的研究結論。", "changed": false}

@@ -1,0 +1,11 @@
+{
+  "input": "q10-ai-medical-accuracy.md",
+  "input_sha256": "6a5103e23e79cfb211da36c117787bbe057c96ec5f846cb9daebb4f7019fa7fe",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "converged",
+  "finished_at": "2026-11-30T11:36:52+00:00",
+  "active_seconds": 97,
+  "batch": 1,
+  "next_review_at": null
+}
