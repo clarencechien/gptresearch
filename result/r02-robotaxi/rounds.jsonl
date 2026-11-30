@@ -3,3 +3,5 @@
 {"question": "舊稿中的城市、個人購車能否直接核對？", "checked": ["S", "G", "V", "J"], "finding": "確認官網服務區及選定買家；邀請不等於所有車主車輛無人。", "changed": true}
 {"question": "Waymo 舊數字及監管近況有無更新？", "checked": ["G", "W", "H", "U", "N"], "finding": "確認 15 城、逾 3 億英里，並找到 11 月的施工召回與加州限制。", "changed": true}
 {"question": "可否算出 11 月市占或判定感測器勝負？", "checked": ["T", "C", "I", "E", "D"], "finding": "缺同週載客與同口徑事故資料，台灣規範也不能由美國推導。", "changed": false}
+{"question": "州政府是否有同日同地正式車數？", "checked": ["K", "L", "R"], "finding": "核對 10/29、11/16 兩份原表；11/16 兩公司相差 15 輛，補證德州登記數子問題。", "changed": true}
+{"question": "監管載客申報可否還原兩家 11 月同週？", "checked": ["P", "T", "W"], "finding": "加州有分季監管申報但部分遮蔽；名冊與不同地區的季報不能提供 Tesla 全區付費週趟。", "changed": false}

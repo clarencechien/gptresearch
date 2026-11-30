@@ -110,5 +110,33 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/r02-robotaxi.md",
     "period": "2026-11-30 來稿",
     "kind": "使用者提供的舊稿，不作獨立證據"
+  },
+  {
+    "id": "K",
+    "title": "德州車輛管理局商用自駕車分公司統計",
+    "url": "https://www.txdmv.gov/sites/default/files/body-files/AV_Program_Report_10292026.pdf",
+    "period": "2026-10-29 快照",
+    "kind": "州政府登記報表"
+  },
+  {
+    "id": "L",
+    "title": "德州車輛管理局商用自駕車分公司統計",
+    "url": "https://www.txdmv.gov/sites/default/files/body-files/AV_Program_Report_11162026.pdf",
+    "period": "2026-11-16 快照",
+    "kind": "州政府登記報表"
+  },
+  {
+    "id": "P",
+    "title": "加州公用事業委員會自駕載客服務季度申報與檔案",
+    "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting",
+    "period": "2026-11-17 更新，含第三季",
+    "kind": "主管機關公開申報"
+  },
+  {
+    "id": "R",
+    "title": "德州車輛管理局商用自駕授權範圍",
+    "url": "https://www.txdmv.gov/AVprogram",
+    "period": "2026-05-28 起執行",
+    "kind": "主管機關制度說明"
   }
 ]
