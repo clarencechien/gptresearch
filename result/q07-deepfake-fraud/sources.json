@@ -40,5 +40,33 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q07-deepfake-fraud.md",
     "period": "2026-11-30 來稿",
     "kind": "使用者提供的舊稿，不作獨立證據"
+  },
+  {
+    "id": "V",
+    "title": "刑事局破獲使用深偽的假交友詐欺集團",
+    "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1885&module=news&serno=2c6a4aa9-93d3-480b-a528-575268edbe28",
+    "period": "2026 年 5 月、7 月查獲",
+    "kind": "警方偵辦公告"
+  },
+  {
+    "id": "W",
+    "title": "立法院預算研究引刑事警察局刑案紀錄與改制註解",
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56691&pid=264281",
+    "period": "2024 年 9 月統計改制後資料",
+    "kind": "官方研究"
+  },
+  {
+    "id": "X",
+    "title": "美國財政部金融犯罪執法局的可疑活動通報觀察",
+    "url": "https://www.fincen.gov/news/news-releases/fincen-issues-alert-fraud-schemes-involving-deepfake-media-targeting-financial",
+    "period": "2024-11-13",
+    "kind": "主管機關公告"
+  },
+  {
+    "id": "Y",
+    "title": "香港政府答覆立法會有關人工合成內容的統計問題",
+    "url": "https://www.info.gov.hk/gia/general/202607/15/P2026071500328p.htm",
+    "period": "2026-07-15",
+    "kind": "議會書面答覆"
   }
 ]
