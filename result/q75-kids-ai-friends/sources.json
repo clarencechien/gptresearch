@@ -215,5 +215,40 @@
     "url": "https://i.win.org.tw/education-1233.html",
     "period": "2026-06-01",
     "kind": "台灣兒少網路防護教育資料"
+  },
+  {
+    "id": "X1",
+    "title": "Huang 等｜中國中小學生 AI 依賴、焦慮及憂鬱的兩波研究（刊登全文）",
+    "url": "https://www.researchgate.net/publication/378909416_AI_Technology_panic-is_AI_Dependence_Bad_for_Mental_Health_A_Cross-Lagged_Panel_Model_and_the_Mediating_Roles_of_Motivations_for_AI_Use_Among_Adolescents",
+    "period": "2022 年春、秋兩學期；2024-03 刊於 Psychology Research and Behavior Management",
+    "kind": "同儕審查研究，作者上傳期刊全文"
+  },
+  {
+    "id": "X2",
+    "title": "Kim、Xie 與 Yang｜親子對同一問題之兩種 AI 回應的評價",
+    "url": "https://pure.ewha.ac.kr/en/publications/i-am-here-for-you-adolescents-perceptions-of-relational-conversat/",
+    "period": "2026 年已公開期刊版本，第 24 卷",
+    "kind": "預先登記的親子配對實驗，作者機構書目"
+  },
+  {
+    "id": "X3",
+    "title": "JAMA Pediatrics｜美國青少年與年輕成人向 AI 討論心理健康、告訴誰及是否求醫",
+    "url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2849307",
+    "period": "2025 年 11 月施測，2026 年刊登",
+    "kind": "全美加權橫斷調查"
+  },
+  {
+    "id": "X4",
+    "title": "英國 Ofcom｜Novi 陪伴服務查齡調查的結案理由",
+    "url": "https://www.ofcom.org.uk/online-safety/protecting-children/investigation-into-novi-ltds-compliance-with-the-duty-to-prevent-children-from-encountering-pornographic-content-through-the-use-of-age-assurance?language=en",
+    "period": "2026-01-15 立案；2026-07-31 結案",
+    "kind": "主管機關執法案件原件"
+  },
+  {
+    "id": "X5",
+    "title": "教育部｜高級中等以下學校人工智慧使用和學習指引",
+    "url": "https://pads.moe.edu.tw/download_file.php?file=_upload_e95ebf079184cfec530145b1f5985407.pdf&old=upload",
+    "period": "2026 年文件，11-30 核對",
+    "kind": "台灣教育主管機關指引"
   }
 ]
