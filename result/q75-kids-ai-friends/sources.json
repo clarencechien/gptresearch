@@ -166,5 +166,54 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q75-kids-ai-friends.md",
     "period": "2026-11-30",
     "kind": "待查來稿"
+  },
+  {
+    "id": "W1",
+    "title": "Maheux 等｜美國中學生的 AI 使用、陪伴感與心理症狀（作者預印本存檔）",
+    "url": "https://web.archive.org/web/20260809094558/https://osf.io/preprints/psyarxiv/uw2k5_v1",
+    "period": "2025 年 12 月、2026 年 4–5 月；8 月公布",
+    "kind": "作者預印本第一版；非隨機追蹤"
+  },
+  {
+    "id": "W2",
+    "title": "澳洲 eSafety｜向四家陪伴服務發出法定通知後的調查結果",
+    "url": "https://www.esafety.gov.au/industry/basic-online-safety-expectations/ai-services/findings-october-2025",
+    "period": "服務行為期間 2025-07 至 09；2026-10-16 更新",
+    "kind": "監理機關依法取件"
+  },
+  {
+    "id": "W3",
+    "title": "澳洲 eSafety｜兒少直接回報 AI 助手、陪伴應用與成人限定服務使用情形",
+    "url": "https://www.esafety.gov.au/sites/default/files/2026-07/Talking-to-machines-Childrens-experiences-with-AI-assistants-and-companions-August2026.pdf",
+    "period": "2026-02-02 至 03-04 調查；8 月報告",
+    "kind": "監理機關兒少調查原報告"
+  },
+  {
+    "id": "W4",
+    "title": "親子天下｜2026 中小學萬人調查的題型、抽樣及完整發布",
+    "url": "https://www.parenting.com.tw/article/6002287",
+    "period": "2026-03-02 至 04-08 調查；6 月公布、9 月更新",
+    "kind": "主辦方調查說明"
+  },
+  {
+    "id": "W5",
+    "title": "Children and Screens｜兒少陪伴 AI 的雙向日誌研究計畫",
+    "url": "https://www.childrenandscreens.org/newsroom/news/children-and-screens-announces-nearly-150000-research-grant-to-study-ai-companions-and-adolescent-well-being/",
+    "period": "2026 年 9 月授予研究經費",
+    "kind": "資助方計畫說明"
+  },
+  {
+    "id": "W6",
+    "title": "研究團隊｜聊天系統的年齡推估與帳號處置實驗",
+    "url": "https://arxiv.org/abs/2602.10251",
+    "period": "2026-02-10 預印本",
+    "kind": "獨立系統測試；模擬互動"
+  },
+  {
+    "id": "W7",
+    "title": "iWIN｜陪孩子看懂 AI 世界",
+    "url": "https://i.win.org.tw/education-1233.html",
+    "period": "2026-06-01",
+    "kind": "台灣兒少網路防護教育資料"
   }
 ]
