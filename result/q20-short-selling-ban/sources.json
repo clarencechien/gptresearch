@@ -1,0 +1,72 @@
+[
+  {
+    "id": "A",
+    "title": "證交所 11 月 19 日公告個股隔日價格限制",
+    "url": "https://twse-regulation.twse.com.tw/TW/int/DAT01.aspx?FLCODE=FE402061",
+    "period": "2026-11-19 公告，11-20 生效",
+    "kind": "一手資料"
+  },
+  {
+    "id": "B",
+    "title": "證交所調降盤中借券賣出委託量上限",
+    "url": "https://twse-regulation.twse.com.tw/tw/int/DAT01.aspx?FLCODE=FE402060",
+    "period": "2026-11-19 公告，11-20 生效",
+    "kind": "一手資料"
+  },
+  {
+    "id": "W",
+    "title": "證交所 11 月 21 日擴大價格限制公告",
+    "url": "https://twse-regulation.twse.com.tw/tw/int/DAT01.aspx?FLCODE=FE402062",
+    "period": "2026-11-23 起",
+    "kind": "一手資料"
+  },
+  {
+    "id": "M",
+    "title": "經濟日報引述金管會跨市場比較與成交占比",
+    "url": "https://money.udn.com/money/story/5613/9891944",
+    "period": "2026-11-20",
+    "kind": "機關數字之報導"
+  },
+  {
+    "id": "N",
+    "title": "中央社報導台股收盤與當日跌點",
+    "url": "https://www.cna.com.tw/news/afe/202611200121.aspx",
+    "period": "2026-11-20",
+    "kind": "市場報導"
+  },
+  {
+    "id": "P",
+    "title": "Beber 與 Pagano 跨國禁空研究，作者摘要",
+    "url": "https://cepr.org/publications/dp7557",
+    "period": "2007–2009 年金融危機",
+    "kind": "一手資料"
+  },
+  {
+    "id": "E",
+    "title": "歐洲證券及市場管理局 2020 年禁空實證評估",
+    "url": "https://www.esma.europa.eu/sites/default/files/library/esma50-165-2033_-_the_2020_short_selling_bans.pdf",
+    "period": "2022 年發布，分析 2020 年",
+    "kind": "一手資料"
+  },
+  {
+    "id": "T",
+    "title": "台灣五十成分股解除放空價格限制之實證研究",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/09603100701720401",
+    "period": "台灣既有事件研究",
+    "kind": "一手資料"
+  },
+  {
+    "id": "F",
+    "title": "中央社報導金管會第一波穩市措施",
+    "url": "https://www.cna.com.tw/news/afe/202611160241.aspx",
+    "period": "2026-11-16",
+    "kind": "主管機關說明之報導"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q20-short-selling-ban.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]

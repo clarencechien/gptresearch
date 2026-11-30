@@ -1,0 +1,4 @@
+{"question": "來稿的兩波限空有無後續？", "checked": ["A", "B", "W", "F"], "finding": "更正第二波生效日，補第三波範圍。", "changed": true}
+{"question": "國際研究是否只有負面？", "checked": ["P", "E"], "finding": "補入較低波動與美國金融股例外。", "changed": true}
+{"question": "官方跌幅及借券占比能識別因果嗎？", "checked": ["N", "M", "W"], "finding": "數字可核，無未限空的台灣反事實。", "changed": false}
+{"question": "既有台灣事件與後續觀察能否填補？", "checked": ["T", "E", "W"], "finding": "可借研究設計，當期解除後窗口未齊。", "changed": false}
