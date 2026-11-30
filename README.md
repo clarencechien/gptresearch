@@ -1,5 +1,7 @@
 # gptresearch
 
+**[開啟研究閱覽室](https://clarencechien.github.io/gptresearch/)**　直接閱讀最新報告、查看各篇的查證日期與研究狀態。新的研究成品提交到 main 後，GitHub Pages 會更新目錄。
+
 把一份 Markdown 放進 [inbox/](inbox/)，就建立一個獨立研究題目。Astra 查證來稿的主張、追查反例與台灣資料，每個題目的報告、來源、證據與進度都寫進獨立的 [result/](result/) 子目錄。在 [Actions](https://github.com/clarencechien/gptresearch/actions/workflows/research.yml) 開啟成功的執行，下載 `research-results`，解壓縮後開啟 `index.html` 即可瀏覽全部文章。也可以從 repo 下載單篇 HTML，離線開啟或分享。
 
 ## 首批報告

@@ -1,0 +1,79 @@
+name: Publish reading room
+on:
+  push:
+    branches: [main]
+    paths: ['result/**', 'inbox/**', 'scripts/**', 'templates/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python scripts/research.py check-published
+      - run: python scripts/pages.py _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - id: publish
+        uses: actions/deploy-pages@v4
+      - name: Verify live report links
+        env:
+          URL: ${{ steps.publish.outputs.page_url }}
+        run: |
+          python - <<'PY'
+          import os
+          import time
+          from html.parser import HTMLParser
+          from urllib.parse import urljoin
+          from urllib.request import urlopen
+
+          class Reader(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.reports = []
+              def handle_starttag(self, tag, attrs):
+                  href = dict(attrs).get('href', '')
+                  if tag == 'a' and href.endswith('/index.html'):
+                      self.reports.append(href)
+          for attempt in range(12):
+              try:
+                  base = os.environ['URL'].rstrip('/') + '/'
+                  def fetch(url):
+                      with urlopen(url + '?rev=' + os.environ['GITHUB_SHA'], timeout=15) as response:
+                          return response.read().decode()
+                  library = fetch(base)
+                  assert '<h1>研究閱覽室</h1>' in library
+                  reader = Reader()
+                  reader.feed(library)
+                  assert f'{len(reader.reports)} 篇研究報告' in library
+                  for href in reader.reports:
+                      url = urljoin(base, href)
+                      article = fetch(url)
+                      assert '← 研究閱覽室' in article and '<figure>' in article, url
+                      print(url)
+                  break
+              except Exception:
+                  if attempt == 11:
+                      raise
+                  time.sleep(5)
+          PY
