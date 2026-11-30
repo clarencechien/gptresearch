@@ -1,0 +1,11 @@
+{
+  "input": "character-ai-c3-ai-session-summary.md",
+  "input_sha256": "189b7be32ca40eba491eee02cf1fa681200673a91b4bfdac22bb3403ff8daa7e",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-11-30T09:53:35+00:00",
+  "active_seconds": 1222,
+  "batch": 1,
+  "next_review_at": "2026-12-07T09:53:35+00:00"
+}

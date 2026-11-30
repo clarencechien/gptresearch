@@ -1,0 +1,707 @@
+{
+  "title": "Neon 接手後，省下的究竟是哪一筆錢？",
+  "thesis": "跨模型接手能改進應用程式；要算清楚節省的成本，得把模型、代理工具、快取與驗收分開觀察。",
+  "lead": "假設第二位工程師在已重構的程式上又省下一筆錢，該把全部功勞算給誰？把工程師換成兩個模型，同一個歸因問題仍在。",
+  "answer": [
+    "依筆記的流程，Claude 和 Gemini 都在修改程式、提示詞與代理流程。這些操作透過推論產生修改，沒有提供更新權重的訓練紀錄。是否符合使用條款，還要看使用的服務、帳戶與開發目的。",
+    "原廠證實 Neon 與協作功能確實存在。一次專案交接的帳單差額、作者自評以及尚未實跑的預估，無法判定哪個模型較好。要驗收的是同一個任務完成多少、錯了什麼、整輪花多少錢。"
+  ],
+  "cards": [
+    {
+      "value": "50,000 詞元",
+      "label": "Claude 門檻式摘要可設定的最低觸發量",
+      "period": "查閱 2026-11-30",
+      "source": "N6"
+    },
+    {
+      "value": "1.25 倍",
+      "label": "Claude 五分鐘快取寫入相對基礎輸入單價",
+      "period": "查閱 2026-11-30",
+      "source": "N5"
+    },
+    {
+      "value": "NT$3,300／月",
+      "label": "Google 臺灣列出的 Ultra 入門級距",
+      "period": "查閱 2026-11-30",
+      "source": "N10"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "兩個代理接手程式碼，不需要做模型微調",
+      "paragraphs": [
+        "在 Google 的 /teamwork 中，主代理可分派工作；Google 也提供由規劃模型與執行模型分工的 Orchestrator。兩種功能與選擇 Neon 推理強度，是不同的設定。輸出一個修補檔、換模型審閱，再呼叫原本的 Claude API，都不需要更新模型權重。",
+        "若把前一個模型的輸出集結為資料，透過訓練更新另一個模型，就得另查用途與契約。Anthropic 商用條款 D.4 涵蓋開發競爭產品與訓練競爭模型。Google 的 Gemini API 條款也明文限制開發競爭模型；Cloud 客戶另有服務專屬限制及例外。附件未附帳戶契約，沒有辦法替每種跨模型流程背書。"
+      ],
+      "sources": [
+        "N1",
+        "N14",
+        "N3",
+        "N4",
+        "N13",
+        "N11"
+      ],
+      "takeaway": "看交付物與權重更新紀錄，再看當事人同意哪份契約。"
+    },
+    {
+      "heading": "快取降低重讀成本，摘要會改變模型手上的線索",
+      "paragraphs": [
+        "快取可重用已處理、完全相同的前綴。工具清單、系統訊息、對話內容依序比對。新摘要若插在會變動的位置，後方舊前綴就難以沿用；前方相同的工具規格與規則仍可能命中。快取有有效期、長度限制、寫入與讀取費，命中率單獨無法還原帳單。",
+        "摘要改變下一輪能看見的內容。Anthropic 的門檻式 API 最低能設 50,000、預設 150,000 輸入詞元（2026 年 11 月查閱）；另有按需與自建摘要。門檻跟壓縮後長度不同，無法拿來判定一張標「5,000」的圖造假。Liu 等人的閱讀與檢索實驗發現，關鍵資訊位在長脈絡中間時，受測模型經常答得較差。這支持檢查資料位置，未證明丟掉細節就會改善所有任務。",
+        "Anthropic 的成本實驗另外移動一小段每輪都會改變的狀態文字。放在系統提示前端時，每次都要重寫整段；移到最新一輪訊息末端，原前綴可以繼續讀取。這直接檢驗的是排列位置，無法用來估算附件作者的實際帳單。"
+      ],
+      "sources": [
+        "N5",
+        "N6",
+        "N7",
+        "N9",
+        "N12",
+        "N11",
+        "N15"
+      ],
+      "takeaway": "成本看不同類別的詞元，品質要用實際任務的答案判定。"
+    },
+    {
+      "heading": "附件自報的兩筆成本相差近八成，仍缺對照組",
+      "paragraphs": [
+        "附件記載成本從 1.333 降至 0.269 美元，兩值相減是 1.064 美元，約降 79.8%。未附計費區間、樣本數、模型、輸出量及重試費。附件也寫兩輪品質皆為 100%。若題目全部已通過，這套測試看不出小幅退步。",
+        "另一則翻譯工作流中，先建立流程、接著去重、最後重構是不同任務。筆記的 92 與 95 分是作者自評，Neon 的 3 至 4 小時是預估。Google 自己的 2026 年 11 月評測亦明列不同代理框架或同一簡化框架；比較前須先說清楚控制了哪些變因。 附件自報的 120 頁手冊，第一套流程歷時約三個月開發、跑一次約六小時；第二套花三個多工作天優化、約三小時實跑。兩者工作範圍不同。另述的塗鴉影片任務約二十分鐘完成，未附原始輸入與工具軌跡。",
+        "可把相同提交版本分成 Claude→Neon、Neon→Claude、同模型再跑一輪等組別。每組保留相同需求、權限和推理預算，先凍結盲評規則，再記錄成功交付率、人工修正時間、輸入與輸出費用。涉及刪除驗證時，還應重跑本來應被拒絕的案例。這是可執行的比較設計，尚無以上各組的實測成績。"
+      ],
+      "sources": [
+        "N11",
+        "N2",
+        "N8"
+      ],
+      "takeaway": "測試順序及起始版本相同，才有機會拆出換模型的效果。"
+    },
+    {
+      "heading": "外層程式可以保存進度，團隊負責驗收與計價",
+      "paragraphs": [
+        "檔案、檢查點及操作紀錄可以由外層程式持久化。重新送出哪些訊息、何時重設、哪些內容交給小模型摘要，也都需要程式或服務執行。規則檔可以提示模型，但每次寫檔是否成功，仍應讀回驗證。以固定欄位保存目標、決策與未解問題，再做跨次恢復測試，可以找出遺漏。 例如 Google 的 Gemini 4 模型提供內隱快取，官方文件表明不支援明示快取；移植既有程式時不能假設每個後端都有相同的快取斷點。",
+        "臺灣團隊估價要分開列出開發者訂閱與上線應用的 API 支出。2026 年 11 月查閱 Google 臺灣方案，Pro 每月 650 元，Ultra 的兩個級距分別是 3,300 及 6,500 元。附件說的 200 美元欠缺國別及發票，不能直接換算成每次呼叫成本。"
+      ],
+      "sources": [
+        "N10",
+        "N8",
+        "N7",
+        "N11",
+        "N16"
+      ],
+      "takeaway": "人決定可接受的錯誤、資料權限與費用上限，再用紀錄驗證代理是否做到。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "依描述，Claude 在微調 Gemini。",
+      "verdict": "描述不支持",
+      "reason": "材料只有程式與提示詞交接；也沒有訓練資料、微調作業或權重差異。",
+      "sources": [
+        "N11",
+        "N1"
+      ]
+    },
+    {
+      "claim": "Google 沒有明確的競爭模型限制。",
+      "verdict": "可查到對應條文",
+      "reason": "Gemini API 和 Google Cloud 有各自的適用範圍，個人 Ultra 須看其契約。",
+      "sources": [
+        "N4",
+        "N13"
+      ]
+    },
+    {
+      "claim": "重設一次，整個快取便消失。",
+      "verdict": "部分成立",
+      "reason": "變動點以前的相同前綴仍有重用機會；原廠範例可同時使用摘要與快取。",
+      "sources": [
+        "N5",
+        "N12"
+      ]
+    },
+    {
+      "claim": "那張圖就是 Anthropic 的 50 步研究。",
+      "verdict": "未能確認",
+      "reason": "數字可對應多種機制，欠缺作者、圖檔、論文識別碼以及任務品質資料。",
+      "sources": [
+        "N6",
+        "N7",
+        "N11"
+      ]
+    },
+    {
+      "claim": "Neon 或 Antigravity 才是改善的主因。",
+      "verdict": "歸因未成立",
+      "reason": "同時更換模型、代理框架與起點，且未交錯順序，無法量出各因素貢獻。",
+      "sources": [
+        "N2",
+        "N11"
+      ]
+    },
+    {
+      "claim": "地端小模型一定更值得壓縮。",
+      "verdict": "待測假說",
+      "reason": "較小視窗提高管理脈絡的需求，摘要錯漏也可能抵銷效益；比較應包含記憶恢復與閱讀正確率。",
+      "sources": [
+        "N7",
+        "N9"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "官方協作文件與長任務實作說明了如何把工作分派、寫入檔案並接續。",
+        "sources": [
+          "N1",
+          "N8"
+        ]
+      },
+      {
+        "text": "快取及摘要可以在穩定前綴和變動工作區各自發揮作用。",
+        "sources": [
+          "N5",
+          "N12"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "可取得更多工具或提高推理強度，並不會自動補齊測試沒有覆蓋的場景。",
+        "sources": [
+          "N2",
+          "N8"
+        ]
+      },
+      {
+        "text": "長文本的資訊位置會影響部分任務，但摘要也會捨棄原文；須核對關鍵事實能否取回。",
+        "sources": [
+          "N7",
+          "N9"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "能重跑原貼的成本與成績嗎？",
+      "searched": "用兩筆美元額、Neon、快取、120 頁翻譯等不同組合檢索，並讀官方評測方法。",
+      "answer": "缺原貼連結、工作提交版本、用量記錄與匿名盲評結果。可重算筆記的差額，無法獨立重現節費或排名。",
+      "sources": [
+        "N11",
+        "N2"
+      ]
+    },
+    {
+      "question": "圖上的 5,000、13,887 與 180,000 詞元，量的是同一輪嗎？",
+      "searched": "用圖中數字及 50 步等關鍵字查找原始圖表，並核對兩種壓縮 API。",
+      "answer": "沒有找到能對應整組數字與評量指標的原始論文。這些數字可能量不同階段，來源不足以判定。",
+      "sources": [
+        "N11",
+        "N6",
+        "N7"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "N1",
+      "title": "Google Antigravity 的協作代理說明",
+      "url": "https://antigravity.google/docs/teamwork",
+      "period": "查閱 2026-11-30",
+      "kind": "產品文件"
+    },
+    {
+      "id": "N2",
+      "title": "Google DeepMind 公開的 Neon 評測方法",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_model_evaluation.pdf",
+      "period": "2026-11",
+      "kind": "原廠評測"
+    },
+    {
+      "id": "N3",
+      "title": "Anthropic 商用服務條款 D.4",
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "period": "查閱 2026-11-30",
+      "kind": "契約原文"
+    },
+    {
+      "id": "N4",
+      "title": "Google Gemini API 附加條款",
+      "url": "https://ai.google.dev/gemini-api/terms",
+      "period": "查閱 2026-11-30",
+      "kind": "契約原文"
+    },
+    {
+      "id": "N5",
+      "title": "Anthropic 的快取機制與計費",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "period": "查閱 2026-11-30",
+      "kind": "開發文件"
+    },
+    {
+      "id": "N6",
+      "title": "Anthropic 的門檻式脈絡壓縮",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
+      "period": "查閱 2026-11-30",
+      "kind": "開發文件"
+    },
+    {
+      "id": "N7",
+      "title": "Anthropic 的按需、門檻與自建摘要對照",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+      "period": "查閱 2026-11-30",
+      "kind": "開發文件"
+    },
+    {
+      "id": "N8",
+      "title": "Anthropic 長任務代理的檔案與驗收設計",
+      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "period": "2025-11",
+      "kind": "原廠實作研究"
+    },
+    {
+      "id": "N9",
+      "title": "Liu 等人研究長文本中的資訊位置",
+      "url": "https://aclanthology.org/2024.tacl-1.9/",
+      "period": "2024",
+      "kind": "同儕審查研究"
+    },
+    {
+      "id": "N10",
+      "title": "Google 臺灣 AI 訂閱與額度",
+      "url": "https://gemini.google/tw/subscriptions/?hl=zh-TW",
+      "period": "查閱 2026-11-30",
+      "kind": "臺灣官方方案"
+    },
+    {
+      "id": "N11",
+      "title": "使用者提供的 Neon 與上下文工程筆記",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/neon-context-engineering-notes.md",
+      "period": "筆記記載 2026-11-29 至 11-30",
+      "kind": "待查核附件，未附原貼、帳單或測試檔"
+    },
+    {
+      "id": "N12",
+      "title": "Anthropic 的工作階段記憶與快取實作",
+      "url": "https://platform.claude.com/cookbook/misc-session-memory-compaction",
+      "period": "查閱 2026-11-30",
+      "kind": "原廠範例"
+    },
+    {
+      "id": "N13",
+      "title": "Google Cloud 服務專屬條款",
+      "url": "https://cloud.google.com/terms/service-terms",
+      "period": "查閱 2026-11-30",
+      "kind": "企業契約原文"
+    },
+    {
+      "id": "N14",
+      "title": "Google Antigravity 的模型與推理設定",
+      "url": "https://antigravity.google/docs/models",
+      "period": "查閱 2026-11-30",
+      "kind": "產品文件"
+    },
+    {
+      "id": "N15",
+      "title": "Anthropic 量測快取失效與壓縮時機",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+      "period": "查閱 2026-11-30",
+      "kind": "原廠成本實驗與開發指南"
+    },
+    {
+      "id": "N16",
+      "title": "Google Gemini API 的內隱與明示快取支援",
+      "url": "https://ai.google.dev/gemini-api/docs/caching",
+      "period": "查閱 2026-11-30",
+      "kind": "原廠開發文件"
+    }
+  ],
+  "figures": [
+    {
+      "title": "附件自報的成本降了約八成，仍缺原始帳單",
+      "unit": "美元",
+      "note": "這是附件自述的兩筆金額，缺乏樣本量及用量明細。",
+      "rows": [
+        {
+          "label": "原紀錄",
+          "value": 1.333,
+          "source": "N11",
+          "period": "筆記記載 2026-11-29 至 11-30"
+        },
+        {
+          "label": "優化後",
+          "value": 0.269,
+          "source": "N11",
+          "period": "筆記記載 2026-11-29 至 11-30"
+        }
+      ],
+      "section": 2
+    },
+    {
+      "title": "模型訓練、代理分工與上下文管理改動的位置不同",
+      "unit": "工程產物",
+      "note": "同一個專案可能同時使用多層機制。",
+      "rows": [
+        {
+          "label": "模型訓練",
+          "value": "更新參數",
+          "source": "N3",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "代理協作",
+          "value": "工作分派、審閱與工具設定",
+          "source": "N1",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "送入模型的脈絡",
+          "value": "保留摘要和最近訊息",
+          "source": "N7",
+          "period": "查閱 2026-11-30"
+        }
+      ],
+      "section": 0
+    },
+    {
+      "title": "五萬是最低觸發量，十五萬是預設觸發量",
+      "unit": "輸入詞元",
+      "note": "兩值都是觸發條件，不是重設後的視窗大小。",
+      "rows": [
+        {
+          "label": "最低門檻",
+          "value": 50000,
+          "source": "N6",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "預設門檻",
+          "value": 150000,
+          "source": "N6",
+          "period": "查閱 2026-11-30"
+        }
+      ],
+      "section": 1
+    },
+    {
+      "title": "改寫摘要後，前方穩定內容仍有機會命中快取",
+      "unit": "請求位置",
+      "note": "由前向後比對；前綴是否過期與是否完全相同都會影響結果。",
+      "rows": [
+        {
+          "label": "工具與系統規格",
+          "value": "相同部分可沿用快取",
+          "source": "N5",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "新摘要",
+          "value": "替代過去訊息",
+          "source": "N7",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "最新任務",
+          "value": "追加於前綴之後",
+          "source": "N5",
+          "period": "查閱 2026-11-30"
+        }
+      ],
+      "section": 1
+    },
+    {
+      "title": "讓模型共用框架，才能減少工具差異",
+      "unit": "證據設計",
+      "note": "原廠說明框架會左右除錯與代理協作成績。",
+      "rows": [
+        {
+          "label": "各家預設框架",
+          "value": "測產品整體效果",
+          "source": "N2",
+          "period": "2026-11"
+        },
+        {
+          "label": "共用簡化框架",
+          "value": "減少工具差異",
+          "source": "N2",
+          "period": "2026-11"
+        },
+        {
+          "label": "同專案前後接手",
+          "value": "仍混有起點與順序差異",
+          "source": "N11",
+          "period": "筆記記載 2026-11-29 至 11-30"
+        }
+      ],
+      "section": 2
+    },
+    {
+      "title": "臺灣 Ultra 兩個級距的月費相差 3,200 元",
+      "unit": "新臺幣／月",
+      "note": "臺灣官方方案列價。兩個 Ultra 級距的用量上限不同，訂閱費與應用 API 帳單另計。",
+      "rows": [
+        {
+          "label": "AI Pro",
+          "value": 650,
+          "source": "N10",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "Ultra 較低級距",
+          "value": 3300,
+          "source": "N10",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "Ultra 較高級距",
+          "value": 6500,
+          "source": "N10",
+          "period": "查閱 2026-11-30"
+        }
+      ],
+      "section": 3
+    }
+  ],
+  "data": [
+    {
+      "label": "成本差額",
+      "value": 1.064,
+      "unit": "美元",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "依兩筆自述計算"
+    },
+    {
+      "label": "成本降幅",
+      "value": 79.8,
+      "unit": "%",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "以 1.333 為分母，四捨五入"
+    },
+    {
+      "label": "前後自評滿分",
+      "value": 100,
+      "unit": "%",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "兩輪皆同分，評分規則不明"
+    },
+    {
+      "label": "第一套翻譯流程自評",
+      "value": 92,
+      "unit": "分",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "起始狀態不同"
+    },
+    {
+      "label": "第二套翻譯流程自評",
+      "value": 95,
+      "unit": "分",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "起始狀態不同"
+    },
+    {
+      "label": "Neon 預估重構時間",
+      "value": "3–4",
+      "unit": "小時",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "尚非實測"
+    },
+    {
+      "label": "五分鐘快取寫入",
+      "value": 1.25,
+      "unit": "倍基礎輸入價",
+      "period": "查閱 2026-11-30",
+      "source": "N5",
+      "note": "每個寫入詞元的相對單價"
+    },
+    {
+      "label": "附件引用的固定視窗",
+      "value": 5000,
+      "unit": "詞元",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "原圖未取得"
+    },
+    {
+      "label": "圖中另一個基準",
+      "value": 13887,
+      "unit": "詞元",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "未核實口徑"
+    },
+    {
+      "label": "附件摘要所稱的基準",
+      "value": 180000,
+      "unit": "詞元",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "未核實口徑"
+    },
+    {
+      "label": "附件聲稱的步數",
+      "value": 50,
+      "unit": "步",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "未核實口徑"
+    },
+    {
+      "label": "附件所稱訂閱價",
+      "value": 200,
+      "unit": "美元",
+      "period": "附件 2026-11",
+      "source": "N11",
+      "note": "國別、級距及發票未提供"
+    },
+    {
+      "label": "臺灣 Ultra 月費級距差額",
+      "value": 3200,
+      "unit": "新臺幣／月",
+      "period": "查閱 2026-11-30",
+      "source": "N10",
+      "note": "以兩個公開月費相減"
+    },
+    {
+      "label": "附件自報：手冊篇幅",
+      "value": 120,
+      "unit": "頁",
+      "source": "N11",
+      "period": "附件 2026-11",
+      "note": "作者概數，未獨立重現。"
+    },
+    {
+      "label": "附件自報：第一套開發時間",
+      "value": 3,
+      "unit": "月",
+      "source": "N11",
+      "period": "附件 2026-11",
+      "note": "作者概數，未獨立重現。"
+    },
+    {
+      "label": "附件自報：第一套實跑",
+      "value": 6,
+      "unit": "小時",
+      "source": "N11",
+      "period": "附件 2026-11",
+      "note": "作者概數，未獨立重現。"
+    },
+    {
+      "label": "附件自報：第二套優化時間",
+      "value": "3 個多",
+      "unit": "工作天",
+      "source": "N11",
+      "period": "附件 2026-11",
+      "note": "作者概數，未獨立重現。"
+    },
+    {
+      "label": "附件自報：第二套實跑",
+      "value": 3,
+      "unit": "小時",
+      "source": "N11",
+      "period": "附件 2026-11",
+      "note": "作者概數，未獨立重現。"
+    },
+    {
+      "label": "附件自報：塗鴉影片任務",
+      "value": 20,
+      "unit": "分鐘",
+      "source": "N11",
+      "period": "附件 2026-11",
+      "note": "作者概數，未獨立重現。"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "Neon 與多代理功能是否有公開文件？",
+      "checked": [
+        "N1",
+        "N2",
+        "N14"
+      ],
+      "finding": "確認模型、規劃與協作工具可分開設定。",
+      "changed": true
+    },
+    {
+      "question": "同一條規則是否適用所有訓練或交接？",
+      "checked": [
+        "N3",
+        "N4",
+        "N13"
+      ],
+      "finding": "商用、開發者 API 與企業服務各有明文；縮小條款判斷範圍。",
+      "changed": true
+    },
+    {
+      "question": "五萬詞元是所有摘要的限制嗎？",
+      "checked": [
+        "N6",
+        "N7",
+        "N12"
+      ],
+      "finding": "只限制特定門檻式 API；按需及自建模式改變原圖的判讀。",
+      "changed": true
+    },
+    {
+      "question": "臺灣費率和官方評測能支持原貼的節費與勝負嗎？",
+      "checked": [
+        "N10",
+        "N2",
+        "N11"
+      ],
+      "finding": "核對臺灣實際有兩個 Ultra 級距；評測明列框架差異，無法移植分數。",
+      "changed": true
+    },
+    {
+      "question": "用原圖數字與帳單金額反查能重現嗎？",
+      "checked": [
+        "N9",
+        "N11",
+        "N5"
+      ],
+      "finding": "未取得原圖或可重播的工作紀錄；結論停在機制與歸因限制。",
+      "changed": false
+    },
+    {
+      "question": "另用原廠成本實驗檢查「摘要一改，全部快取便失效」的反例。",
+      "checked": [
+        "N5",
+        "N12",
+        "N15"
+      ],
+      "finding": "改動點的位置決定可沿用哪一段前綴，支持先前結論。附件個案的成本歸因仍欠可重播紀錄。",
+      "changed": false
+    },
+    {
+      "question": "換到別家的模型，快取與摘要是否能照搬？",
+      "checked": [
+        "N16",
+        "N1",
+        "N7"
+      ],
+      "finding": "再讀 Google 與 Anthropic 文件，確認外層設計能移植，具體快取介面及按需重設要依服務調整；此檢查不解決個案的成本歸因。",
+      "changed": false
+    }
+  ],
+  "status": "evidence_limited",
+  "elapsed_seconds": 1207,
+  "as_of": "2026-11-30",
+  "lead_sources": [
+    "N11",
+    "N2"
+  ],
+  "answer_sources": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N11"
+  ],
+  "timing_note": "以共用首輪查詢開始時間約 09:32 UTC，扣至各題最後一次網頁查核完成時間估算；各題交錯進行，牆鐘區間彼此重疊，不能相加作為專屬工時。"
+}

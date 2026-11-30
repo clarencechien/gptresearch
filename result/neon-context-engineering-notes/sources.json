@@ -1,0 +1,114 @@
+[
+  {
+    "id": "N1",
+    "title": "Google Antigravity 的協作代理說明",
+    "url": "https://antigravity.google/docs/teamwork",
+    "period": "查閱 2026-11-30",
+    "kind": "產品文件"
+  },
+  {
+    "id": "N2",
+    "title": "Google DeepMind 公開的 Neon 評測方法",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_model_evaluation.pdf",
+    "period": "2026-11",
+    "kind": "原廠評測"
+  },
+  {
+    "id": "N3",
+    "title": "Anthropic 商用服務條款 D.4",
+    "url": "https://www.anthropic.com/legal/commercial-terms",
+    "period": "查閱 2026-11-30",
+    "kind": "契約原文"
+  },
+  {
+    "id": "N4",
+    "title": "Google Gemini API 附加條款",
+    "url": "https://ai.google.dev/gemini-api/terms",
+    "period": "查閱 2026-11-30",
+    "kind": "契約原文"
+  },
+  {
+    "id": "N5",
+    "title": "Anthropic 的快取機制與計費",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "period": "查閱 2026-11-30",
+    "kind": "開發文件"
+  },
+  {
+    "id": "N6",
+    "title": "Anthropic 的門檻式脈絡壓縮",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/compaction-threshold",
+    "period": "查閱 2026-11-30",
+    "kind": "開發文件"
+  },
+  {
+    "id": "N7",
+    "title": "Anthropic 的按需、門檻與自建摘要對照",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+    "period": "查閱 2026-11-30",
+    "kind": "開發文件"
+  },
+  {
+    "id": "N8",
+    "title": "Anthropic 長任務代理的檔案與驗收設計",
+    "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+    "period": "2025-11",
+    "kind": "原廠實作研究"
+  },
+  {
+    "id": "N9",
+    "title": "Liu 等人研究長文本中的資訊位置",
+    "url": "https://aclanthology.org/2024.tacl-1.9/",
+    "period": "2024",
+    "kind": "同儕審查研究"
+  },
+  {
+    "id": "N10",
+    "title": "Google 臺灣 AI 訂閱與額度",
+    "url": "https://gemini.google/tw/subscriptions/?hl=zh-TW",
+    "period": "查閱 2026-11-30",
+    "kind": "臺灣官方方案"
+  },
+  {
+    "id": "N11",
+    "title": "使用者提供的 Neon 與上下文工程筆記",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/neon-context-engineering-notes.md",
+    "period": "筆記記載 2026-11-29 至 11-30",
+    "kind": "待查核附件，未附原貼、帳單或測試檔"
+  },
+  {
+    "id": "N12",
+    "title": "Anthropic 的工作階段記憶與快取實作",
+    "url": "https://platform.claude.com/cookbook/misc-session-memory-compaction",
+    "period": "查閱 2026-11-30",
+    "kind": "原廠範例"
+  },
+  {
+    "id": "N13",
+    "title": "Google Cloud 服務專屬條款",
+    "url": "https://cloud.google.com/terms/service-terms",
+    "period": "查閱 2026-11-30",
+    "kind": "企業契約原文"
+  },
+  {
+    "id": "N14",
+    "title": "Google Antigravity 的模型與推理設定",
+    "url": "https://antigravity.google/docs/models",
+    "period": "查閱 2026-11-30",
+    "kind": "產品文件"
+  },
+  {
+    "id": "N15",
+    "title": "Anthropic 量測快取失效與壓縮時機",
+    "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence",
+    "period": "查閱 2026-11-30",
+    "kind": "原廠成本實驗與開發指南"
+  },
+  {
+    "id": "N16",
+    "title": "Google Gemini API 的內隱與明示快取支援",
+    "url": "https://ai.google.dev/gemini-api/docs/caching",
+    "period": "查閱 2026-11-30",
+    "kind": "原廠開發文件"
+  }
+]

@@ -1,0 +1,109 @@
+name: Research incoming Markdown
+on:
+  push:
+    branches: [main]
+    paths: ['inbox/**', 'scripts/**', 'prompts/**', 'tests/**', '.github/workflows/research.yml']
+  schedule:
+    - cron: '17 1 * * 1'
+  workflow_dispatch:
+    inputs:
+      input:
+        description: '選填，例如 inbox/題目.md。留空處理全部待辦。'
+        type: string
+      refresh:
+        description: '重新研究選取的來稿，包含已完成報告'
+        default: false
+        type: boolean
+permissions: {}
+concurrency:
+  group: research-inbox
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: read
+    outputs:
+      publish: ${{ steps.pending.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Inspect queue
+        id: pending
+        env:
+          INPUT: ${{ inputs.input }}
+          REFRESH: ${{ inputs.refresh || false }}
+        run: |
+          args=()
+          if [[ -n "$INPUT" ]]; then args+=(--input "$INPUT"); fi
+          pending=$(python scripts/research.py pending "${args[@]}")
+          if [[ "$REFRESH" == true || -n "$pending" ]]; then
+            echo "work=true" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/research.py render "${args[@]}"
+            python scripts/research.py check "${args[@]}"
+            echo "work=false" >> "$GITHUB_OUTPUT"
+          fi
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+      - name: Run Astra research and render HTML
+        if: steps.pending.outputs.work == 'true'
+        env:
+          RESEARCH_API_KEY: ${{ secrets.RESEARCH_API_KEY }}
+          ASTRA_MODEL: ${{ vars.ASTRA_MODEL || 'gpt-6.2-astra' }}
+          ASTRA_BASE_URL: ${{ vars.ASTRA_BASE_URL || 'https://api.openai.com/v1' }}
+          INPUT: ${{ inputs.input }}
+          REFRESH: ${{ inputs.refresh || false }}
+        run: |
+          if [[ -z "$RESEARCH_API_KEY" ]]; then
+            echo "::error::Set the RESEARCH_API_KEY repository secret for the Astra Responses API."
+            exit 1
+          fi
+          args=()
+          if [[ -n "$INPUT" ]]; then args+=(--input "$INPUT"); fi
+          if [[ "$REFRESH" == true ]]; then args+=(--force); fi
+          python scripts/research.py run "${args[@]}"
+      - name: Preserve individual outputs and checkpoints
+        if: ${{ !cancelled() && steps.pending.outcome == 'success' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-results
+          path: result/
+          retention-days: 7
+          if-no-files-found: error
+  publish:
+    needs: research
+    if: always() && !cancelled() && needs.research.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-results
+          path: ${{ runner.temp }}/research-results
+      - name: Commit matching outputs
+        run: |
+          for attempt in 1 2 3; do
+            git fetch origin main
+            dest="$RUNNER_TEMP/publish-$attempt"
+            git worktree add --detach "$dest" FETCH_HEAD
+            (
+              cd "$dest"
+              python scripts/publish.py "$RUNNER_TEMP/research-results"
+              git add -- result/
+              if git diff --cached --quiet; then exit 0; fi
+              git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish research from run $GITHUB_RUN_ID"
+              git push origin HEAD:main
+            ) && exit 0
+          done
+          exit 1

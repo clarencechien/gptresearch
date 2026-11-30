@@ -1,0 +1,7 @@
+{"question": "Neon 與多代理功能是否有公開文件？", "checked": ["N1", "N2", "N14"], "finding": "確認模型、規劃與協作工具可分開設定。", "changed": true}
+{"question": "同一條規則是否適用所有訓練或交接？", "checked": ["N3", "N4", "N13"], "finding": "商用、開發者 API 與企業服務各有明文；縮小條款判斷範圍。", "changed": true}
+{"question": "五萬詞元是所有摘要的限制嗎？", "checked": ["N6", "N7", "N12"], "finding": "只限制特定門檻式 API；按需及自建模式改變原圖的判讀。", "changed": true}
+{"question": "臺灣費率和官方評測能支持原貼的節費與勝負嗎？", "checked": ["N10", "N2", "N11"], "finding": "核對臺灣實際有兩個 Ultra 級距；評測明列框架差異，無法移植分數。", "changed": true}
+{"question": "用原圖數字與帳單金額反查能重現嗎？", "checked": ["N9", "N11", "N5"], "finding": "未取得原圖或可重播的工作紀錄；結論停在機制與歸因限制。", "changed": false}
+{"question": "另用原廠成本實驗檢查「摘要一改，全部快取便失效」的反例。", "checked": ["N5", "N12", "N15"], "finding": "改動點的位置決定可沿用哪一段前綴，支持先前結論。附件個案的成本歸因仍欠可重播紀錄。", "changed": false}
+{"question": "換到別家的模型，快取與摘要是否能照搬？", "checked": ["N16", "N1", "N7"], "finding": "再讀 Google 與 Anthropic 文件，確認外層設計能移植，具體快取介面及按需重設要依服務調整；此檢查不解決個案的成本歸因。", "changed": false}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "I1",
+    "title": "Shannon〈通訊的數學理論〉",
+    "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+    "period": "1948",
+    "kind": "原始論文"
+  },
+  {
+    "id": "I2",
+    "title": "麻省理工學院資訊理論講義",
+    "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/pages/lecture-notes/",
+    "period": "2016 春季",
+    "kind": "大學教材；報告算例依定義計算"
+  },
+  {
+    "id": "I3",
+    "title": "Delétang 等人〈語言建模即壓縮〉",
+    "url": "https://arxiv.org/abs/2309.10668",
+    "period": "2023 預印本，ICLR 2024",
+    "kind": "原始實驗"
+  },
+  {
+    "id": "I4",
+    "title": "Huang 等人研究壓縮效率與能力評測的相關性",
+    "url": "https://arxiv.org/abs/2404.09937",
+    "period": "2024",
+    "kind": "原始實驗"
+  },
+  {
+    "id": "I5",
+    "title": "Tishby 等人的資訊瓶頸方法",
+    "url": "https://arxiv.org/abs/physics/0004057",
+    "period": "1999 年會議，2000 年上傳",
+    "kind": "原始論文"
+  },
+  {
+    "id": "I6",
+    "title": "Pearl 的因果推論總覽",
+    "url": "https://escholarship.org/uc/item/1sv6k47m",
+    "period": "2009",
+    "kind": "作者論文"
+  },
+  {
+    "id": "I7",
+    "title": "Chollet〈論智慧的度量〉",
+    "url": "https://arxiv.org/abs/1911.01547",
+    "period": "2019",
+    "kind": "理論論文"
+  },
+  {
+    "id": "I8",
+    "title": "Sutskever 在 Simons Institute 的泛化演講",
+    "url": "https://simons.berkeley.edu/talks/ilya-sutskever-openai-2023-08-14",
+    "period": "2023-08-14",
+    "kind": "主辦方影音"
+  },
+  {
+    "id": "I9",
+    "title": "Andrew Carr 起始貼文的公開鏡像",
+    "url": "https://zamantika.com/tl/andrew_n_carr/status/2124887097324781733",
+    "period": "2026-11",
+    "kind": "社群貼文鏡像"
+  },
+  {
+    "id": "I10",
+    "title": "Plummer 追問與上下文的公開鏡像",
+    "url": "https://zamantika.com/tl/davepl1968/status/2125232240116605150",
+    "period": "2026-11",
+    "kind": "社群貼文鏡像"
+  },
+  {
+    "id": "I11",
+    "title": "Musk 補充行車例子的存檔",
+    "url": "https://elonmuskarchive.org/posts/2125266920874328356",
+    "period": "2026-11-24",
+    "kind": "社群貼文存檔"
+  },
+  {
+    "id": "I12",
+    "title": "xAI 對話壓縮 API",
+    "url": "https://docs.x.ai/developers/advanced-api-usage/context-compaction",
+    "period": "查閱 2026-11-30",
+    "kind": "產品文件"
+  },
+  {
+    "id": "I13",
+    "title": "Tesla 臺灣駕駛輔助系統使用注意事項",
+    "url": "https://www.tesla.com/zh_tw/support/autopilot-notes",
+    "period": "查閱 2026-11-30",
+    "kind": "臺灣產品文件"
+  },
+  {
+    "id": "I14",
+    "title": "中央社報導 Tesla 在臺啟動版本驗證",
+    "url": "https://www.cna.com.tw/news/afe/202610020325.aspx",
+    "period": "2026-10-02",
+    "kind": "臺灣通訊社"
+  },
+  {
+    "id": "I15",
+    "title": "國立臺北科技大學資訊理論課程",
+    "url": "https://ee.ntut.edu.tw/p/404-1013-123929.php?Lang=zh-tw",
+    "period": "查閱 2026-11-30",
+    "kind": "臺灣大學課程資料"
+  },
+  {
+    "id": "I16",
+    "title": "de Haan 等人〈模仿學習中的因果混淆〉",
+    "url": "https://proceedings.neurips.cc/paper/2019/hash/947018640bf36a2bb609d3557a285329-Abstract.html",
+    "period": "NeurIPS 2019",
+    "kind": "原始研究"
+  }
+]
