@@ -4,3 +4,6 @@
 {"question": "能用企業問卷或較早預測代替驗收嗎？", "checked": ["K", "G", "V", "U"], "finding": "分母不符，維持一項有實例、兩項未定。", "changed": false}
 {"question": "Gartner 的門檻能由實際代理流量證實嗎？", "checked": ["H", "G"], "finding": "找到連續用戶產出的實測，補實際使用子問題，但樣本排除未採用者。", "changed": true}
 {"question": "有沒有已交付、可在年底前核驗的全球數據？", "checked": ["J", "L", "T"], "finding": "另有季度基建支出原始統計，屬金額而非整年伺服器台數；11 月公報也早於年底。", "changed": false}
+{"question": "外部數學家是否實際核驗新洞見，車廠能否確認來稿的量產說法？", "checked": ["E", "B"], "finding": "數學家寫出人工驗證版本，車廠明列十個月試驗用 Figure 02，修正世代及用途。", "changed": true}
+{"question": "使用者世代說法能否用實際調查交叉核對？", "checked": ["Y", "W"], "finding": "用過 ChatGPT 的美國成年人比例隨年齡而異，調查題目及分母可辨。", "changed": true}
+{"question": "已出現的技術實例或 11 月公告可否結算整年？", "checked": ["B", "G", "T", "L"], "finding": "不能。維持一項符合、兩項期末待定，另保留 2027 年機器人時間窗。", "changed": false}

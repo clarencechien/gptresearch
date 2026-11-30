@@ -117,5 +117,26 @@
     "url": "https://www.trendforce.com/research/download/RP261119RL3",
     "period": "2026-11-19",
     "kind": "發布者研究目錄"
+  },
+  {
+    "id": "E",
+    "title": "九位數學家整理與驗證單位距離反例",
+    "url": "https://arxiv.org/abs/2605.20695",
+    "period": "2026-05",
+    "kind": "原始數學論文"
+  },
+  {
+    "id": "B",
+    "title": "BMW 生產線業主公開兩代機器人的工作與試驗",
+    "url": "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html",
+    "period": "2025 年試行、2026 年回顧",
+    "kind": "工廠營運方"
+  },
+  {
+    "id": "Y",
+    "title": "Pew 美國成年人 AI 使用分齡調查與原表",
+    "url": "https://www.pewresearch.org/internet/2026/06/17/how-opinions-and-use-of-ai-differ-by-age/",
+    "period": "2026-02-17 至 02-23，6 月發布",
+    "kind": "原始抽樣調查"
   }
 ]
