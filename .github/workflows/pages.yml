@@ -18,33 +18,47 @@ jobs:
           persist-credentials: false
       - run: python scripts/research.py check-published
       - run: python scripts/pages.py _site
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-artifact@v4
         with:
-          path: _site
-  deploy:
+          name: reading-room
+          path: _site/
+          include-hidden-files: true
+  publish:
     needs: build
     runs-on: ubuntu-latest
     permissions:
+      contents: write
       pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.publish.outputs.page_url }}
     steps:
-      - uses: actions/configure-pages@v5
+      - uses: actions/checkout@v4
         with:
-          enablement: true
-      - id: publish
-        uses: actions/deploy-pages@v4
+          ref: gh-pages
+          path: public
+      - uses: actions/download-artifact@v4
+        with:
+          name: reading-room
+          path: site
+      - name: Publish the reading copy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rsync -a --delete --exclude=.git site/ public/
+          git -C public add -A
+          if ! git -C public diff --cached --quiet; then
+            git -C public -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish reports from ${GITHUB_SHA:0:12}"
+            git -C public push origin HEAD:gh-pages
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
       - name: Verify live report links
         env:
-          URL: ${{ steps.publish.outputs.page_url }}
+          URL: https://clarencechien.github.io/gptresearch/
         run: |
           python - <<'PY'
           import os
           import time
+          from pathlib import Path
           from html.parser import HTMLParser
-          from urllib.parse import urljoin
+          from urllib.parse import unquote, urljoin
           from urllib.request import urlopen
 
           class Reader(HTMLParser):
@@ -55,25 +69,25 @@ jobs:
                   href = dict(attrs).get('href', '')
                   if tag == 'a' and href.endswith('/index.html'):
                       self.reports.append(href)
-          for attempt in range(12):
+          for attempt in range(24):
               try:
                   base = os.environ['URL'].rstrip('/') + '/'
                   def fetch(url):
                       with urlopen(url + '?rev=' + os.environ['GITHUB_SHA'], timeout=15) as response:
                           return response.read().decode()
                   library = fetch(base)
-                  assert '<h1>研究閱覽室</h1>' in library
+                  assert library == Path('site/index.html').read_text()
                   reader = Reader()
                   reader.feed(library)
                   assert f'{len(reader.reports)} 篇研究報告' in library
                   for href in reader.reports:
                       url = urljoin(base, href)
                       article = fetch(url)
-                      assert '← 研究閱覽室' in article and '<figure>' in article, url
+                      assert article == (Path('site') / unquote(href)).read_text(), url
                       print(url)
                   break
               except Exception:
-                  if attempt == 11:
+                  if attempt == 23:
                       raise
                   time.sleep(5)
           PY

@@ -32,7 +32,7 @@ def build(output):
         date = esc(report["as_of"])
         reports.append((report["as_of"], relative.as_posix(), (
             f'<article><div class="meta"><time datetime="{date}">{date}</time>'
-            f'<span class="status">{status}</span></div><div><h2>'
+            f'<span class="status">{status}</span> <small>{len(report["sources"])} 筆來源</small></div><div><h2>'
             f'<a href="{quote(relative.as_posix())}">{esc(report["title"])}</a></h2>'
             f'<p>{esc(report["thesis"])}</p></div></article>'
         )))
