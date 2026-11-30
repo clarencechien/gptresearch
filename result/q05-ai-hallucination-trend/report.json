@@ -1,0 +1,455 @@
+{
+  "title": "AI 這一年比較少亂講嗎？先看它可以不可以不答",
+  "thesis": "閉卷答題、照原文摘要、法院發現錯誤，各有不同的分母。",
+  "lead": "在 OpenAI 的同一組冷門事實題，o4-mini 答對 24%、答錯 75%；gpt-5-thinking-mini 答對 22%、答錯 26%。少錯的同時，它也放棄了更多題。",
+  "lead_sources": [
+    "A"
+  ],
+  "answer": [
+    "目前沒有涵蓋所有使用情境的年度錯誤率。可以回答的是，同一批題目、同樣工具與評分規則下，特定模型的答錯、答對、不答比例怎麼變。",
+    "判決資料庫記錄已被法院看見的事件。沒有今年與去年的法律 AI 使用總量，即使累計事件變多，也不能推論每次使用更容易出錯。"
+  ],
+  "answer_sources": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "cards": [
+    {
+      "value": "26%",
+      "label": "gpt-5-thinking-mini 在 SimpleQA 的答錯率",
+      "source": "A",
+      "period": "2025-09-05"
+    },
+    {
+      "value": "1.8%",
+      "label": "Finix 在 Vectara 的摘要幻覺率",
+      "source": "D",
+      "period": "2026-11-24 更新"
+    },
+    {
+      "value": "2,390 件",
+      "label": "Charlotin 累計識別的法院案件",
+      "source": "E",
+      "period": "2026-11-29 更新"
+    }
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "title": "OpenAI：為何語言模型會產生幻覺",
+      "url": "https://openai.com/index/why-language-models-hallucinate/",
+      "period": "2025-09-05",
+      "kind": "一手資料"
+    },
+    {
+      "id": "B",
+      "title": "Anthropic：Claude Opus 5 系統卡，圖 6.5.1.B",
+      "url": "https://assets.claude.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48.pdf",
+      "period": "2026-07",
+      "kind": "一手資料"
+    },
+    {
+      "id": "C",
+      "title": "Artificial Analysis：閉卷事實題 v1.1",
+      "url": "https://artificialanalysis.ai/evaluations/omniscience",
+      "period": "查閱 2026-11-30",
+      "kind": "一手資料"
+    },
+    {
+      "id": "D",
+      "title": "Vectara：文件摘要幻覺排行榜及方法",
+      "url": "https://raw.githubusercontent.com/vectara/hallucination-leaderboard/main/README.md",
+      "period": "2026-11-24 更新",
+      "kind": "一手資料"
+    },
+    {
+      "id": "E",
+      "title": "Charlotin：法院處理疑似 AI 虛構資料之案件",
+      "url": "https://www.damiencharlotin.com/hallucinations/",
+      "period": "2026-11-29 更新",
+      "kind": "一手資料"
+    },
+    {
+      "id": "F",
+      "title": "桃園地院 115 年度訴字第 867 號民事判決",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TYDV%2C115%2C%E8%A8%B4%2C867%2C20260724%2C1",
+      "period": "2026-07-24",
+      "kind": "一手資料"
+    },
+    {
+      "id": "稿",
+      "title": "本題來稿與待查說法",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q05-ai-hallucination-trend.md",
+      "period": "2026-11-30 來稿",
+      "kind": "使用者提供的舊稿，不作獨立證據"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "答對較多，也可能答錯較多",
+      "paragraphs": [
+        "OpenAI 實驗把總題數拆成三種結果。如果考試只對答對加分，猜錯和留白同分；模型可能靠多猜取得較高正確率。Anthropic 自家系統卡也說，Opus 5 比 4.8 的正確率高 11%，產生幻覺的比率亦高 6%。依原文表述，這不應逕改寫為兩者分別增加了幾個百分點。"
+      ],
+      "sources": [
+        "A",
+        "B"
+      ],
+      "takeaway": "同一批題目要並列三種結果，才能看見少答的代價。"
+    },
+    {
+      "heading": "同名的「幻覺」指的是不同工作",
+      "paragraphs": [
+        "AA 的閉卷評分給正解加分，給錯答扣分，留白不扣分。v1.1 移除了許多模型都會的題目，跨版本分數可能因此下降。Vectara 則先給文件，再衡量產出的摘要是否加入原文無法支持的陳述。模型在其中一項表現好，無法推定它在另一項也好。"
+      ],
+      "sources": [
+        "C",
+        "D"
+      ],
+      "takeaway": "核對摘要時看是否忠於原文，考冷門知識時看答錯和棄答。"
+    },
+    {
+      "heading": "臺灣有法官提醒的判決，不能由此估全臺比率",
+      "paragraphs": [
+        "桃園地院在 2026 年 7 月 24 日的土地案件中，於判決理由開頭提醒當事人先諮詢有執照的律師，避免用 AI 撰寫上訴狀。這一段能證實提醒確實存在，沒有就某件虛構判例裁罰。",
+        "Charlotin 全球資料庫截至 11 月 29 日累計 2,390 件，通常要求法院明認或暗示當事人依賴虛構資料，少數收錄未確認使用 AI 的情形。研究者蒐集到哪些裁判、裁判是否公開也都會影響總數。"
+      ],
+      "sources": [
+        "E",
+        "F"
+      ],
+      "takeaway": "將單一判決、資料庫累計與實際錯誤發生率分開記錄。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "新一代模型必定更少猜錯。",
+      "verdict": "不成立",
+      "reason": "廠商測試可同時出現正確率及幻覺比例上升。",
+      "sources": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "claim": "法院紀錄增加證明模型變差。",
+      "verdict": "缺少分母",
+      "reason": "資料庫計算被辨識的法律事件。",
+      "sources": [
+        "E"
+      ]
+    },
+    {
+      "claim": "桃園法官確實提醒勿用 AI 寫上訴狀。",
+      "verdict": "查得判決原件",
+      "reason": "字號、日期及段落均可定位。",
+      "sources": [
+        "F"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "同題比較能直接量出機率分配改變。",
+        "sources": [
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "改版、拒答率或使用量足以改變表面趨勢。",
+        "sources": [
+          "C",
+          "E"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "整體使用的年度錯誤率是多少？",
+      "searched": "比對閉卷、摘要與法院資料庫，另以案號核對臺灣原判決。",
+      "answer": "缺按任務與模型分層、包含所有使用次數的代表性樣本。舊稿以 11 月 20 日 2,313 件當基準，應另外保存當時快照；舊數和新數不可當比率。",
+      "sources": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F",
+        "稿"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "兩款模型答對比例接近",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。",
+      "rows": [
+        {
+          "label": "o4-mini",
+          "value": 24,
+          "source": "A",
+          "period": "2025-09-05"
+        },
+        {
+          "label": "GPT-5 thinking mini",
+          "value": 22,
+          "source": "A",
+          "period": "2025-09-05"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "少猜的模型少了許多錯答",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。",
+      "rows": [
+        {
+          "label": "o4-mini",
+          "value": 75,
+          "source": "A",
+          "period": "2025-09-05"
+        },
+        {
+          "label": "GPT-5 thinking mini",
+          "value": 26,
+          "source": "A",
+          "period": "2025-09-05"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "答錯減少時，留白也大增",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。",
+      "rows": [
+        {
+          "label": "o4-mini",
+          "value": 1,
+          "source": "A",
+          "period": "2025-09-05"
+        },
+        {
+          "label": "GPT-5 thinking mini",
+          "value": 52,
+          "source": "A",
+          "period": "2025-09-05"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "同一摘要榜也會有不同表現",
+      "unit": "有幻覺的摘要 %",
+      "note": "2026-11-24 所列三款模型，非整榜排名。",
+      "rows": [
+        {
+          "label": "Finix S1 32B",
+          "value": 1.8,
+          "source": "D",
+          "period": "2026-11-24 更新"
+        },
+        {
+          "label": "GPT-5.4 nano",
+          "value": 3.1,
+          "source": "D",
+          "period": "2026-11-24 更新"
+        },
+        {
+          "label": "Gemini 2.5 Flash Lite",
+          "value": 3.3,
+          "source": "D",
+          "period": "2026-11-24 更新"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "題目改變就要重新解讀分數",
+      "unit": "判讀方式",
+      "note": "先確認資料與評分版本。",
+      "rows": [
+        {
+          "label": "閉卷事實",
+          "value": "回答、猜錯、跳過分開",
+          "source": "C",
+          "period": "查閱 2026-11-30"
+        },
+        {
+          "label": "聯繫原文",
+          "value": "檢查摘要有無不受支持陳述",
+          "source": "D",
+          "period": "2026-11-24 更新"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "判決觀察到的是被辨識出的事件",
+      "unit": "證據層級",
+      "note": "各列代表不同母體。",
+      "rows": [
+        {
+          "label": "全球追蹤",
+          "value": "研究者收錄的司法決定",
+          "source": "E",
+          "period": "2026-11-29 更新"
+        },
+        {
+          "label": "臺灣原判決",
+          "value": "特定法官對特定書狀的提醒",
+          "source": "F",
+          "period": "2026-07-24"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "o4-mini",
+      "value": 24,
+      "source": "A",
+      "period": "2025-09-05",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。"
+    },
+    {
+      "label": "GPT-5 thinking mini",
+      "value": 22,
+      "source": "A",
+      "period": "2025-09-05",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。"
+    },
+    {
+      "label": "o4-mini",
+      "value": 75,
+      "source": "A",
+      "period": "2025-09-05",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。"
+    },
+    {
+      "label": "GPT-5 thinking mini",
+      "value": 26,
+      "source": "A",
+      "period": "2025-09-05",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。"
+    },
+    {
+      "label": "o4-mini",
+      "value": 1,
+      "source": "A",
+      "period": "2025-09-05",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。"
+    },
+    {
+      "label": "GPT-5 thinking mini",
+      "value": 52,
+      "source": "A",
+      "period": "2025-09-05",
+      "unit": "占全部題目 %",
+      "note": "同一 SimpleQA。"
+    },
+    {
+      "label": "Finix S1 32B",
+      "value": 1.8,
+      "source": "D",
+      "period": "2026-11-24 更新",
+      "unit": "有幻覺的摘要 %",
+      "note": "2026-11-24 所列三款模型，非整榜排名。"
+    },
+    {
+      "label": "GPT-5.4 nano",
+      "value": 3.1,
+      "source": "D",
+      "period": "2026-11-24 更新",
+      "unit": "有幻覺的摘要 %",
+      "note": "2026-11-24 所列三款模型，非整榜排名。"
+    },
+    {
+      "label": "Gemini 2.5 Flash Lite",
+      "value": 3.3,
+      "source": "D",
+      "period": "2026-11-24 更新",
+      "unit": "有幻覺的摘要 %",
+      "note": "2026-11-24 所列三款模型，非整榜排名。"
+    },
+    {
+      "label": "附件較早累計",
+      "value": 2313,
+      "unit": "件",
+      "source": "稿",
+      "period": "2026-11-30 來稿",
+      "note": "附件稱 11/20 的舊快照，與最新資料分列"
+    },
+    {
+      "label": "系統卡文字所稱正確率增加",
+      "value": 11,
+      "unit": "%",
+      "source": "B",
+      "period": "2026-07",
+      "note": "維持原文口徑"
+    },
+    {
+      "label": "系統卡文字所稱幻覺率增加",
+      "value": 6,
+      "unit": "%",
+      "source": "B",
+      "period": "2026-07",
+      "note": "維持原文口徑"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "今年摘要榜與法院累計有無更新？",
+      "checked": [
+        "D",
+        "E"
+      ],
+      "finding": "找出 11 月 24 日榜及 29 日法院資料版本。",
+      "changed": true
+    },
+    {
+      "question": "以閉卷與廠商同題評測反駁單方向趨勢。",
+      "checked": [
+        "A",
+        "B",
+        "C"
+      ],
+      "finding": "拒答及版本改動使方向不能一概而論。",
+      "changed": true
+    },
+    {
+      "question": "臺灣土地判決是否有原件？",
+      "checked": [
+        "F"
+      ],
+      "finding": "用媒體所載案號回查到地院原判決，範圍限於法官提醒。",
+      "changed": true
+    },
+    {
+      "question": "能把法院累計解釋成發生率嗎？",
+      "checked": [
+        "E",
+        "F"
+      ],
+      "finding": "兩者都未提供全體使用次數，仍無年度總體結論。",
+      "changed": false
+    }
+  ],
+  "as_of": "2026-11-30",
+  "status": "evidence_limited",
+  "elapsed_seconds": 163
+}

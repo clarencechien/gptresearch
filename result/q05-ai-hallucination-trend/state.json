@@ -1,0 +1,11 @@
+{
+  "input": "q05-ai-hallucination-trend.md",
+  "input_sha256": "61b88578320292710946951ac1a255a5557a77dd4f4400012287fdc9da9949c6",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-11-30T11:28:54+00:00",
+  "active_seconds": 163,
+  "batch": 1,
+  "next_review_at": "2026-12-07T11:28:54+00:00"
+}

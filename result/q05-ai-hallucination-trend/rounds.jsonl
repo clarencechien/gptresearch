@@ -1,0 +1,4 @@
+{"question": "今年摘要榜與法院累計有無更新？", "checked": ["D", "E"], "finding": "找出 11 月 24 日榜及 29 日法院資料版本。", "changed": true}
+{"question": "以閉卷與廠商同題評測反駁單方向趨勢。", "checked": ["A", "B", "C"], "finding": "拒答及版本改動使方向不能一概而論。", "changed": true}
+{"question": "臺灣土地判決是否有原件？", "checked": ["F"], "finding": "用媒體所載案號回查到地院原判決，範圍限於法官提醒。", "changed": true}
+{"question": "能把法院累計解釋成發生率嗎？", "checked": ["E", "F"], "finding": "兩者都未提供全體使用次數，仍無年度總體結論。", "changed": false}

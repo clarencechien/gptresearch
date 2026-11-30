@@ -1,0 +1,51 @@
+[
+  {
+    "id": "A",
+    "title": "OpenAI：為何語言模型會產生幻覺",
+    "url": "https://openai.com/index/why-language-models-hallucinate/",
+    "period": "2025-09-05",
+    "kind": "一手資料"
+  },
+  {
+    "id": "B",
+    "title": "Anthropic：Claude Opus 5 系統卡，圖 6.5.1.B",
+    "url": "https://assets.claude.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48.pdf",
+    "period": "2026-07",
+    "kind": "一手資料"
+  },
+  {
+    "id": "C",
+    "title": "Artificial Analysis：閉卷事實題 v1.1",
+    "url": "https://artificialanalysis.ai/evaluations/omniscience",
+    "period": "查閱 2026-11-30",
+    "kind": "一手資料"
+  },
+  {
+    "id": "D",
+    "title": "Vectara：文件摘要幻覺排行榜及方法",
+    "url": "https://raw.githubusercontent.com/vectara/hallucination-leaderboard/main/README.md",
+    "period": "2026-11-24 更新",
+    "kind": "一手資料"
+  },
+  {
+    "id": "E",
+    "title": "Charlotin：法院處理疑似 AI 虛構資料之案件",
+    "url": "https://www.damiencharlotin.com/hallucinations/",
+    "period": "2026-11-29 更新",
+    "kind": "一手資料"
+  },
+  {
+    "id": "F",
+    "title": "桃園地院 115 年度訴字第 867 號民事判決",
+    "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TYDV%2C115%2C%E8%A8%B4%2C867%2C20260724%2C1",
+    "period": "2026-07-24",
+    "kind": "一手資料"
+  },
+  {
+    "id": "稿",
+    "title": "本題來稿與待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q05-ai-hallucination-trend.md",
+    "period": "2026-11-30 來稿",
+    "kind": "使用者提供的舊稿，不作獨立證據"
+  }
+]
