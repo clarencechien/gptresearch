@@ -1,0 +1,6 @@
+{"question": "三讀後有無公布，以及元旦是哪一份文件的日期？", "checked": ["IN", "LY", "G", "EI", "EY", "QA"], "finding": "追至 12 月 2 日總統令，辨明兩年、60 日、6+3 的關係；元旦有院會施政目標及勞動部銜接說明，補助另有具生效日的要點。", "changed": true}
+{"question": "八成、少一小時和職代給付由誰負擔，受僱與自營一樣嗎？", "checked": ["G", "EI", "OLD", "GR", "GR2", "BUD", "BUD2"], "finding": "法定六成與另加兩成可拆開；減時、職代與招募的申請人、門檻不同，整體家庭支持預算不可視為支出實績。", "changed": true}
+{"question": "已有量測能區分生育時間、數量及對象嗎？", "checked": ["AT", "DE", "ES", "NORD", "TWST"], "finding": "正式發表的奧地利研究十年約三個百分點；西班牙、北歐檢驗不支持普遍增產。台灣投保上限有本地研究，但公開摘要只能支持局部估計。", "changed": true}
+{"question": "台灣外商與本土公司實際怎麼給？", "checked": ["LOCAL", "LOCAL2", "FOREIGN", "STAFF", "SURVEY"], "finding": "同業政策、具名員工說法和集團申請分子分母分別可查。未取得能代表全體企業的資本別交叉表。", "changed": true}
+{"question": "跨國假別、預算與總生育率能直接驗證改革效果嗎？", "checked": ["KR", "PF", "EU"], "finding": "同一分類下的產假與育兒假週數可比較；韓國的支出與合資格父母比例說明，有制度不代表人人都能用。", "changed": false}
+{"question": "具體到台灣統計表，何時才能核對新制度？", "checked": ["MOI", "OCT", "NDC", "CNA", "SERIES", "MONTH", "BLI", "Q25", "GR2"], "finding": "區別初次與全部核付、人口登記與期間生育率，從分子分母重算男性占比。2027 全年與因果對照仍不存在。", "changed": false}

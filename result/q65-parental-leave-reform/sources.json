@@ -1,0 +1,226 @@
+[
+  {
+    "id": "IN",
+    "title": "來稿 Q65 與原始待查主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/67d8e81/inbox/q65-parental-leave-reform.md",
+    "period": "2026-12-02 收稿",
+    "kind": "待核來稿"
+  },
+  {
+    "id": "LY",
+    "title": "立法院第 11 屆第 6 會期第 7 次會議議事紀錄",
+    "url": "https://ppg.ly.gov.tw/ppg/sittings/2026111104/details?meetingDate=115/11/13",
+    "period": "2026-11-13",
+    "kind": "立法院紀錄"
+  },
+  {
+    "id": "G",
+    "title": "總統府公報｜性別平等工作法修正條文",
+    "url": "https://www.president.gov.tw/File/Doc/e23b18d0-52ca-46b8-9c04-535616e43554",
+    "period": "2026-12-02 公布",
+    "kind": "法條原文"
+  },
+  {
+    "id": "EI",
+    "title": "總統府公報｜就業保險法修正條文",
+    "url": "https://www.president.gov.tw/File/Doc/0e93b212-52ff-4202-ba19-0970c18708a2",
+    "period": "2026-12-02 公布",
+    "kind": "法條原文"
+  },
+  {
+    "id": "EY",
+    "title": "行政院說明兩法以 116 年元旦同步上路為目標",
+    "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91//719d0cf2-564f-4894-a0fd-31e12081cbe7",
+    "period": "2026-11-19",
+    "kind": "主管機關公告"
+  },
+  {
+    "id": "QA",
+    "title": "勞動部｜性別平等工作法新制與跨年請假問答",
+    "url": "https://www.mol.gov.tw/1607/28162/28166/90735/100097/post",
+    "period": "2026-11-24 更新",
+    "kind": "主管機關問答"
+  },
+  {
+    "id": "OLD",
+    "title": "勞動部說明現行育嬰留停津貼與薪資補助",
+    "url": "https://www.mol.gov.tw/1607/28162/28472/28480/28482/47898/post",
+    "period": "2021 年 7 月起加發，2025-12-15 更新",
+    "kind": "主管機關公告"
+  },
+  {
+    "id": "GR",
+    "title": "行政院公報｜友善職場育兒彈性工作安排措施獎勵及補助要點",
+    "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032212/ch08/type2/gov82/num38/Eg.pdf#page=1",
+    "period": "2026-11-17 發布，2027-01-01 生效",
+    "kind": "補助要點"
+  },
+  {
+    "id": "GR2",
+    "title": "勞動部給企業與代理同事的三類補助說明",
+    "url": "https://www.mol.gov.tw/1607/1632/1633/101248/",
+    "period": "2026-11-17",
+    "kind": "主管機關公告"
+  },
+  {
+    "id": "BUD",
+    "title": "行政院 116 年度中央政府總預算案說明",
+    "url": "https://www.ey.gov.tw/Page/4EC2394BE4EE9DD0/cedadfc2-d9bb-4607-a4ea-fde2114adf82",
+    "period": "2026 年 8 月提出 2027 預算案",
+    "kind": "預算案"
+  },
+  {
+    "id": "BUD2",
+    "title": "中央社報導預算案內與非營業特種基金的區分",
+    "url": "https://www.cna.com.tw/news/aipl/202608200279.aspx",
+    "period": "2026-08-20",
+    "kind": "預算記者會報導"
+  },
+  {
+    "id": "LOCAL",
+    "title": "台新銀行公開的孕產與照顧福利",
+    "url": "https://www.taishinbank.com.tw/TSB/about-taishin/brief-introduction-to-the-bank/esg/employee/remuneration/",
+    "period": "2026 年 6 月起的制度",
+    "kind": "台灣雇主規章說明"
+  },
+  {
+    "id": "LOCAL2",
+    "title": "台新新光金控 2025 年永續揭露｜育嬰留停原表轉載",
+    "url": "https://financialfilings.com/filings/ts-holdings-2887/environmental-social-information/2026/73423609/",
+    "period": "2025 年度",
+    "kind": "企業申報文件轉載"
+  },
+  {
+    "id": "FOREIGN",
+    "title": "臺北市政府實地參訪渣打國際商業銀行",
+    "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=6D1AF0420390C592",
+    "period": "2024 年 8 月",
+    "kind": "實地參訪紀錄"
+  },
+  {
+    "id": "STAFF",
+    "title": "渣打台灣員工 William、Ruby 在市長參訪時談申請經驗",
+    "url": "https://newsday.tw/news/364399",
+    "period": "2024 年 8 月",
+    "kind": "現場陳述轉載"
+  },
+  {
+    "id": "SURVEY",
+    "title": "勞動部 114 年僱用管理及工作場所就業平等概況",
+    "url": "https://www.mol.gov.tw/1607/1632/1633/88356/?cprint=pt",
+    "period": "2025 年 8–9 月調查",
+    "kind": "政府抽樣調查"
+  },
+  {
+    "id": "TWST",
+    "title": "王瑞樺、楊子霆｜台灣育嬰津貼與生育的投保上限研究",
+    "url": "https://www.econ.sinica.edu.tw/uploads/ckeditor/attachments/601/MMW2023%E6%9C%83%E8%AD%B0%E6%89%8B%E5%86%8A_1121%E9%80%81%E5%8D%B0%E7%89%88.pdf#page=64",
+    "period": "2023 年會議摘要",
+    "kind": "作者研究摘要"
+  },
+  {
+    "id": "AT",
+    "title": "Lalive、Zweimüller｜奧地利育兒假長度、再生育與復工",
+    "url": "https://jenni.uchicago.edu/Fertility/Lalive_Zweimuller_2009_QJE_v124_n3.pdf#page=1",
+    "period": "1990、1996 年改革；2009 年期刊版",
+    "kind": "準實驗論文"
+  },
+  {
+    "id": "DE",
+    "title": "Raute｜德國薪資連動育兒給付與生育差距",
+    "url": "https://www.econstor.eu/bitstream/10419/210427/1/1041110073.pdf#page=3",
+    "period": "2007 年改革，研究稿 2018 年；2019 年期刊發表",
+    "kind": "作者論文"
+  },
+  {
+    "id": "ES",
+    "title": "Farré、González｜西班牙父親假與再生育",
+    "url": "https://www.iza.org/publications/dp/12023/does-paternity-leave-reduce-fertility",
+    "period": "2007 年改革；2018 年研究稿，2019 年期刊發表",
+    "kind": "作者論文"
+  },
+  {
+    "id": "NORD",
+    "title": "挪威、瑞典父親配額與家庭下一胎的登記資料研究",
+    "url": "https://link.springer.com/article/10.1007/s11113-020-09574-y",
+    "period": "1990 年代改革；2020 年發表",
+    "kind": "同儕審查研究"
+  },
+  {
+    "id": "PF",
+    "title": "OECD 家庭資料庫 PF2.1｜各國有薪產假及育兒假",
+    "url": "https://webfs.oecd.org/els-com/Family_Database/PF2_1_Parental_leave_systems.pdf#page=3",
+    "period": "制度截點 2025 年 4 月，依表註",
+    "kind": "跨國制度統計"
+  },
+  {
+    "id": "EU",
+    "title": "歐盟統計局生育統計表",
+    "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/1273.pdf?v=9978384217090976#page=4",
+    "period": "2024 年",
+    "kind": "官方人口統計"
+  },
+  {
+    "id": "KR",
+    "title": "OECD 韓國生育、工作與家庭政策專題",
+    "url": "https://www.oecd.org/en/publications/exploring-korea-s-fertility-work-and-family-policy-trends_1155864e-en/full-report/overview-korea-s-unique-fertility-work-and-family-policy-trends_cfc8c97e.html",
+    "period": "2023 年支出、2024 年資格、2025 年生育率",
+    "kind": "國際組織報告"
+  },
+  {
+    "id": "BLI",
+    "title": "勞保局年度就保育嬰留停津貼統計，按規模與性別",
+    "url": "https://statdb.mol.gov.tw/html/sex/yearnew/8200.pdf#page=1",
+    "period": "2021–2025 全年",
+    "kind": "行政核付紀錄"
+  },
+  {
+    "id": "MONTH",
+    "title": "勞動統計月報表 4-6、4-7｜依保險別的初次核付",
+    "url": "https://statdb.mol.gov.tw/html/mon/4.Full-Text%20Download.pdf#page=90",
+    "period": "2026 年 1–9 月",
+    "kind": "行政核付紀錄"
+  },
+  {
+    "id": "MOI",
+    "title": "內政部戶政司 114 年人口統計",
+    "url": "https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf#page=8",
+    "period": "2025 全年按登記",
+    "kind": "官方人口統計"
+  },
+  {
+    "id": "OCT",
+    "title": "內政部 115 年 10 月戶口統計",
+    "url": "https://www.moi.gov.tw/News_Content.aspx?n=9&s=342970",
+    "period": "2026 年 10 月按登記",
+    "kind": "官方人口統計"
+  },
+  {
+    "id": "SERIES",
+    "title": "依戶政司各月登記資料整理之逐月表",
+    "url": "https://tools.vege.club/population/",
+    "period": "2026 年 1–10 月",
+    "kind": "官方資料轉製"
+  },
+  {
+    "id": "NDC",
+    "title": "國發會發布中華民國人口推估與總生育率基期",
+    "url": "https://www.ndc.gov.tw/nc_8456_40407",
+    "period": "2026-08-28",
+    "kind": "政府人口推估"
+  },
+  {
+    "id": "CNA",
+    "title": "中央社記錄國發會說明的 2025 年總生育率",
+    "url": "https://www.cna.com.tw/news/afe/202608280176.aspx",
+    "period": "2026-08-28",
+    "kind": "政府說明會報導"
+  },
+  {
+    "id": "Q25",
+    "title": "延伸閱讀｜Q25 台灣人口時刻表原報告",
+    "url": "https://github.com/clarencechien/imitator/blob/ee06a84439694a5d07b131ab10d54dcd49b9920a/archive/report/population-timetable.html",
+    "period": "Q25 封存版本",
+    "kind": "相關研究"
+  }
+]
