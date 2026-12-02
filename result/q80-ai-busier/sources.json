@@ -68,5 +68,54 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q80-ai-busier.md",
     "period": "2026-12-02 收件",
     "kind": "待核來稿"
+  },
+  {
+    "id": "T25",
+    "title": "主計總處 114 年 9 月月報表 6，當月總、正常、加班工時",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11049/235465/11409.pdf#page=41",
+    "period": "2025 年 9 月",
+    "kind": "官方月報原表，頁 37–38（PDF 第 41–42 頁）"
+  },
+  {
+    "id": "T26",
+    "title": "主計總處 115 年 9 月月報表 6，按中業別拆出正常與加班",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11049/236858/%E6%9C%88%E5%A0%B111509.pdf#page=45",
+    "period": "2026 年 9 月",
+    "kind": "官方月報原表，PDF 第 45–46 頁"
+  },
+  {
+    "id": "RR",
+    "title": "Dillon 等人修訂原文表 1：按隨機分派及實際採用估算班外時間",
+    "url": "https://arxiv.org/html/2504.11436v4",
+    "period": "2023–24 進行，2025-11 修訂；隨機分派後第 4–6 月",
+    "kind": "原研究修訂版，不同版本不得視為獨立試驗"
+  },
+  {
+    "id": "TW",
+    "title": "Workday／Harris Poll：台灣、香港各 100 位活躍使用者",
+    "url": "https://en-hk.newsroom.workday.com/new-workday-research-fragmented-ai-creating-faster-but-not-better-reality-for-employees-taiwan-hong-kong",
+    "period": "2026-03-02 至 03-24",
+    "kind": "委託方公開原始摘要及抽樣條件"
+  },
+  {
+    "id": "J",
+    "title": "104 人力銀行在職會員 2026 年員工調查",
+    "url": "https://blog.104.com.tw/2026-ceo-report-ai-quiet-quitting/",
+    "period": "2026-01-21 至 03-31",
+    "kind": "機構原始調查與招募方式"
+  },
+  {
+    "id": "LA",
+    "title": "勞動部 114 年勞工生活及就業狀況調查",
+    "url": "https://www.mol.gov.tw/1607/1632/1633/87690/",
+    "period": "2024 年 6 月至 2025 年 5 月",
+    "kind": "政府就業勞工調查，回溯一年"
+  },
+  {
+    "id": "UC",
+    "title": "柏克萊研究者訪談：一家科技公司如何將工作延伸至午休與晚間",
+    "url": "https://newsroom.haas.berkeley.edu/ai-promised-to-free-up-workers-time-uc-berkeley-haas-researchers-found-the-opposite/",
+    "period": "八個月田野；2026 年 2 月刊載",
+    "kind": "研究者自述觀察與訪談方法"
   }
 ]
