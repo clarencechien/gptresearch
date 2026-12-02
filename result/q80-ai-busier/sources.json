@@ -1,0 +1,72 @@
+[
+  {
+    "id": "A",
+    "title": "LSE／Protiviti 第三年專業工作者調查完整報告",
+    "url": "https://www.protiviti.com/sites/default/files/2026-11/lse-generational-surveyreport-bklt-1026-na-en-protiviti.pdf",
+    "period": "2026 年 3–5 月調查，11 月發布",
+    "kind": "研究團隊原報告"
+  },
+  {
+    "id": "B",
+    "title": "LSE／Protiviti 問卷、招募與逐題描述統計",
+    "url": "https://www.protiviti.com/sites/default/files/2026-11/lse-generational-surveyreport-appendix-1026-protiviti.pdf",
+    "period": "2026-03-09 至 05-29",
+    "kind": "研究方法與問卷原件"
+  },
+  {
+    "id": "C",
+    "title": "ActivTrak 對不同 AI 用量員工的電腦活動分析",
+    "url": "https://www.activtrak.com/news/productivity-lab-ai-users-longer-workdays/",
+    "period": "2026-04-01 至 09-25",
+    "kind": "廠商一手觀察"
+  },
+  {
+    "id": "D",
+    "title": "Workday／Hanover 修正 AI 產出與省時調查",
+    "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2026/New-Workday-Research-Companies-Are-Leaving-AI-Gains-on-the-Table/default.aspx",
+    "period": "2025 年 11 月調查；2026-01-14 發布",
+    "kind": "調查委託者原始摘要"
+  },
+  {
+    "id": "E",
+    "title": "Humlum、Vestergaard 丹麥工時與薪資行政紀錄研究（修訂版）",
+    "url": "https://www.rfberlin.com/wp-content/uploads/2026/03/26078.pdf",
+    "period": "ChatGPT 推出後兩年至 2024 年底；2026 修訂",
+    "kind": "作者工作論文"
+  },
+  {
+    "id": "F",
+    "title": "聖路易聯準銀行：美國受僱者自報的生成式 AI 省時",
+    "url": "https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity",
+    "period": "2024 年 11 月調查；2025 年 2 月解讀",
+    "kind": "調查作者分析"
+  },
+  {
+    "id": "M",
+    "title": "研究團隊：隨機開放辦公生成式 AI 後的工作行為",
+    "url": "https://www.microsoft.com/en-us/research/publication/shifting-work-patterns-with-generative-ai/",
+    "period": "產品上市初期為期六個月的實驗",
+    "kind": "作者研究摘要"
+  },
+  {
+    "id": "T",
+    "title": "主計總處 115 年 9 月薪資及生產力統計，正文與工時附表",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236856/%E8%96%AA%E8%B3%87%E5%8F%8A%E7%94%9F%E7%94%A2%E5%8A%9B%E7%B5%B1%E8%A8%88%E6%96%B0%E8%81%9E%E7%A8%BF11509.pdf",
+    "period": "2025 年 9 月、2026 年 9 月（初估）",
+    "kind": "官方受僱員工統計"
+  },
+  {
+    "id": "Q",
+    "title": "主計總處薪情平臺按指標與行業查詢",
+    "url": "https://earnings.dgbas.gov.tw/query_payroll.aspx",
+    "period": "查核至 2026-12-02",
+    "kind": "官方統計查詢入口"
+  },
+  {
+    "id": "稿",
+    "title": "研究來稿與待查主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q80-ai-busier.md",
+    "period": "2026-12-02 收件",
+    "kind": "待核來稿"
+  }
+]

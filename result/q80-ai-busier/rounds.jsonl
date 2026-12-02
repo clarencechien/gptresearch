@@ -1,0 +1,5 @@
+{"question": "原來的三個比例怎麼問？", "checked": ["A", "B"], "finding": "取得報告與問卷，分清全樣本、有效省時題和有省時者的分配題。", "changed": true}
+{"question": "多 90 分鐘是什麼時間？", "checked": ["C"], "finding": "讀廠商分類，改為組別跨度最高差，排除直接推為加班的說法。", "changed": true}
+{"question": "改錯與總工時的資料相符嗎？", "checked": ["D", "E", "F"], "finding": "不同調查可以同時出現毛省時、修正成本及行政工時近乎不變。", "changed": false}
+{"question": "台灣兩業能否直接驗證？", "checked": ["T", "Q"], "finding": "核對表頭、同月數列和全體加班；台灣的使用分組和兩業加班拆分仍待補。", "changed": false}
+{"question": "隨機給工具是否扭轉解釋？", "checked": ["M"], "finding": "電郵時間確有下降，會議未顯著變；仍無普遍提早下班的直接測量。", "changed": false}

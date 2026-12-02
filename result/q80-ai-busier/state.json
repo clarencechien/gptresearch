@@ -1,0 +1,11 @@
+{
+  "input": "q80-ai-busier.md",
+  "input_sha256": "2ff4812b80cfd7906fb6b6d699c7c48f81fd90d562bc22e001de61470ceef3ac",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-02T05:03:26+00:00",
+  "active_seconds": 380,
+  "batch": 1,
+  "next_review_at": "2026-12-09T05:03:26+00:00"
+}
