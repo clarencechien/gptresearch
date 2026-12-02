@@ -124,5 +124,68 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q82-ipo-retail-lottery.md",
     "period": "2026-12-02 收件",
     "kind": "待核來稿"
+  },
+  {
+    "id": "TW20",
+    "title": "Lin 等人｜台灣固定價格 IPO 的中籤率、繳款與贏家詛咒（表五）",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.2041-6156.2009.00001.x",
+    "period": "台灣 1995–2003 年掛牌，承銷至第 20 個交易日",
+    "kind": "同儕審查，承銷、配售與行情原始研究"
+  },
+  {
+    "id": "TW208",
+    "title": "政大研究典藏｜初次上市股票的投資人基礎研究",
+    "url": "https://ah.lib.nccu.edu.tw/item?item_id=106872&locale=en",
+    "period": "1995–2003 年 208 家上市公司，上市後第一、二年",
+    "kind": "台灣博士論文，證交所日內成交明細"
+  },
+  {
+    "id": "US2",
+    "title": "Aggarwal｜新股配售及短期轉售，表五",
+    "url": "https://doi.org/10.1016/S0304-405X(02)00250-7",
+    "period": "美國 1997-05 至 1998-06 掛牌，前兩個交易日",
+    "kind": "同儕審查，配售及原始獲配股轉售資料"
+  },
+  {
+    "id": "US1",
+    "title": "Gempesaw 等人｜美國散戶新股配售計畫的上市後表現",
+    "url": "https://josephjhenry.github.io/",
+    "period": "美國 2025-05-21 工作論文，上市後一年",
+    "kind": "作者研究頁與工作論文摘要"
+  },
+  {
+    "id": "IN",
+    "title": "印度證券交易委員會｜IPO 投資人行為研究",
+    "url": "https://www.sebi.gov.in/reports-and-statistics/research/sep-2024/study-analysis-of-investor-behavior-in-initial-public-offerings-ipos-_86385.html",
+    "period": "印度 2021-04 至 2023-12 掛牌，資料截至 2024-01-31",
+    "kind": "監管機關原報告，串接兩個交易所及兩家集保機構"
+  },
+  {
+    "id": "IN文",
+    "title": "印度證券交易委員會｜IPO 投資人行為研究全文轉載（方法及圖八、九）",
+    "url": "https://taxguru.in/sebi/sebi-report-54-percent-ipo-shares-sold-week.html",
+    "period": "印度 2021-04 至 2023-12 掛牌，資料截至 2024-01-31",
+    "kind": "同一份監管報告的可檢索全文"
+  },
+  {
+    "id": "CN",
+    "title": "Hu 等人｜中國新股抽籤帳戶的中籤損益與後續持股，表一",
+    "url": "https://cfrc.pbcsf.tsinghua.edu.cn/__local/0/DA/50/53B7F5E6A05E82A7DEB2EE559B8_0A996A75_1455D7.pdf",
+    "period": "IPO 事件 2011-04 至 2015-12；券商交易資料 2011-01 至 2016-03",
+    "kind": "清華大學研究中心典藏，單一券商之逐筆交易研究"
+  },
+  {
+    "id": "十甲",
+    "title": "FourWeekMBA｜按 10 月 30 日名單對發行價及 11 月 13 日收盤逐檔重算",
+    "url": "https://fourweekmba.com/ai-anthropic-ipo-test-7-of-10-big-2026-ipos-trade-below-offer/",
+    "period": "美國 2026-11-13 收盤，10 月 30 日事先名單",
+    "kind": "外部重建，作者列出取樣及報價來源"
+  },
+  {
+    "id": "十乙",
+    "title": "AI Stock Wire｜十檔美國大型新股的發行價及 11 月 16 日逐檔價格",
+    "url": "https://aistockwire.com/blog/biggest-ipos-2026-below-offer-price-spacex-cerebras-anthropic-ant-november-2026",
+    "period": "美國 2026-11-16 收盤，另組十檔名單",
+    "kind": "外部重建，含完整十檔表及後續更新"
   }
 ]
