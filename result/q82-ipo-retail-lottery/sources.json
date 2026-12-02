@@ -1,0 +1,128 @@
+[
+  {
+    "id": "P",
+    "title": "Anthropic 最終 424B4 公開說明書，散戶、銷售限制與閉鎖",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "period": "2026-11-18 定價；最終說明書",
+    "kind": "SEC 公司法定申報"
+  },
+  {
+    "id": "K",
+    "title": "Anthropic 8-K，第 8.01 項成交股數及同步私募",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+    "period": "2026-11-20 交割",
+    "kind": "SEC 公司成交申報"
+  },
+  {
+    "id": "O",
+    "title": "早期 S-1/A 修正版，原擬發行量及假設價格",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+    "period": "2026 年 11 月定價前",
+    "kind": "SEC 初步說明書"
+  },
+  {
+    "id": "H",
+    "title": "ChartExchange：ANT 每個交易日的開高低收",
+    "url": "https://chartexchange.com/symbol/nasdaq-ant/historical/",
+    "period": "2026-11-19 至 12-01，美東收盤",
+    "kind": "行情商每日 OHLC 資料"
+  },
+  {
+    "id": "B",
+    "title": "彭博原報：估計整檔 IPO 的盤中簿記需求",
+    "url": "https://news.bloomberglaw.com/artificial-intelligence/anthropics-ipo-is-said-to-be-about-six-times-oversubscribed",
+    "period": "2026-11-12 定價前",
+    "kind": "知情人士轉述"
+  },
+  {
+    "id": "D",
+    "title": "彭博後續對散戶下單需求的報導（Yahoo 轉載）",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-ipo-drew-more-retail-201200226.html",
+    "period": "2026-11-20",
+    "kind": "知情人士轉述"
+  },
+  {
+    "id": "W",
+    "title": "華爾街日報：知情人士估計全球散戶實配約 15%",
+    "url": "https://www.wsj.com/livecoverage/anthropic-ipo-stock-market-today-11-19-2026/card/roughly-15-of-ipo-sold-to-retail-sources-say-S8NfGQZiyaSgzjImQkUs",
+    "period": "2026-11-19",
+    "kind": "記者直接引述消息人士"
+  },
+  {
+    "id": "R",
+    "title": "佛羅里達大學 Jay Ritter：IPO 長期報酬表 16a、16f",
+    "url": "https://site.warrington.ufl.edu/ritter/files/IPOs-long-run-returns-on-IPOs.pdf",
+    "period": "1980–2024 年掛牌，追蹤至多三年，資料至 2025 年底",
+    "kind": "作者研究資料表"
+  },
+  {
+    "id": "G",
+    "title": "S&P Global Market Intelligence 大型科技 IPO 一年期比較",
+    "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/recent-megacap-tech-ipos-split-on-one-year-returns-as-anthropic-nears-debut-108048440",
+    "period": "各案例掛牌至一年；2026 年 11 月發表",
+    "kind": "金融資料商自行整理"
+  },
+  {
+    "id": "J",
+    "title": "Dave Manuel 歷史大型掛牌案例逐筆美元總報酬與配對日期",
+    "url": "https://www.davemanuel.com/2026/11/23/the-biggest-ipos-in-history-and-how-they-did-a-year-later/",
+    "period": "各檔掛牌起算一及三年；2026 年 11 月製表",
+    "kind": "具名作者依歷史調整價重算，非交易所原表"
+  },
+  {
+    "id": "U",
+    "title": "Uniqus：以基本發售金額選出 40 筆美國大型新股",
+    "url": "https://uniqus.com/the-open-window/",
+    "period": "2025 年 1 月至 2026 年 10 月中旬；終點 10-16",
+    "kind": "作者逐筆統計"
+  },
+  {
+    "id": "X",
+    "title": "金融時報對 2026 年大型 IPO 的截面報導",
+    "url": "https://www.ft.com/content/7974acec-e378-4298-a1a7-2b16b00d8b32",
+    "period": "2026 年 11 月中旬",
+    "kind": "媒體統計，未取得完整逐檔資料"
+  },
+  {
+    "id": "C",
+    "title": "Kevin Rock：新股折價與配售的資訊不對稱模型",
+    "url": "https://www.sciencedirect.com/science/article/pii/0304405X86900541",
+    "period": "1986 年",
+    "kind": "原始理論論文"
+  },
+  {
+    "id": "T",
+    "title": "證交所公開申購公告，含逐筆發行市場、股數、實際承銷價與合格件數",
+    "url": "https://www.twse.com.tw/announcement/publicForm?response=html&yy=2026",
+    "period": "抽籤日 2026-01-01 至 12-02，本次取得表中最後有效初上市櫃為 11-25",
+    "kind": "官方表逐列重算，含上市及上櫃"
+  },
+  {
+    "id": "F",
+    "title": "證交所公開申購清算及落籤退費規則",
+    "url": "https://www.twse.com.tw/zh/clearing/activities/ipo.html",
+    "period": "查核至 2026-12-02",
+    "kind": "交易所作業說明"
+  },
+  {
+    "id": "L",
+    "title": "FinLab 台股 975 檔新股回測，附定義及程式",
+    "url": "https://finlab.finance/blog/ipo-lottery-new-listing-backtest",
+    "period": "2007 年 5 月起，作者刊載時的 975 檔樣本",
+    "kind": "台灣民間研究者自建回測，未獨立複跑"
+  },
+  {
+    "id": "M",
+    "title": "經濟日報記錄華洋精機掛牌首日收盤",
+    "url": "https://money.udn.com/money/amp/story/11074/9524864",
+    "period": "2026-05-25 掛牌，次日報導",
+    "kind": "當日行情新聞紀錄"
+  },
+  {
+    "id": "稿",
+    "title": "研究來稿與待查主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q82-ipo-retail-lottery.md",
+    "period": "2026-12-02 收件",
+    "kind": "待核來稿"
+  }
+]
