@@ -1,0 +1,6 @@
+{"question": "進口物價與家庭 3C 是否已有官方同期數字？", "checked": ["CPI", "CNA", "METHOD"], "finding": "10 月官方資料能區分幣別、消費者與生產者籃子，方法文件說明換規格時的銜接。", "changed": true}
+{"question": "兩家市調與原始出貨報導在衡量什麼？", "checked": ["CP", "TF", "JM", "OM"], "finding": "核實營收年增及位元季增；2027 手機計畫只到匿名供應鏈層級。", "changed": true}
+{"question": "台灣廠毛利與機櫃利潤可以直接對算嗎？", "checked": ["NA", "WB", "SK", "Q32A"], "finding": "同公司兩季可比較，機櫃售價與各公司營收分母不同，查得南亞科及 SK 各季數。", "changed": true}
+{"question": "當前需求能排除過去的崩跌嗎？勞工有無普遍獲益？", "checked": ["OLD", "SEC", "MU", "KR", "RE", "TW", "TY"], "finding": "年報證實兩輪售價反轉，擴產有時間差；韓國分紅與台灣兩地協商不支持全體本薪的推論。", "changed": true}
+{"question": "有沒有同規格的直接標價或反向調價？", "checked": ["AP", "AP2", "AIR", "UD", "FW", "RAM"], "finding": "找到兩款台灣同規格的前後價格，亦找到採購批次導致部分整機降價的反例。", "changed": true}
+{"question": "細項權數及通路報價能否和前述價格完全對上？", "checked": ["CPI", "METHOD", "RAM", "AP2", "UD"], "finding": "核對附表 14 的當期權數、年增及通路引述口徑。代表性成交價、成本歸因與未來轉折仍未公開，保留待補證據。", "changed": false}

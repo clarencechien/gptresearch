@@ -1,0 +1,184 @@
+[
+  {
+    "id": "CPI",
+    "title": "主計總處 115 年 10 月物價統計月報與附表 14",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236836/newstotal11510.pdf",
+    "period": "2026 年 10 月，11 月 5 日公布",
+    "kind": "官方統計"
+  },
+  {
+    "id": "METHOD",
+    "title": "主計總處消費者物價指數編製方法（105 年基期）",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/467/relfile/11691/1802/f25cf163-6e40-4e4b-a1ac-3432075f85f1.pdf",
+    "period": "歷史方法文件，105 年基期",
+    "kind": "官方方法"
+  },
+  {
+    "id": "CNA",
+    "title": "中央社採訪主計總處說明進口品流向",
+    "url": "https://www.cna.com.tw/news/afe/202611050301.aspx",
+    "period": "2026-11-05",
+    "kind": "具名採訪"
+  },
+  {
+    "id": "AP",
+    "title": "Apple 台灣 iPhone 17 上市規格與價格",
+    "url": "https://www.apple.com/tw/newsroom/2025/09/apple-introduces-iphone-17/",
+    "period": "2025 年 9 月",
+    "kind": "廠商公告"
+  },
+  {
+    "id": "AP2",
+    "title": "Apple 台灣 iPhone 17 256GB 黑色購買頁",
+    "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-17/6.3-%E5%90%8B%E9%A1%AF%E7%A4%BA%E5%99%A8-256gb-%E9%BB%91%E8%89%B2",
+    "period": "2026-12-02 查閱",
+    "kind": "廠商掛牌"
+  },
+  {
+    "id": "AIR",
+    "title": "Apple 台灣發表 M5 MacBook Air",
+    "url": "https://images.apple.com/tw/newsroom/2026/03/apple-introduces-the-new-macbook-air-with-m5/",
+    "period": "2026-03-03",
+    "kind": "廠商公告"
+  },
+  {
+    "id": "UD",
+    "title": "聯合新聞網記者比對台灣官網 MacBook 前後售價",
+    "url": "https://tech.udn.com/tech/story/123152/9588999?from=udn-next-newnews_ch1024",
+    "period": "2026-06-25",
+    "kind": "同期採訪"
+  },
+  {
+    "id": "FW",
+    "title": "Framework 記憶體採購批次與整機調價紀錄",
+    "url": "https://frame.work/blog/updates-on-memory-pricing-and-navigating-the-volatile-memory-market",
+    "period": "2025–2026 年連續更新",
+    "kind": "廠商公告"
+  },
+  {
+    "id": "RAM",
+    "title": "風傳媒英文報導轉載，台灣通路商 DDR5 報價",
+    "url": "https://newswav.com/article/ai-is-devouring-memory-one-ram-stick-now-costs-a-laptop-in-taiwan-A2611_iduOGD",
+    "period": "2026 年初至 11 月",
+    "kind": "採訪轉載"
+  },
+  {
+    "id": "CP",
+    "title": "Counterpoint 第三季全球 DRAM 市場估計",
+    "url": "https://counterpointresearch.com/de/insights/dram-super-cycle-nears-dollar-200b",
+    "period": "2026 年第 3 季",
+    "kind": "市調原文"
+  },
+  {
+    "id": "TF",
+    "title": "TrendForce 第三季 DRAM 營收及第四季合約價展望",
+    "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+    "period": "2026-12-01",
+    "kind": "市調原文"
+  },
+  {
+    "id": "OM",
+    "title": "Omdia 第三季全球智慧手機出貨估計",
+    "url": "https://www.omdia.com.cn/press-releases/omdia%EF%BC%9A2026%E5%B9%B4%E7%AC%AC%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%85%A8%E7%90%83%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E5%B8%82%E5%9C%BA%E4%B8%8B%E6%BB%9120%EF%BC%8C%E5%86%85%E5%AD%98%E5%8D%B1%E6%9C%BA/",
+    "period": "2026 年第 3 季",
+    "kind": "市調原文"
+  },
+  {
+    "id": "JM",
+    "title": "界面新聞採訪供應鏈的手機廠計畫",
+    "url": "https://m.jiemian.com/article/15369030.html",
+    "period": "2026-11-25",
+    "kind": "匿名供應鏈採訪"
+  },
+  {
+    "id": "NA",
+    "title": "南亞科技第三季法說會營運報告",
+    "url": "https://www.nanya.com/tw/IR/16/%E6%96%B0%E8%81%9E%E7%A8%BF?IRId=14188",
+    "period": "2026 年第 3 季，自結",
+    "kind": "公司財報"
+  },
+  {
+    "id": "WB",
+    "title": "華邦電子第三季財報公告",
+    "url": "https://www.winbond.com/hq/about-winbond/news-and-events/news/news00593.html?__locale=zh_TW",
+    "period": "2026 年第 3 季",
+    "kind": "公司財報"
+  },
+  {
+    "id": "SK",
+    "title": "SK 海力士第三季業績及同期比較表",
+    "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+    "period": "2025 年第 3 季至 2026 年第 3 季",
+    "kind": "公司財報"
+  },
+  {
+    "id": "Q32",
+    "title": "延伸閱讀｜Q32 一台 AI 機櫃的利潤怎麼分",
+    "url": "https://imitator.ai-apps.work/r/ai-rack-taiwan-share",
+    "period": "Q32 原報告估算",
+    "kind": "相關研究"
+  },
+  {
+    "id": "Q32A",
+    "title": "Q32 原始分帳表與計算說明封存",
+    "url": "https://github.com/clarencechien/imitator/blob/ee06a84439694a5d07b131ab10d54dcd49b9920a/archive/report/ai-rack-taiwan-share.html",
+    "period": "Q32 封存版本",
+    "kind": "原始報告"
+  },
+  {
+    "id": "Q14",
+    "title": "延伸閱讀｜Q14 台灣體感物價與 CPI",
+    "url": "https://clarencechien.github.io/gptresearch/q14-felt-prices-vs-cpi/",
+    "period": "相關研究",
+    "kind": "相關研究"
+  },
+  {
+    "id": "OLD",
+    "title": "美光 2019 會計年度年報",
+    "url": "https://investors.micron.com/static-files/67180e49-d379-4675-a20c-9bdb7fa04d97#page=35",
+    "period": "2018–2019 會計年度",
+    "kind": "公司年報"
+  },
+  {
+    "id": "SEC",
+    "title": "美光 2023 會計年度 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312523000054/mu-20230831.htm",
+    "period": "2023 會計年度",
+    "kind": "法定申報"
+  },
+  {
+    "id": "MU",
+    "title": "美光 2026 會計年度 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+    "period": "截至 2026-09-03 的會計年度",
+    "kind": "法定申報"
+  },
+  {
+    "id": "KR",
+    "title": "華爾街日報報導三星工會通過分紅協議",
+    "url": "https://www.wsj.com/business/samsung-electronics-union-approves-bonus-pay-deal-d0f7d9ca",
+    "period": "2026 年 5 月",
+    "kind": "具名媒體"
+  },
+  {
+    "id": "RE",
+    "title": "路透社核對韓國晶片業分紅制度",
+    "url": "https://www.investing.com/news/stock-market-news/analysissamsung-pay-deal-marks-seismic-change-for-south-korea-emboldening-unions-4711178",
+    "period": "2026 年 5 月",
+    "kind": "通訊社"
+  },
+  {
+    "id": "TW",
+    "title": "中科管理局說明台中美光勞資協商",
+    "url": "https://www.ctsp.gov.tw/files/274d8ad8-8103-44d9-a57b-0fd8a1f9f83e.pdf#page=1",
+    "period": "2026-11-03",
+    "kind": "政府公告"
+  },
+  {
+    "id": "TY",
+    "title": "經濟日報採訪桃園美光工會與勞動局",
+    "url": "https://money.udn.com/money/story/5612/9911382?from=edn_newest_index",
+    "period": "2026-11-30",
+    "kind": "具名採訪"
+  }
+]
