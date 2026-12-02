@@ -180,5 +180,117 @@
     "url": "https://money.udn.com/money/story/5612/9911382?from=edn_newest_index",
     "period": "2026-11-30",
     "kind": "具名採訪"
+  },
+  {
+    "id": "IN63",
+    "title": "Q63 原來稿與待核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/67d8e81/inbox/q63-memory-price-gadgets.md",
+    "period": "2026-12-02",
+    "kind": "待核來稿"
+  },
+  {
+    "id": "SAMS",
+    "title": "中央社採訪台灣三星、OPPO、vivo 負責人並核對調價",
+    "url": "https://www.cna.com.tw/news/afe/202611010029.aspx",
+    "period": "2026-11-01",
+    "kind": "當事人受訪及通路查價"
+  },
+  {
+    "id": "SLA",
+    "title": "ePrice 記錄三星台灣上市規格與建議售價",
+    "url": "https://www.eprice.com.tw/mobile/talk/4523/5824618/1/rv/samsung-galaxy-s26-ultra-launch/",
+    "period": "2026 年 3 月",
+    "kind": "上市記者會報導"
+  },
+  {
+    "id": "GPU1",
+    "title": "原價屋原始估價單｜華碩 DUAL-RTX5060-O8G",
+    "url": "https://www.coolpc.com.tw/tmp/1781487907485634.htm",
+    "period": "2026-06-15 09:45",
+    "kind": "通路原始估價單"
+  },
+  {
+    "id": "GPU2",
+    "title": "原價屋原始估價單｜同款顯卡 9 月列價",
+    "url": "https://www.coolpc.com.tw/tmp/1788277652238074.htm",
+    "period": "2026-09-01 23:47",
+    "kind": "通路原始估價單"
+  },
+  {
+    "id": "AO",
+    "title": "Apple 2026 年度 10-K 法定申報，第 26 頁",
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+    "period": "截至 2026-09-26 會計年",
+    "kind": "法定申報"
+  },
+  {
+    "id": "AC",
+    "title": "Apple 財務長在第四季業績電話會議說明記憶體成本",
+    "url": "https://stockanalysis.com/stocks/aapl/transcripts/702819-q4-2026/?trk=article-ssr-frontend-pulse_little-text-block",
+    "period": "2026 年 10 月，討論 6 月及 9 月季度",
+    "kind": "管理層發言逐字稿轉載"
+  },
+  {
+    "id": "BOM",
+    "title": "TrendForce｜兩代 256GB iPhone Pro 的物料成本模型",
+    "url": "https://www.trendforce.com/presscenter/news/20260810-13172.html?trk=article-ssr-frontend-pulse_little-text-block",
+    "period": "2026 年 9 月公布的估計",
+    "kind": "市調模型原文"
+  },
+  {
+    "id": "PIA",
+    "title": "樹莓派公告各容量單板電腦調價前後金額",
+    "url": "https://www.raspberrypi.com/news/1gb-raspberry-pi-5-now-available-at-45-and-memory-driven-price-rises/",
+    "period": "2025 年 12 月",
+    "kind": "廠商調價公告"
+  },
+  {
+    "id": "PIB",
+    "title": "樹莓派第二次按記憶體容量調價",
+    "url": "https://www.raspberrypi.com/news/more-memory-driven-price-rises/",
+    "period": "2026-02-02",
+    "kind": "廠商調價公告"
+  },
+  {
+    "id": "PIC",
+    "title": "樹莓派公告 16GB 單板調漲、同容量鍵盤電腦維持售價",
+    "url": "https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-pi-products/",
+    "period": "2026-11-02",
+    "kind": "廠商調價公告"
+  },
+  {
+    "id": "PIR",
+    "title": "樹莓派控股上半年業績法定公告全文",
+    "url": "https://www.lse.co.uk/rns/RPI/interim-results-e9exgc54mbhey5h.html",
+    "period": "2026-09-24 發布，截至 6 月 30 日半年",
+    "kind": "公司市場公告轉載"
+  },
+  {
+    "id": "MAT",
+    "title": "台灣美光董事長盧東暉說明台中協議及適用範圍",
+    "url": "https://www.cna.com.tw/news/afe/202610220264.aspx",
+    "period": "2026-10-22",
+    "kind": "具名當事人受訪"
+  },
+  {
+    "id": "MAW",
+    "title": "美光公告台灣員工年度獎酬與資格；中央社報導",
+    "url": "https://www.cna.com.tw/news/afe/202609110037.aspx",
+    "period": "2026-09-11，2026 會計年度",
+    "kind": "公司說明轉述"
+  },
+  {
+    "id": "YSHOP",
+    "title": "Yahoo 購物｜有家資訊所列完整料號 DDR5 商品",
+    "url": "https://tw.buy.yahoo.com/gdsale/gdsale.asp?gdid=p0749265250297",
+    "period": "2026-12-02 查閱，不同時間快取",
+    "kind": "通路商品頁"
+  },
+  {
+    "id": "YLIST",
+    "title": "Yahoo 購物同料號在品牌列表的另一個標價",
+    "url": "https://tw.buy.yahoo.com/brands/41166657?cid=39920069&refine=ship_instk,is_eticket,ship_711&sort=-ptime",
+    "period": "2026-12-02 查閱，不同時間快取",
+    "kind": "通路品牌列表"
   }
 ]

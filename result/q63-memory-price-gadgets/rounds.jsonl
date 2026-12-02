@@ -4,3 +4,8 @@
 {"question": "當前需求能排除過去的崩跌嗎？勞工有無普遍獲益？", "checked": ["OLD", "SEC", "MU", "KR", "RE", "TW", "TY"], "finding": "年報證實兩輪售價反轉，擴產有時間差；韓國分紅與台灣兩地協商不支持全體本薪的推論。", "changed": true}
 {"question": "有沒有同規格的直接標價或反向調價？", "checked": ["AP", "AP2", "AIR", "UD", "FW", "RAM"], "finding": "找到兩款台灣同規格的前後價格，亦找到採購批次導致部分整機降價的反例。", "changed": true}
 {"question": "細項權數及通路報價能否和前述價格完全對上？", "checked": ["CPI", "METHOD", "RAM", "AP2", "UD"], "finding": "核對附表 14 的當期權數、年增及通路引述口徑。代表性成交價、成本歸因與未來轉折仍未公開，保留待補證據。", "changed": false}
+{"question": "原廠有沒有把明確的記憶體成本壓力連回同一規格的標價？", "checked": ["PIA", "PIB", "PIC", "PIR"], "finding": "樹莓派逐款公告與半年報交叉證實有轉嫁；同容量本輪仍有不漲的鍵盤電腦。", "changed": true}
+{"question": "可否在台灣找到品牌主管、原始上市表與同料號零件清單？", "checked": ["SAMS", "SLA", "GPU1", "GPU2", "YSHOP", "YLIST"], "finding": "三星主管說明漲價原因；原價屋同料號顯卡有實際留存的兩期列價。DDR5 完整料號的列表與商品頁快取價不同。", "changed": true}
+{"question": "Apple 本身是否確認衝擊，能不能分攤到標準款 iPhone 的台幣價差？", "checked": ["AO", "AC", "BOM"], "finding": "財報及財務長量到產品整體毛利壓力；第三方 Pro 的物料模型無法填入標準款單機成本。", "changed": true}
+{"question": "台灣員工有無可查的協議條件，又有哪些只是公布方案？", "checked": ["MAT", "MAW", "TW", "TY"], "finding": "查得台中協議現金／股票結構、勞退及結構性調薪；年度獎酬要按到職日。桃園仍待調解，未有逐人薪資實付。", "changed": true}
+{"question": "產業財報與同規格價格能不能定位 2027 轉折或台灣每台轉嫁額？", "checked": ["PIR", "PIC", "AO", "GPU1", "GPU2", "TF", "JM"], "finding": "跨公司與本土通路均支持有成本壓力、轉嫁有差。尚無 2027 實績與適合單機歸因的採購明細，維持待補證據。", "changed": false}
