@@ -187,5 +187,117 @@
     "url": "https://aistockwire.com/blog/biggest-ipos-2026-below-offer-price-spacex-cerebras-anthropic-ant-november-2026",
     "period": "美國 2026-11-16 收盤，另組十檔名單",
     "kind": "外部重建，含完整十檔表及後續更新"
+  },
+  {
+    "id": "臉定",
+    "title": "Facebook 定價公告｜每股 38 美元、基本發售約 4.21 億股",
+    "url": "https://s21.q4cdn.com/399680738/files/doc_news/2012/FB_News_2012_5_17_Financial_Releases.pdf#page=1",
+    "period": "2012-05-17 定價",
+    "kind": "發行人原始公告"
+  },
+  {
+    "id": "臉訪",
+    "title": "《今日美國》訪問 E*Trade 獲配客戶｜賣出後受訪的 50 股案例",
+    "url": "https://abcnews.com/Business/facebook-ipo-cautionary-tale-individual-investors/story?id=16474667",
+    "period": "刊於 2012-06-01，描述 5 月 31 日上午處分",
+    "kind": "具名當事人受訪自述，由 ABC 刊載；未刊交易確認單"
+  },
+  {
+    "id": "臉表",
+    "title": "紐約南區聯邦法院 Facebook IPO 案｜和解申請表與認列規則，ECF 590 附件",
+    "url": "https://facebooksecuritieslitigation.com/media/e0ud3bk3/2018-08-01-facebook-joint-decl-with-exs.pdf#page=99",
+    "period": "2012-05-17 至 05-21 買進資格期，追蹤持倉至 2018-02-23",
+    "kind": "法院卷宗，申請人需填寫及舉證的欄位"
+  },
+  {
+    "id": "臉管",
+    "title": "Facebook IPO 案｜理賠管理人宣誓說明，ECF 613",
+    "url": "https://static.blbglaw.com/docs/ECF%20613%20-%20Facebook%20-%20A.B%20Data%20-%20Adam%20Walter%20Distribution%20Declaration%20-%20Stamped.pdf#page=12",
+    "period": "管理人 2021-03-18 提交 ECF 613、613-4；法院 2021-06-01 裁定",
+    "kind": "法院卷宗，申請母體、篩選及附件範圍"
+  },
+  {
+    "id": "臉戶",
+    "title": "Facebook IPO 案｜爭議申請的逐筆交易表，ECF 613-4，參見第 2 與 45 號",
+    "url": "https://static.blbglaw.com/docs/ECF%20613%20-%204%20Exhibit%20D%20-%20Disputed%20Claims%20Chart%20-%20Stamped.pdf",
+    "period": "管理人 2021-03-18 提交 ECF 613、613-4；法院 2021-06-01 裁定",
+    "kind": "法院卷宗，管理人整理的交易摘要；個別券商原始對帳單未隨表刊出"
+  },
+  {
+    "id": "臉判",
+    "title": "Facebook IPO 案｜法院處理異議、核准分配，ECF 621",
+    "url": "https://static.blbglaw.com/docs/ECF%20621%20June%201%202021%20Facebook%20Decision%20and%20Order%20Disposing%20of%20Objectoins%20and%20Approving%20Plan%20of%20Distribution.pdf#page=3",
+    "period": "管理人 2021-03-18 提交 ECF 613、613-4；法院 2021-06-01 裁定",
+    "kind": "聯邦地院裁定，說明和解估價與實現的差別"
+  },
+  {
+    "id": "指",
+    "title": "那斯達克綜合含息指數 XCMP｜FRED 日資料逐日表",
+    "url": "https://fred.stlouisfed.org/data/NASDAQXCMP",
+    "period": "取 2012-05-17、2013-05-17、2015-05-15、2015-10-30、2018-02-23",
+    "kind": "Nasdaq 提供之美元含息指數，聖路易聯準銀行轉載"
+  },
+  {
+    "id": "臉價",
+    "title": "Facebook 歷史未還原日行情｜掛牌後一年、三周年對帳",
+    "url": "https://gist.github.com/academicaidata/870ca5884775f9f50dd9a350215a3430",
+    "period": "取 2013-05-17 與 2015-05-15 原始收盤",
+    "kind": "公開歷史行情資料副本，使用當日收盤欄"
+  },
+  {
+    "id": "臉年",
+    "title": "Facebook 週年行情報導｜掛牌一年收 26.25 美元",
+    "url": "https://www.houstonchronicle.com/business/article/a-year-after-ipo-facebook-notches-progress-4527341.php",
+    "period": "2013-05-17",
+    "kind": "同期行情報導，另核第一周年收盤"
+  },
+  {
+    "id": "臉息",
+    "title": "Facebook 2018 年 10-K｜截至 2018 年底尚未發過現金股利",
+    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680119000009/fb-12312018x10k.htm",
+    "period": "截至 2018-12-31",
+    "kind": "發行人向 SEC 提交之年報"
+  },
+  {
+    "id": "羅",
+    "title": "Robinhood 季報新聞稿｜FIGS 和 YOU 上市後第 30 日的配股留存率",
+    "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-second-quarter-2021-results",
+    "period": "2021 年第二季 FIGS、YOU 上市後 30 日；公司於 2021-08-18 公布",
+    "kind": "券商自行公布的客戶配股彙總"
+  },
+  {
+    "id": "規",
+    "title": "FINRA 規則 5131(d)(1)｜發行人定價委員會收到哪些配售資訊",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5131",
+    "period": "2026-12-02 查閱現行規則",
+    "kind": "美國金融業監管局規則正文"
+  },
+  {
+    "id": "集",
+    "title": "SEC 第 34-104039 號公告｜DTC 申報停用新股追蹤系統",
+    "url": "https://www.sec.gov/files/rules/sro/dtc/2025/34-104039.pdf",
+    "period": "2025-09-24 公告，最後收件日 2025-10-02",
+    "kind": "美國證管會公告，案號 SR-DTC-2025-014"
+  },
+  {
+    "id": "稽",
+    "title": "美國證券市場綜合稽核軌跡（CAT）常見問答 A25｜初級市場交易申報範圍",
+    "url": "https://www.catnmsplan.com/faq/a25",
+    "period": "2026-12-02 查閱",
+    "kind": "CAT 計畫官方問答，界定初級市場排除項目"
+  },
+  {
+    "id": "複",
+    "title": "證券商公會 114 年年報｜全市場複委託及美國非專業投資人商品分類",
+    "url": "https://www.twsa.org.tw/B01/doc/114%E5%B9%B4%E8%AD%89%E5%88%B8%E5%85%AC%E6%9C%83%E4%B8%AD%E6%96%87%E5%B9%B4%E5%A0%B1.pdf#page=67",
+    "period": "2025 全年，台灣證券商公會 114 年年報",
+    "kind": "公會原始年度成交統計"
+  },
+  {
+    "id": "複舊",
+    "title": "金管會證期局《證券暨期貨月刊》｜台灣 2015 至 2024 年複委託成交",
+    "url": "https://www.sfb.gov.tw/uploaddowndoc?file=publication%2F202509161014340.pdf&filedisplay=04-%E5%B0%88%E9%A1%8C%E4%B8%80.pdf&flag=doc#page=2",
+    "period": "2015、2024 全年；2025-09-16 刊",
+    "kind": "主管機關專題，依證券商公會統計"
   }
 ]
