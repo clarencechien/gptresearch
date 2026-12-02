@@ -222,5 +222,68 @@
     "url": "https://github.com/clarencechien/imitator/blob/ee06a84439694a5d07b131ab10d54dcd49b9920a/archive/report/population-timetable.html",
     "period": "Q25 封存版本",
     "kind": "相關研究"
+  },
+  {
+    "id": "ART44",
+    "title": "法務部全國法規資料庫｜就業保險法第 44 條的施行授權",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0050021",
+    "period": "2026-12-02 查核；本次實體條文另見總統府原件",
+    "kind": "法規資料庫"
+  },
+  {
+    "id": "MOE",
+    "title": "教育部主管法規共用系統｜教師請假規則第 3、18、19 條",
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL039129",
+    "period": "2026-11-20 發布，2027-01-01 施行",
+    "kind": "法規原文"
+  },
+  {
+    "id": "DBS24",
+    "title": "星展銀行（台灣）2024 年永續報告書，第 41 頁",
+    "url": "https://www.dbs.com.tw/iwov-resources/pdf/LegalDisclaimersandAnnouncements/09_CSR_Report/01_CSR_Report/2024_DBS_sustainability_report.pdf#page=41",
+    "period": "2022–2024 年；本篇比較 2024 年",
+    "kind": "企業原表與口徑註釋"
+  },
+  {
+    "id": "DBSI",
+    "title": "星展銀行（台灣）歷年永續報告書索引",
+    "url": "https://www.dbs.com.tw/personal-zh/corporate-social-responsibilit.page",
+    "period": "2026-12-02 查閱",
+    "kind": "企業官方索引"
+  },
+  {
+    "id": "UB24",
+    "title": "聯邦銀行 2024 年永續報告書，第 6.4.2 節員工申請育嬰留職停薪情形",
+    "url": "https://www.ubot.com.tw/file/%E8%81%AF%E9%82%A6%E9%8A%80%E8%A1%8C2024%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8ESG.pdf",
+    "period": "2023–2024 年；本篇比較 2024 年",
+    "kind": "企業原表與報告邊界"
+  },
+  {
+    "id": "NO30",
+    "title": "Carneiro、Løken、Salvanes｜挪威產假改革與長期結果，期刊論文表 12",
+    "url": "https://openaccess.nhh.no/nhh-xmlui/bitstream/handle/11250/2466388/Carneiro_Loken_Salvanes.pdf?isAllowed=y&sequence=1#page=41",
+    "period": "1977 年改革、2007 年子女數；2015 年發表",
+    "kind": "作者論文全文"
+  },
+  {
+    "id": "NODOI",
+    "title": "芝加哥大學出版社｜挪威長期研究的版本與制度門檻",
+    "url": "https://doi.org/10.1086/679627",
+    "period": "2015 年期刊版",
+    "kind": "期刊發表頁"
+  },
+  {
+    "id": "RUS",
+    "title": "Malkova｜蘇俄分區實施有薪育兒假及生育現金給付的長期生育變化",
+    "url": "https://uknowledge.uky.edu/economics_facpub/4/",
+    "period": "1981 年改革，2018 年期刊版",
+    "kind": "作者所屬大學典藏"
+  },
+  {
+    "id": "RUSTAB",
+    "title": "Malkova 論文全文｜生育胎次、地區分期與表 5",
+    "url": "https://scispace.com/pdf/can-maternity-benefits-have-long-term-effects-on-421ohuff52.pdf#page=3",
+    "period": "1981 年改革前後十年；2018 年期刊版",
+    "kind": "原始論文轉存"
   }
 ]

@@ -4,3 +4,8 @@
 {"question": "台灣外商與本土公司實際怎麼給？", "checked": ["LOCAL", "LOCAL2", "FOREIGN", "STAFF", "SURVEY"], "finding": "同業政策、具名員工說法和集團申請分子分母分別可查。未取得能代表全體企業的資本別交叉表。", "changed": true}
 {"question": "跨國假別、預算與總生育率能直接驗證改革效果嗎？", "checked": ["KR", "PF", "EU"], "finding": "同一分類下的產假與育兒假週數可比較；韓國的支出與合資格父母比例說明，有制度不代表人人都能用。", "changed": false}
 {"question": "具體到台灣統計表，何時才能核對新制度？", "checked": ["MOI", "OCT", "NDC", "CNA", "SERIES", "MONTH", "BLI", "Q25", "GR2"], "finding": "區別初次與全部核付、人口登記與期間生育率，從分子分母重算男性占比。2027 全年與因果對照仍不存在。", "changed": false}
+{"question": "用法規沿革與公報，能否辨認兩部母法施行令？", "checked": ["G", "EI", "ART44", "EY", "MOE", "GR"], "finding": "確認兩法皆有施行授權，教師規則、企業補助有自己的正式元旦日期；未查得一般受僱者兩法本次獨立院令文號。", "changed": false}
+{"question": "同一年度哪些外資與本土銀行有合資格者和實際申請者原表？", "checked": ["DBS24", "DBSI", "UB24", "LOCAL2"], "finding": "星展與聯邦 2024 年原表均可計算；星展按當年產、陪產假推估資格，另有分開的復職分母。外資個案已超越單一員工訪談。", "changed": true}
+{"question": "有實際數到育齡結束的研究嗎，短期變化能不能代表終身生育？", "checked": ["NO30", "NODOI", "AT", "ES"], "finding": "挪威 1977 年改革研究數到 2007 年，未驗出產婦子女總數差異，補上比奧地利十年更長的直接量測。", "changed": true}
+{"question": "另一個地區的較長追蹤有沒有方向相反的證據？", "checked": ["RUS", "RUSTAB", "NORD"], "finding": "蘇俄分期改革，十年期間生育率及年長母親高胎次支持數量效果；材料是地區、年齡與胎次的證據，不能寫成逐人終身增加的百分比。", "changed": true}
+{"question": "把企業原表及國外原始研究放回來稿，已經能估台灣增生幾人嗎？", "checked": ["DBS24", "UB24", "NO30", "RUSTAB", "BLI", "MOI"], "finding": "能回答實際有人休假及國際效果如何分歧；新制本土長期出生和能識別資本來源影響的同口徑樣本仍缺。", "changed": false}
