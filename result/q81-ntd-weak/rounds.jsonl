@@ -1,0 +1,5 @@
+{"question": "景氣、順差、匯價的方向是否真的相反？", "checked": ["A", "B", "D", "N"], "finding": "以美國月均價和官方順差、景氣分數核實不同口徑同時成立。", "changed": true}
+{"question": "交易數字能否證明是出口商或壽險推動？", "checked": ["A", "B", "C"], "finding": "大戶淨賣匯增加，壽險減少國外投資；39.9 倍是雙向規模。", "changed": true}
+{"question": "美方監測與 IMF 的低估說法一致嗎？", "checked": ["U", "I", "S"], "finding": "找到報告明文排除 IMF 國別低估認定，另有具名研究討論避險。", "changed": true}
+{"question": "公會及存底可否提供相反解釋？", "checked": ["E", "R", "L"], "finding": "基金規模與跨境回流分母不同，存底也受評價；支持比較方向，無從拆解單日因果。", "changed": false}
+{"question": "換成家庭帳單或另一幣別，結論有變嗎？", "checked": ["D", "P"], "finding": "月均兌換成本與兩種進口價格提供獨立驗證，仍只能確定方向。", "changed": false}

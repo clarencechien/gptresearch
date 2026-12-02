@@ -1,0 +1,93 @@
+[
+  {
+    "id": "A",
+    "title": "中央銀行 11 月 30 日說明，附註含資金進出倍數",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-195262-83102-1.html",
+    "period": "2026 年上半年、1–10 月及截至 11-27",
+    "kind": "政策機關原始說明"
+  },
+  {
+    "id": "B",
+    "title": "中央銀行 115 年第 3 季國際收支",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-194211-214bc-1.html",
+    "period": "2026 年第 3 季及前三季；11-20 公布",
+    "kind": "官方國際收支統計"
+  },
+  {
+    "id": "C",
+    "title": "央行 11 月 20 日台灣國際收支與外匯市場供需說明",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-194215-1e291-1.html",
+    "period": "2026 年 1–9 月及 1–10 月",
+    "kind": "政策機關資料與歸因"
+  },
+  {
+    "id": "D",
+    "title": "美國聯準會 G.5 月平均外匯價格",
+    "url": "https://www.federalreserve.gov/releases/g5///Current/",
+    "period": "2026-12-01 發布，列 9–11 月均價；動態表",
+    "kind": "官方月均報價"
+  },
+  {
+    "id": "U",
+    "title": "美國財政部 2026 年 7 月匯率報告，台灣專節與監測名單",
+    "url": "https://home.treasury.gov/system/files/206/July-2026-FX-Report.pdf",
+    "period": "2026 年 7 月發布；主要觀察至 2025 年底的四季",
+    "kind": "外國官方政策監測"
+  },
+  {
+    "id": "I",
+    "title": "IMF 2026 外部門報告與各經濟體評估入口",
+    "url": "https://www.imf.org/en/publications/esr/issues/2026/07/30/external-sector-report-2026",
+    "period": "2026-07-30",
+    "kind": "國際組織年度報告"
+  },
+  {
+    "id": "S",
+    "title": "Brad Setser 分析台灣壽險避險比例、制度及美元部位",
+    "url": "https://www.cfr.org/articles/taiwans-backdoor-currency-manipulation",
+    "period": "2026 年，討論 2025–26 年壽險會計與避險",
+    "kind": "具名經濟學者論證與情境"
+  },
+  {
+    "id": "E",
+    "title": "投信投顧公會 10 月境內基金規模月報",
+    "url": "https://www.sitca.org.tw/CWEB/%E5%A2%83%E5%85%A7%E5%9F%BA%E9%87%91%E6%96%B0%E8%81%9E%E7%A8%BF1151113.pdf",
+    "period": "2026-10-31；11-13 發布",
+    "kind": "產業公會月統計"
+  },
+  {
+    "id": "R",
+    "title": "中央銀行 115 年 10 月底外匯存底",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-194150-5dd50-1.html",
+    "period": "2026 年 10 月底",
+    "kind": "官方準備資產餘額"
+  },
+  {
+    "id": "P",
+    "title": "主計總處 10 月物價統計總表",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236836/newstotal11510.pdf",
+    "period": "2026 年 10 月，比 2025 年同月",
+    "kind": "官方物價調查"
+  },
+  {
+    "id": "N",
+    "title": "國發會 10 月景氣概況與紅燈分數",
+    "url": "https://www.ndc.gov.tw/nc_332_40723",
+    "period": "2026 年 10 月，11-27 發布",
+    "kind": "官方景氣指標"
+  },
+  {
+    "id": "L",
+    "title": "中央銀行理監事會參考資料中壽險國外資產的兩種分母",
+    "url": "https://www.cbc.gov.tw/tw/dl-223830-4a408a12a9eb466e9136f844d98f1271.html",
+    "period": "2025 年 9 月底；附表亦列 10 月避險",
+    "kind": "官方報告"
+  },
+  {
+    "id": "稿",
+    "title": "研究來稿與待查主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q81-ntd-weak.md",
+    "period": "2026-12-02 收件",
+    "kind": "待核來稿"
+  }
+]

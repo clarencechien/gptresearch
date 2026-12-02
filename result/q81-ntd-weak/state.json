@@ -1,0 +1,11 @@
+{
+  "input": "q81-ntd-weak.md",
+  "input_sha256": "d3da8f9e03a218d1c0892c1de2e7e557b8b244ffc5efd4f1bc4abe8c142c4d30",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "converged",
+  "finished_at": "2026-12-02T05:08:09+00:00",
+  "active_seconds": 277,
+  "batch": 1,
+  "next_review_at": null
+}
