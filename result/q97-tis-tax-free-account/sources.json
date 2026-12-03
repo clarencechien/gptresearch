@@ -173,5 +173,68 @@
     "url": "https://annenberg.brown.edu/publications/active-vs-passive-decisions-and-crowd-out-retirement-savings-accounts-evidence-denmark",
     "period": "2014 年期刊研究",
     "kind": "原作者研究摘要"
+  },
+  {
+    "id": "cab",
+    "title": "行政院第 4026 次院會決議，第二階段 TISA 與稅式支出評估",
+    "url": "https://www.ey.gov.tw/Page/4EC2394BE4EE9DD0/62671a0b-80ab-424d-bd47-ff45588fc937",
+    "period": "2026 年 10 月 22 日",
+    "kind": "行政院會原始紀錄"
+  },
+  {
+    "id": "process",
+    "title": "全國法規資料庫｜稅式支出評估作業辦法第 4、5、7 條",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0340159",
+    "period": "截至 2026 年 12 月 3 日",
+    "kind": "法規原文"
+  },
+  {
+    "id": "white",
+    "title": "台灣金融服務業聯合總會《113 年金融建言白皮書》附錄七，四種稅收情境與帶動率計算",
+    "url": "https://www.tfsr.org.tw/storage/file/download/113%E5%B9%B4%E9%87%91%E8%9E%8D%E5%BB%BA%E8%A8%80%E7%99%BD%E7%9A%AE%E6%9B%B8-2024.11.25.pdf",
+    "period": "2024 年白皮書，歷史係數取自 2014–2023 年等期間",
+    "kind": "業界提案原表"
+  },
+  {
+    "id": "chair",
+    "title": "投信投顧公會理事長說明業界四種稅收情境，經濟日報現場報導",
+    "url": "https://money.udn.com/money/story/5613/9889925?from=edn_search_result",
+    "period": "2026 年 11 月 19 日",
+    "kind": "具名發言的新聞紀錄"
+  },
+  {
+    "id": "why",
+    "title": "勞動部勞動福祉退休司｜勞工退休金開放自行選擇投資標的調查結果，第 1 頁",
+    "url": "https://www.mol.gov.tw/media/wv4bjhjj/%E9%99%84%E4%BB%B6_%EF%A4%AF%E5%B7%A5%E9%80%80%E4%BC%91%EF%A4%8A%E9%96%8B%E6%94%BE%E8%87%AA%EF%A8%88%E9%81%B8%E6%93%87%E6%8A%95%E8%B3%87%E6%A8%99%E7%9A%84%E8%AA%BF%E6%9F%A5%E7%B5%90%E6%9E%9C.pdf?mediaDL=true#page=1",
+    "period": "2021 年 11 月調查，2022 年 3 月發布",
+    "kind": "台灣官方問卷"
+  },
+  {
+    "id": "twstudy",
+    "title": "楊子霆｜台灣職場退休金對家庭儲蓄的影響，期刊論文",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jori.12254",
+    "period": "2002–2004、2006–2008 年台灣家庭收支資料",
+    "kind": "同儕審查準實驗"
+  },
+  {
+    "id": "twmethod",
+    "title": "楊子霆｜中央研究院經濟研究所工作論文，樣本界定、比較組與改革前檢定",
+    "url": "https://www.econ.sinica.edu.tw/~econ/pdfPaper/16-A013.pdf#page=2",
+    "period": "2016 年 10 月 8 日，與期刊版為同一研究",
+    "kind": "作者工作論文"
+  },
+  {
+    "id": "canada",
+    "title": "拉維奇亞｜加拿大免稅儲蓄帳戶推出後的家庭反應，表 4",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/caje.12690",
+    "period": "2024 年期刊刊行，家庭調查 1999–2016、稅務資料 1999–2018",
+    "kind": "同儕審查準實驗"
+  },
+  {
+    "id": "jphold",
+    "title": "日本金融廳 NISA 專家會議｜制度效果檢驗與持有指標定義，第 3 頁",
+    "url": "https://www.fsa.go.jp/singi/nisa_kaigi/siryou/20250829/01.pdf#page=5",
+    "period": "2025 年 8 月，回顧 2024 年",
+    "kind": "監理機關會議報告"
   }
 ]
