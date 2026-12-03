@@ -236,5 +236,61 @@
     "url": "https://www.fsa.go.jp/singi/nisa_kaigi/siryou/20250829/01.pdf#page=5",
     "period": "2025 年 8 月，回顧 2024 年",
     "kind": "監理機關會議報告"
+  },
+  {
+    "id": "fr",
+    "title": "基富通「TISA 好享投」｜問答 1-7、1-11、1-12 與專案約定",
+    "url": "https://www.fundrich.com.tw/event/TISA/",
+    "period": "第一階段，2025 年 7 月開辦；查至 2026-12-03",
+    "kind": "平台原始規則"
+  },
+  {
+    "id": "tdreport",
+    "title": "集保結算所《2025 永續報告書》｜基富通客戶及好享投統計",
+    "url": "https://m.tdcc.com.tw/TDCCWEB/upload/4028c0b4996158ac01996ec6a0090001.pdf#page=13",
+    "period": "2025 年底",
+    "kind": "平台母公司營運報告"
+  },
+  {
+    "id": "cust",
+    "title": "中央社｜基富通說明旗下 TISA 新戶的定義",
+    "url": "https://www.cna.com.tw/news/afe/202601140324.aspx",
+    "period": "2026 年 1 月 14 日，報告 2025 年底數字",
+    "kind": "具名記者轉述業者"
+  },
+  {
+    "id": "mix",
+    "title": "經濟日報｜金管會周年記者會公布全體及 TISA 級別的申購額與資產",
+    "url": "https://money.udn.com/money/story/5613/9733158?from=edn_maintab_index",
+    "period": "2026 年 9 月 3 日，數據截至 8 月 21 日",
+    "kind": "記者轉述主管機關分項統計"
+  },
+  {
+    "id": "polis",
+    "title": "台灣人壽、政大商學院｜2026 台灣高齡社會退休生態觀察指標調查",
+    "url": "https://www.taiwanlife.com/news/portalnews/1282",
+    "period": "2026 年 5 月公布，20 歲以上網路樣本",
+    "kind": "調查發起者原文"
+  },
+  {
+    "id": "pollf",
+    "title": "富達｜2026 台灣退休理財暨 TISA 認知民調與調查期間",
+    "url": "https://www.fidelity.com.tw/insights-learning/market-insights/20261021-fomc-no-action/",
+    "period": "2026 年 8 月 31 日至 9 月 6 日",
+    "kind": "調查發起者原文"
+  },
+  {
+    "id": "remarks",
+    "title": "太報｜證期局副局長於記者會說明第一階段投資與租稅優惠的關係",
+    "url": "https://www.taisounds.com/news/content/79/312958",
+    "period": "2026 年 12 月 1 日",
+    "kind": "具名記者轉述具名官員"
+  },
+  {
+    "id": "og",
+    "title": "政府資料開放平臺｜行政院公報的每日資料與更新時間",
+    "url": "https://data.gov.tw/dataset/5959",
+    "period": "查核日 2026 年 12 月 3 日",
+    "kind": "官方資料供應說明"
   }
 ]
