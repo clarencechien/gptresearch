@@ -187,5 +187,68 @@
     "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11509/11509_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF(%E4%B8%8A%E7%B6%B2).pdf",
     "period": "2026 年 9 月",
     "kind": "官方原始資料"
+  },
+  {
+    "id": "raw2",
+    "title": "國發會 115 年 2 月新聞稿，分項前後兩期數值",
+    "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MTE15bm0MuaciOS7veaZr%2Bawo%2BamguazgeaWsOiBnueovy5wZGY%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjIxNy8zOTk1OC8xMGNlNWFjZC1hYjliLTRmZDYtYmE4NC0yY2E4ZDU4N2UxOGIucGRm#page=1",
+    "period": "2026 年 1–2 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "raw4",
+    "title": "國發會 115 年 4 月新聞稿，分項前後兩期數值",
+    "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=MTE15bm0NOaciOS7veaZr%2Bawo%2BamguazgeaWsOiBnueovy5wZGY%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjIxNy80MDE2My9lZTBhOTczYi03N2RiLTQyOWMtOWI3My1iNDcwNjBkM2NlNDQucGRm#page=1",
+    "period": "2026 年 3–4 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "raw6",
+    "title": "勞動部最低工資審議資料所附國發會景氣分項原表",
+    "url": "https://www.mol.gov.tw/media/kfsd0p5s/%E5%9B%9B-115%E5%B9%B4%E6%9C%80%E4%BD%8E%E5%B7%A5%E8%B3%87%E5%AF%A9%E8%AD%B0%E6%9C%83%E8%AD%B0%E8%AD%B0%E7%A8%8B.pdf?mediaDL=true#page=25",
+    "period": "2026 年 5–6 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "raw8",
+    "title": "國發會 115 年 8 月景氣指標月刊，逐項變動率",
+    "url": "https://ws.ndc.gov.tw/Download.ashx?icon=&n=5Y%2Bw54Gj5pmv5rCj5oyH5qiZ5pyI5YiK56ysNTDljbfnrKw45pyfLnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjE0MS80MDQ5OC85NDUwY2Q4ZC1iYWU0LTQwYjAtYTVlZi1lMjk1MjJjZWI2MDYucGRm#page=5",
+    "period": "2026 年 7–8 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "bound",
+    "title": "國發會附表 3，對策信號原有及現行檢查值",
+    "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=5Y%2Bw54Gj5pmv5rCj5oyH5qiZ5pyI5YiK56ysNTDljbfnrKw35pyfLnBkZg%3D%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjE0MS80MDQwOS80NDNlZmE1MC1lN2JiLTRjNTItYjUwZC1iNzUxMmMxODcyMDQucGRm#page=69",
+    "period": "2024 年 1 月起",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "salesbase",
+    "title": "經濟部批發零售及餐飲業營業額原表，含去年同期及 9 月分業增額",
+    "url": "https://www.moea.gov.tw/mns/DOS/Publish/wHandPublish_File.ashx?pub_id=3388#page=1",
+    "period": "2025 年 10 月、2026 年 9 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "salesnew",
+    "title": "經濟部 10 月批零餐飲營業額統計轉載",
+    "url": "https://www.thehubnews.net/archives/689428",
+    "period": "2026 年 10 月",
+    "kind": "機關資料轉載"
+  },
+  {
+    "id": "weights",
+    "title": "經濟部工業生產指數編製方法，連鎖拉氏公式",
+    "url": "https://mnscdn.moea.gov.tw/MNS/DOS/content/wHandMenuFile.ashx?file_id=1823#page=14",
+    "period": "110 年基期方法",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "whdef",
+    "title": "經濟部統計處批發行業分類說明與金額",
+    "url": "https://service.moea.gov.tw/EE521/visualize/VisDashboard.aspx?d=1",
+    "period": "第 11 次行業統計分類，464 機械器具批發業",
+    "kind": "官方原始資料"
   }
 ]

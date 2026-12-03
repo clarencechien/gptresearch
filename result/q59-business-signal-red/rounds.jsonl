@@ -4,3 +4,7 @@
 {"question": "全體薪資及減班資料如何解釋體感？", "finding": "對齊勞動部通報與家庭職場的薪資母體，69%指全年薪資相對位置。", "changed": false, "checked": ["salary", "newsw", "monthlab", "cut", "rule"]}
 {"question": "扣掉台積電後還有同樣高的薪資？", "finding": "核台積原申報，重算兩年上市及半導體組加權平均。2025 扣除後半導體平均約 149 萬。", "changed": true, "checked": ["salaryfile", "mops", "tsm"]}
 {"question": "可否用近十月電子零組件出口年增判定高度連動的項數？", "finding": "把 10 個月財政部分貨品數字配九項燈色；五項完全封頂、其餘短窗對春節敏感。尚不能量化若排除電子需求會改變多少項。", "changed": false, "checked": ["oct", "book", "trade", "e1", "e2", "e3", "e4", "e5", "e6", "e7", "e8", "e9"]}
+{"question": "分級前的讀數能否找回，檢查值和名目／實質口徑如何分？", "finding": "找到五個雙月官方版本中當月與前月共 90 筆讀數、各項門檻及季調來源。燈號的名目出口與另編同時指標的實質出口要分開。", "checked": ["raw2", "raw4", "raw6", "raw8", "oct", "book", "bound"], "changed": true}
+{"question": "兩組電子出口代理與九個分項在十個月內相關程度相同嗎？", "finding": "核對十份海關貨品表，兩類金額及增額相加重建同比；與分級前讀數的相關會隨貨類改變，剔除 1、2 月的結果也會改變。", "checked": ["trade", "e1", "e2", "e3", "e4", "e5", "e6", "e7", "e8", "e9", "raw2", "raw4", "raw6", "raw8", "oct"], "changed": true}
+{"question": "批發究竟占多少，能否從原表找出直接貢獻？", "finding": "9 月原表給同一細業的增額，10 月按同口徑金額反推，機械器具批發約占三業合計增加 6,379 億元的 87.3%。", "checked": ["salesbase", "salesnew", "whdef"], "changed": true}
+{"question": "扣除該類後，能否用官方紅燈門檻換成新分數？", "finding": "重算未季調其餘業別增幅約 7.45%，官方門檻是 8%，兩者季調尚未對齊。連鎖生產指數也不能用固定權重誰增多少直接分派燈色。", "checked": ["book", "bound", "weights", "salesbase", "salesnew"], "changed": false}
