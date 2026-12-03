@@ -187,5 +187,33 @@
     "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0340159",
     "period": "截至 2026 年 12 月 3 日",
     "kind": "官方原始資料"
+  },
+  {
+    "id": "cab144",
+    "title": "行政院施政報告｜2026 所得年度的物價連動調整，頁 83",
+    "url": "https://lis.ly.gov.tw/lydbmeetr/uploadn/115/1150224/002.pdf#page=83",
+    "period": "2026 年 2 月提交立法院",
+    "kind": "行政院原始估計"
+  },
+  {
+    "id": "lawsep",
+    "title": "財政部｜9 月 11 日公布所得稅法修正後的適用條件及育兒估計",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=901f90d254454c568df85ec5e8128c83",
+    "period": "2026 年 9 月 11 日",
+    "kind": "主管機關對公布法律的說明"
+  },
+  {
+    "id": "ages",
+    "title": "財政資訊中心表 101-3-1｜按所得十分位與扶養親屬年齡統計，第 1 頁「扶養子女」",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_101-3-1.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定",
+    "kind": "官方申報核定表"
+  },
+  {
+    "id": "ins44",
+    "title": "財政資訊中心表 44-3-1｜採列舉扣除戶內的保險費等細項",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_44-3-1.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定",
+    "kind": "官方申報核定表"
   }
 ]
