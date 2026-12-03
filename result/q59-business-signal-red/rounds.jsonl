@@ -1,0 +1,6 @@
+{"question": "十月四十分和原稿中的非農就業對嗎？", "finding": "核新稿九項與 2024 版門檻；非農就業已被加班工時取代。", "changed": true, "checked": ["oct", "revision"]}
+{"question": "史上最長要如何比較，紅燈之後會怎麼走？", "finding": "重建 514 個月，劃分 15 個已完結段，另列 2024 後尚無官方高峰與九項制前斷點。", "changed": true, "checked": ["old", "book", "peaks", "trough"]}
+{"question": "出口熱度能否外推成每個產業都紅？", "finding": "財政部原表兩類占近 83%，其餘貨類也正成長；生產量與加工、加班為不同環節。", "changed": true, "checked": ["trade", "industry", "study"]}
+{"question": "全體薪資及減班資料如何解釋體感？", "finding": "對齊勞動部通報與家庭職場的薪資母體，69%指全年薪資相對位置。", "changed": false, "checked": ["salary", "newsw", "monthlab", "cut", "rule"]}
+{"question": "扣掉台積電後還有同樣高的薪資？", "finding": "核台積原申報，重算兩年上市及半導體組加權平均。2025 扣除後半導體平均約 149 萬。", "changed": true, "checked": ["salaryfile", "mops", "tsm"]}
+{"question": "可否用近十月電子零組件出口年增判定高度連動的項數？", "finding": "把 10 個月財政部分貨品數字配九項燈色；五項完全封頂、其餘短窗對春節敏感。尚不能量化若排除電子需求會改變多少項。", "changed": false, "checked": ["oct", "book", "trade", "e1", "e2", "e3", "e4", "e5", "e6", "e7", "e8", "e9"]}
