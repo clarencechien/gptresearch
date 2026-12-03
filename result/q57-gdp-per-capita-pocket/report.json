@@ -1,0 +1,2138 @@
+{
+  "title": "台灣人均 GDP 超過日韓，家庭一年實際能用多少錢？",
+  "thesis": "2026 年台灣平均每人產出領先日韓。要看這份成長進了誰的口袋，應把台幣計價的家庭所得分布、員工報酬和公共服務消費分開看。",
+  "lead": "主計總處估計，台灣 2027 年每人 GDP 會超過五萬美元。最近一份家庭收支調查裡，2025 年每人可支配所得中位數是新台幣 36.7 萬元。兩個數字可以同時成立，一個把全國生產除以人口，一個問住戶手上有多少所得可拿來消費或儲蓄。",
+  "lead_sources": [
+    "nov",
+    "hh"
+  ],
+  "answer": [
+    "同版 IMF 原始工作簿顯示，2026 年名目人均 GDP 預估為台灣 43,951、南韓 43,512、日本 35,400 美元。台韓僅差約 439 美元。換成可在本地購買多少商品和服務的 PPP，台灣早在 2010 年就高於兩國。兩種指標都在衡量平均產出。",
+    "對台灣家庭，較貼近的比較是同年同幣別。2025 年每人 GDP 為 123.45 萬元，家庭調查每人可支配所得平均 45.0 萬元、中位數 36.7 萬元。平均數相當於人均 GDP 的約 36.5%，只是兩個統計量的大小對照。不同戶的所得、戶量、資產與住房成本各異，這個比例無法當作每新增一元產出會發給家庭幾角。"
+  ],
+  "answer_sources": [
+    "weo",
+    "tab",
+    "hh"
+  ],
+  "cards": [
+    {
+      "value": "43,951 美元",
+      "label": "台灣名目人均 GDP，與日韓同版比較",
+      "period": "IMF 2026 年 10 月對 2026 年估計",
+      "source": "weo"
+    },
+    {
+      "value": "36.7 萬元",
+      "label": "台灣每人可支配所得中位數",
+      "period": "2025 年家庭收支調查，新台幣",
+      "source": "hh"
+    },
+    {
+      "value": "50,779 美元",
+      "label": "台灣人均 GDP 預測",
+      "period": "2026-11-27 預測 2027 年",
+      "source": "nov"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "日本先高速成長，台灣和南韓從較低起點追上來",
+      "paragraphs": [
+        "用 Maddison Project 2023 版同一把尺，把各地的物價差異和通膨調整掉。1950 年，日本每人產出約 3,062 個 2011 年國際元，台灣 1,460、南韓 998。日本在 1955–1973 年由 4,417 增至 18,226。1960–1990 年台灣由 2,157 增至 15,841，南韓由 1,548 增至 13,874。戰後日本先進入高速成長，台韓從 1960 年代到 1990 年代追趕。",
+        "讀圖定位可看 1985 年廣場協議、1990 年前後日本資產泡沫轉折、1997 年亞洲金融風暴。1997 到 1998 年南韓實質人均產出下滑，台灣仍上升。事件時間與曲線轉折並列，不能由單一時間點判定原因。到歷史資料末年 2022 年，台灣約 53,143、南韓 41,321、日本 38,269 個 2011 年國際元。",
+        "世界銀行 1993 年《東亞奇蹟》把日本與香港、南韓、新加坡、台灣四個經濟體及另外三個東南亞經濟體一併討論。日本是更早工業化的比較對象。日本財務省 1998 年回顧同樣將後起四地列為「四小龍」。這個歷史稱呼沒有以今天收入高低決定成員。"
+      ],
+      "sources": [
+        "mpd",
+        "mpdcsv",
+        "owid",
+        "miracle",
+        "mof"
+      ],
+      "takeaway": "日本的戰後高速成長早於台韓。今天三條線的高度不能預告三地接下來會沿同一路徑。"
+    },
+    {
+      "heading": "台灣今年在日韓之前，但 IMF 與主計總處的明年預測有別",
+      "paragraphs": [
+        "另開 IMF 2026 年 10 月工作簿的 Countries 表，讀三地 NGDPDPC 與 PPPPC 同版數列。2025 年名目人均 GDP 分別為台灣 39,512、南韓 36,408、日本 36,119 美元；2026 年預估的台韓差距縮至約 439 美元。IMF 對 2027 年估台灣 47,414、南韓 49,277 美元。主計總處晚一個多月公布的台灣預測，2026 年為 46,767，2027 年為 50,779 美元，2027 年實質 GDP 成長 6.51%。拿主計總處的新台灣值與 IMF 的舊南韓值排明年名次，會得到不同答案。",
+        "美元人均 GDP 等於本幣名目值除以每美元可換本幣。若本幣產出不動，只把報價由每美元 30 元調到 27 元，美元值會多 11.1%；若調到 33 元，美元值會少 9.1%。這是換算例，沒有假定匯率變動不會影響後來的生產或物價。",
+        "同一本 IMF 工作簿的 2010 年 PPP 每人產出為台灣 36,619、日本 34,724、南韓 32,202 當年國際元。這三個數字不能接到使用固定 2011 年價格的 Maddison 曲線上。最新年度另以當年美元作圖，前後兩圖各回答一個問題。"
+      ],
+      "sources": [
+        "weo",
+        "mirror",
+        "nov",
+        "tab",
+        "cbc"
+      ],
+      "takeaway": "買進口品時市場匯率很重要，比較本地產出購買力要另看 PPP。兩者都不等於家庭有多少存款。"
+    },
+    {
+      "heading": "GDP 不全是薪水，境外所得、折舊和盈餘分配改變家庭所見",
+      "paragraphs": [
+        "主計總處 2026 年 11 月修訂值顯示，2025 年台灣人均 GDP 123 萬 4,490 元，人均 GNI 127 萬 769 元。前者按生產地，後者加計居民從境外取得、扣除付給非居民的初次所得。從毛額扣除固定資本消耗才是淨額，企業保留盈餘也不會全在當期變成住戶現金。政府稅捐、社會保險和移轉則會改變家庭最後可用的金額。",
+        "2025 年所得面構成中，受僱人員報酬 41.27%、營業盈餘 38.19%、固定資本消耗 16.07%、生產及進口稅淨額 4.46%，四捨五入後合計略有誤差。受僱報酬的名目總額仍增加 6.15%，只是增幅低於所得面名目 GDP 的 10.66%。受僱報酬包含雇主負擔的社會給付，自營者自己提供勞務的收益則混入營業盈餘。若將受僱報酬占比當作所有勞動所得占比，就漏掉這一部分；混合所得如何拆分會影響估值。"
+      ],
+      "sources": [
+        "tab",
+        "acc"
+      ],
+      "takeaway": "所得面統計看分配給哪些生產要素；實際家庭所得還要看住戶收到的薪資、經營與財產所得及移轉。"
+    },
+    {
+      "heading": "台灣每戶一年的中位數為 101.8 萬元，換成人均則是 36.7 萬",
+      "paragraphs": [
+        "2025 年家庭收支調查的每戶可支配所得平均 121 萬 367 元，中位數 101 萬 7,802 元；換算每人後平均 45.0 萬元，中位數 36.7 萬元。調查公布的每戶中位數較上年增加 3.4%，每人中位數增加 3.2%，都是名目增幅。家裡要付房租、學費或有退休長輩時，可從自家所得扣掉稅費與移轉支出，再觀察經常支出和剩餘。房價與財富另需資產負債資料。",
+        "同一調查按每戶可支配所得分五組，最高一組平均約 244.93 萬、最低一組約 39.72 萬，差 6.17 倍。若按每人可支配所得分組則為 3.73 倍，戶量效應確實可見。把家庭調查每人平均 45.0 萬除以國民帳人均 GDP 約為 36.5%，中位數 36.7 萬則約為 29.7%。住戶調查與國民帳的涵蓋範圍、權數及統計對象不同，這兩個比率既不能逐戶套用，也不能把剩額全算成企業留利。"
+      ],
+      "sources": [
+        "hh",
+        "survey",
+        "tab"
+      ],
+      "takeaway": "家庭之間的差距需要看同一調查中具有相同分母的比較。"
+    },
+    {
+      "heading": "比生活水準，實際個人消費比產出更貼近家庭",
+      "paragraphs": [
+        "世界銀行 ICP 的實際個人消費（AIC）把個人享用的商品、服務及政府或非營利機構代付的教育、醫療等一起計入。2021 年全球比較的每人 AIC 按購買力計，台灣約 33,061、日本 29,637、南韓 25,885 國際元。這是依 ICP 資料重刊的全人口平均消費量，不能替三地的典型家庭所得、財富或購屋能力排序。",
+        "另一種常見混用是把物價指數讀成消費量。央行引用同一輪 ICP，全球平均價格設為 100，台灣 AIC 物價水準 82.7，日本 142.8，南韓 121.1。價格較低有助國內購買力，至於每戶實際買多少，還要看其所得、必需支出及政府提供的服務。出國消費以當時匯率換錢，個人在日本旅遊的感受也不能回推全國的消費量。"
+      ],
+      "sources": [
+        "icp",
+        "icpdb",
+        "aic",
+        "pli"
+      ],
+      "takeaway": "各項指標有各自的答案。目前能確認台灣平均產出和較早基準年的平均實際消費；個人財富及未來實績須另外對帳。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "來稿稱台灣人均 GDP 已超過日韓。",
+      "verdict": "同版已支持",
+      "reason": "IMF 2025 年資料與 2026 年估值均如此，2026 年台韓差距較小。",
+      "sources": [
+        "weo"
+      ]
+    },
+    {
+      "claim": "來稿稱明年超過五萬美元。",
+      "verdict": "為具名預測",
+      "reason": "主計總處在 2026 年 11 月上修後越過門檻，10 月 IMF 版本未過。",
+      "sources": [
+        "nov",
+        "weo"
+      ]
+    },
+    {
+      "claim": "人均 GDP 排名可推知典型家庭更富有。",
+      "verdict": "證據不足",
+      "reason": "三地 GDP 含企業與公共部門產出；比較中位家庭淨資產還要有同年同口徑的資產負債分布。",
+      "sources": [
+        "icp",
+        "tab",
+        "survey"
+      ]
+    },
+    {
+      "claim": "受僱報酬占比就是勞動者拿到的完整份額。",
+      "verdict": "範圍不同",
+      "reason": "自營業混合所得涉及自己的勞動與資本，無法把所有營業盈餘當純資本所得。",
+      "sources": [
+        "tab",
+        "acc"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "同一版 IMF 在市場匯率與 PPP 兩種換算均顯示 2026 年台灣平均產出最高。",
+        "sources": [
+          "weo"
+        ]
+      },
+      {
+        "text": "2021 年比較公共服務在內的平均個人實際消費，也觀察到台灣高於日韓。",
+        "sources": [
+          "icp",
+          "aic"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "2025 年員工報酬金額增加但占比下降。家庭所得中位數也低於平均數。",
+        "sources": [
+          "tab",
+          "survey"
+        ]
+      },
+      {
+        "text": "預測版本差很大，10 月 IMF 的 2027 年名次與直接混用 11 月台灣數字的印象不同。",
+        "sources": [
+          "weo",
+          "nov"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "下一輪如何檢查預測與家庭所得？",
+      "searched": "核對 2026 年 11 月主計總處季報、2026 年 8 月家計調查及 IMF 10 月版。",
+      "answer": "2027 年初先核 2026 年人均 GDP 初值與 46,767 美元；約 2027 年 8 月核 2026 家計中位數，10 月核 IMF 台日韓兩種排序，並更新受僱報酬占比。2027-11-27 仍未結束 2027 全年，6.51% 與 50,779 美元要等 2028 年初全年初值及後續修訂。",
+      "sources": [
+        "nov",
+        "tab",
+        "hh",
+        "weo"
+      ]
+    },
+    {
+      "question": "是否能據此認定每個家庭的富裕程度或算出新增 GDP 逐元去向？",
+      "searched": "查國民帳所得面、家庭收支分位、ICP 定義和 2021 年人均 AIC。",
+      "answer": "不同表格未連結同戶資產負債。若要驗證三地中位家庭財富，需同年、稅制與戶量可比、含自住房與負債的分布資料。若要估 GDP 增量流入家戶的比率，需一致國民帳部門別可支配所得變動及產出變動，家計中位數不能充當分子。",
+      "sources": [
+        "acc",
+        "survey",
+        "icpdb"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nov",
+      "title": "主計總處 2026 年 11 月國民所得統計及預測",
+      "url": "https://www.stat.gov.tw/News_Content.aspx?n=3703&s=236908",
+      "period": "2026-11-27",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "tab",
+      "title": "主計總處記者會原附表，主要指標與 GDP 所得面構成表 7",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236908/newstotal11511.pdf#page=29",
+      "period": "2026-11-27，2024 修訂、2025 初步與 2026–2027 預測",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "acc",
+      "title": "主計總處國民所得統計摘要，所得與儲蓄及國內生產成本構成",
+      "url": "https://www.stat.gov.tw/News_Content.aspx?n=2676&s=236899",
+      "period": "2026 年 11 月版",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "hh",
+      "title": "主計總處 114 年家庭收支調查發布與 115 年 8 月經濟預測",
+      "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236591",
+      "period": "2026-08-14，調查年度 2025",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "survey",
+      "title": "主計總處 114 年家庭收支調查報告，含分位與抽樣誤差",
+      "url": "https://srda.sinica.edu.tw/file/de2c99c1-7989-4555-b037-ff1cf516dc56#page=86",
+      "period": "2025 年全年",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "weo",
+      "title": "IMF 世界經濟展望全資料下載，Countries 表 NGDPDPC 與 PPPPC",
+      "url": "https://data.imf.org/Datasets/WEO",
+      "period": "2026 年 10 月版；文中美元取整",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "mirror",
+      "title": "IMF 原始工作簿留存版與來源、SHA-256 下載紀錄",
+      "url": "https://github.com/Teal-Insights/debt-projection-tool-v2/blob/main/docs/weo-2026-10/council-plan/accepted-plan.md",
+      "period": "2026-10-16，核對原始活頁簿雜湊",
+      "kind": "資料留存與重算"
+    },
+    {
+      "id": "mpd",
+      "title": "格羅寧根大學 Maddison Project Database 2023",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023?lang=en&trk=article-ssr-frontend-pulse_little-text-block",
+      "period": "2024 年發布，涵蓋至 2022 年",
+      "kind": "學術原始資料"
+    },
+    {
+      "id": "mpdcsv",
+      "title": "Maddison Project 2023 原始檔的逐年 CSV 轉檔",
+      "url": "https://github.com/datasets/gdp-per-capita-long-run",
+      "period": "1950–2022 年台灣、日本及南韓",
+      "kind": "公開資料轉檔"
+    },
+    {
+      "id": "owid",
+      "title": "Our World in Data 核對固定國際元、成長率與基準年方法",
+      "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?overlay=download-data",
+      "period": "Maddison 2023，2011 年價格",
+      "kind": "學術資料重刊"
+    },
+    {
+      "id": "miracle",
+      "title": "世界銀行《東亞奇蹟》研究全文",
+      "url": "https://documents1.worldbank.org/curated/en/975081468244550798/pdf/multi-page.pdf#page=16",
+      "period": "1993 年",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "mof",
+      "title": "日本財務省對四小龍及亞洲金融風暴的回顧",
+      "url": "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/report/e1a703c.htm",
+      "period": "1998 年",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "cbc",
+      "title": "中央銀行對 IMF 名目美元與購買力平價比較說明",
+      "url": "https://www.cbc.gov.tw/dl-223319-3fd91f02647e4deeb27a0134cb7888ad.html#page=32",
+      "period": "2025 年引 IMF 2025 年 10 月版",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "pli",
+      "title": "中央銀行引世界銀行 ICP 表 4-1 各國物價水準",
+      "url": "https://www.cbc.gov.tw/dl-223344-94284bd715d545f38803aa74c2eebf53.html#page=55",
+      "period": "2021 年基準，2025 年出版",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "icp",
+      "title": "世界銀行 ICP 對實際個人消費與物量、價格的定義",
+      "url": "https://www.worldbank.org/en/brief/2021/04/30/icp2021-concepts-definitions",
+      "period": "2021 年比較期",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "icpdb",
+      "title": "世界銀行 ICP 2021 全球比較資料庫",
+      "url": "https://databank.worldbank.org/ICP-2021-Cycle/id/3a11040d",
+      "period": "2021 年基準，2024 年公布",
+      "kind": "官方原始資料"
+    },
+    {
+      "id": "aic",
+      "title": "依世界銀行 ICP API 重刊的人均實際個人消費表",
+      "url": "https://nationsinquiry.com/datasets/actual-individual-consumption/2021",
+      "period": "2021 年基準；當年國際元",
+      "kind": "資料重刊"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "1950–2022 年日本先起飛，台韓其後追上",
+      "chart": "line",
+      "unit": "每人、固定 2011 年國際元",
+      "note": "三地每年各一筆。日本高速成長期為 1955–1973，台韓追趕期為 1960–1990 年代。1985 廣場協議、1990 前後日本資產泡沫轉折、1997 亞洲金融風暴為讀圖時間點。末年 2022，後圖改用當年美元。",
+      "rows": [
+        {
+          "label": "日本",
+          "value": 3062.0,
+          "period": "1950",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 3389.0,
+          "period": "1951",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 3724.0,
+          "period": "1952",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 3944.0,
+          "period": "1953",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 4116.0,
+          "period": "1954",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 4417.0,
+          "period": "1955",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 4699.0,
+          "period": "1956",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 4999.0,
+          "period": "1957",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 5243.0,
+          "period": "1958",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 5665.0,
+          "period": "1959",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 6354.0,
+          "period": "1960",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 7055.0,
+          "period": "1961",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 7614.0,
+          "period": "1962",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 8176.0,
+          "period": "1963",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 9035.0,
+          "period": "1964",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 9459.0,
+          "period": "1965",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 10370.0,
+          "period": "1966",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 11400.0,
+          "period": "1967",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 12725.0,
+          "period": "1968",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 14145.0,
+          "period": "1969",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 15484.0,
+          "period": "1970",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 16004.0,
+          "period": "1971",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 17110.0,
+          "period": "1972",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 18226.0,
+          "period": "1973",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 17765.0,
+          "period": "1974",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 18082.0,
+          "period": "1975",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 18600.0,
+          "period": "1976",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 19230.0,
+          "period": "1977",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 20060.0,
+          "period": "1978",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 20982.0,
+          "period": "1979",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 21404.0,
+          "period": "1980",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 21924.0,
+          "period": "1981",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 22440.0,
+          "period": "1982",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 22805.0,
+          "period": "1983",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 23548.0,
+          "period": "1984",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 24437.0,
+          "period": "1985",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 24992.0,
+          "period": "1986",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 25904.0,
+          "period": "1987",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 27393.0,
+          "period": "1988",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 28601.0,
+          "period": "1989",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 29949.0,
+          "period": "1990",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 30837.43,
+          "period": "1991",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 30977.81,
+          "period": "1992",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 30920.66,
+          "period": "1993",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 31135.43,
+          "period": "1994",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 31887.28,
+          "period": "1995",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 32784.16,
+          "period": "1996",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 33038.29,
+          "period": "1997",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 32558.19,
+          "period": "1998",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 32394.52,
+          "period": "1999",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 33210.81,
+          "period": "2000",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 33246.39,
+          "period": "2001",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 33195.4,
+          "period": "2002",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 33619.95,
+          "period": "2003",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 34313.56,
+          "period": "2004",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 34857.76,
+          "period": "2005",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 35333.11,
+          "period": "2006",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 35892.71,
+          "period": "2007",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 35496.23,
+          "period": "2008",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 33590.01,
+          "period": "2009",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 35011.4,
+          "period": "2010",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 34979.0,
+          "period": "2011",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 35537.44,
+          "period": "2012",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 36312.35,
+          "period": "2013",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 36440.22,
+          "period": "2014",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 37053.17,
+          "period": "2015",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 37384.56,
+          "period": "2016",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 38078.96,
+          "period": "2017",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 38403.68,
+          "period": "2018",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 38332.94,
+          "period": "2019",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 36826.64,
+          "period": "2020",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 37678.28,
+          "period": "2021",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "日本",
+          "value": 38268.79,
+          "period": "2022",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 998.09,
+          "period": "1950",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 990.77,
+          "period": "1951",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1038.04,
+          "period": "1952",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1316.69,
+          "period": "1953",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1372.68,
+          "period": "1954",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1411.33,
+          "period": "1955",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1381.98,
+          "period": "1956",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1466.77,
+          "period": "1957",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1517.88,
+          "period": "1958",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1555.73,
+          "period": "1959",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1547.69,
+          "period": "1960",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1605.85,
+          "period": "1961",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1620.49,
+          "period": "1962",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1720.82,
+          "period": "1963",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1834.98,
+          "period": "1964",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 1917.43,
+          "period": "1965",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 2093.89,
+          "period": "1966",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 2232.05,
+          "period": "1967",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 2468.48,
+          "period": "1968",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 2764.15,
+          "period": "1969",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 2974.81,
+          "period": "1970",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 3221.67,
+          "period": "1971",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 3387.89,
+          "period": "1972",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 3822.05,
+          "period": "1973",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 4112.6,
+          "period": "1974",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 4362.01,
+          "period": "1975",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 4855.94,
+          "period": "1976",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 5367.79,
+          "period": "1977",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 5856.5,
+          "period": "1978",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 6265.89,
+          "period": "1979",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 6064.04,
+          "period": "1980",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 6398.85,
+          "period": "1981",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 6821.47,
+          "period": "1982",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 7611.73,
+          "period": "1983",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 8303.52,
+          "period": "1984",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 8859.36,
+          "period": "1985",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 9756.21,
+          "period": "1986",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 10864.97,
+          "period": "1987",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 12039.95,
+          "period": "1988",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 12759.49,
+          "period": "1989",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 13874.0,
+          "period": "1990",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 15056.16,
+          "period": "1991",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 15712.0,
+          "period": "1992",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 16503.43,
+          "period": "1993",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 17720.4,
+          "period": "1994",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 19089.3,
+          "period": "1995",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 20204.56,
+          "period": "1996",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 21055.95,
+          "period": "1997",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 19624.69,
+          "period": "1998",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 21540.69,
+          "period": "1999",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 23108.02,
+          "period": "2000",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 23804.44,
+          "period": "2001",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 25250.64,
+          "period": "2002",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 25679.25,
+          "period": "2003",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 26646.5,
+          "period": "2004",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 27443.28,
+          "period": "2005",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 28516.48,
+          "period": "2006",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 29716.57,
+          "period": "2007",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 30117.73,
+          "period": "2008",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 29967.56,
+          "period": "2009",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 31537.77,
+          "period": "2010",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 32225.0,
+          "period": "2011",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 32826.48,
+          "period": "2012",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 33711.66,
+          "period": "2013",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 34573.09,
+          "period": "2014",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 35357.52,
+          "period": "2015",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 36255.24,
+          "period": "2016",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 37296.05,
+          "period": "2017",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 38214.33,
+          "period": "2018",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 38935.99,
+          "period": "2019",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 38606.98,
+          "period": "2020",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 40277.95,
+          "period": "2021",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "南韓",
+          "value": 41320.9,
+          "period": "2022",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1460.0,
+          "period": "1950",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1513.0,
+          "period": "1951",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1639.0,
+          "period": "1952",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1728.0,
+          "period": "1953",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1825.0,
+          "period": "1954",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1895.0,
+          "period": "1955",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1926.0,
+          "period": "1956",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 1997.0,
+          "period": "1957",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2056.0,
+          "period": "1958",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2118.0,
+          "period": "1959",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2157.0,
+          "period": "1960",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2228.0,
+          "period": "1961",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2326.0,
+          "period": "1962",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2463.0,
+          "period": "1963",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2676.0,
+          "period": "1964",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 2885.0,
+          "period": "1965",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 3054.0,
+          "period": "1966",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 3300.0,
+          "period": "1967",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 3484.0,
+          "period": "1968",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 3720.0,
+          "period": "1969",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 4044.0,
+          "period": "1970",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 4470.0,
+          "period": "1971",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 4962.0,
+          "period": "1972",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 5496.0,
+          "period": "1973",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 5455.0,
+          "period": "1974",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 5614.0,
+          "period": "1975",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 6245.0,
+          "period": "1976",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 6752.0,
+          "period": "1977",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 7519.0,
+          "period": "1978",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 7967.0,
+          "period": "1979",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 8384.0,
+          "period": "1980",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 8749.0,
+          "period": "1981",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 8910.0,
+          "period": "1982",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 9530.0,
+          "period": "1983",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 10394.0,
+          "period": "1984",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 10779.0,
+          "period": "1985",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 11918.0,
+          "period": "1986",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 13705.0,
+          "period": "1987",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 14183.0,
+          "period": "1988",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 15203.0,
+          "period": "1989",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 15841.0,
+          "period": "1990",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 16934.81,
+          "period": "1991",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 18101.33,
+          "period": "1992",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 19087.6,
+          "period": "1993",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 20269.27,
+          "period": "1994",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 21329.69,
+          "period": "1995",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 22390.05,
+          "period": "1996",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 23437.77,
+          "period": "1997",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 24131.22,
+          "period": "1998",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 25471.78,
+          "period": "1999",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 26787.45,
+          "period": "2000",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 26203.98,
+          "period": "2001",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 27425.81,
+          "period": "2002",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 28348.85,
+          "period": "2003",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 29975.14,
+          "period": "2004",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 31374.45,
+          "period": "2005",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 32867.37,
+          "period": "2006",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 34761.31,
+          "period": "2007",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 34762.37,
+          "period": "2008",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 33974.45,
+          "period": "2009",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 37385.49,
+          "period": "2010",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 38565.0,
+          "period": "2011",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 39291.18,
+          "period": "2012",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 40140.73,
+          "period": "2013",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 41930.84,
+          "period": "2014",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 42438.46,
+          "period": "2015",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 43262.19,
+          "period": "2016",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 44618.29,
+          "period": "2017",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 45817.94,
+          "period": "2018",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 47200.25,
+          "period": "2019",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 48779.44,
+          "period": "2020",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 51943.88,
+          "period": "2021",
+          "source": "mpdcsv"
+        },
+        {
+          "label": "台灣",
+          "value": 53142.98,
+          "period": "2022",
+          "source": "mpdcsv"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "2025 年台灣名目人均 GDP 居三地之首，2026 年台韓估值接近",
+      "chart": "line",
+      "unit": "每人、當年美元",
+      "note": "IMF 2026 年 10 月版，2022–2025 年資料與 2026 年預估。這段名目線未接到前圖固定價格的實質線。",
+      "rows": [
+        {
+          "label": "台灣",
+          "period": "2022",
+          "value": 32909,
+          "source": "weo"
+        },
+        {
+          "label": "台灣",
+          "period": "2023",
+          "value": 32339,
+          "source": "weo"
+        },
+        {
+          "label": "台灣",
+          "period": "2024",
+          "value": 34252,
+          "source": "weo"
+        },
+        {
+          "label": "台灣",
+          "period": "2025",
+          "value": 39512,
+          "source": "weo"
+        },
+        {
+          "label": "台灣",
+          "period": "2026",
+          "value": 43951,
+          "source": "weo"
+        },
+        {
+          "label": "日本",
+          "period": "2022",
+          "value": 35542,
+          "source": "weo"
+        },
+        {
+          "label": "日本",
+          "period": "2023",
+          "value": 35260,
+          "source": "weo"
+        },
+        {
+          "label": "日本",
+          "period": "2024",
+          "value": 33962,
+          "source": "weo"
+        },
+        {
+          "label": "日本",
+          "period": "2025",
+          "value": 36119,
+          "source": "weo"
+        },
+        {
+          "label": "日本",
+          "period": "2026",
+          "value": 35400,
+          "source": "weo"
+        },
+        {
+          "label": "南韓",
+          "period": "2022",
+          "value": 34888,
+          "source": "weo"
+        },
+        {
+          "label": "南韓",
+          "period": "2023",
+          "value": 35658,
+          "source": "weo"
+        },
+        {
+          "label": "南韓",
+          "period": "2024",
+          "value": 36343,
+          "source": "weo"
+        },
+        {
+          "label": "南韓",
+          "period": "2025",
+          "value": 36408,
+          "source": "weo"
+        },
+        {
+          "label": "南韓",
+          "period": "2026",
+          "value": 43512,
+          "source": "weo"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "換算本地購買力後，2026 年台灣人均產出的領先幅度更大",
+      "unit": "每人、當年國際元",
+      "note": "IMF 同一版、同一年度 PPPPC，四捨五入；反映整體產出。",
+      "rows": [
+        {
+          "label": "台灣",
+          "value": 103743,
+          "source": "weo",
+          "period": "2026 年估計"
+        },
+        {
+          "label": "日本",
+          "value": 59712,
+          "source": "weo",
+          "period": "2026 年估計"
+        },
+        {
+          "label": "南韓",
+          "value": 70251,
+          "source": "weo",
+          "period": "2026 年估計"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "每百元所得面 GDP 中，約 41 元是員工報酬",
+      "unit": "%",
+      "note": "四項取相同所得面 GDP 為分母，四捨五入。",
+      "rows": [
+        {
+          "label": "受僱報酬",
+          "value": 41.27,
+          "source": "tab",
+          "period": "2025 年初步值"
+        },
+        {
+          "label": "營業盈餘",
+          "value": 38.19,
+          "source": "tab",
+          "period": "2025 年初步值"
+        },
+        {
+          "label": "固定資本消耗",
+          "value": 16.07,
+          "source": "tab",
+          "period": "2025 年初步值"
+        },
+        {
+          "label": "生產及進口稅淨額",
+          "value": 4.46,
+          "source": "tab",
+          "period": "2025 年初步值"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "同為一戶，收入最高與最低五分組的平均可支配所得差約六倍",
+      "unit": "每戶年均新台幣元",
+      "note": "依戶所得分組，每組約五分之一戶數，組內顯示平均所得。",
+      "rows": [
+        {
+          "label": "最低組",
+          "value": 397191,
+          "source": "survey",
+          "period": "2025 年"
+        },
+        {
+          "label": "次低組",
+          "value": 726390,
+          "source": "survey",
+          "period": "2025 年"
+        },
+        {
+          "label": "中間組",
+          "value": 1043274,
+          "source": "survey",
+          "period": "2025 年"
+        },
+        {
+          "label": "次高組",
+          "value": 1435638,
+          "source": "survey",
+          "period": "2025 年"
+        },
+        {
+          "label": "最高組",
+          "value": 2449344,
+          "source": "survey",
+          "period": "2025 年"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "把公共教育醫療算進來，台灣 2021 年平均實際個人消費也較高",
+      "unit": "每人、當年國際元",
+      "note": "全球 ICP 基準年，同口徑的每人實際個人消費量；取至整數。",
+      "rows": [
+        {
+          "label": "台灣",
+          "value": 33061,
+          "source": "aic",
+          "period": "2021 年"
+        },
+        {
+          "label": "日本",
+          "value": 29637,
+          "source": "aic",
+          "period": "2021 年"
+        },
+        {
+          "label": "南韓",
+          "value": 25885,
+          "source": "aic",
+          "period": "2021 年"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "同一組個人消費品與服務在三地的價格不同",
+      "unit": "物價指數，全球平均＝100",
+      "note": "這個指標是價格，不是人均支出或購買數量。",
+      "rows": [
+        {
+          "label": "台灣",
+          "value": 82.7,
+          "source": "pli",
+          "period": "2021 年"
+        },
+        {
+          "label": "日本",
+          "value": 142.8,
+          "source": "pli",
+          "period": "2021 年"
+        },
+        {
+          "label": "南韓",
+          "value": 121.1,
+          "source": "pli",
+          "period": "2021 年"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "人均 GDP",
+      "value": 1234490,
+      "unit": "新台幣",
+      "period": "2025 年修訂",
+      "source": "tab",
+      "note": "國內生產每人平均"
+    },
+    {
+      "label": "人均 GNI",
+      "value": 1270769,
+      "unit": "新台幣",
+      "period": "2025 年修訂",
+      "source": "tab",
+      "note": "居民初次所得含跨境淨額"
+    },
+    {
+      "label": "平均每戶可支配所得",
+      "value": 1210367,
+      "unit": "新台幣",
+      "period": "2025 年",
+      "source": "survey",
+      "note": "每戶"
+    },
+    {
+      "label": "每戶可支配所得中位數",
+      "value": 1017802,
+      "unit": "新台幣",
+      "period": "2025 年",
+      "source": "survey",
+      "note": "每戶"
+    },
+    {
+      "label": "平均每人可支配所得",
+      "value": 450000,
+      "unit": "新台幣",
+      "period": "2025 年",
+      "source": "hh",
+      "note": "發布稿四捨五入"
+    },
+    {
+      "label": "每人可支配所得中位數",
+      "value": 367000,
+      "unit": "新台幣",
+      "period": "2025 年",
+      "source": "hh",
+      "note": "發布稿四捨五入"
+    },
+    {
+      "label": "最高與最低五分組平均之比（按戶）",
+      "value": 6.17,
+      "unit": "倍",
+      "period": "2025 年",
+      "source": "hh",
+      "note": "戶可支配所得"
+    },
+    {
+      "label": "最高與最低五分組平均之比（按人）",
+      "value": 3.73,
+      "unit": "倍",
+      "period": "2025 年",
+      "source": "hh",
+      "note": "每人可支配所得"
+    },
+    {
+      "label": "受僱報酬名目年增",
+      "value": 6.15,
+      "unit": "%",
+      "period": "2025 年初步",
+      "source": "tab",
+      "note": "所得面"
+    },
+    {
+      "label": "所得面 GDP 名目年增",
+      "value": 10.66,
+      "unit": "%",
+      "period": "2025 年初步",
+      "source": "tab",
+      "note": "所得面"
+    },
+    {
+      "label": "台灣人均 GDP 預測",
+      "value": 45332,
+      "unit": "美元",
+      "period": "2026 年 8 月估 2026",
+      "source": "hh",
+      "note": "舊版"
+    },
+    {
+      "label": "台灣人均 GDP 預測",
+      "value": 49874,
+      "unit": "美元",
+      "period": "2026 年 8 月估 2027",
+      "source": "hh",
+      "note": "舊版"
+    },
+    {
+      "label": "台灣人均 GDP 預測",
+      "value": 46767,
+      "unit": "美元",
+      "period": "2026 年 11 月估 2026",
+      "source": "nov",
+      "note": "新版"
+    },
+    {
+      "label": "台灣實質 GDP 增長",
+      "value": 13.28,
+      "unit": "%",
+      "period": "2026 年 11 月估 2026",
+      "source": "nov",
+      "note": "全年預測"
+    },
+    {
+      "label": "台灣實質 GDP 增長",
+      "value": 6.51,
+      "unit": "%",
+      "period": "2026 年 11 月估 2027",
+      "source": "nov",
+      "note": "全年預測"
+    },
+    {
+      "label": "台灣人均 GDP",
+      "value": 47414,
+      "unit": "當年美元",
+      "period": "2027 年",
+      "source": "weo",
+      "note": "IMF 2026 年 10 月版，同一版比較"
+    },
+    {
+      "label": "台灣人均 GDP",
+      "value": 36619,
+      "unit": "當年國際元",
+      "period": "2010 年",
+      "source": "weo",
+      "note": "IMF 2026 年 10 月版，同一版比較"
+    },
+    {
+      "label": "日本人均 GDP",
+      "value": 36620,
+      "unit": "當年美元",
+      "period": "2027 年",
+      "source": "weo",
+      "note": "IMF 2026 年 10 月版，同一版比較"
+    },
+    {
+      "label": "日本人均 GDP",
+      "value": 34724,
+      "unit": "當年國際元",
+      "period": "2010 年",
+      "source": "weo",
+      "note": "IMF 2026 年 10 月版，同一版比較"
+    },
+    {
+      "label": "南韓人均 GDP",
+      "value": 49277,
+      "unit": "當年美元",
+      "period": "2027 年",
+      "source": "weo",
+      "note": "IMF 2026 年 10 月版，同一版比較"
+    },
+    {
+      "label": "南韓人均 GDP",
+      "value": 32202,
+      "unit": "當年國際元",
+      "period": "2010 年",
+      "source": "weo",
+      "note": "IMF 2026 年 10 月版，同一版比較"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "五萬美元是已公布的實績嗎？",
+      "finding": "主計總處 8 月與 11 月預測跨過門檻，實際值尚須待全年國民帳。",
+      "changed": true,
+      "checked": [
+        "nov",
+        "hh",
+        "tab"
+      ]
+    },
+    {
+      "question": "日本與四小龍應如何放在共同時間軸？",
+      "finding": "取得三地完整 219 筆逐年資料，確認同為固定 2011 年國際元，末年 2022。核實早期日本與後起四地分類。",
+      "changed": true,
+      "checked": [
+        "mpd",
+        "mpdcsv",
+        "miracle",
+        "mof"
+      ]
+    },
+    {
+      "question": "國民帳如何銜接台灣家庭可支配所得？",
+      "finding": "以所得面構成、人均 GDP/GNI 對照家庭調查及五分組，無法由產出推定每戶收入。",
+      "changed": true,
+      "checked": [
+        "tab",
+        "acc",
+        "hh",
+        "survey"
+      ]
+    },
+    {
+      "question": "最新 IMF 同版數字支持台灣明年領先日韓嗎？",
+      "finding": "下載 Countries 表並核對 SHA-256；10 月版估 2027 南韓超過台灣，台灣本地新版估值不能混用。",
+      "changed": true,
+      "checked": [
+        "weo",
+        "mirror",
+        "nov"
+      ]
+    },
+    {
+      "question": "用家庭實際消費與本地物價反查會推翻結論嗎？",
+      "finding": "ICP 的實際個人消費與物價水準是不同量。2021 台灣 AIC 較高，仍無法排列典型家庭財富。",
+      "changed": false,
+      "checked": [
+        "icp",
+        "icpdb",
+        "aic",
+        "pli"
+      ]
+    },
+    {
+      "question": "改以固定價歷史資料及官方所得面原表重核，是否仍成立？",
+      "finding": "歷史資料方法與三地的共同末年一致。原表可逐項核對 41.27% 與同年家庭平均、中位數；版本、匯率與家庭分母的結論穩定。",
+      "changed": false,
+      "checked": [
+        "owid",
+        "tab",
+        "survey",
+        "cbc"
+      ]
+    }
+  ],
+  "status": "converged",
+  "as_of": "2026-12-03",
+  "elapsed_seconds": 578,
+  "timing_note": "本篇單獨計時，自讀取來稿至草稿驗證前，包含查閱原件、核算與撰稿的實際經過時間。"
+}

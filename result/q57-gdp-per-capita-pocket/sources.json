@@ -1,0 +1,121 @@
+[
+  {
+    "id": "nov",
+    "title": "主計總處 2026 年 11 月國民所得統計及預測",
+    "url": "https://www.stat.gov.tw/News_Content.aspx?n=3703&s=236908",
+    "period": "2026-11-27",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "tab",
+    "title": "主計總處記者會原附表，主要指標與 GDP 所得面構成表 7",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236908/newstotal11511.pdf#page=29",
+    "period": "2026-11-27，2024 修訂、2025 初步與 2026–2027 預測",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "acc",
+    "title": "主計總處國民所得統計摘要，所得與儲蓄及國內生產成本構成",
+    "url": "https://www.stat.gov.tw/News_Content.aspx?n=2676&s=236899",
+    "period": "2026 年 11 月版",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "hh",
+    "title": "主計總處 114 年家庭收支調查發布與 115 年 8 月經濟預測",
+    "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236591",
+    "period": "2026-08-14，調查年度 2025",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "survey",
+    "title": "主計總處 114 年家庭收支調查報告，含分位與抽樣誤差",
+    "url": "https://srda.sinica.edu.tw/file/de2c99c1-7989-4555-b037-ff1cf516dc56#page=86",
+    "period": "2025 年全年",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "weo",
+    "title": "IMF 世界經濟展望全資料下載，Countries 表 NGDPDPC 與 PPPPC",
+    "url": "https://data.imf.org/Datasets/WEO",
+    "period": "2026 年 10 月版；文中美元取整",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "mirror",
+    "title": "IMF 原始工作簿留存版與來源、SHA-256 下載紀錄",
+    "url": "https://github.com/Teal-Insights/debt-projection-tool-v2/blob/main/docs/weo-2026-10/council-plan/accepted-plan.md",
+    "period": "2026-10-16，核對原始活頁簿雜湊",
+    "kind": "資料留存與重算"
+  },
+  {
+    "id": "mpd",
+    "title": "格羅寧根大學 Maddison Project Database 2023",
+    "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023?lang=en&trk=article-ssr-frontend-pulse_little-text-block",
+    "period": "2024 年發布，涵蓋至 2022 年",
+    "kind": "學術原始資料"
+  },
+  {
+    "id": "mpdcsv",
+    "title": "Maddison Project 2023 原始檔的逐年 CSV 轉檔",
+    "url": "https://github.com/datasets/gdp-per-capita-long-run",
+    "period": "1950–2022 年台灣、日本及南韓",
+    "kind": "公開資料轉檔"
+  },
+  {
+    "id": "owid",
+    "title": "Our World in Data 核對固定國際元、成長率與基準年方法",
+    "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database?overlay=download-data",
+    "period": "Maddison 2023，2011 年價格",
+    "kind": "學術資料重刊"
+  },
+  {
+    "id": "miracle",
+    "title": "世界銀行《東亞奇蹟》研究全文",
+    "url": "https://documents1.worldbank.org/curated/en/975081468244550798/pdf/multi-page.pdf#page=16",
+    "period": "1993 年",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "mof",
+    "title": "日本財務省對四小龍及亞洲金融風暴的回顧",
+    "url": "https://www.mof.go.jp/english/about_mof/councils/customs_foreign_exchange/report/e1a703c.htm",
+    "period": "1998 年",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "cbc",
+    "title": "中央銀行對 IMF 名目美元與購買力平價比較說明",
+    "url": "https://www.cbc.gov.tw/dl-223319-3fd91f02647e4deeb27a0134cb7888ad.html#page=32",
+    "period": "2025 年引 IMF 2025 年 10 月版",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "pli",
+    "title": "中央銀行引世界銀行 ICP 表 4-1 各國物價水準",
+    "url": "https://www.cbc.gov.tw/dl-223344-94284bd715d545f38803aa74c2eebf53.html#page=55",
+    "period": "2021 年基準，2025 年出版",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "icp",
+    "title": "世界銀行 ICP 對實際個人消費與物量、價格的定義",
+    "url": "https://www.worldbank.org/en/brief/2021/04/30/icp2021-concepts-definitions",
+    "period": "2021 年比較期",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "icpdb",
+    "title": "世界銀行 ICP 2021 全球比較資料庫",
+    "url": "https://databank.worldbank.org/ICP-2021-Cycle/id/3a11040d",
+    "period": "2021 年基準，2024 年公布",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "aic",
+    "title": "依世界銀行 ICP API 重刊的人均實際個人消費表",
+    "url": "https://nationsinquiry.com/datasets/actual-individual-consumption/2021",
+    "period": "2021 年基準；當年國際元",
+    "kind": "資料重刊"
+  }
+]

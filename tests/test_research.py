@@ -91,6 +91,21 @@ def review():
 
 
 class ResearchTests(unittest.TestCase):
+    def test_annual_line_uses_the_observations_in_the_table(self):
+        report = draft()
+        figure = report["figures"][0]
+        base = figure["rows"][0]
+        figure.update(chart="line", rows=[
+            dict(base, label="甲", period=str(year), value=value)
+            for year, value in [(2004, 1), (2000, 1), (2001, 2)]
+        ])
+        output = render(report)
+        self.assertRegex(output, r'<path [^>]*d="M[\d.,]+ L[\d.,]+ M[\d.,]+"/>')
+        self.assertIn('<td>2004</td>', output)
+        figure["rows"].append(figure["rows"][0])
+        with self.assertRaisesRegex(ValueError, "Duplicate year"):
+            render(report)
+
     def test_receipts_cannot_be_forged_by_model_text(self):
         o = {
             "status": "completed",

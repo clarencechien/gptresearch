@@ -1,0 +1,11 @@
+{
+  "input": "q57-gdp-per-capita-pocket.md",
+  "input_sha256": "77df5b2083e0cab55c207854a897271bb6da0cc4f7343d97862297fb2bc1d5ad",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "converged",
+  "finished_at": "2026-12-03T10:18:14+00:00",
+  "active_seconds": 578,
+  "batch": 1,
+  "next_review_at": null
+}

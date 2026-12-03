@@ -141,6 +141,64 @@ def graph(rows):
     )
 
 
+def annual_lines(rows):
+    series = {}
+    for row in rows:
+        year, value = str(row["period"]), row["value"]
+        if len(year) != 4 or not year.isascii() or not year.isdigit():
+            raise ValueError("Line charts need four-digit years")
+        if type(value) not in (int, float) or not math.isfinite(value):
+            raise ValueError("Line charts need finite numeric observations")
+        points = series.setdefault(row["label"], {})
+        if int(year) in points:
+            raise ValueError("Duplicate year in a line chart series")
+        points[int(year)] = value
+
+    first = min(min(points) for points in series.values())
+    last = max(max(points) for points in series.values())
+    low = min(0, min(min(points.values()) for points in series.values()))
+    high = max(0, max(max(points.values()) for points in series.values()))
+    step_size = (high - low or 1) / 4
+    magnitude = 10 ** math.floor(math.log10(step_size))
+    step = next(n * magnitude for n in (1, 2, 5, 10) if n * magnitude >= step_size)
+    bottom = math.floor(low / step)
+    top = max(bottom + 1, math.ceil(high / step))
+    def xpos(year):
+        return 68 + 269 * (year - first) / (last - first or 1)
+
+    def ypos(value):
+        return 169 - 154 * (value / step - bottom) / (top - bottom)
+
+    parts = [f'<svg role="img" aria-label="年度趨勢，詳細值見下方表格" viewBox="0 0 360 {201 + 22 * len(series)}">']
+    for tick in range(bottom, top + 1):
+        value = tick * step
+        y = ypos(value)
+        parts.append(f'<line class="wire" x1="68" x2="337" y1="{y:.1f}" y2="{y:.1f}"/>')
+        parts.append(f'<text text-anchor="end" x="64" y="{y+5:.1f}">{value:g}</text>')
+    years = {first, last}
+    if last - first >= 4:
+        years.add((first + last) // 2)
+    for year in sorted(years):
+        parts.append(f'<text text-anchor="middle" x="{xpos(year):.1f}" y="189">{year}</text>')
+
+    styles = (("accent", "none"), ("alt", "7 3"), ("ink", "2 3"))
+    for index, (name, points) in enumerate(series.items()):
+        color, dash = styles[index % len(styles)]
+        stroke = f'stroke="var(--{color})" stroke-width="2.5" stroke-dasharray="{dash}"'
+        path = []
+        for year, value in sorted(points.items()):
+            x, y = xpos(year), ypos(value)
+            command = "L" if year - 1 in points else "M"
+            path.append(f"{command}{x:.1f},{y:.1f}")
+            if year - 1 not in points and year + 1 not in points:
+                parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2" fill="var(--{color})"/>')
+        parts.append(f'<path fill="none" {stroke} d="{" ".join(path)}"/>')
+        y = 205 + 22 * index
+        parts.append(f'<line {stroke} x1="68" x2="102" y1="{y}" y2="{y}"/>')
+        parts.append(f'<text x="109" y="{y + 5}">{esc(name)}</text>')
+    return "".join(parts) + "</svg>"
+
+
 def render(r):
     sources = validate(r)
 
@@ -223,17 +281,19 @@ def render(r):
         )
         if type(section) != int or not 0 <= section < len(figures):
             raise ValueError("Invalid figure section")
-        plot, numeric = graph(f["rows"])
+        if f.get("chart") == "line":
+            plot = annual_lines(f["rows"])
+            description = "各線按年比較，單位："
+        else:
+            plot, numeric = graph(f["rows"])
+            description = "條長對應數值，單位：" if numeric else "方框列出各項對應關係，口徑："
         rows = [dict(x, unit=f["unit"]) for x in f["rows"]]
         allrows += rows
         figures[section].append(
             "<figure><h3>"
             + esc(f["title"])
             + '</h3><div class="legend">'
-            + esc(
-                ("條長對應數值，單位：" if numeric else "方框列出各項對應關係，口徑：")
-                + f["unit"]
-            )
+            + esc(description + f["unit"])
             + "</div>"
             + plot
             + "<figcaption>"

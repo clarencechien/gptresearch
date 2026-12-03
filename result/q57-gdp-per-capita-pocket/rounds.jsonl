@@ -1,0 +1,6 @@
+{"question": "五萬美元是已公布的實績嗎？", "finding": "主計總處 8 月與 11 月預測跨過門檻，實際值尚須待全年國民帳。", "changed": true, "checked": ["nov", "hh", "tab"]}
+{"question": "日本與四小龍應如何放在共同時間軸？", "finding": "取得三地完整 219 筆逐年資料，確認同為固定 2011 年國際元，末年 2022。核實早期日本與後起四地分類。", "changed": true, "checked": ["mpd", "mpdcsv", "miracle", "mof"]}
+{"question": "國民帳如何銜接台灣家庭可支配所得？", "finding": "以所得面構成、人均 GDP/GNI 對照家庭調查及五分組，無法由產出推定每戶收入。", "changed": true, "checked": ["tab", "acc", "hh", "survey"]}
+{"question": "最新 IMF 同版數字支持台灣明年領先日韓嗎？", "finding": "下載 Countries 表並核對 SHA-256；10 月版估 2027 南韓超過台灣，台灣本地新版估值不能混用。", "changed": true, "checked": ["weo", "mirror", "nov"]}
+{"question": "用家庭實際消費與本地物價反查會推翻結論嗎？", "finding": "ICP 的實際個人消費與物價水準是不同量。2021 台灣 AIC 較高，仍無法排列典型家庭財富。", "changed": false, "checked": ["icp", "icpdb", "aic", "pli"]}
+{"question": "改以固定價歷史資料及官方所得面原表重核，是否仍成立？", "finding": "歷史資料方法與三地的共同末年一致。原表可逐項核對 41.27% 與同年家庭平均、中位數；版本、匯率與家庭分母的結論穩定。", "changed": false, "checked": ["owid", "tab", "survey", "cbc"]}
