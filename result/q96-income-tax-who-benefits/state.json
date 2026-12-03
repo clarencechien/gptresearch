@@ -1,0 +1,11 @@
+{
+  "input": "q96-income-tax-who-benefits.md",
+  "input_sha256": "f1c3dca787a0284b5d5719498d5caccc12be048f4f00a342e2505c7c36505466",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-03T05:31:52+00:00",
+  "active_seconds": 345,
+  "batch": 1,
+  "next_review_at": "2026-12-10T05:31:52+00:00"
+}

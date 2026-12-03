@@ -1,0 +1,128 @@
+[
+  {
+    "id": "announce",
+    "title": "財政部公告 115 年度每人基本生活費及整套措施估算",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=eaa048b49f3e42b6a31f9851fc907866",
+    "period": "2026 年 12 月 1 日財政部預估",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "threshold",
+    "title": "行政院公報所載財政部 115 年度免稅額、扣除額及累進級距公告",
+    "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031224/ch04/type3/gov30/num12/Eg.pdf#page=1",
+    "period": "2025-11-27 公告，適用 2026 所得年度",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "cpi",
+    "title": "財政部賦稅署的物價連動門檻與家庭案例",
+    "url": "https://www.dot.gov.tw/singlehtml/ch26?cntId=cf5db69f558d42409aa56c70838e8802",
+    "period": "2025-11-27，2026 所得年度調整",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "year116",
+    "title": "財政部公告 116 年度免稅額、扣除額及課稅級距",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=96d53b8c8d8b4d16954e5d2ffb460107",
+    "period": "2026-12-01，適用 2027 所得年度",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "law",
+    "title": "全國法規資料庫《所得稅法》第 17、71、126 條",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
+    "period": "查至 2026-12-03",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "filing",
+    "title": "財政部稅務入口網第 1303 題，免辦申報與請求退稅",
+    "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/file-procedure/08bWWON",
+    "period": "查至 2026-12-03",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "child",
+    "title": "財政部公布未成年子女免稅額加成及估計受益人數",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3a10a68d1d1043aaacdf9712098b0135",
+    "period": "2026 年 9 月，2026 所得年度適用",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "net",
+    "title": "財政資訊中心表 69，按所得淨額級距統計",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_69.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定統計",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "reg",
+    "title": "財政資訊中心表 60-1，申報、核定與補退案件",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_60-1.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定統計",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "dec",
+    "title": "財政資訊中心表 6-3-1，一般應納稅額十分位",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_6-3-1.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定統計",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "div",
+    "title": "財政資訊中心表 6A-3-1，加計分開計稅股利與抵減後稅負",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_6A-3-1.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定統計",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "sim",
+    "title": "財政資訊中心表 73-3-1，同戶套用兩套扣免額",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_73-3-1.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定統計",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "ded",
+    "title": "財政資訊中心表 40-3-1，各分位列報基本生活費差額戶數",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_40-3-1.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定統計",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "stats",
+    "title": "財政部統計處，近年綜合所得稅走勢及申報概況",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=ef87690da6d642a19f5de63b3def86c4",
+    "period": "2026-10-27，含 2024 所得年度",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "cal",
+    "title": "財政資訊中心，初步核定與核定專冊發布時程",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/ISA-index.html",
+    "period": "查至 2026-12-03",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "hh",
+    "title": "主計總處，114 年家庭收支調查統計",
+    "url": "https://www.stat.gov.tw/News_Content.aspx?n=3703&s=236591",
+    "period": "2025 年家庭收支，2026-08-14 發布",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "oecd",
+    "title": "經濟合作暨發展組織《2026 薪資課稅》總覽",
+    "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html",
+    "period": "2025 年資料，2026 年出版",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "media",
+    "title": "中央社，財部公告基本生活費增加 7,000 元",
+    "url": "https://www.cna.com.tw/news/ahel/202612010231.aspx",
+    "period": "2026-12-01",
+    "kind": "具名媒體轉述"
+  }
+]

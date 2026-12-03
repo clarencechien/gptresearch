@@ -1,0 +1,6 @@
+{"question": "Q96-1｜同頁新聞標題的四個數字是否同一項政策？", "finding": "開啟 12 月 1 日財政部公告及公報；確認基本生活費單項 18 億元、其餘 215 億元，釐清 2027 年 5 月申報的是 2026 所得。", "changed": true, "checked": ["announce", "threshold"]}
+{"question": "Q96-2｜能不能直接點算免稅戶與最高一成稅額？", "finding": "查財資中心初步核定專冊，表 69 得淨額為零戶數；表 6 與 6A 揭示一般、含股利及抵減後三種不同占比。", "changed": true, "checked": ["net", "dec", "div"]}
+{"question": "Q96-3｜過去有沒有比原稅額分布更接近政策分配的資料？", "finding": "表 73 用同批戶套用兩套扣免額，最高一成占差額 44.63%；表 40 的基本生活費差額列報戶數以第八分位最多。", "changed": true, "checked": ["sim", "ded"]}
+{"question": "Q96-4｜租屋、育兒與免辦申報會不會改變單身門檻的解讀？", "finding": "查修法、第 1303 題及官方家庭案例，分開處理戶內可比較扣除額、未成年子女加成、租金排除與退稅。", "changed": false, "checked": ["law", "child", "filing", "cpi"]}
+{"question": "Q96-5｜其他官方統計能不能反駁或補出減稅分布？", "finding": "統計處以申報戶說明 45%；表 60 的不退不補另有其數。主計總處家戶調查與 OECD 稅楔有不同分母，均不能補 2026 分位差額。", "changed": false, "checked": ["stats", "reg", "hh", "oecd"]}
+{"question": "Q96-6｜2027 年對帳能看哪一個所得年度？", "finding": "比對同日另一份公告與專冊發布時程，確認 2027 年度扣免額沒有再調、2026 所得尚未申報。未查得當年減稅分布，保留待補。", "changed": false, "checked": ["year116", "cal", "announce", "sim"]}
