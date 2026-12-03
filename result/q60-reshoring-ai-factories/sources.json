@@ -1,0 +1,149 @@
+[
+  {
+    "id": "O",
+    "title": "經濟部統計處 115 年 10 月外銷訂單統計（統計資訊網發布目錄）",
+    "url": "https://www.stat.gov.tw/News.aspx?_CSN=123&n=3635&sms=10980",
+    "period": "2026-11-20 發布，2026 年 10 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "P",
+    "title": "經濟部 115 年 9 月外銷訂單統計附件，表 2 與表 11",
+    "url": "https://mnscdn.moea.gov.tw/MNS/populace/news/wHandNews_File.ashx?file_id=128240#page=25",
+    "period": "2020–2025 全年及 2025 年 10 月修訂數",
+    "kind": "經濟部原表"
+  },
+  {
+    "id": "M",
+    "title": "Maerino 整理的台灣外銷訂單海外生產比分項",
+    "url": "https://maerino.com/data-finder/taiwan_electronics/taiwan-trade-orders-overseas",
+    "period": "2026 年 10 月",
+    "kind": "逐月分貨品數列，作為當月表 11 的轉錄"
+  },
+  {
+    "id": "T",
+    "title": "經濟部 10 月外銷訂單總額公告（玉山證券轉載）",
+    "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7BB8CA89C3-E940-40CC-B409-DF11671499EF%7D",
+    "period": "2026 年 10 月",
+    "kind": "機關公告轉載"
+  },
+  {
+    "id": "F",
+    "title": "中央社引述經濟部公布的十月資通訊及電子訂單金額",
+    "url": "https://focustaiwan.tw/business/202611200021",
+    "period": "2026-11-20，2026 年 10 月",
+    "kind": "發布會報導"
+  },
+  {
+    "id": "DR",
+    "title": "財訊快報引述經濟部十月海外生產比",
+    "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2448262002",
+    "period": "2026 年 10 月",
+    "kind": "即時報導"
+  },
+  {
+    "id": "A",
+    "title": "經濟部統計處 115 年外銷訂單海外生產實況調查",
+    "url": "https://mnscdn.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123175",
+    "period": "2026-06-30 發布，調查 2025 全年",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "C",
+    "title": "中央社報導經濟部實況調查的廠商分母與各地比率",
+    "url": "https://www.cna.com.tw/news/afe/202606300269.aspx",
+    "period": "2025 全年",
+    "kind": "發布會報導"
+  },
+  {
+    "id": "TS",
+    "title": "台積電 2026 年第三季法說逐字稿，第 5 頁",
+    "url": "https://investor.tsmc.com/japanese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=5",
+    "period": "2026-10-15；含 2025 年第四季起量產情形",
+    "kind": "企業一手揭露"
+  },
+  {
+    "id": "W",
+    "title": "緯穎 2025 年報，致股東報告及營運概況",
+    "url": "https://www.wiwynn.com/hubfs/Investors/Shareholders_Services/2026_Annual_Report_EN.pdf#page=5",
+    "period": "2025 年度，2026 年公布",
+    "kind": "企業年報"
+  },
+  {
+    "id": "TX",
+    "title": "緯穎德州廠啟用公告與首次出貨進度",
+    "url": "https://www.wiwynn.com/news/wiwynn-strengthens-global-supply-chain-resilience-with-grand-opening-of-advanced-manufacturing-facility-in-texas",
+    "period": "2026-09-14，回溯 2025 年底及說明二期預期時程",
+    "kind": "企業一手揭露"
+  },
+  {
+    "id": "INV",
+    "title": "中央社引述經濟部投資促進司最新三方案及景碩案件",
+    "url": "https://www.cna.com.tw/news/afe/202611270204.aspx",
+    "period": "截至 2026-11-27",
+    "kind": "經濟部公告採訪"
+  },
+  {
+    "id": "CY",
+    "title": "監察院調查報告，經濟部提供的三大方案表 1 至 3",
+    "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/71642#page=5",
+    "period": "核定累計至 2024 年底，完成投資至 2025-01-13，聘用表為 2019–2024 年",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "LY",
+    "title": "立法院預算中心分析三方案執行情形，表 2、表 3",
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56144&pid=256283",
+    "period": "截至 2025-06-30，三方案 1.0",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "SP",
+    "title": "南部科學園區管理局 2025 年報，各園區營運概況",
+    "url": "https://www.stsp.gov.tw/STSIPA_UPLOAD/eBook/2025/index.html",
+    "period": "2025 年底；臺南、高雄、橋頭分園",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "E",
+    "title": "國科會函復立法院，科學園區 111–113 年實際用電與全國占比",
+    "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025061329/75972821003100420002.pdf#page=6",
+    "period": "2022–2024 年，三個管理局轄區",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "HQ",
+    "title": "新竹科學園區管理局月報，從業員工數",
+    "url": "https://www.sipa.gov.tw/",
+    "period": "2026 年 10 月，管理局所轄園區",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "J",
+    "title": "主計總處 115 年 10 月就業失業統計，戶籍人口表 8 與常住人口結果",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236878/257844d3-697f-4454-af4f-05c3fa6d34b2.pdf#page=1",
+    "period": "2026 年 10 月對 2025 年 10 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "X",
+    "title": "財政部統計處 115 年 10 月海關進出口貿易統計",
+    "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11510/11510_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E4%B8%8A%E7%B6%B2%29.pdf#page=2",
+    "period": "2026 年 1–10 月",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "I",
+    "title": "經濟部 115 年 10 月工業生產統計（玉山證券轉載）",
+    "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B56717A38-DDC4-48FC-A691-D5BC6FE71940%7D",
+    "period": "2026 年 10 月",
+    "kind": "機關公告轉載"
+  },
+  {
+    "id": "IC",
+    "title": "中央社引述經濟部統計處各製造行業生產變動",
+    "url": "https://www.cna.com.tw/news/afe/202611240259.aspx",
+    "period": "2026-11-24，2026 年 10 月",
+    "kind": "發布會報導"
+  }
+]
