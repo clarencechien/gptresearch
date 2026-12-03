@@ -1,0 +1,11 @@
+{
+  "input": "q97-tis-tax-free-account.md",
+  "input_sha256": "9cbb3243e6fcb8708bb2f45a33ebdc774a7b9d1e42099c42c845602401320865",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-03T05:41:11+00:00",
+  "active_seconds": 551,
+  "batch": 1,
+  "next_review_at": "2026-12-10T05:41:11+00:00"
+}

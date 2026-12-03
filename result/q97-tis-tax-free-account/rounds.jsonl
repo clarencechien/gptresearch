@@ -1,0 +1,6 @@
+{"question": "Q97-1｜第二階段已經免稅了嗎？", "finding": "找到 12 月 1 日金管會原稿，對照現行法與草案索引，確定是修法預告、兩個專戶、所得扣除、收益另依原法徵免。", "changed": true, "checked": ["draft", "law", "forum", "initial"]}
+{"question": "Q97-2｜第一階段帳戶和 0050 可以對上哪個基準？", "finding": "讀公會規則、集保修訂須知及金管會 11 月原稿，確認 285,438 戶、241.9 億元，與專屬級別的資產不同；核對發行人如何區別連結基金。", "changed": true, "checked": ["stat", "td", "sit", "class", "yu"]}
+{"question": "Q97-3｜勞退自提的比例是否有比 7 月新聞更晚且可核對的分母？", "finding": "先查勞保局 7 月原表與報導，追勞動部月報表 5-7，從 PDF 核對 9 月底 1,699,250／7,997,404，另分出強制對象及工資級距。", "changed": true, "checked": ["q7", "bli", "mol", "hr"]}
+{"question": "Q97-4｜日本新 NISA 的新增戶有多少來自新儲蓄？", "finding": "金融廳統計確認 6 月底約 3,048 萬戶；日本證券業協會問卷區別個人收入、複選錢源與標的筆數，無跨戶淨額。", "changed": false, "checked": ["jp", "jpchart", "survey", "jptax"]}
+{"question": "Q97-5｜英國所得分布與使用者資產是否支持全民都多存？", "finding": "核對 HMRC 分布與 IFS 早期面板。中等所得者也持有，高所得供款人更常存滿；不能從期末市值推回新增儲蓄。", "changed": false, "checked": ["uk", "uklaw", "ifs"]}
+{"question": "Q97-6｜行為研究與台灣企業試行可否補第二階段因果？", "finding": "查美國單一企業參與率表、丹麥稅惠與自動提撥比較，再核台灣企業相對提撥及立法院資料。各干預及結果不同，沒有台灣本案施行後的淨儲蓄效果。", "changed": false, "checked": ["us", "dk", "stat", "draft", "ly"]}
