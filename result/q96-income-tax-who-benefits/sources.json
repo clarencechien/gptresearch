@@ -124,5 +124,68 @@
     "url": "https://www.cna.com.tw/news/ahel/202612010231.aspx",
     "period": "2026-12-01",
     "kind": "具名媒體轉述"
+  },
+  {
+    "id": "netdiv",
+    "title": "財政資訊中心表 6A-2｜按所得淨額分組的所得稅負",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_6A-2.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "divcount",
+    "title": "財政資訊中心表 16A-2｜各類所得額按所得淨額及股利課稅方式分組",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_16A-2.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "z70",
+    "title": "財政資訊中心表 70｜所得淨額加計分開股利後為零的申報戶，頁 1–2",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_70.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "min123",
+    "title": "財政資訊中心表 123｜基本稅額大於一般所得稅額各項金額統計",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_123.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "min106",
+    "title": "財政資訊中心表 106-2｜繳納基本稅額者按淨額分組之各類所得",
+    "url": "https://www.fia.gov.tw/WEB/fia/ias/isa113s/isa113/113_106-2.pdf",
+    "period": "2024 所得年度，2026 年 6 月初步核定",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "ly112",
+    "title": "立法院預算中心｜我國綜合所得稅納稅戶之稅負分布情形",
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56134&pid=256004",
+    "period": "2025 年 10 月分析 2023 所得年度",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "historic",
+    "title": "彰化縣地方稅務局｜納稅者權利保護法宣導簡報，第 23 頁原始試算",
+    "url": "https://www.changtax.gov.tw/FileDownLoad/FileUpload/20180330094546160199.pdf#page=23",
+    "period": "2015 申報資料試算 2017 初期基本生活費規則",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "taxcost",
+    "title": "財政部｜116 年度中央政府主管之重大稅式支出項目估計",
+    "url": "https://www.mof.gov.tw/singlehtml/979b54e408fb499eae3c1d9efe978868?cntId=72cbde36fa7c42ea84c9ff8f96eacfb9",
+    "period": "2027 年度估計，依 2026 年 4 月底法規",
+    "kind": "官方原始資料"
+  },
+  {
+    "id": "taxrule",
+    "title": "全國法規資料庫｜稅式支出評估作業辦法第 2、6 條",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0340159",
+    "period": "截至 2026 年 12 月 3 日",
+    "kind": "官方原始資料"
   }
 ]
