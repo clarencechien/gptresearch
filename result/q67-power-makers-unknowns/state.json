@@ -1,0 +1,11 @@
+{
+  "input": "q67-power-makers-unknowns.md",
+  "input_sha256": "dc11b09febb82ee9a6213b7c47e062ac79610594901e6279a17e6168bd520a20",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-04T11:37:01+00:00",
+  "active_seconds": 1474,
+  "batch": 1,
+  "next_review_at": "2026-12-11T11:37:01+00:00"
+}

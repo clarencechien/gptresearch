@@ -1,0 +1,6 @@
+{"question": "24 項以外還有哪些不同 ID，年度損益與交易單案能否勾稽？", "checked": ["input", "land19", "land20", "buyer", "cas", "local", "correct"], "finding": "清點 24＋14＋3。兩個 2019 科目合計可對原數，現增收足股款公告確認國內發行，個體費用公告也能重算更正差額。", "changed": true}
+{"question": "季報和對照期間能核多少費用、保固與子公司數字？", "checked": ["del", "lit", "phi", "ac", "ac25", "mops"], "finding": "四家六欄、各四個單季／累計比較期有原數；光寶保固本期提列、去年迴轉，沒有依據將推銷費用降幅全歸於保固。逐頁原站仍受限。", "changed": true}
+{"question": "電源規格、成套設備和第三方實測能否拆開？", "checked": ["eac", "eac2", "eda", "efi", "ocp", "acnews", "lito", "nav"], "finding": "三家可查同為 5.5 kW 的檢驗報告，兩種輸入電壓；確認康舒的具名上游線索，未能據此鎖定單一料號、客戶或出貨。", "changed": true}
+{"question": "有沒有台灣正式檢驗規定、可識別的得標者與海外外購模組？", "checked": ["law", "lawpdf", "bid", "bid2", "vpc", "zero", "you", "abb"], "finding": "11 月正式公告及大功率適用日可核，新北案件有得標廠商和金額，海外有 ABB 向優優綠能採購特定功率模組的原件；仍無同口徑單品毛利。", "changed": true}
+{"question": "查回公司原文後，哪些日期、專利數與市場聲明需要改判？", "checked": ["ip25", "ip26", "sst", "msi", "dealer", "amp", "diodes", "event", "notice"], "finding": "取得飛宏兩年公司智財原件、微星發布語境及康舒 12 月確定場次。公告獲證、展示產品、洽購頁與真正量產或交付須分別認定。", "changed": true}
+{"question": "是否已有足以補上召回、名冊、即時數據與低揭露項的獨立文件？", "checked": ["nht", "cpsc", "can", "eu", "phi", "month", "rule", "jdel", "jlit", "jac", "jphi", "acesg", "ipus"], "finding": "104 只見截斷與不同快取；召回查不到不能當作零，負債準備有直接餘額。11 月營收期限未至，未取得同一期間全部公司申報與多項產品損益，保留逐項缺口。", "changed": false}

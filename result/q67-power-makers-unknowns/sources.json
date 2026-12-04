@@ -1,0 +1,464 @@
+[
+  {
+    "id": "input",
+    "title": "來稿所指的原報告，逐頁數字未能重開",
+    "period": "2026-12-04 查核來稿",
+    "kind": "來稿線索，原站無法重取",
+    "url": "https://imitator.ai-apps.work/r/power-makers-keep-the-money"
+  },
+  {
+    "id": "land19",
+    "title": "康舒合併財報附註，108 與 107 年度處分利益及稅後淨額",
+    "period": "2018、2019 年",
+    "kind": "公司財報原件，承銷商留存",
+    "url": "https://www.honsec.com.tw/uploads/underWriting/2064_4.pdf#page=310"
+  },
+  {
+    "id": "land20",
+    "title": "康舒合併財報，109 與 108 年度的其他利益及損失",
+    "period": "2019、2020 年",
+    "kind": "公司財報原件，承銷資料留存",
+    "url": "https://www.osc.com.tw/Upload/20230711/%E5%BA%B7%E8%88%92-%E5%85%AC%E9%96%8B%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf#page=264"
+  },
+  {
+    "id": "buyer",
+    "title": "康舒合併財報附表六，處分金額、標的及交易對象",
+    "period": "2019 年簽約，2020 年財報",
+    "kind": "公司財報原件，承銷商留存",
+    "url": "https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/book-building/62821-3.pdf#page=413"
+  },
+  {
+    "id": "sale",
+    "title": "康舒合併財報附註，2017 年轉讓與 2019 年售後租回兩筆安排",
+    "period": "2017–2020 年",
+    "kind": "公司財報原件，承銷商留存",
+    "url": "https://www.kgi.com.tw/zh-tw/-/media/files/kgis/3_2_6_ipo/book-building/62821-3.pdf#page=374"
+  },
+  {
+    "id": "cas",
+    "title": "康舒公告收足 112 年現金增資股款",
+    "period": "2023-07-21",
+    "kind": "公司重大訊息，Goodinfo 全文留存",
+    "url": "https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2023%2F07%2F21+16%3A23%3A59&STOCK_ID=6282&SUBJECT=%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8112%E5%B9%B4%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E6%94%B6%E8%B6%B3%E8%82%A1%E6%AC%BE%E6%9A%A8%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E5%9F%BA%E6%BA%96%E6%97%A5"
+  },
+  {
+    "id": "local",
+    "title": "康舒董事會決議國內現金增資及股數配置",
+    "period": "2023-04-17",
+    "kind": "公司重大訊息，Goodinfo 全文留存",
+    "url": "https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2023%2F04%2F17+20%3A14%3A11&STOCK_ID=6282"
+  },
+  {
+    "id": "pros",
+    "title": "康舒現金增資及公司債公開說明書",
+    "period": "2023 年增資",
+    "kind": "公司公開說明書，承銷商留存",
+    "url": "https://www.twfhcsec.com.tw/Content/fileredirect?Path=%2Fdoclib6%2F%E6%AA%94%E6%A1%88%2F%E5%85%AC%E9%96%8B%E8%AA%AA%E6%98%8E%E6%9B%B8-6282%E5%BA%B7%E8%88%92.pdf#page=197"
+  },
+  {
+    "id": "ac25",
+    "title": "康舒 114 年度財務報告及關係人交易附表",
+    "period": "2025 年",
+    "kind": "公司申報文件，FinancialFilings 轉錄",
+    "url": "https://financialfilings.com/filings/acbel-6282/annual-report/2026/39978218/"
+  },
+  {
+    "id": "correct",
+    "title": "康舒 113 年度個體財報第 85 頁營業費用明細更正",
+    "period": "2025-03-21",
+    "kind": "公司重大訊息，Goodinfo 全文留存",
+    "url": "https://goodinfo.tw/tw/StockAnnounceDetail.asp?CLAIM_TIME=2025%2F03%2F21+17%3A52%3A01&STOCK_ID=6282&SUBJECT=%E6%9B%B4%E8%A3%9C%E6%AD%A3%E6%9C%AC%E5%85%AC%E5%8F%B8113%E5%B9%B4%E5%BA%A6%E5%80%8B%E9%AB%94%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E9%99%84%E8%A8%BB%E6%8F%AD%E9%9C%B2%E4%B9%8B%E7%87%9F%E6%A5%AD%E8%B2%BB%E7%94%A8%E6%98%8E%E7%B4%B0%E8%A1%A8"
+  },
+  {
+    "id": "del",
+    "title": "台達 115 年第 3 季合併財務報告，綜合損益表",
+    "period": "2026、2025 年第三季與前三季",
+    "kind": "公司申報財報，FinancialFilings 轉錄",
+    "url": "https://financialfilings.com/filings/delta-2308/interim-quarterly-report/2026/74881456/"
+  },
+  {
+    "id": "lit",
+    "title": "光寶 115 年第 3 季合併財務報告，綜合損益表、負債準備與營運部門",
+    "period": "2026、2025 年第三季與前三季",
+    "kind": "公司申報財報，FinancialFilings 轉錄",
+    "url": "https://financialfilings.com/filings/ltc-2301/interim-quarterly-report/2026/75315884/"
+  },
+  {
+    "id": "ac",
+    "title": "康舒綜合損益表（公開資訊觀測站電子申報格式）",
+    "period": "2026、2025 年第三季與前三季",
+    "kind": "公司申報表，FinancialFilings 轉錄",
+    "url": "https://financialfilings.com/filings/acbel-6282/interim-quarterly-report/2026/76106675/"
+  },
+  {
+    "id": "phi",
+    "title": "飛宏 115 年第 3 季合併財務報告，綜合損益表、保固準備及子公司",
+    "period": "2026、2025 年第三季與前三季",
+    "kind": "公司官網財報原件",
+    "url": "https://www.phihongtech.com/wp-content/uploads/2026/11/2026Q3_%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf#page=10"
+  },
+  {
+    "id": "litir",
+    "title": "光寶季度財務報告目錄",
+    "period": "2026 年第三季",
+    "kind": "公司官網",
+    "url": "https://www.liteon.com/zh-tw/download/quarterly-reports"
+  },
+  {
+    "id": "mops",
+    "title": "公開資訊觀測站綜合損益表入口，本次回傳錯誤頁",
+    "period": "2026-12-04 查詢",
+    "kind": "官方查詢入口",
+    "url": "https://mops.twse.com.tw/mops/web/t164sb04"
+  },
+  {
+    "id": "phiir",
+    "title": "飛宏投資人訊息及法人說明會紀錄",
+    "period": "2026-11-12 場次，12-04 查",
+    "kind": "公司官網",
+    "url": "https://www.phihongtech.com/investors/announcements/"
+  },
+  {
+    "id": "phiesg",
+    "title": "飛宏 2025 年永續報告書，電動車充電需求及合併營運",
+    "period": "2025 年",
+    "kind": "公司報告，資料庫轉錄",
+    "url": "https://financialfilings.com/filings/phihong-2457/environmental-social-information/2026/73411335/"
+  },
+  {
+    "id": "acesg",
+    "title": "康舒 2025 年永續報告書",
+    "period": "2025 年",
+    "kind": "公司報告，資料庫轉錄",
+    "url": "https://financialfilings.com/filings/acbel-6282/environmental-social-information/2026/73444042/"
+  },
+  {
+    "id": "litesg",
+    "title": "光寶科技 2025 年年報，員工資料與被投資事業",
+    "period": "2025 年",
+    "kind": "公司年報，資料庫轉錄",
+    "url": "https://financialfilings.com/filings/ltc-2301/annual-report/2026/39933723/"
+  },
+  {
+    "id": "bid",
+    "title": "新北環保局案號 115-165 決標欄與招標條件",
+    "period": "2026-10-28 決標",
+    "kind": "第三方標案資料庫，轉錄政府公告",
+    "url": "https://tenderrader.com/t/3.82.15/115-165"
+  },
+  {
+    "id": "bid2",
+    "title": "台灣採購公報網，115-165 決標廠商、底價與預算",
+    "period": "2026-11-02 公告",
+    "kind": "第三方標案資料庫，轉錄政府公告",
+    "url": "https://www.taiwanbuying.com.tw/ShowCCDetailOri.ASP?RecNo=5370292"
+  },
+  {
+    "id": "bid3",
+    "title": "政府標案記錄，台北捷運及桃園市政府充電設備採購案例",
+    "period": "2026 年查詢",
+    "kind": "第三方標案資料庫",
+    "url": "https://tenders.insightarise.com/company/24829"
+  },
+  {
+    "id": "msi",
+    "title": "微星 2025 台北車電展，區分旅充上市與直流樁亮相",
+    "period": "2025 年 4 月",
+    "kind": "公司新聞稿",
+    "url": "https://tw.msi.com/news/detail/%E5%BE%AE%E6%98%9F%E7%A7%91%E6%8A%80%E9%A0%98%E8%BB%8DAUTOTRONICS-TAIPEI-2025-%E8%B6%85%E8%96%84%E5%BF%AB%E5%85%85-%E6%97%85%E5%85%85%E6%AD%A3%E5%BC%8F%E7%99%BB%E5%8F%B0%E6%90%B6%E6%94%BB%E6%96%B0%E8%83%BD%E6%BA%90%E8%BB%8A%E5%95%86%E6%A9%9F-146050"
+  },
+  {
+    "id": "dealer",
+    "title": "厚利貿易 Hyper 80 Dual 商品與詢價頁",
+    "period": "2026-12-04 查詢",
+    "kind": "經銷商商品頁",
+    "url": "https://www.sunholymotor.com/zh-tw/product-733852/MSI%E5%BE%AE%E6%98%9F%E5%85%85%E9%9B%BB%E6%A8%81%EF%BD%9CHyper-80-Dual.html"
+  },
+  {
+    "id": "ocp",
+    "title": "OCP 市集 AcBel 19 吋 33 kW 電源架",
+    "period": "2026-12-04 查詢",
+    "kind": "產業組織平台，產品敘述由供應商提供",
+    "url": "https://www.opencompute.org/marketplace/facilities-physical-infrastructure/acbel-19-33kw-power-shelf/"
+  },
+  {
+    "id": "acnews",
+    "title": "康舒 33 kW 量產與 72 kW 安規進度",
+    "period": "2026-10-19",
+    "kind": "MoneyDJ 林昕潔，媒體轉述",
+    "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=153a0218-a4aa-455e-b447-10439d02d0ea"
+  },
+  {
+    "id": "event",
+    "title": "IR 議合服務平台，富邦證券邀請康舒說明會",
+    "period": "2026-12-04 14:00",
+    "kind": "證交所集團法人會議日程",
+    "url": "https://irengage.taiwanindex.com.tw/conferenceList"
+  },
+  {
+    "id": "notice",
+    "title": "康舒 12 月 3 日公告富邦法說會日期與地點",
+    "period": "2026-12-03",
+    "kind": "公司公告，MoneyDJ 轉載",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d7e86a49-7494-4827-87af-5d8227cabb22"
+  },
+  {
+    "id": "nvidia",
+    "title": "NVIDIA 公布 800 VDC 電力架構與夥伴分工",
+    "period": "2026-12-04 核對技術原文",
+    "kind": "客戶端技術說明",
+    "url": "https://developer.nvidia.com/blog/?p=100571&trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "id": "nvidia2",
+    "title": "NVIDIA 說明高電壓電力生態系統的工程需求",
+    "period": "2025–26 公開資料，2026-12-04 核",
+    "kind": "客戶端技術說明",
+    "url": "https://developer.nvidia.com/blog/building-the-800-vdc-ecosystem-for-efficient-scalable-ai-factories"
+  },
+  {
+    "id": "lito",
+    "title": "光寶 OCP 2026 展出機櫃、電源及冷卻架構",
+    "period": "2026-10-12 至 10-15 展期",
+    "kind": "公司新聞稿",
+    "url": "https://www.liteon.com/en/news/press-center/content/liteon-ocp-2026"
+  },
+  {
+    "id": "litgoal",
+    "title": "光寶系統級電源架構及 98% 效率發展目標",
+    "period": "2026-12-04 查閱",
+    "kind": "公司技術說明",
+    "url": "https://www.liteon.com/en/news/press-center/content/ai-data-center-power-architecture"
+  },
+  {
+    "id": "you",
+    "title": "優優綠能向深交所說明代工與 ABB 境外主體採購的 30 kW 模組",
+    "period": "2023 年上市審核問詢",
+    "kind": "元件公司具名申報，交易所公開原件",
+    "url": "https://reportdocs.static.szse.cn/UpFiles/rasinfodisc1/202305/RAS_202305_84FF30056A154ADE8A2322DF91043692.pdf#page=116"
+  },
+  {
+    "id": "abb",
+    "title": "ABB E-mobility 宣布累計交付第一百萬台充電器",
+    "period": "2023-01-30",
+    "kind": "公司新聞稿",
+    "url": "https://new.abb.com/news/detail/99407/abb-e-mobility-delivers-millionth-ev-charger"
+  },
+  {
+    "id": "efi",
+    "title": "光寶 SP-2552-6R，80 PLUS 報告 SO-2707，PDF 第 1 頁",
+    "period": "2025-06-17 測試",
+    "kind": "第三方實驗室，CLEAResult 登錄原件",
+    "url": "https://www.clearesult.com/80plus/sites/80plus/files/manufacturer-certificate/LITE-ON%20TECHNOLOGY%20CORPORATION_SP-2552-6R_5500W_SO-2707_Report.pdf#page=1"
+  },
+  {
+    "id": "eda",
+    "title": "台達 D5500E-S1，80 PLUS 報告 277V-33，PDF 第 1 頁",
+    "period": "2026-02-03 測試",
+    "kind": "第三方實驗室，CLEAResult 登錄原件",
+    "url": "https://www.clearesult.com/80plus/sites/80plus/files/manufacturer-certificate/DELTA%20ELECTRONICS%20INC._D5500E-S1_5500W_277V-33_Report.pdf#page=1"
+  },
+  {
+    "id": "eac",
+    "title": "康舒 PSQ002，80 PLUS 報告 SO-2718，PDF 第 1 頁",
+    "period": "2025-07-17 測試",
+    "kind": "第三方實驗室，CLEAResult 登錄原件",
+    "url": "https://www.clearesult.com/80plus/sites/80plus/files/manufacturer-certificate/ACBEL%20POLYTECH%20INC._PSQ002_5500W_SO-2718_Report.pdf#page=1"
+  },
+  {
+    "id": "eac2",
+    "title": "康舒 R1CA2162D，80 PLUS 報告 SO-2180",
+    "period": "2022-12-12 測試",
+    "kind": "第三方實驗室，CLEAResult 登錄原件",
+    "url": "https://www.clearesult.com/80plus/sites/80plus/files/manufacturer-certificate/ACBEL%20POLYTECH%20INC._R1CA2162D_1600W_SO-2180_Report.pdf#page=1"
+  },
+  {
+    "id": "eall",
+    "title": "80 PLUS 製造商及檢索目錄",
+    "period": "2026-12-04 查詢",
+    "kind": "第三方認證資料庫",
+    "url": "https://www.clearesult.com/80plus/manufacturers/"
+  },
+  {
+    "id": "law",
+    "title": "經標檢政字第 11530021020 號正式修正公告",
+    "period": "2026-11-06",
+    "kind": "官方，經濟部標準檢驗局",
+    "url": "https://www.bsmi.gov.tw/wSite/laws/viewLE.jsp?id=52c50c90a1a0cbee01a1e8ac832e04dc"
+  },
+  {
+    "id": "lawpdf",
+    "title": "標檢局法規附件，其他檢驗規定三（二）及檢驗標準表",
+    "period": "2026-11-06 公告",
+    "kind": "官方原始 PDF",
+    "url": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1795054984126.pdf"
+  },
+  {
+    "id": "vpc",
+    "title": "標檢局自願性產品驗證證書查詢",
+    "period": "2026-12-04 查",
+    "kind": "官方證書查詢",
+    "url": "https://civil.bsmi.gov.tw/bsmi_pqn/pqn/uqi2108f.do"
+  },
+  {
+    "id": "zero",
+    "title": "馳諾瓦宣布 DD、DO、DS 系列取得 VPC",
+    "period": "2023 年 12 月",
+    "kind": "公司新聞稿",
+    "url": "https://www.zerovatech.com/zh-hant/news/zerova-ev-charger-passes-vpc-certification/"
+  },
+  {
+    "id": "month",
+    "title": "證交所上市公司每月營業收入彙總表與欄位",
+    "period": "2026-12-04 查",
+    "kind": "官方開放資料目錄",
+    "url": "https://data.gov.tw/dataset/18420"
+  },
+  {
+    "id": "rule",
+    "title": "證交所資訊申報作業辦法，營業額的每月申報期限",
+    "period": "2026-12-04 查核規則",
+    "kind": "官方法規",
+    "url": "https://twse-regulation.twse.com.tw/TW/law/DAT06.aspx?FLCODE=FL007250&FLDATE=20250609&LSER=001"
+  },
+  {
+    "id": "jdel",
+    "title": "104 台達電子公司徵才頁",
+    "period": "2026-12-04 讀取平台可見版本",
+    "kind": "第三方人力平台",
+    "url": "https://www.104.com.tw/company/fn5mtmo"
+  },
+  {
+    "id": "jlit",
+    "title": "104 光寶科技公司徵才頁",
+    "period": "2026-12-04 讀取平台可見版本",
+    "kind": "第三方人力平台",
+    "url": "https://www.104.com.tw/company/aqae7i0?jobsource=blog"
+  },
+  {
+    "id": "jac",
+    "title": "104 康舒科技公司徵才頁",
+    "period": "2026-12-04 讀取平台可見版本",
+    "kind": "第三方人力平台",
+    "url": "https://www.104.com.tw/company/5o3jjw8"
+  },
+  {
+    "id": "jphi",
+    "title": "104 飛宏科技公司徵才頁",
+    "period": "2026-12-04 讀取平台可見版本",
+    "kind": "第三方人力平台",
+    "url": "https://www.104.com.tw/company/dzcsj2g?jobsource=cmw_redirect"
+  },
+  {
+    "id": "nav",
+    "title": "Navitas 執行長在 2024 第二季電話會說明資料中心下游廠",
+    "period": "2024-08-05 電話會",
+    "kind": "元件商主管發言，第三方逐字稿",
+    "url": "https://www.marketbeat.com/earnings/reports/2024-8-5-navitas-semiconductor-corp-stock/"
+  },
+  {
+    "id": "wave",
+    "title": "康舒波蘭展覽公開 40 與 60 kW 直流充電模組",
+    "period": "2026 年波蘭展，12-04 核",
+    "kind": "企業活動報導",
+    "url": "https://www.technology4environment.com/news/115074-acbel-showcases-high-power-ev-charging-solutions-as-poland%E2%80%99s-dc-fast-charging-network-expands"
+  },
+  {
+    "id": "sst",
+    "title": "台達展示固態變壓器，說明 2028 年放量預期",
+    "period": "2026-10-15",
+    "kind": "MoneyDJ 報導公司發言",
+    "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=e8dd86af-1a0e-4002-8d1d-51c2d4bf0380"
+  },
+  {
+    "id": "expo",
+    "title": "台灣國際智慧能源週與淨零永續展，康舒展商名錄",
+    "period": "2026-12-04 查",
+    "kind": "展會原頁，展商供應資料",
+    "url": "https://www.energytaiwan.com.tw/zh-tw/exhibitor/28F68BAADE34176F8366F66EF3EC04EB/info.html?cr=97&lt=data&vt=show-area"
+  },
+  {
+    "id": "diodes",
+    "title": "Diodes 宣布完成對 Lite-On Semiconductor 的收購",
+    "period": "2020-11-30",
+    "kind": "收購方公司公告",
+    "url": "https://www.diodes.com/about/news/press-releases/diodes-incorporated-completes-acquisition-of-lite-on-semiconductor-corporation"
+  },
+  {
+    "id": "ip25",
+    "title": "飛宏 114 年智慧財產管理計畫執行進度",
+    "period": "截至 2025-09-30",
+    "kind": "公司原始 PDF",
+    "url": "https://www.phihongtech.com/wp-content/uploads/2025/11/114%E5%B9%B4%E6%99%BA%E6%85%A7%E8%B2%A1%E7%94%A2%E7%AE%A1%E7%90%86%E8%A8%88%E7%95%AB%E5%9F%B7%E8%A1%8C%E9%80%B2%E5%BA%A6.pdf#page=1"
+  },
+  {
+    "id": "ip26",
+    "title": "飛宏 115 年智慧財產管理計畫執行進度",
+    "period": "截至 2026-09-30",
+    "kind": "公司原始 PDF",
+    "url": "https://storage.googleapis.com/phihong-media/115_30275aa264/115_30275aa264.pdf#page=1"
+  },
+  {
+    "id": "ipus",
+    "title": "美國專利商標局 Patent Public Search",
+    "period": "2026-12-04 查",
+    "kind": "官方檢索入口",
+    "url": "https://www.uspto.gov/patents/search/patent-public-search"
+  },
+  {
+    "id": "iplit",
+    "title": "光寶智慧財產管理，公司全球專利口徑",
+    "period": "截至 2025 年第三季",
+    "kind": "公司官網",
+    "url": "https://www.liteon.com/zh-tw/sustainability/intellectual-property-report"
+  },
+  {
+    "id": "amp",
+    "title": "光寶取得 AmpUp 股權之交易結構",
+    "period": "2026-10-02 董事會",
+    "kind": "公司公告，媒體轉載",
+    "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8892a62c-8776-416b-ab62-6fa41723d42f"
+  },
+  {
+    "id": "pii",
+    "title": "光寶收購 Power Innovations International 的金額",
+    "period": "2013-07-15",
+    "kind": "MoneyDJ 採訪轉述",
+    "url": "https://m.moneydj.com/f1a.aspx?a=9bdb7f61-e850-47ef-a93c-3137ff2af75f"
+  },
+  {
+    "id": "bbu",
+    "title": "新盛力 2026 年前三季財務表現與 BBU 應用",
+    "period": "2026 年前三季",
+    "kind": "MoneyDJ 財經報導",
+    "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=8d5d7d43-bb81-4a17-9bea-4ab794355346"
+  },
+  {
+    "id": "cpsc",
+    "title": "美國消費品安全委員會產品召回",
+    "period": "2026-12-04 查",
+    "kind": "官方召回入口",
+    "url": "https://www.cpsc.gov/Recalls"
+  },
+  {
+    "id": "nht",
+    "title": "美國 NHTSA 車輛及設備召回",
+    "period": "2026-12-04 查",
+    "kind": "官方召回入口",
+    "url": "https://www.nhtsa.gov/recalls"
+  },
+  {
+    "id": "can",
+    "title": "加拿大產品召回與安全警示",
+    "period": "2026-12-04 查",
+    "kind": "官方召回入口",
+    "url": "https://recalls-rappels.canada.ca/en"
+  },
+  {
+    "id": "eu",
+    "title": "歐盟 Safety Gate 產品安全通報",
+    "period": "2026-12-04 查",
+    "kind": "官方召回入口",
+    "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport"
+  }
+]
