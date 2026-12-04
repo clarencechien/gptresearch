@@ -215,5 +215,75 @@
     "url": "https://dev.taisounds.news/news/content/76/265049",
     "period": "2025 年調查資料，2026 年發布",
     "kind": "當期採訪轉載調查數字"
+  },
+  {
+    "id": "P4",
+    "title": "經濟部外銷訂單統計，表 4 外銷訂單海外生產比按貨品別分",
+    "url": "https://www.moea.gov.tw/mns/DOS/content/wHandMenuFile.ashx?file_id=40133#page=33",
+    "period": "2026 年 9 月版，逐月分貨品",
+    "kind": "政府統計附表"
+  },
+  {
+    "id": "PROD",
+    "title": "經濟部《114 年工業生產統計年報》表 C-2，產品 2711-070 伺服器",
+    "url": "https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=38722#page=84",
+    "period": "年報列 2011–2025 年；本文作圖取 2017–2025 年",
+    "kind": "政府統計原表，含修訂"
+  },
+  {
+    "id": "DEF",
+    "title": "經濟部工業產品定義及計量單位，2711070 伺服器",
+    "url": "https://www.moea.gov.tw/MNS/DOS/content/wHandMenuFile.ashx?file_id=40140#page=142",
+    "period": "2026-12-04 查閱",
+    "kind": "政府產品分類原典"
+  },
+  {
+    "id": "OLDQ",
+    "title": "臺灣大學學位論文表 3-1，以當時的經濟部數據整理伺服器產銷存",
+    "url": "https://tdr.lib.ntu.edu.tw/retrieve/6d9249e6-1457-444a-a826-7498ee4782fb/ntu-112-2.pdf#page=34",
+    "period": "2019–2023 年，較早版本",
+    "kind": "學位論文轉列政府數字，作版本核對"
+  },
+  {
+    "id": "AT19",
+    "title": "智邦科技 2019 年報，苗栗投產、貿易戰與在台表面黏著線數",
+    "url": "https://www.accton.com.tw/wp-content/uploads/2020/07/20200702085722.pdf#page=48",
+    "period": "2019 年",
+    "kind": "公司年報"
+  },
+  {
+    "id": "AT20",
+    "title": "智邦科技 2020 法人說明會，第 11 頁三地產能概要",
+    "url": "https://www.accton.com.tw/wp-content/uploads/2020/09/20200925025904.pdf#page=11",
+    "period": "2020-09-25",
+    "kind": "公司法說簡報"
+  },
+  {
+    "id": "AT21",
+    "title": "智邦科技 2021 法人說明會，第 13 頁台灣與深圳廠產能",
+    "url": "https://www.accton.com.tw/wp-content/uploads/2021/12/2021Accton-Investors-Meeting_e-20211215.pdf#page=13",
+    "period": "2021-12-15",
+    "kind": "公司法說簡報"
+  },
+  {
+    "id": "ATYR",
+    "title": "智邦科技 2021 年報，台灣表面黏著線增設及總部整併",
+    "url": "https://www.accton.com.tw/wp-content/uploads/2022/06/20220606124330.pdf#page=160",
+    "period": "2021 年",
+    "kind": "公司年報"
+  },
+  {
+    "id": "ATCSR",
+    "title": "智邦科技 2019 年企業社會責任報告，第 31 頁外購電力廠別表",
+    "url": "https://www.accton.com.tw/csr-report/2019/files/downloads/%E6%99%BA%E9%82%A62019CSR0630.pdf#page=31",
+    "period": "2019 年，竹南 8 月起試營運",
+    "kind": "公司環境揭露"
+  },
+  {
+    "id": "AT22",
+    "title": "中央社訪問智邦主管，說明深圳暫停生產時台灣已為主要基地",
+    "url": "https://www.cna.com.tw/news/afe/202202150331.aspx",
+    "period": "2022-02-15",
+    "kind": "公司回應與重大訊息之媒體報導"
   }
 ]
