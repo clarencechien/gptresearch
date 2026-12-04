@@ -1,0 +1,6 @@
+{"question": "台灣調的是哪一批公司，何時生效？", "finding": "對照法規、主管機關九月說明及十二月記者會，辨認三階段和估計總家數，預計生效日仍待正式令。", "checked": ["fsc", "cna", "law", "issb"], "changed": true}
+{"question": "英國約 8% 是哪種排放，是企業自己填的嗎？", "finding": "以作者正文對照設施與母公司的匹配方式，確認為受 ETS 核實設施之直接排放相對效果，另有兩種強度估計。", "checked": ["uk"], "changed": true}
+{"question": "能否找到業者把排放移走的獨立證據？", "finding": "美國申報電廠單位排放下降，但有轉廠跡象。另比對證管會決議與其後撤回提案，分出不同規範。", "checked": ["us", "sec", "sec2"], "changed": true}
+{"question": "台灣能先核對碳費與國家清冊哪些數字？", "finding": "找到審計部列的實際廠數、企業數與收入；國家清冊並未提供按企業收費的反事實。", "checked": ["fee", "inventory"], "changed": true}
+{"question": "供應商實際付錢與接受協助有沒有具名資料？", "finding": "分出盤查實支、系統報價、買方補助和歐盟進口商義務；缺最終淨負擔分布。", "checked": ["small", "supplier", "cb", "ann"], "changed": true}
+{"question": "台灣已查驗排放能否作第一批基準？", "finding": "母公司已有連兩年絕對量與強度，方向相反。上市櫃資料入口不同，未核出完整同批基準，年度成果及正式實施日仍待下一期，維持待補。", "checked": ["tw", "tse", "tp", "fsc"], "changed": false}

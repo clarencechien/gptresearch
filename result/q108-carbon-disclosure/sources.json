@@ -1,0 +1,135 @@
+[
+  {
+    "id": "fsc",
+    "url": "https://esg.fsc.gov.tw/News/Detail/-%E6%8E%A5%E8%BB%8C%E5%9C%8B%E9%9A%9B-%E8%A1%8C%E7%A9%A9%E8%87%B4%E9%81%A0-%E7%92%B0%E5%A2%83%E9%83%A8-%E9%87%91%E7%AE%A1%E6%9C%83%E5%85%B1%E5%90%8C%E5%84%AA%E5%8C%96%E6%B0%B8%E7%BA%8C%E6%8F%AD%E9%9C%B2%E6%8E%A5%E8%BB%8C%E8%B7%AF%E5%BE%91-%E5%85%BC%E9%A1%A7%E8%B3%87%E8%A8%8A%E5%93%81%E8%B3%AA%E8%88%87%E7%94%A2%E6%A5%AD%E7%AB%B6%E7%88%AD%E5%8A%9B/",
+    "title": "金管會與環境部共同說明永續揭露接軌調整範圍",
+    "period": "2026-09-23",
+    "kind": "主管機關聯合公告"
+  },
+  {
+    "id": "law",
+    "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL007032&kw=%E5%85%AC%E9%96%8B%E7%99%BC%E8%A1%8C%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1%E6%87%89%E8%A1%8C%E8%A8%98%E8%BC%89%E4%BA%8B%E9%A0%85%E6%BA%96%E5%89%87&media=print",
+    "title": "金管會法規系統，公開發行公司年報應行記載事項準則",
+    "period": "截至 2026-12-04 查閱",
+    "kind": "正式法規"
+  },
+  {
+    "id": "cna",
+    "url": "https://www.cna.com.tw/news/afe/202612030315.aspx",
+    "title": "中央社，金管會調整永續揭露準則接軌門檻",
+    "period": "2026-12-03",
+    "kind": "署名新聞轉述記者會"
+  },
+  {
+    "id": "issb",
+    "url": "https://www.ifrs.org/sustainability/knowledge-hub/introduction-to-issb-and-ifrs-sustainability-disclosure-standards/",
+    "title": "國際財務報導準則基金會，S1 與 S2 揭露準則說明",
+    "period": "2023 年發布，2026-12 查閱",
+    "kind": "準則制定者"
+  },
+  {
+    "id": "uk",
+    "url": "https://link.springer.com/article/10.1007/s11142-021-09611-x",
+    "title": "Downar 等，強制碳揭露與排放及營運績效",
+    "period": "2013 年英國制度前後，2021 年出版",
+    "kind": "同儕審查原研究"
+  },
+  {
+    "id": "us",
+    "url": "https://www.nber.org/system/files/working_papers/w28984/w28984.pdf",
+    "title": "Yang、Muller 與 Liang，美國強制排放申報與電廠減排",
+    "period": "2010 年制度前後，2021 年工作論文",
+    "kind": "作者實證原文"
+  },
+  {
+    "id": "sec",
+    "url": "https://www.sec.gov/newsroom/press-releases/2025-58",
+    "title": "美國證管會，停止為氣候揭露規則辯護",
+    "period": "2025-03-27",
+    "kind": "監管機關決議"
+  },
+  {
+    "id": "sec2",
+    "url": "https://www.sec.gov/rules-regulations/2026/05/s7-2026-19",
+    "title": "美國證管會，擬撤回氣候揭露規則的案卷",
+    "period": "2026 年提案",
+    "kind": "公開規則制定案卷"
+  },
+  {
+    "id": "tw",
+    "url": "https://esg.tsmc.com/zh-Hant/ESG-data-hub/framework-disclosure/climate-related-information",
+    "title": "台積公司，母子公司盤查、範疇一二及確信資訊表",
+    "period": "2024、2025 會計年度",
+    "kind": "公司原始統計，表列查驗機構"
+  },
+  {
+    "id": "supplier",
+    "url": "https://esg.tsmc.com.tw/zh-Hant/file/public/c-AResponsiblePurchaser_1.pdf#page=16",
+    "title": "台積公司，2025 永續報告書「責任供應鏈」",
+    "period": "2025 年，含 2024 對照",
+    "kind": "公司原始報告"
+  },
+  {
+    "id": "small",
+    "url": "https://sdgs.udn.com/sdgs/story/122764/6298236",
+    "title": "聯合報，彭啟明說明天氣風險公司的盤查支出及顧問報價",
+    "period": "2022 年訪談",
+    "kind": "署名採訪，業者自述"
+  },
+  {
+    "id": "fee",
+    "url": "https://www.audit.gov.tw/p/406-1000-11762%2Cr12.php?Lang=zh-tw",
+    "title": "審計部，碳費實收及款項運用查核",
+    "period": "2025 年排放，2026-06-01 收入快照",
+    "kind": "審計機關引主管機關結算"
+  },
+  {
+    "id": "inventory",
+    "url": "https://www.cca.gov.tw/information-service/publications/national-ghg-inventory-report/1722.html",
+    "title": "環境部氣候變遷署，國家溫室氣體排放清冊歷年版",
+    "period": "2026-07-03 公布當年度版",
+    "kind": "官方國家清冊"
+  },
+  {
+    "id": "tp",
+    "url": "https://data.gov.tw/dataset/156375",
+    "title": "櫃買中心，上櫃公司溫室氣體排放開放資料",
+    "period": "2026-12-04 查閱",
+    "kind": "官方資料欄位"
+  },
+  {
+    "id": "tse",
+    "url": "https://openapi.twse.com.tw/v1/opendata/t187ap46_L_1",
+    "title": "臺灣證券交易所，上市公司企業 ESG 溫室氣體排放彙總",
+    "period": "2026-12-04 查閱端點索引",
+    "kind": "官方資料端點，本次未取回完整逐列檔"
+  },
+  {
+    "id": "cb",
+    "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en?trk=public_post_comment-text",
+    "title": "歐盟執委會，碳邊境調整機制定期階段",
+    "period": "2026 年起",
+    "kind": "官方制度說明"
+  },
+  {
+    "id": "ann",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32023R0956",
+    "title": "歐盟 2023/956 規則，附錄一列管貨物",
+    "period": "2023 年起公布",
+    "kind": "歐盟法規"
+  },
+  {
+    "id": "etf",
+    "url": "https://www.yuantaetfs.com/product/detail/00850/Basic_information",
+    "title": "元大投信，00850 基金基本資訊及追蹤指數",
+    "period": "截至 2026-12-04",
+    "kind": "發行人產品與指數說明"
+  },
+  {
+    "id": "returns",
+    "url": "https://cepr.org/publications/dp14568",
+    "title": "Bolton、Kacperczyk，投資人是否在意碳風險",
+    "period": "2020 年工作論文，2021 年期刊出版",
+    "kind": "作者原研究"
+  }
+]

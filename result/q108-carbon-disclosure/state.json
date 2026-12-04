@@ -1,0 +1,11 @@
+{
+  "input": "q108-carbon-disclosure.md",
+  "input_sha256": "6a5aa2de21f3b5c3f16f16003b1bda54ee7fa21254c9722d5335c068b157632a",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-04T14:13:07+00:00",
+  "active_seconds": 534,
+  "batch": 1,
+  "next_review_at": "2026-12-11T14:13:07+00:00"
+}
