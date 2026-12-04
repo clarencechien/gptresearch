@@ -8,3 +8,7 @@
 {"question": "兩組電子出口代理與九個分項在十個月內相關程度相同嗎？", "finding": "核對十份海關貨品表，兩類金額及增額相加重建同比；與分級前讀數的相關會隨貨類改變，剔除 1、2 月的結果也會改變。", "checked": ["trade", "e1", "e2", "e3", "e4", "e5", "e6", "e7", "e8", "e9", "raw2", "raw4", "raw6", "raw8", "oct"], "changed": true}
 {"question": "批發究竟占多少，能否從原表找出直接貢獻？", "finding": "9 月原表給同一細業的增額，10 月按同口徑金額反推，機械器具批發約占三業合計增加 6,379 億元的 87.3%。", "checked": ["salesbase", "salesnew", "whdef"], "changed": true}
 {"question": "扣除該類後，能否用官方紅燈門檻換成新分數？", "finding": "重算未季調其餘業別增幅約 7.45%，官方門檻是 8%，兩者季調尚未對齊。連鎖生產指數也不能用固定權重誰增多少直接分派燈色。", "checked": ["book", "bound", "weights", "salesbase", "salesnew"], "changed": false}
+{"question": "公開資料集及統計月報能否接出同時含三業總額與機械器具的長序列？", "checked": ["saledb", "mo20", "mo21", "mo22", "mo23", "mo24", "mo25", "salesbase", "salesnew"], "finding": "開放 CSV 網址未讀取成功。改取七期經濟部月報中重疊的月表，連同 10 月轉載與該月 464 估值，接出 88 個連續月、四個欄位。保留各月來源。", "changed": true}
+{"question": "對扣除前後各自重跑季調，原先僅有未季調 7.45% 的說法會如何改變？", "checked": ["x13", "season", "salesbase", "salesnew", "oct"], "finding": "基準乘法得完整 36.73%、扣後 7.37%；另改為 2021 年起、平日與週末、加法或自動離群，十月各例扣後仍低於 8%。", "changed": true}
+{"question": "若再允許每天交易型態不同及異常月份，門檻判定穩定嗎？", "checked": ["season", "x13", "oct", "bound"], "finding": "星期別單獨調整為 7.44%，再加自動離群後上達 8.12%，單項判斷翻轉。七組未扣除估計為 35.45%–37.41%，原始官方讀數 36.1%。", "changed": true}
+{"question": "只變更批零餐飲可否把綜合分數拉離紅燈？", "checked": ["bound", "oct", "book"], "finding": "10 月其餘八項合計 35；新讀數低於 2.5%、最多 2 分才會令綜合低於 38。七組總分均為 39 或 40。跨整個經濟的電子及 AI 因果仍受資料限制。", "changed": false}
