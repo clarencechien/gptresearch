@@ -4,3 +4,9 @@
 {"question": "是否真有能驗算的具體成果；典型材料效益案例還站得住嗎？", "checked": ["tensor", "coef", "repo", "mit", "withdraw", "clay"], "finding": "下載係數重算全部 4,096 項，矩陣結果成立。由校方聲明及 arXiv 版本史確認材料研究已撤回。", "changed": true}
 {"question": "台灣研究人力、在學、論文與倫理紀錄，以及國際投稿、撤稿能證明什麼？", "checked": ["scie", "fte", "phd", "phdrep", "nchu", "eth", "cases", "arx", "arxf", "oa", "rw", "rwfile", "mills"], "finding": "逐筆重算撤稿並對照論文工廠歷史研究，取得 OpenAlex 全類型資料，釐清台灣博士班近年非一路下降；沒有同世代使用 AI 的分母。", "changed": true}
 {"question": "與無 AI 直接對比，文獻擷取、重現率、速度和找錯結果能否推翻前述限制？", "checked": ["extract", "repro"], "finding": "查到五位評估者的交叉試驗，以及 103 隊的三組隨機重現試驗；後者的人員輔助組在重現速度與純人工無顯著差異，純人工找到更多重大錯誤。兩試驗都未追到一個原創計畫在外部獲驗證的日期。", "changed": true}
+{"question": "把人或 AI 提的構想隨機分配去做，能否追到交件與失敗？", "checked": ["siex"], "finding": "66 位進入、43 位完成三個月實作，人題 19、AI 題 24；58 人盲評。提案當下的 AI 優勢未在交件盲評中保持。完成者有執行工時，沒有各組全部入組分母與外部重做日。", "changed": true}
+{"question": "實驗室有連續天數、所有目標、外部覆核及更正時，能確認多少新成果？", "checked": ["alaborig", "alab", "labcrit", "labcorr"], "finding": "17 天有清楚期間。調出初版、外部團隊對結構判讀的批評及 2026 年正式更正：支持合成改為 36／57，四項未定，17 項未取得，全球新穎性未確立。", "changed": true}
+{"question": "台灣研究團隊有沒有同種實測資料與傳統方法的計時對照？", "checked": ["latice", "ntulat"], "finding": "臺大與合作者以 316L 不鏽鋼圖樣測得索引速度為傳統方法 7.5 倍；平均相對角差小於 1 度，但沒有量整個研究計畫的時間。", "changed": true}
+{"question": "心理學的全流程 17 小時有無包含收樣，天文的外部重現有沒有確認日期？", "checked": ["psych", "astroai", "astrokepler", "nasa", "nasarule"], "finding": "心理學原件排除資料收集，三項分析共用同一批人。NASA 有 2017 年 AI 協助找到的確認案例；2026 年兩個候選在相同觀測資料重見訊號，未見正式確認。", "changed": true}
+{"question": "論文成長可否改用固定資料類型、固定快照重算？", "checked": ["oafile", "oamethod", "oa", "arx"], "finding": "從存檔 API JSON 與腳本核對篩選條件，帶 DOI 的期刊文章 2024、2025 年均比前一年多約 9%；這關閉了上批唯有全部著作數的缺口，仍無品質分母。", "changed": true}
+{"question": "若以作品而非每份評論為分母，重算 181 筆外部評審還支持同一結論嗎？", "checked": ["scores", "scorecode", "siex"], "finding": "重取兩階段匿名資料，只保留相同 43 個題目，各題等權。四項平均、校正 p 值與原表吻合；交稿整體差 −0.56 分，單項 95% 區間 −1.20 至 0.07。重算並未把評審升格為獨立重現。", "changed": false}

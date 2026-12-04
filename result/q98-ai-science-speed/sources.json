@@ -229,5 +229,117 @@
     "url": "https://www.nstc.gov.tw/ori/ch/list/6a9483af-e253-4a09-bda9-3c9e578560d1",
     "period": "含民國 114 年案件，2026-12-04 查閱",
     "kind": "台灣官方裁處摘要"
+  },
+  {
+    "id": "siex",
+    "title": "Si、Hashimoto、Yang，從盲評構想到實作交稿的隨機研究，表 2、4、5",
+    "url": "https://openreview.net/attachment?id=Fllp8l6Puy&name=pdf#page=1",
+    "period": "2025 年交稿作品評審，ICLR 2026 定稿",
+    "kind": "同行審查原文"
+  },
+  {
+    "id": "scores",
+    "title": "研究團隊公開的 181 筆匿名執行後評分及繳回日期",
+    "url": "https://github.com/NoviScl/AI-Researcher/blob/main/reviews_execution/data_points_all_execution.json",
+    "period": "2025 年評審；2026-12-04 取檔重算",
+    "kind": "作者公開原始評分"
+  },
+  {
+    "id": "scorecode",
+    "title": "研究團隊按題目加權比較兩組的分析程式",
+    "url": "https://github.com/NoviScl/AI-Researcher/blob/main/reviews_execution/stats_per_idea.py",
+    "period": "ICLR 2026 研究，2026-12-04 核對",
+    "kind": "作者方法與程式"
+  },
+  {
+    "id": "psych",
+    "title": "Wehr 等人，線上認知研究從立題到成稿的計時與三份分析",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.76675",
+    "period": "2026-10 期刊發表",
+    "kind": "同行審查研究原文"
+  },
+  {
+    "id": "alaborig",
+    "title": "美國能源部典藏原版 A-Lab 論文及原摘要",
+    "url": "https://www.osti.gov/pages/biblio/2281696",
+    "period": "2023-11 原版",
+    "kind": "作者原報告，後有更正"
+  },
+  {
+    "id": "labcrit",
+    "title": "PRX Energy 獨立團隊對 A-Lab 繞射判讀與材料新穎性的逐項分析",
+    "url": "https://journals.aps.org/prxenergy/pdf/10.1103/PRXEnergy.3.011002#page=2",
+    "period": "2024 年 PRX Energy",
+    "kind": "獨立研究團隊的同行審查原文"
+  },
+  {
+    "id": "labcorr",
+    "title": "Nature 作者正式更正，重新解釋新穎性及四個未能判定目標",
+    "url": "https://www.nature.com/articles/s41586-025-09992-y.pdf#page=1",
+    "period": "2026 年更正，2 月刊出",
+    "kind": "作者更正與編輯部說明"
+  },
+  {
+    "id": "alab",
+    "title": "A-Lab 更正後論文，圖 2 的全部目標結果",
+    "url": "https://bartel.cems.umn.edu/sites/bartel.cems.umn.edu/files/2026-02/szymanski.ceder_2023-nature.pdf#page=8",
+    "period": "原研究 2023，附 2026 年更正",
+    "kind": "原作者團隊典藏期刊定稿"
+  },
+  {
+    "id": "astroai",
+    "title": "OpenAI 公布用 Astra 篩出的候選行星與已做的後續核查",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+    "period": "2026-11-24，2026-12-04 再查",
+    "kind": "廠商原始披露及具名天文學家說明"
+  },
+  {
+    "id": "astrokepler",
+    "title": "Shallue 與 Vanderburg，深度學習辨識與統計驗證克卜勒行星",
+    "url": "https://research.google/pubs/identifying-exoplanets-with-deep-learning-a-five-planet-resonant-chain-around-kepler-80-and-an-eighth-planet-around-kepler-90/",
+    "period": "2017 年發表消息，2018 年期刊論文",
+    "kind": "作者研究原文摘要"
+  },
+  {
+    "id": "nasa",
+    "title": "NASA 系外行星資料庫，2017 年確認表入列紀錄",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/docs/2017news.html",
+    "period": "2017-12-14",
+    "kind": "官方典藏紀錄"
+  },
+  {
+    "id": "nasarule",
+    "title": "NASA 克卜勒資料產品說明，候選與確認的收錄差別",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/docs/Kepler_Data_Products_Overview.html",
+    "period": "2026-12-04 查閱",
+    "kind": "官方資料定義"
+  },
+  {
+    "id": "latice",
+    "title": "臺大研究典藏，Liu 等人對實測鋼材繞射資料的索引對照",
+    "url": "https://scholars.lib.ntu.edu.tw/entities/publication/a5dd33d2-aea8-42d0-b97a-680470851c95",
+    "period": "2025 年 Cell Reports Physical Science",
+    "kind": "研究論文，台灣作者機構典藏"
+  },
+  {
+    "id": "ntulat",
+    "title": "臺大公布晶體分析實驗的比較方法與應用範圍",
+    "url": "https://www.ntu.edu.tw/spotlight/2025/2415_20251015.html",
+    "period": "2025-10-15",
+    "kind": "研究機構一手說明"
+  },
+  {
+    "id": "oafile",
+    "title": "OpenAlex 有 DOI 期刊文章的原始查詢回傳，Zenodo 留存",
+    "url": "https://zenodo.org/records/23648767/files/openalex_journal_articles_with_doi_2026-10-25.json?download=1",
+    "period": "2026-10-25 快照，2016–2026 出版年",
+    "kind": "典藏原始 API 回傳，本文重算"
+  },
+  {
+    "id": "oamethod",
+    "title": "同一份 OpenAlex 快照的查詢條件與計數程式",
+    "url": "https://zenodo.org/records/23648767/files/openalex_article_counts.py?download=1",
+    "period": "2026-10-25",
+    "kind": "存檔者公開查詢程式"
   }
 ]
