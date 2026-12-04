@@ -341,5 +341,89 @@
     "url": "https://zenodo.org/records/23648767/files/openalex_article_counts.py?download=1",
     "period": "2026-10-25",
     "kind": "存檔者公開查詢程式"
+  },
+  {
+    "id": "proofcall",
+    "title": "First Proof 第三批徵件規則與時間限制",
+    "period": "2026 年 10 月測試前",
+    "kind": "數學評測主辦方規則原件",
+    "url": "https://1stproof.org/assets/docs/batch3-call-for-submissions.pdf"
+  },
+  {
+    "id": "proof3",
+    "title": "First Proof 第三批研究報告，表 2 逐題評分、附錄評語與評分規則",
+    "period": "2026-10-14",
+    "kind": "數學家共同署名報告，含公開評審結果",
+    "url": "https://hexagonmath.org/pdf/2610.00244v1"
+  },
+  {
+    "id": "shadow",
+    "title": "兩篇未公開機器學習論文的平行研究：原作者評審與執行紀錄",
+    "period": "2026 年 7 月，預印本第一版",
+    "kind": "研究團隊原文，含時間線及未盲評語",
+    "url": "https://arxiv.org/html/2607.27191v1"
+  },
+  {
+    "id": "rebe",
+    "title": "RE-Bench：七項機器學習研究工程題的人機比較",
+    "period": "ICML 2025，使用當時受測模型",
+    "kind": "審查會議論文",
+    "url": "https://proceedings.mlr.press/v267/wijk25a.html"
+  },
+  {
+    "id": "rebeapp",
+    "title": "RE-Bench 附錄 A.1，專家可用工具、工時扣除與過程檢查",
+    "period": "2024 年開始公開的研究，2025 年發表",
+    "kind": "研究團隊全文及比較規則",
+    "url": "https://metr.org/AI_R_D_Evaluation_Report.pdf"
+  },
+  {
+    "id": "bo",
+    "title": "Shields 等：用實驗實測資料比較貝氏最佳化與化學專家",
+    "period": "2021 年，圖 4",
+    "kind": "Nature 原始研究",
+    "url": "https://www.nature.com/articles/s41586-021-03213-y"
+  },
+  {
+    "id": "bofull",
+    "title": "實驗選擇遊戲的完整結果，圖 4 與提早停止的上下界",
+    "period": "2021 年",
+    "kind": "作者機構典藏論文全文",
+    "url": "https://lips.cs.princeton.edu/pdfs/shields2021bayesian.pdf"
+  },
+  {
+    "id": "cwac",
+    "title": "中央氣象署 115 年度預算案所附書面報告：113 年 26 個颱風的校驗結果",
+    "period": "2024 年颱風，115 年度預算案",
+    "kind": "政府原件中已執行的案例校驗",
+    "url": "https://www.cwa.gov.tw/Data/service/notice/download/Notice_catalog_20250901090831.pdf"
+  },
+  {
+    "id": "twty",
+    "title": "2024 天氣分析與預報研討會：2023 年西北太平洋颱風的路徑和強度",
+    "period": "2023 年案例，2024 年報告",
+    "kind": "台灣研究團隊研討會摘要原件",
+    "url": "https://conf.cwa.gov.tw/media/cwa_past_conferences/113/fulltext/abst_7/A7-3.pdf"
+  },
+  {
+    "id": "grbreg",
+    "title": "行政院青年諮詢委員會提案回應：委託研究登錄、全文寄存與公開限制",
+    "period": "2026-12-04 檢查規定與回應",
+    "kind": "主管機關答覆，列管理要點第 8、10 點",
+    "url": "https://advisory.yda.gov.tw/proposals-detail/240"
+  },
+  {
+    "id": "moerate",
+    "title": "教育部：93 至 114 學年度大專校院新生註冊率，按學制別分，第 4 頁博士列",
+    "period": "112 至 114 學年度，2023–24 至 2025–26",
+    "kind": "教育部全國原表，直接核對原始 PDF 頁面",
+    "url": "https://ws.moe.edu.tw/001/Upload/15/relfile/7851/103816/12f43c6a-9e69-4212-9e31-39883e27ce4f.pdf"
+  },
+  {
+    "id": "moefield",
+    "title": "教育部大專校院校務資訊公開平臺：學 12-2 欄位與新生註冊口徑",
+    "period": "2026-12-04 核對",
+    "kind": "教育部資料定義",
+    "url": "https://udb.moe.edu.tw/udata/StatSystemRegistrationRate"
   }
 ]
