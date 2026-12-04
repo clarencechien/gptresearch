@@ -1,0 +1,177 @@
+[
+  {
+    "id": "card",
+    "url": "https://www.fsc.gov.tw/ch/home.jsp?dataserno=202611100003&dtable=News&id=96&mcustomize=news_view.jsp&parentpath=0%2C2&toolsflag=Y",
+    "title": "金管會，115 年 9 月份信用卡、現金卡及電子支付機構業務資訊",
+    "period": "2026-09 月底，2026-11-10 公布",
+    "kind": "監管機關彙總"
+  },
+  {
+    "id": "ba94",
+    "url": "https://www.ba.org.tw/pdf/%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87%E7%89%8894.pdf#page=40",
+    "title": "銀行公會 94 年年報，信用卡市場統計",
+    "period": "2005 年底",
+    "kind": "銀行公會當年年報引主管機關統計"
+  },
+  {
+    "id": "ba95",
+    "url": "https://www.ba.org.tw/Upload/AnnualReport/d5f4d44a-e0e9-41d0-90ff-d1604b43d813/%E5%B9%B4%E5%A0%B1%E4%B8%AD%E6%96%87%E7%89%8895.pdf#page=19",
+    "title": "銀行公會 95 年年報，消費金融業務",
+    "period": "2006 年底",
+    "kind": "銀行公會當年年報引主管機關統計"
+  },
+  {
+    "id": "hist",
+    "url": "https://www.tpefx.com.tw/uploads/download/tw/EPayment-and-Cashless-Society.pdf#page=112",
+    "title": "電子支付與無現金社會研究，表 16 信用卡及循環信用餘額",
+    "period": "2004–2017 各年 12 月底",
+    "kind": "研究者轉錄銀行局表格，內文有誤植"
+  },
+  {
+    "id": "credit",
+    "url": "https://data.gov.tw/dataset/24632",
+    "title": "聯徵中心，信貸借款人各年齡層下的授信金額及利率統計表",
+    "period": "截至 2026-12-04",
+    "kind": "官方資料集與排除條件"
+  },
+  {
+    "id": "age",
+    "url": "https://data.gov.tw/dataset/151726",
+    "title": "聯徵中心，不同年齡及貸款類別之授信金額及逾放比",
+    "period": "截至 2026-12-04",
+    "kind": "官方資料集與年齡分組"
+  },
+  {
+    "id": "cardage",
+    "url": "https://data.gov.tw/dataset/24638",
+    "title": "聯徵中心，各年齡層信用卡循環信用金額統計表",
+    "period": "截至 2026-12-04",
+    "kind": "官方資料集與年齡欄位"
+  },
+  {
+    "id": "api",
+    "url": "https://www.jcic.org.tw/openapi/swagger/v1/swagger.json",
+    "title": "聯徵中心，公開資料介面及端點定義",
+    "period": "2026-12-04 查閱",
+    "kind": "官方機器可讀資料規格"
+  },
+  {
+    "id": "old",
+    "url": "https://www.jcic.org.tw/main_ch/fileRename/fileRename.aspx?fid=998&kid=4&uid=213#page=30",
+    "title": "國立臺北商業大學，一手掌握信用市場，個人信貸年齡別原圖及說明",
+    "period": "2012–2017 觀察，2017-06 聯徵委託研究",
+    "kind": "聯徵委託以同中心開放資料所做研究"
+  },
+  {
+    "id": "cbc",
+    "url": "https://www.cbc.gov.tw/dl-225875-4755c05d7686425f86b26ffcd6aa98d2.html#page=118",
+    "title": "中央銀行，金融穩定報告，家庭部門財務情況",
+    "period": "2025 年底，2026-05 出版",
+    "kind": "中央銀行統計與估算"
+  },
+  {
+    "id": "moe",
+    "url": "https://ws.moe.edu.tw/Download.ashx?icon=..pdf&n=MTEz5a245bm05bqm5bCx5a246LK45qy%2B57Wx6KiIMS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzYvcmVsZmlsZS84NjY1LzIxNjIvZTgyYjQ0NDUtMDRjNy00MmMxLWJiYzYtMjBlMWZjYWIxMmQ3LnBkZg%3D%3D",
+    "title": "教育部高等教育司，高級中等以上學校學生就學貸款統計",
+    "period": "85–113 學年度",
+    "kind": "教育部原始表一"
+  },
+  {
+    "id": "moe2",
+    "url": "https://ws.moe.edu.tw/Download.ashx?icon=..pdf&n=MTEz5a245bm05bqm5bCx5a246LK45qy%2B57Wx6KiIMi5wZGY%3D&u=LzAwMS9VcGxvYWQvMzYvcmVsZmlsZS84NjY1LzIxNjIvZWI4M2U1MGYtY2VkNC00YjY0LWIzNjgtOTdjYWM2MGE4OGNkLnBkZg%3D%3D",
+    "title": "教育部高等教育司，申請就學貸款人次、人數及金額",
+    "period": "101–113 學年度",
+    "kind": "教育部原始表二"
+  },
+  {
+    "id": "moesite",
+    "url": "https://www.edu.tw/helpdreams/cp.aspx?n=70F08B98FEDF056F&s=7286F69C9C4DFC22",
+    "title": "教育部圓夢助學網，就學貸款說明與四家承貸銀行",
+    "period": "2026-11 更新",
+    "kind": "主管機關說明"
+  },
+  {
+    "id": "school",
+    "url": "https://www.klgsh.kl.edu.tw/wp-content/uploads/sites/67/2023/04/%E5%AE%A3%E5%B0%8E%E5%B0%B1%E5%AD%B8%E8%B2%B8%E6%AC%BE%E4%B9%8B%E6%AC%8A%E5%88%A9%E7%BE%A9%E5%8B%99-%E9%80%BE%E6%9C%9F%E6%83%85%E5%BD%A2%E7%B5%B1%E8%A8%88%E8%A1%A8.pdf#page=1",
+    "title": "臺灣銀行，高級中等學校就學貸款逾期統計（含合計）",
+    "period": "截至 2023-02 月底",
+    "kind": "承貸行彙表，由學校公開"
+  },
+  {
+    "id": "school26",
+    "url": "https://www.hchs.ntpc.edu.tw/var/file/0/1000/img/6/896898604.pdf#page=1",
+    "title": "臺灣銀行，高級中等學校就學貸款逾期情形分校表",
+    "period": "截至 2026-03",
+    "kind": "承貸行逐校原表，由學校公開"
+  },
+  {
+    "id": "ly",
+    "url": "https://lis.ly.gov.tw/lygazettec/mtcdoc?PD110411%3ALCEWA01_110411_00046=#page=4",
+    "title": "立法院議案關係文書，學貸六個月以內逾期未繳人數",
+    "period": "2025-03 月底",
+    "kind": "委員提案所引統計，未列相同還款分母"
+  },
+  {
+    "id": "city",
+    "url": "https://www.taichung.gov.tw/2862711/post",
+    "title": "台中市法制局，無卡分期爭議與消費申訴統計",
+    "period": "2023–2024，2024-12-30 公布",
+    "kind": "地方消保機關業務紀錄"
+  },
+  {
+    "id": "rpt",
+    "url": "https://www.jcic.org.tw/main_ch/fileRename/fileRename.aspx?fid=5067&kid=2&uid=1656#page=44",
+    "title": "聯徵中心，信用報告常見問答及 R04 融資租賃交易資訊",
+    "period": "截至 2026-12-04",
+    "kind": "聯徵中心報送與揭露條件"
+  },
+  {
+    "id": "foi",
+    "url": "https://www.foi.org.tw/Article.aspx?Arti=11039&Lang=1",
+    "title": "金融消費評議中心，融資租賃業專區、適用範圍與名單",
+    "period": "三階段至 2026-09-15",
+    "kind": "法定爭議評議機構"
+  },
+  {
+    "id": "reg",
+    "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL004116&media=print",
+    "title": "金管會，融資租賃公司自然人分期等納入金融消費者保護法公告",
+    "period": "首批 2025-06-30 公告",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "tac",
+    "url": "https://www.tac.com.tw/JsonFile/earnings_call/202608261624520.pdf#page=17",
+    "title": "裕融企業，2026 年第二季法人說明會合併財務摘要",
+    "period": "2026-06-30，8 月法說",
+    "kind": "上市公司原始法說"
+  },
+  {
+    "id": "cfpb",
+    "url": "https://files-prod.consumerfinance.gov/f/documents/cfpb_BNPL_Report_2025_01.pdf#page=3",
+    "title": "美國消費者金融保護局，先買後付與其他無擔保借款",
+    "period": "2019–2022 年，2025-01 出版",
+    "kind": "監理機關六家業者與信用資料配對研究"
+  },
+  {
+    "id": "fed",
+    "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/pdf/HHDC_2026Q3.pdf#page=24",
+    "title": "紐約聯準銀行，家庭負債與信用季報的年齡別圖",
+    "period": "2026 第三季",
+    "kind": "美國信用樣本統計"
+  },
+  {
+    "id": "court",
+    "url": "https://www.judicial.gov.tw/tw/dl-257142-71a8a7604b9b40c684a5e19ebdfec0b2.html#page=6",
+    "title": "司法院，114 年司法業務統計摘要，地院消債事件",
+    "period": "2025 全年",
+    "kind": "司法機關行政統計"
+  },
+  {
+    "id": "edu",
+    "url": "https://www.fsc.gov.tw/ch/home.jsp?dataserno=202612010002&dtable=News&id=96&mcustomize=news_view.jsp&parentpath=0%2C2&toolsflag=Y",
+    "title": "金管會，金融知識普及工作第八期推動計畫",
+    "period": "2026-12-01 發布，計畫 2027–2029 年",
+    "kind": "主管機關原文"
+  }
+]

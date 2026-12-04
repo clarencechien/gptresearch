@@ -1,0 +1,11 @@
+{
+  "input": "q109-young-debt.md",
+  "input_sha256": "74ff07d186dfc5c5e3fb1751b14117c154eec7a4e42f05992d7eca54cc6f205f",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-04T14:23:59+00:00",
+  "active_seconds": 646,
+  "batch": 1,
+  "next_review_at": "2026-12-11T14:23:59+00:00"
+}
