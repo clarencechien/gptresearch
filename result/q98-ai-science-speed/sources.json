@@ -1,0 +1,233 @@
+[
+  {
+    "id": "survey",
+    "title": "OpenAI 技術報告與問卷附錄，附抽樣、量表與權重",
+    "url": "https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf#page=1",
+    "period": "2026-11-06 稿，2026 年 8 至 10 月資料",
+    "kind": "廠商一手研究"
+  },
+  {
+    "id": "web",
+    "title": "OpenAI 發布頁及方法註解，發想門檻與追問口徑",
+    "url": "https://openai.com/index/science-at-the-frontier/",
+    "period": "2026-11-16",
+    "kind": "廠商一手公告"
+  },
+  {
+    "id": "press",
+    "title": "ThePrint 報導科學家對研究時間的估計",
+    "url": "https://theprint.in/science/chatgpt-could-nearly-halve-research-time-scientists-tell-openai/3114477/",
+    "period": "2026-12-01",
+    "kind": "二手轉述，同一調查"
+  },
+  {
+    "id": "swiss",
+    "title": "瑞士公衛研究所隨機試驗，統計軟體搭配與整合分析比較",
+    "url": "https://www.ssph-journal.org/journals/international-journal-of-public-health/articles/10.3389/ijph.2025.1608572/full",
+    "period": "2024 年試驗，2025 年發表",
+    "kind": "同行審查研究原文"
+  },
+  {
+    "id": "extract",
+    "title": "文獻資料擷取的隨機交叉試驗，附時間及準確度",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13393321/pdf/#page=4",
+    "period": "2026 年發表",
+    "kind": "研究原文與資料說明"
+  },
+  {
+    "id": "repro",
+    "title": "Brodeur 等人，量化社會科學的三組隨機重現試驗",
+    "url": "https://doi.org/10.1073/pnas.2524747123",
+    "period": "2024–2025 年活動，2026 年 PNAS 發表",
+    "kind": "同行審查研究原文"
+  },
+  {
+    "id": "metr",
+    "title": "METR 早期開源軟體實作的隨機試驗",
+    "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf#page=20",
+    "period": "2025 年上半年工具與任務，7 月公布",
+    "kind": "獨立研究原文"
+  },
+  {
+    "id": "later",
+    "title": "METR 更新開發者研究，披露參與者與任務選擇問題",
+    "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+    "period": "2025 年後期，2026-02-24 更新",
+    "kind": "原研究團隊後續報告"
+  },
+  {
+    "id": "anth",
+    "title": "METR 對 Anthropic 能力進展速率的獨立評估",
+    "url": "https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf#page=2",
+    "period": "2026 年 8 至 10 月評估，11 月發布",
+    "kind": "獨立評估，部分內部證據未公開"
+  },
+  {
+    "id": "prod",
+    "title": "Kusumegi 等人，大型語言模型時代的科學產出",
+    "url": "https://arxiv.org/pdf/2601.13187#page=1",
+    "period": "2018-01 至 2024-06，Science 於 2025-12-18 正式發表",
+    "kind": "同行審查研究，作者公開定稿"
+  },
+  {
+    "id": "nature",
+    "title": "Hao 等人，AI 與科學家影響力、選題範圍，Nature 定稿",
+    "url": "https://fi.ee.tsinghua.edu.cn/public/publications/35f947be-f27c-11f0-b382-2aaffa21d846.pdf#page=1",
+    "period": "1980–2025，2026-01 發表",
+    "kind": "同行審查研究原文"
+  },
+  {
+    "id": "pre",
+    "title": "Hao 等人的早期預印本與版本紀錄",
+    "url": "https://arxiv.org/abs/2412.07727",
+    "period": "2024 年預印本",
+    "kind": "早期版本，同一研究"
+  },
+  {
+    "id": "tensor",
+    "title": "Fawzi 等人，強化學習找矩陣乘法，原文表 1",
+    "url": "https://www.nature.com/articles/s41586-022-05172-4.pdf#page=4",
+    "period": "2022-10 發表",
+    "kind": "同行審查研究原文"
+  },
+  {
+    "id": "coef",
+    "title": "AlphaTensor 作者公開的有限體乘法分解係數原檔",
+    "url": "https://github.com/google-deepmind/alphatensor/blob/main/algorithms/factorizations_f2.npz",
+    "period": "2022 年成果，2026-12-04 下載核算",
+    "kind": "公開資料與本文重算"
+  },
+  {
+    "id": "repo",
+    "title": "AlphaTensor 作者說明，指標順序與乘法驗證程式",
+    "url": "https://github.com/google-deepmind/alphatensor",
+    "period": "2022 年成果，2026-12-04 查閱",
+    "kind": "作者公開程式與說明"
+  },
+  {
+    "id": "mit",
+    "title": "麻省理工學院對材料研發預印本的正式聲明",
+    "url": "https://economics.mit.edu/news/assuring-accurate-research-record",
+    "period": "2025-05-16",
+    "kind": "校方正式聲明"
+  },
+  {
+    "id": "withdraw",
+    "title": "Toner-Rodgers 預印本，管理方撤回標記及版本史",
+    "url": "https://arxiv.org/abs/2412.17866",
+    "period": "2024 年初稿，2025-05-20 撤回",
+    "kind": "撤回紀錄，原效益數字已失去支持"
+  },
+  {
+    "id": "clay",
+    "title": "克雷數學研究所的黎曼猜想專頁",
+    "url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+    "period": "2026-12-04 查閱",
+    "kind": "題目管理機構"
+  },
+  {
+    "id": "arx",
+    "title": "arXiv 各月首次投稿數的統計定義及下載入口",
+    "url": "https://arxiv.org/stats/monthly_submissions",
+    "period": "1991-08 起，2026-12-04 查閱",
+    "kind": "平台原始統計入口"
+  },
+  {
+    "id": "arxf",
+    "title": "Papex 下載 arXiv 月資料的日期、計算與交叉核對",
+    "url": "https://papex.org/blog/arxiv-two-submissions-per-month-limit",
+    "period": "2026-11-17 擷取，2026 年 9 與 10 月",
+    "kind": "具名網站重算，月數字為轉引"
+  },
+  {
+    "id": "rule",
+    "title": "arXiv 的電腦科學類綜述與立場論文新規",
+    "url": "https://blog.arxiv.org/2025/10/31/attention-authors-updated-practice-for-review-articles-and-position-papers-in-arxiv-cs-category/",
+    "period": "2025-10-31",
+    "kind": "平台公告"
+  },
+  {
+    "id": "oa",
+    "title": "OpenAlex 全部著作按出版年分組的 API 回傳",
+    "url": "https://api.openalex.org/works?group_by=publication_year",
+    "period": "2026-12-04 查詢，採 2023–2025 出版年",
+    "kind": "資料庫原始彙總，動態資料"
+  },
+  {
+    "id": "rw",
+    "title": "Crossref 的 Retraction Watch 資料欄位與更新方式",
+    "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+    "period": "2026-12-04 查閱",
+    "kind": "資料提供者說明"
+  },
+  {
+    "id": "rwfile",
+    "title": "Crossref 公開撤稿 CSV 倉儲",
+    "url": "https://gitlab.com/crossref/retraction-watch-data",
+    "period": "2026-12-04 下載，本次最新撤稿日 2026-11-27",
+    "kind": "原始資料，由本文逐筆重算"
+  },
+  {
+    "id": "mills",
+    "title": "論文工廠撤稿的歷史橫斷調查，作者典藏原文",
+    "url": "https://diposit.ub.edu/items/15ed2e48-5be0-4949-bf65-f169733a5def",
+    "period": "2004-01-01 至 2022-06-26",
+    "kind": "BMJ 同行審查研究"
+  },
+  {
+    "id": "scie",
+    "title": "教育部國際比較表 3-16，轉列國科會《科學技術統計要覽》",
+    "url": "https://stats.moe.gov.tw/files/ebook/International_Comparison/2025/i2025.pdf#page=77",
+    "period": "2025 年版，表列 2019–2023",
+    "kind": "台灣官方統計"
+  },
+  {
+    "id": "fte",
+    "title": "國科會中央政府科技研發績效彙編，附表 3 研究人員全時約當數",
+    "url": "https://web.nstc.gov.tw/pla/113/main/222/",
+    "period": "2019–2023",
+    "kind": "台灣官方統計"
+  },
+  {
+    "id": "fte2",
+    "title": "中央社報導國科會 114 年全國科技動態調查",
+    "url": "https://www.cna.com.tw/news/afe/202610300129.aspx",
+    "period": "2025 年，2026-10-30 發布",
+    "kind": "具名媒體轉引官方調查"
+  },
+  {
+    "id": "phd",
+    "title": "教育部《大專校院概況統計》114 學年度入口",
+    "url": "https://stats.moe.gov.tw/bookcase/Higher/115/index.html",
+    "period": "114 學年度（2025–26）",
+    "kind": "台灣官方統計出版品"
+  },
+  {
+    "id": "phdrep",
+    "title": "教育部回覆博士班在學與國籍分布，記者許敏溶報導",
+    "url": "https://www.wailaike.net/article/3560684",
+    "period": "114 學年度，2026-11 報導",
+    "kind": "媒體轉載教育部回覆，精確人數採轉述"
+  },
+  {
+    "id": "nchu",
+    "title": "中興大學博士班招生會議所列兩學年報到人數與名額",
+    "url": "https://oaa.nchu.edu.tw/_run.php?file=aa890be75ccbab9c4af98e4b2e5873afb7d7f253.pdf&name=115%E5%8D%9A1.pdf&work=down#page=1",
+    "period": "113、114 學年度，2026-01-06 開會",
+    "kind": "國立大學招生原件"
+  },
+  {
+    "id": "eth",
+    "title": "國科會送立法院的生成式 AI 研究／審查說明",
+    "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025031444/20568802020022151002.pdf#page=3",
+    "period": "2025-03 立法院書面報告",
+    "kind": "台灣主管機關正式文件"
+  },
+  {
+    "id": "cases",
+    "title": "國科會研究誠信辦公室，違反學術倫理案件資訊公開摘要",
+    "url": "https://www.nstc.gov.tw/ori/ch/list/6a9483af-e253-4a09-bda9-3c9e578560d1",
+    "period": "含民國 114 年案件，2026-12-04 查閱",
+    "kind": "台灣官方裁處摘要"
+  }
+]

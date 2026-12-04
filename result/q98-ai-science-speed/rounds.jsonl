@@ -1,0 +1,6 @@
+{"question": "問卷、模型分類和新聞各用哪一個分母？", "checked": ["survey", "web", "press"], "finding": "回到問卷附錄與網站方法，查出各流程等權、未用者算 1 和發想須至少三則。十年題只有 250 人作答；新聞來自同一來源。", "changed": true}
+{"question": "研究者實作、開發者實作與另一個 1.9 倍，能否支持統一換算？", "checked": ["swiss", "metr", "later", "anth"], "finding": "瑞士兩臂都能用 ChatGPT，結果支持整合流程省時；METR 開發者的自估及 Anthropic 指數的歷史斜率各量不同結果。", "changed": true}
+{"question": "篇數、引用與題目多樣性，是否直接證明品質上升或降低？", "checked": ["prod", "nature", "pre"], "finding": "核對預印本與最終版的規模差異；兩項大型研究分別量語言特徵與多種 AI 工具，不能合併為發現率。", "changed": false}
+{"question": "是否真有能驗算的具體成果；典型材料效益案例還站得住嗎？", "checked": ["tensor", "coef", "repo", "mit", "withdraw", "clay"], "finding": "下載係數重算全部 4,096 項，矩陣結果成立。由校方聲明及 arXiv 版本史確認材料研究已撤回。", "changed": true}
+{"question": "台灣研究人力、在學、論文與倫理紀錄，以及國際投稿、撤稿能證明什麼？", "checked": ["scie", "fte", "phd", "phdrep", "nchu", "eth", "cases", "arx", "arxf", "oa", "rw", "rwfile", "mills"], "finding": "逐筆重算撤稿並對照論文工廠歷史研究，取得 OpenAlex 全類型資料，釐清台灣博士班近年非一路下降；沒有同世代使用 AI 的分母。", "changed": true}
+{"question": "與無 AI 直接對比，文獻擷取、重現率、速度和找錯結果能否推翻前述限制？", "checked": ["extract", "repro"], "finding": "查到五位評估者的交叉試驗，以及 103 隊的三組隨機重現試驗；後者的人員輔助組在重現速度與純人工無顯著差異，純人工找到更多重大錯誤。兩試驗都未追到一個原創計畫在外部獲驗證的日期。", "changed": true}
