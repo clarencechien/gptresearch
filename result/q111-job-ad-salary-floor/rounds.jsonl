@@ -1,0 +1,6 @@
+{"question": "門檻是否已改？", "finding": "施行公告及審計與答詢相符。現法未改，公式屬討論。", "checked": ["A", "B", "C", "D"], "changed": true}
+{"question": "開價是否等於實領？", "finding": "行政個案能核對，104 廣告與主計總處在職樣本分母不同。", "checked": ["E", "F", "G", "H", "I", "Q"], "changed": true}
+{"question": "台灣舊制有無直接研究？", "finding": "台灣工作論文的強弱曝險比較支持低薪工作所得上升。", "checked": ["J"], "changed": true}
+{"question": "科羅拉多是否以職缺減少換取加薪？", "finding": "原稿區分標薪占比、職缺總數、刊登價與實領；未見職缺總數減少。", "checked": ["K"], "changed": true}
+{"question": "其他透明制度能否作為反證？", "finding": "同事討論保障與企業差距申報的研究結果取決於制度和薪資分布。", "checked": ["L", "M", "N"], "changed": false}
+{"question": "歐盟期限到期是否已全數轉置？", "finding": "法條和官方通報欄可重算 18 與 9 國，未提供新台灣制度實績。", "checked": ["O", "P"], "changed": false}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "A",
+    "url": "https://www.mol.gov.tw/1607/1632/1640/44243/",
+    "title": "勞動部｜就業服務法薪資揭示規定施行",
+    "period": "2018-11-30 起",
+    "kind": "主管機關"
+  },
+  {
+    "id": "B",
+    "url": "https://www.cna.com.tw/news/ahel/202612020190.aspx",
+    "title": "中央社｜勞動部長在立法院說明調整時程",
+    "period": "2026-12-02",
+    "kind": "具名現場採訪"
+  },
+  {
+    "id": "C",
+    "url": "https://www.audit.gov.tw/p/406-1000-12048%2Cr12.php?Lang=zh-tw",
+    "title": "審計部｜徵才薪資揭露門檻七年未調整",
+    "period": "2026-11-11",
+    "kind": "審計報告"
+  },
+  {
+    "id": "D",
+    "url": "https://www.wda.gov.tw/News_Content.aspx?n=81&s=11644&sms=10342",
+    "title": "勞動力發展署｜薪資揭示問答集",
+    "period": "2018 年起",
+    "kind": "行政指引"
+  },
+  {
+    "id": "E",
+    "url": "https://appealweb.mol.gov.tw/Appeal/AppealCaseDecisionContent?caseId=299096",
+    "title": "勞動部｜臺中秘書職缺之訴願決定",
+    "period": "2023、2025 年招募及後續決定",
+    "kind": "行政救濟原件"
+  },
+  {
+    "id": "F",
+    "url": "https://www.stat.gov.tw/News_Content.aspx?n=2724&s=236856",
+    "title": "主計總處｜115 年 9 月受僱員工薪資統計",
+    "period": "2026-09",
+    "kind": "官方統計"
+  },
+  {
+    "id": "G",
+    "url": "https://greencollar.moenv.gov.tw/Manage/OutPutFile?id=ca80582d-c0ed-4840-8384-c0ee1e789bc6#page=17",
+    "title": "環境部與 104｜綠領人才就業趨勢，第 17 頁",
+    "period": "2025 年 1–4 月",
+    "kind": "平台原始統計"
+  },
+  {
+    "id": "H",
+    "url": "https://blog.104.com.tw/green-jobs-talent-report-2026/",
+    "title": "104｜綠領人才與整體職缺薪資比較",
+    "period": "2026 上半年",
+    "kind": "平台原始統計"
+  },
+  {
+    "id": "I",
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=224601",
+    "title": "立法院｜揭露職缺薪資相關法制問題之探討",
+    "period": "2022",
+    "kind": "法制研究"
+  },
+  {
+    "id": "J",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5193300",
+    "title": "Shuan-Wen Lin｜台灣職缺薪資揭露與性別薪資差距",
+    "period": "2025-03-25 工作論文",
+    "kind": "作者摘要與方法"
+  },
+  {
+    "id": "K",
+    "url": "https://darnold199.github.io/aq_manuscript.pdf#page=1",
+    "title": "Arnold、Quach｜科羅拉多職缺薪資揭露與勞動市場",
+    "period": "2020–2021 年職缺比較，作者稿",
+    "kind": "研究原文"
+  },
+  {
+    "id": "L",
+    "url": "https://www.nber.org/system/files/working_papers/w28903/w28903.pdf#page=2",
+    "title": "Cullen、Pakzad-Hurson｜薪資透明的均衡影響",
+    "period": "2023 年期刊版所涉美國州法",
+    "kind": "研究原文"
+  },
+  {
+    "id": "M",
+    "url": "https://eprints.lse.ac.uk/129500/1/Pay_Transparency_and_Gender_Equality.pdf#page=1",
+    "title": "Blundell 等｜英國公開企業薪資差距",
+    "period": "2018 年起制度",
+    "kind": "研究原文"
+  },
+  {
+    "id": "N",
+    "url": "https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2019018-eng.htm",
+    "title": "Baker 等｜加拿大大學薪資公開與性別差距",
+    "period": "2019 年研究報告",
+    "kind": "統計局作者報告"
+  },
+  {
+    "id": "O",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32023L0970",
+    "title": "歐盟｜2023/970 號指令第 5、34 條",
+    "period": "2023 年公布，2026 年轉置期限",
+    "kind": "正式法規"
+  },
+  {
+    "id": "P",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX%3A32023L0970",
+    "title": "EUR-Lex｜會員國向歐盟通知的轉置措施",
+    "period": "2026-12-05 查閱",
+    "kind": "官方登錄"
+  },
+  {
+    "id": "Q",
+    "url": "https://blog.104.com.tw/the-threshold-for-salary-disclosure-will-be-raised/",
+    "title": "104 職場力｜五萬元可能涵蓋約九成職缺的估算",
+    "period": "2026 年報導",
+    "kind": "二手政策估計"
+  }
+]

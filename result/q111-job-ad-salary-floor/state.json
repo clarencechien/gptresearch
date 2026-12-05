@@ -1,0 +1,11 @@
+{
+  "input": "q111-job-ad-salary-floor.md",
+  "input_sha256": "28714a492db63d08cb640500ce04b55b0ed730c83f792e5dbba26976b636d84d",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-05T13:29:31+00:00",
+  "active_seconds": 428,
+  "batch": 1,
+  "next_review_at": "2026-12-12T13:29:31+00:00"
+}
