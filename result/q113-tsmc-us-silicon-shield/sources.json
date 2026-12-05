@@ -201,5 +201,124 @@
     "title": "美國半導體產業協會與波士頓顧問公司．產業鏈專業化及群聚",
     "period": "2024 年",
     "kind": "產業分析"
+  },
+  {
+    "id": "AD",
+    "url": "https://www.nist.gov/news-events/news/2026/07/trump-administration-secures-additional-100-billion-us-semiconductor",
+    "title": "美國商務部｜7 月投資版本及台積電董事長聲明",
+    "period": "2026-07-16",
+    "kind": "政府公告、企業具名聲明"
+  },
+  {
+    "id": "AE",
+    "url": "https://land.az.gov/sites/default/files/2026-03/Combined%20Final%20Agenda%2002-12-2026.pdf#page=6",
+    "title": "亞利桑那州土地部｜1 月拍賣結果，案 53-126033",
+    "period": "2026-01-07 成交；2 月會議彙整",
+    "kind": "政府交易原表"
+  },
+  {
+    "id": "AF",
+    "url": "https://www.phoenix.gov/newsroom/ced-news/tsmc-announces-additional--100-billion-investment-in-arizona.html",
+    "title": "鳳凰城市政府｜亞利桑那就業、完工後先進製程占比及七月擴建",
+    "period": "2026-07-16",
+    "kind": "地方政府公告"
+  },
+  {
+    "id": "AG",
+    "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026012206/20120721001392016002.pdf#page=5",
+    "title": "經濟部提交立法院財政委員會專案報告｜台美五奈米以下產能推估",
+    "period": "2026-01-26 報告；2030、2036 情境",
+    "kind": "政府國會報告"
+  },
+  {
+    "id": "AH",
+    "url": "https://pr.tsmc.com/schinese/news/2033",
+    "title": "台積電｜2020 年亞利桑那第一廠初始規格",
+    "period": "2020-05-15",
+    "kind": "公司原始規劃"
+  },
+  {
+    "id": "AI",
+    "url": "https://pr.tsmc.com/english/news/2977",
+    "title": "台積電｜2022 年亞利桑那兩廠更新",
+    "period": "2022-12-06",
+    "kind": "公司原始規劃"
+  },
+  {
+    "id": "AJ",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2610/19/news041.html",
+    "title": "永山準／EE Times Japan｜經產省核定熊本二廠 3 奈米修改案",
+    "period": "2026-10-19，核定日 10-16",
+    "kind": "具名採訪、轉述核定計畫"
+  },
+  {
+    "id": "AK",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-approves-eu5-billion-german-state-aid-measure-support-esmc-setting-new-semiconductor",
+    "title": "歐盟執委會｜德勒斯登晶圓廠的產品、設計能力及國家補助核准",
+    "period": "2024-08-20，2029 達產目標",
+    "kind": "政府審查公告"
+  },
+  {
+    "id": "AL",
+    "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.C.pdf#page=91",
+    "title": "台積電 2025 年報｜8.1.6 各關係企業營運狀況",
+    "period": "2025 全年",
+    "kind": "公司營運原表"
+  },
+  {
+    "id": "AM",
+    "url": "https://investor.tsmc.com/sites/ir/annual-report/2024/2024-Annual%20Report-C.pdf#page=89",
+    "title": "台積電 2024 年報｜8.1.6 各關係企業營運狀況",
+    "period": "2024 全年",
+    "kind": "公司營運原表"
+  },
+  {
+    "id": "AN",
+    "url": "https://files.gao.gov/assets/gao-26-107882.pdf#page=16",
+    "title": "美國政府問責署 GAO-26-107882｜表 2 公司別直接獎助與貸款",
+    "period": "截至 2025 年 7 月",
+    "kind": "政府審計原表"
+  },
+  {
+    "id": "AO",
+    "url": "https://files.gao.gov/reports/GAO-26-107882/index.html",
+    "title": "美國政府問責署 GAO-26-107882｜完工認證、核銷及表 4 專案額度",
+    "period": "2025 年 6 月認證、7 月查核",
+    "kind": "政府審計原文"
+  },
+  {
+    "id": "AP",
+    "url": "https://files.gao.gov/reports/GAO-26-109121/index.html",
+    "title": "美國政府問責署 GAO-26-109121｜全體獎助案付款情形",
+    "period": "截至 2026 年 4 月，2026 年 8 月發布",
+    "kind": "政府審計原文"
+  },
+  {
+    "id": "AQ",
+    "url": "https://phoenix.legistar.com/LegislationDetail.aspx?GUID=C8FD172A-1D58-4343-941F-0C8FA4AD9A41&ID=4990929",
+    "title": "鳳凰城市議會 21-1732｜台積電周邊公共設施預算與稅收撥還協議",
+    "period": "2021-06-23 議決",
+    "kind": "地方政府議案與協議說明"
+  },
+  {
+    "id": "AR",
+    "url": "https://www.bcg.com/ja-jp/publications/2020/incentives-and-competitiveness-in-semiconductor-manufacturing",
+    "title": "波士頓顧問公司與美國半導體產業協會｜參考晶圓廠的十年總成本",
+    "period": "2020 年模型",
+    "kind": "作者比較模型，晶片法之前"
+  },
+  {
+    "id": "AS",
+    "url": "https://www.apple.com/newsroom/2026/10/apple-announces-american-manufacturing-program-partners-for-latest-iphone-lineup/",
+    "title": "蘋果｜亞利桑那晶片供應與封裝建設進度",
+    "period": "2026 年 10 月，全年度說法",
+    "kind": "客戶公告"
+  },
+  {
+    "id": "AT",
+    "url": "https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/?curius=856",
+    "title": "蘋果｜美國供應商採購實績及台積電單廠年度展望",
+    "period": "2026-02-24",
+    "kind": "客戶公告"
   }
 ]
