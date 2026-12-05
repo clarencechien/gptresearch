@@ -4,3 +4,8 @@
 {"question": "台灣能先核對碳費與國家清冊哪些數字？", "finding": "找到審計部列的實際廠數、企業數與收入；國家清冊並未提供按企業收費的反事實。", "checked": ["fee", "inventory"], "changed": true}
 {"question": "供應商實際付錢與接受協助有沒有具名資料？", "finding": "分出盤查實支、系統報價、買方補助和歐盟進口商義務；缺最終淨負擔分布。", "checked": ["small", "supplier", "cb", "ann"], "changed": true}
 {"question": "台灣已查驗排放能否作第一批基準？", "finding": "母公司已有連兩年絕對量與強度，方向相反。上市櫃資料入口不同，未核出完整同批基準，年度成果及正式實施日仍待下一期，維持待補。", "checked": ["tw", "tse", "tp", "fsc"], "changed": false}
+{"question": "有無 12 月主管機關原文及首批家數？", "checked": ["dec", "may", "jan"], "finding": "取得 12 月修正方向與前一年底認定提案，查到 1 月約 126、5 月 125 家的不同快照。", "changed": true}
+{"question": "環境部公開原表能否追同廠？", "checked": ["regsite", "p24", "p25"], "finding": "下載內容逐行核對兩年所有管制編號，取得共同 554 廠、進出名單及直接與間接排放精確加總。", "changed": true}
+{"question": "最多減量的一廠，是否同時提高每度效率？", "checked": ["power24", "power25", "p24", "p25", "county"], "finding": "麥寮契約屆期、毛發電下降 34.34%，其每度直接排放反而上升 0.74%；大部分絕對降幅有重要產量解釋。", "changed": true}
+{"question": "核定優惠計畫能否當受費造成的額外減量？", "checked": ["pay", "regsite", "p24", "p25"], "finding": "核實 64 與 338 廠優惠類型、年度進度報告要求；無同廠對照與產量的反事實。", "changed": false}
+{"question": "政府有無寫明供應商自付的盤查與查證成本？", "checked": ["low", "small", "supplier"], "finding": "個廠方案自籌 9 萬、查證另付，另有全額支應的產業鏈輔導。兩方案均未揭示全體實付淨額，核心因果及成本分布仍待補。", "changed": true}
