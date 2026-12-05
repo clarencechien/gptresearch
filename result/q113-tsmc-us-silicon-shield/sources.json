@@ -320,5 +320,89 @@
     "title": "蘋果｜美國供應商採購實績及台積電單廠年度展望",
     "period": "2026-02-24",
     "kind": "客戶公告"
+  },
+  {
+    "id": "AU",
+    "url": "https://www.oig.doc.gov/wp-content/OIGPublications/OIG-27-005-A_FinalReport-SECURED.pdf#page=81",
+    "title": "美國商務部監察長｜2026 財年財報審計，管理分析及附註 5 的直接貸款註 1",
+    "period": "美國聯邦 2026 財年，截至 2026-09-30",
+    "kind": "經審計政府財報"
+  },
+  {
+    "id": "AV",
+    "url": "https://ffb.treasury.gov/assets/files/100/Monthly_Activity_Report_2026_November.pdf",
+    "title": "美國聯邦融資銀行｜十一月發布的十月底貸款持有表",
+    "period": "2026-09-30 與 2026-10-31",
+    "kind": "財政部月度金融表"
+  },
+  {
+    "id": "AW",
+    "url": "https://www.nist.gov/system/files/documents/2026/08/11/CHIPS%20Award%20Phase%20Overview.pdf",
+    "title": "美國國家標準暨技術研究院｜晶片獎助核定與付款手冊，ASAP 及 SF-424 說明",
+    "period": "2026 年 8 月",
+    "kind": "獎助執行機關手冊"
+  },
+  {
+    "id": "AX",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000128/a2025q3consolidatedreport-.htm",
+    "title": "台積電美國證管會季報｜關係人進銷貨、重大子公司交易及現金流量表",
+    "period": "2025 年 1 至 9 月",
+    "kind": "公司監管申報原表"
+  },
+  {
+    "id": "AY",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000541/a2026q2consolidatedreport-.htm",
+    "title": "台積電美國證管會季報｜合併現金流量、附註 28 及關係人交易表",
+    "period": "2026 年 1 至 6 月",
+    "kind": "公司監管申報原表"
+  },
+  {
+    "id": "AZ",
+    "url": "https://ir.amd.com/news-events/press-releases/detail/1287/amd-announces-production-ramp-of-next-generation-amd-epyc-processor-venice-on-tsmc-2nm-process-technology",
+    "title": "AMD｜第六代 EPYC Venice 於台灣開始 2 奈米生產爬坡",
+    "period": "2026-05-21",
+    "kind": "客戶正式公告"
+  },
+  {
+    "id": "BA",
+    "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/",
+    "title": "AMD｜亞利桑那第五代 EPYC 驗證成果及第六代、A14 後續規劃",
+    "period": "2026-12-04",
+    "kind": "客戶正式公告"
+  },
+  {
+    "id": "BB",
+    "url": "https://www.azcommerce.com/media/raolwnff/aca1224-2024-annual-report.pdf#page=30",
+    "title": "亞利桑那州商務局｜表 3A，A-1 獎助核實後的年度及累計績效",
+    "period": "州 2024 財年",
+    "kind": "地方政府績效原表"
+  },
+  {
+    "id": "BC",
+    "url": "https://www.azcommerce.com/media/esphcazj/aca-fy25-annual-report.pdf#page=34",
+    "title": "亞利桑那州商務局｜表 3a，台積電 A-1 地方獎助與實際投資、職位",
+    "period": "州 2025 財年",
+    "kind": "地方政府績效原表"
+  },
+  {
+    "id": "BD",
+    "url": "https://www.azcommerce.com/media/eicfgor2/acf_annualreport_fy26.pdf#page=7",
+    "title": "亞利桑那州商務局｜FY2026 基金表 1C，仍在履約期間的承諾欄",
+    "period": "截至州 2026 財年，2026-11-01 報告",
+    "kind": "地方政府專案原表"
+  },
+  {
+    "id": "BE",
+    "url": "https://www.meti.go.jp/policy/mono_info_service/joho/laws/semiconductor/semiconductor_plan/nintei_tokuteihandoutai_keikaku06.pdf",
+    "title": "日本經濟產業省｜熊本第二廠最初核定計畫 2023 半經第 003 號之 1",
+    "period": "2024-02-24 舊版核定",
+    "kind": "政府核定文件"
+  },
+  {
+    "id": "BF",
+    "url": "https://www.commerce.gov/sites/default/files/2026-02/DOCFY2025AFR_508.pdf#page=92",
+    "title": "美國商務部｜2025 財年財報附註 5，直接貸款與貸款保證不同欄",
+    "period": "截至 2025-09-30",
+    "kind": "政府財務報告"
   }
 ]
