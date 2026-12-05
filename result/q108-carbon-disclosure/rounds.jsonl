@@ -9,3 +9,7 @@
 {"question": "最多減量的一廠，是否同時提高每度效率？", "checked": ["power24", "power25", "p24", "p25", "county"], "finding": "麥寮契約屆期、毛發電下降 34.34%，其每度直接排放反而上升 0.74%；大部分絕對降幅有重要產量解釋。", "changed": true}
 {"question": "核定優惠計畫能否當受費造成的額外減量？", "checked": ["pay", "regsite", "p24", "p25"], "finding": "核實 64 與 338 廠優惠類型、年度進度報告要求；無同廠對照與產量的反事實。", "changed": false}
 {"question": "政府有無寫明供應商自付的盤查與查證成本？", "checked": ["low", "small", "supplier"], "finding": "個廠方案自籌 9 萬、查證另付，另有全額支應的產業鏈輔導。兩方案均未揭示全體實付淨額，核心因果及成本分布仍待補。", "changed": true}
+{"question": "碳費首期以前，相同廠址是否已出現排放下降？", "checked": ["p22", "p23", "p24", "p25", "regsite"], "finding": "取 550、553、562、579 個原始管制編號的四年交集，527 廠均有完整直接排放。年度變動 −3.90%、−1.72%、−3.40%，首期以前已有下降。", "changed": true}
+{"question": "麥寮排放登錄能否對到哪種碳費計畫？", "checked": ["mp", "pub", "power25", "p25"], "finding": "同廠號具名申請且核定 A 級；查到起訖日、目標與替換機組措施。同廠號可辨認核定情形，但查不到該頁的實繳及減量歸因。", "changed": true}
+{"question": "台灣企業能否直接核對已列報的確信費？", "checked": ["asfee", "sanfee"], "finding": "兩份年報分別單列溫室氣體確信報告公費 23 萬與 18 萬元，排除部分服務混算；兩家不代表中小供應商的淨成本分布。", "changed": true}
+{"question": "可否直接由地方補助比例把確信費換成企業淨支出？", "checked": ["chpay", "typroof", "asfee", "sanfee"], "finding": "彰化以實際費用及上限計，桃園要求發票及完工查驗。年報與辦法均無同公司實撥紀錄，無法直接相減。", "changed": false}
