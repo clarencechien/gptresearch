@@ -117,5 +117,89 @@
     "title": "104 職場力｜五萬元可能涵蓋約九成職缺的估算",
     "period": "2026 年報導",
     "kind": "二手政策估計"
+  },
+  {
+    "id": "R",
+    "url": "https://github.com/shwlin-econ/jobposting/blob/main/Job_Posting.pdf",
+    "title": "Shuan-Wen Lin｜台灣職缺揭薪對勞動市場的影響，12 月更新稿，表 1 至 3",
+    "period": "2026-12-01 版本；2016–2023 觀察",
+    "kind": "作者公開論文原件"
+  },
+  {
+    "id": "S",
+    "url": "https://ws.wda.gov.tw/Download.ashx?n=MTE05bm0MTLmnIjmnIjloLEucGRm&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTE2Mi8yNDM2Ny9iYjc5YWZkNi0wMDgxLTRmNTctOTdmYS1lMGZhMzE4Nzc0MDkucGRm#page=5",
+    "title": "勞動力發展署北分署｜就業市場月報表 2，臺北市就業服務處",
+    "period": "2025 年 12 月",
+    "kind": "官方統計與註解"
+  },
+  {
+    "id": "T",
+    "url": "https://data.gov.tw/dataset/44062",
+    "title": "勞動力發展署｜台灣就業通網站職缺清單與查詢範圍",
+    "period": "2026-12-05 查閱",
+    "kind": "政府開放資料目錄"
+  },
+  {
+    "id": "U",
+    "url": "https://job.taiwanjobs.gov.tw/internet/Index/JobDetail.aspx?EMPLOYER_ID=2469555&HIRE_ID=14800749&R2=15",
+    "title": "台灣就業通｜誠士資訊行政助理職缺 14800749",
+    "period": "2026-12-05 已刊登、12-12 現場徵才",
+    "kind": "雇主原始職缺"
+  },
+  {
+    "id": "V",
+    "url": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=2469555&HIRE_ID=14800705&R2=11",
+    "title": "台灣就業通｜誠士資訊業務代表職缺 14800705",
+    "period": "2026-12-05 已刊登、12-12 現場徵才",
+    "kind": "雇主原始職缺"
+  },
+  {
+    "id": "W",
+    "url": "https://ws.yunlin.gov.tw/001/Upload/539/opendata/15369/2273/3efaa3d2-aaaa-4876-ada6-416f70ab87ab.json",
+    "title": "雲林縣政府勞工處｜薪資揭示查察逐月原始 JSON",
+    "period": "2025 年 1–10 月有數值",
+    "kind": "地方政府開放原表"
+  },
+  {
+    "id": "X",
+    "url": "https://appealweb.mol.gov.tw/Appeal/AppealCaseDecisionContent?caseId=46968",
+    "title": "勞動部｜新北市社群小編徵才薪資訴願決定",
+    "period": "2019 年徵才及裁處",
+    "kind": "行政救濟原件"
+  },
+  {
+    "id": "Y",
+    "url": "https://legislation.mt/eli/ln/2026/173/eng/pdf#page=5",
+    "title": "馬爾他政府｜2026 年第 173 號法規第 4 條",
+    "period": "2026 年 6 月公布",
+    "kind": "國家法規原文"
+  },
+  {
+    "id": "Z",
+    "url": "https://www.gazzettaufficiale.it/eli/id/2026/06/01/26G00112/sg",
+    "title": "義大利官方公報｜2026 年第 96 號轉置法令及生效日",
+    "period": "2026-06-01 公布、06-07 生效",
+    "kind": "國家法規原文"
+  },
+  {
+    "id": "AA",
+    "url": "https://cyprus.representation.ec.europa.eu/news/statement-executive-vice-president-minzatu-and-commissioner-lahbib-ahead-european-equal-pay-day-2026-11-19_en?prefLang=sv",
+    "title": "歐盟執委會｜歐洲同酬日的轉置進度聲明",
+    "period": "2026-11-19",
+    "kind": "歐盟官方政策說明"
+  },
+  {
+    "id": "AB",
+    "url": "https://data.gov.tw/dataset/174982",
+    "title": "政府資料開放平臺｜雲林縣薪資揭示抽查及宣導表欄位",
+    "period": "2025-11-17 資料目錄更新",
+    "kind": "政府資料詮釋"
+  },
+  {
+    "id": "AC",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0090001",
+    "title": "全國法規資料庫｜就業服務法現行條文",
+    "period": "截至 2026-12-05",
+    "kind": "法規原文"
   }
 ]
