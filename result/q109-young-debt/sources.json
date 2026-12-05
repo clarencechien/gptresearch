@@ -173,5 +173,61 @@
     "title": "金管會，金融知識普及工作第八期推動計畫",
     "period": "2026-12-01 發布，計畫 2027–2029 年",
     "kind": "主管機關原文"
+  },
+  {
+    "id": "inventory",
+    "title": "聯徵中心資料開放專區，信貸 1-31 與卡循 6-1 的版本及下載入口",
+    "url": "https://member.jcic.org.tw/main_member/download_page.aspx?pid=230&uid=350",
+    "period": "2026-09-14／17 上架，2026-12-05 查",
+    "kind": "資料提供者目錄與檔名"
+  },
+  {
+    "id": "ydsurvey",
+    "title": "行政院青輔會，97 年度青年暨少年趨勢調查，方法章及附表 21",
+    "url": "https://www.yda.gov.tw/upload/cont_att/75662ee1-3e3b-49a2-bdb4-5390afeb6ac7.pdf",
+    "period": "2009-03-19 至 03-26 電訪，2009-09 出版",
+    "kind": "委託原始調查，依人口特性加權"
+  },
+  {
+    "id": "stock19",
+    "title": "經濟日報引聯徵的 30 歲以下信貸存量與新增額，今周刊轉載",
+    "url": "https://www.businesstoday.com.tw/article/category/80401/post/201912190017/",
+    "period": "2012、2019 年 7 月比較，2019-12-19 報導",
+    "kind": "同期媒體轉述，非聯徵原始列"
+  },
+  {
+    "id": "echo19",
+    "title": "海基會交流雜誌，兩岸年輕「負翁」激增",
+    "url": "https://www.sef.org.tw/article-1-129-4566",
+    "period": "2020-04 出版，引用截至 2019-07 數字",
+    "kind": "後續轉述，有增幅誤算"
+  },
+  {
+    "id": "press18",
+    "title": "聯合新聞網引聯徵統計，好房網轉載，年輕人借貸利率不減反增",
+    "url": "https://news.housefun.com.tw/news/article/152336209736.html",
+    "period": "2018-10-16 報導 2018-07 與 2012-01",
+    "kind": "同期媒體轉述，歷史起點有爭議"
+  },
+  {
+    "id": "job",
+    "title": "yes123，青年勞工生活甘苦調查及抽樣範圍",
+    "url": "https://m.yes123.com.tw/member/white_paper/article.asp?id=20260327152947",
+    "period": "2026-03-11 至 03-24",
+    "kind": "業者原始會員網路問卷"
+  },
+  {
+    "id": "aftee",
+    "title": "恩沛，2025 年台灣先買後付認知度與支付行為調查",
+    "url": "https://aftee.tw/news/21y4fVnnLqdGVQMjbfxOYY/",
+    "period": "2025 年調查，2026-01 公布",
+    "kind": "業者原始調查，意向指標"
+  },
+  {
+    "id": "bankletter",
+    "title": "教育部轉臺灣銀行三月底高級中等學校逾期表，五育高中公布",
+    "url": "https://www.wu-yu.ntct.edu.tw/zh-hant/news/4673",
+    "period": "2026-04-16 教育部函",
+    "kind": "原報表來源及範圍的行政函轉"
   }
 ]
