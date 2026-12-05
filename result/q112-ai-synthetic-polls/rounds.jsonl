@@ -1,0 +1,6 @@
+{"question": "來稿的三千名是何版本？", "finding": "回查 8 月新北發布原件和 9 月採訪，按兩個分母重算初版；確認封關另有六都原圖。", "checked": ["A", "V", "B", "B1"], "changed": true}
+{"question": "六都能否從官方實票重算？", "finding": "逐市逐人抄錄當日有效票，對照選前圖與選前媒體存證。原始及兩強口徑均約 1.7 點，方向四對二錯。", "checked": ["B1", "B2", "C1", "C2", "C3", "C4", "C5", "C6"], "changed": true}
+{"question": "真人比較如何避免未表態分母？", "finding": "選前整理兩張圖逐行得到 29 筆，重算兩強平均並用同時期 TVBS 原件核對。不同彙整權重有不同答案。", "checked": ["P0", "P1", "T1", "T2", "R"], "changed": true}
+{"question": "選後自評與冠軍排名能否獨立支持方法優劣？", "finding": "另查 22 縣市預測方法及台北新北反例。不同模型、訪問時間和母體不可合算，局部實績保持。", "checked": ["R", "M", "T1", "T2", "B"], "changed": false}
+{"question": "合成樣本可否複現真人？", "finding": "Pew 三波真人重測與 Argyle 既有調查複現呈現不同任務界限，對台灣對帳無改判。", "checked": ["PE", "PT", "AR"], "changed": false}
+{"question": "污染只是假設嗎？法規和專業標準如何表述？", "finding": "比對實驗、七平台與驗明真人對照、Nature 觀點、AAPOR 實際守則及本地法令。證據支持風險，未量出台灣污染率。", "checked": ["W", "Z", "N", "D", "US", "TW", "CE"], "changed": false}

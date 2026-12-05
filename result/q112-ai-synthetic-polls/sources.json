@@ -1,0 +1,198 @@
+[
+  {
+    "id": "A",
+    "url": "https://www.tpoc.com.tw/ArticlePage/885df015-febb-4d92-8f2c-b8995303d374",
+    "title": "TPOC｜8 月 7 日三千名矽基樣本與新北兩人對決原件",
+    "period": "2026-08-07",
+    "kind": "模型發布者"
+  },
+  {
+    "id": "B",
+    "url": "https://www.tpoc.com.tw/ArticlePage/a1304a5a-8b1b-4af7-98f9-c339fb3a62f2",
+    "title": "TPOC｜六都最終 AI 民意模擬、方法與六份原報告",
+    "period": "2026-11-17 15:00",
+    "kind": "選前原件"
+  },
+  {
+    "id": "B1",
+    "url": "https://api.tpoc.com.tw/resources/site/800095e0-2b3b-49b4-86c4-81edc85f8ad1.jpg",
+    "title": "TPOC｜選前逐市兩位候選人得票率與投票率原圖",
+    "period": "2026-11-17",
+    "kind": "模型發布者原表"
+  },
+  {
+    "id": "B2",
+    "url": "https://www.mnews.tw/story/20261117nm008",
+    "title": "鏡新聞｜選前同日留存的台北模型數字",
+    "period": "2026-11-17",
+    "kind": "獨立發布時間佐證"
+  },
+  {
+    "id": "R",
+    "url": "https://www.tpoc.com.tw/ArticlePage/e04f6c32-a567-406b-a148-a043a52dd721",
+    "title": "TPOC｜選後回測、29 份民調與方法",
+    "period": "2026-11-29",
+    "kind": "發布者事後計算"
+  },
+  {
+    "id": "M",
+    "url": "https://www.tpoc.com.tw/ArticlePage/bc6a7c70-b867-4162-9d6a-01553adf8e00",
+    "title": "TPOC｜歷史基本盤、媒體民調及網路輿情的另一種預測",
+    "period": "2026-11-29",
+    "kind": "不同預測方法"
+  },
+  {
+    "id": "P",
+    "url": "https://tstm.tw/Article/Detail/5557",
+    "title": "全民查假會社｜選前封關民調彙整與選取範圍",
+    "period": "2026-11-17",
+    "kind": "選前彙整"
+  },
+  {
+    "id": "P0",
+    "url": "https://tstm.tw/FileUploads/ArticlePhoto/CK_20261117033949492.png",
+    "title": "全民查假會社｜北部三都逐份原表",
+    "period": "2026-10-29 至 11-16 結束或進行之調查",
+    "kind": "選前整理圖"
+  },
+  {
+    "id": "P1",
+    "url": "https://tstm.tw/FileUploads/ArticlePhoto/CK_20261117125633135.png",
+    "title": "全民查假會社｜中南三都逐份原表",
+    "period": "2026-10-06 至 11-13 之間的調查",
+    "kind": "選前整理圖"
+  },
+  {
+    "id": "T1",
+    "url": "https://www-asset.tvbs.com.tw/uploads/opinion-polls/1555/1794815742_1511141_________________________________.pdf#page=1",
+    "title": "TVBS｜台北市長封關電訪及另列的得票預測",
+    "period": "2026-11-14 至 15",
+    "kind": "調查機構原件"
+  },
+  {
+    "id": "T2",
+    "url": "https://www-asset.tvbs.com.tw/uploads/opinion-polls/1556/1794901406_1511151_________________________________.pdf#page=2",
+    "title": "TVBS｜新北市長封關電訪及另列的得票預測",
+    "period": "2026-11-15 至 16",
+    "kind": "調查機構原件"
+  },
+  {
+    "id": "V",
+    "url": "https://news.tvbs.com.tw/politics/4023605",
+    "title": "TVBS｜8 月與 9 月樣本版本沿革及莊伯仲訪談",
+    "period": "2026-09-17",
+    "kind": "採訪"
+  },
+  {
+    "id": "PE",
+    "url": "https://www.pewresearch.org/data-labs/2026/09/30/how-well-synthetic-samples-replicate-public-opinion/",
+    "title": "Pew｜合成樣本重做同一批美國民眾的三波調查",
+    "period": "2026 年 1–4 月真人調查，09-30 發布",
+    "kind": "實驗原件"
+  },
+  {
+    "id": "PT",
+    "url": "https://www.pewresearch.org/data-labs/2026/09/30/synthetic-surveys-and-timely-and-topical-questions/",
+    "title": "Pew｜時事題重測與模型資訊限制",
+    "period": "2026-09-30",
+    "kind": "同項研究"
+  },
+  {
+    "id": "AR",
+    "url": "https://doi.org/10.1017/PAN.2023.2",
+    "title": "Argyle 等｜用語言模型模擬美國既有調查樣本",
+    "period": "2023 年期刊版",
+    "kind": "研究原文"
+  },
+  {
+    "id": "W",
+    "url": "https://doi.org/10.1073/pnas.2518075122",
+    "title": "Westwood｜自動作答對線上問卷的風險",
+    "period": "2025 年期刊版",
+    "kind": "受控研究"
+  },
+  {
+    "id": "Z",
+    "url": "https://knowledge.uchicago.edu/records/camnt-ja363",
+    "title": "Zhang 等｜七個線上平台與驗明真人對照組",
+    "period": "2026 年期刊版",
+    "kind": "實地研究及附錄"
+  },
+  {
+    "id": "N",
+    "url": "https://www.nature.com/articles/s41586-026-11396-5",
+    "title": "Nature 觀點｜人工智慧與公共意見研究",
+    "period": "2026-12-02 線上出版",
+    "kind": "觀點論文"
+  },
+  {
+    "id": "D",
+    "url": "https://ssri.duke.edu/will-ai-ruin-public-opinion-polling/",
+    "title": "杜克大學｜研究團隊解釋 AI 對民調的影響",
+    "period": "2026-12-03",
+    "kind": "作者機構"
+  },
+  {
+    "id": "US",
+    "url": "https://aapor.org/standards-and-ethics/",
+    "title": "美國民意研究協會｜職業倫理與實務守則",
+    "period": "2026 年 6 月修訂",
+    "kind": "協會守則"
+  },
+  {
+    "id": "TW",
+    "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC01.aspx?fcode=B0040017&flno=53",
+    "title": "公職人員選舉罷免法第 53 條",
+    "period": "2026-12-05 查閱",
+    "kind": "法規原文"
+  },
+  {
+    "id": "CE",
+    "url": "https://info.cec.gov.tw/vote2026/article/content/?id=M0092&target=%2Farticle%2FA0096",
+    "title": "中選會｜115 年地方選舉競選活動答客問",
+    "period": "2026 年選舉",
+    "kind": "機關解釋"
+  },
+  {
+    "id": "C1",
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+    "title": "中選會｜台北市長全候選人計票表",
+    "period": "2026-11-28 選舉，12-05 查閱",
+    "kind": "官方票數"
+  },
+  {
+    "id": "C2",
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+    "title": "中選會｜新北市長全候選人計票表",
+    "period": "2026-11-28 選舉，12-05 查閱",
+    "kind": "官方票數"
+  },
+  {
+    "id": "C3",
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+    "title": "中選會｜桃園市長全候選人計票表",
+    "period": "2026-11-28 選舉，12-05 查閱",
+    "kind": "官方票數"
+  },
+  {
+    "id": "C4",
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html",
+    "title": "中選會｜台中市長全候選人計票表",
+    "period": "2026-11-28 選舉，12-05 查閱",
+    "kind": "官方票數"
+  },
+  {
+    "id": "C5",
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/67000000000000000.html",
+    "title": "中選會｜台南市長全候選人計票表",
+    "period": "2026-11-28 選舉，12-05 查閱",
+    "kind": "官方票數"
+  },
+  {
+    "id": "C6",
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/64000000000000000.html",
+    "title": "中選會｜高雄市長全候選人計票表",
+    "period": "2026-11-28 選舉，12-05 查閱",
+    "kind": "官方票數"
+  }
+]
