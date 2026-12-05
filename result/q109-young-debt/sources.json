@@ -229,5 +229,89 @@
     "url": "https://www.wu-yu.ntct.edu.tw/zh-hant/news/4673",
     "period": "2026-04-16 教育部函",
     "kind": "原報表來源及範圍的行政函轉"
+  },
+  {
+    "id": "ip17",
+    "title": "原民會，106 年臺灣原住民族經濟狀況調查，表 3-2-2",
+    "url": "https://www.cip.gov.tw/data/news/document/201908/1565245032541-1.pdf?c=FE30E1EA05B282288C0BC61DD0A347B5&fn=F5BCE2D031B8CD63F0EC6D199892FCD3559CD5E59D1B86E114BA5A46FC8E53653B91B9DF71659F0C&s=E5A54DE71E1A7E7C#page=97",
+    "period": "2017 年度，依經濟戶長年齡分組",
+    "kind": "政府抽樣調查原表"
+  },
+  {
+    "id": "ip21",
+    "title": "原民會，110 年臺灣原住民族經濟狀況調查，表 4-2-2",
+    "url": "https://www.cip.gov.tw/data/news/202306/T-72196912.pdf?c=0628860E287C2F9566EAB594A056899E&fn=716FA41F677CCC72F0EC6D199892FCD3559CD5E59D1B86E1CA404FEEF9A43074E1B45236AAF1EADB3B91B9DF71659F0C&s=2D8F63E7E44FA504#page=88",
+    "period": "2021 年度，2023-06 出版",
+    "kind": "政府抽樣調查原表"
+  },
+  {
+    "id": "ipmethod",
+    "title": "原民會，110 年經濟狀況調查的家庭定義與出版資料",
+    "url": "https://ihc.cip.gov.tw/Publication/PubDetail/525",
+    "period": "2023-06 出版",
+    "kind": "調查機關"
+  },
+  {
+    "id": "ipnext",
+    "title": "原民會，原住民族經濟政策及 115 年家庭金融統計調查規劃",
+    "url": "https://www.cip.gov.tw/data/news/202609/T-08498412.pdf?c=9D1565BBB800CB773114BE47E7A64955&fn=7C60A9B7B9092F0EB697363998F7B9B381B0F6372D7D93C4658807617784F8DFAD9F9B3CCD8BE6B035103EC15EE3FB3315E6A529B9D3427D&s=7AA716FF90B478C8#page=51",
+    "period": "2026 年文件",
+    "kind": "政府計畫，尚非調查結果"
+  },
+  {
+    "id": "uci",
+    "title": "加州大學爾灣分校資料庫，葉怡成提供的台灣持卡人研究資料與欄位定義",
+    "url": "https://archive.ics.uci.edu/dataset/350/default%2Bof%2Bcredit%2Bcard%2Bclients",
+    "period": "2005-04 至 09 帳單，2009 年資料集",
+    "kind": "原研究者寄存資料說明"
+  },
+  {
+    "id": "xls",
+    "title": "台灣持卡人研究資料 XLS 固定版本，兩列欄頭及三萬列觀察",
+    "url": "https://github.com/robertofranceschi/Default-Credit-Card-Prediction/blob/974f9031a0847b532212cba37192c12b990c4ca5/dataset/default%20of%20credit%20card%20clients.xls",
+    "period": "2005 年樣本，2026-12-05 逐列核對",
+    "kind": "原始格式的公開鏡像"
+  },
+  {
+    "id": "hf",
+    "title": "研究資料 CSV 鏡像與欄名對照",
+    "url": "https://huggingface.co/datasets/scikit-learn/credit-card-clients/blob/main/README.md",
+    "period": "2005 年樣本，2026-12-05 下載",
+    "kind": "公開資料副本，與 XLS 逐欄核同"
+  },
+  {
+    "id": "ypaper",
+    "title": "I-Cheng Yeh、Che-hui Lien，台灣信用卡付款違約機率研究，第 3 節資料來源",
+    "url": "https://bradzzz.gitbooks.io/ga-seattle-dsi/content/dsi/dsi_05_classification_databases/2.1-lesson/assets/datasets/DefaultCreditCardClients_yeh_2009.pdf#page=3",
+    "period": "2005-10 觀察，2009 年期刊論文",
+    "kind": "作者研究原文"
+  },
+  {
+    "id": "cytable",
+    "title": "監察院融資租賃調查報告，表 3 先買後付業者應收帳款餘額",
+    "url": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/69310#page=6",
+    "period": "2019–2023 年及 2024-04",
+    "kind": "監察院調查，金管會洽融資租賃公司填報"
+  },
+  {
+    "id": "lyvol",
+    "title": "立法院財委會融資租賃書面專案報告，第 2–3 頁業務規模",
+    "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024030840/11022357440050105004.pdf",
+    "period": "2023 年度，2024 年報告",
+    "kind": "依租賃公會年鑑及主管機關彙整"
+  },
+  {
+    "id": "arch",
+    "title": "國網中心典藏，聯徵 1-31 信貸借款人年齡原表欄位及版本",
+    "url": "https://scidm.nchc.org.tw/dataset/best_wish24632/resource/839c7a9a-aaaa-4e71-b367-22156e593d30",
+    "period": "2020-10-16 存檔，2026-12-05 查",
+    "kind": "政府資料典藏，能讀欄位，未取得數值檔"
+  },
+  {
+    "id": "archcard",
+    "title": "國網中心典藏，聯徵信用卡循環年齡表 6-1 舊版",
+    "url": "https://scidm.nchc.org.tw/dataset/best_wish24638/resource/57a90038-6ab2-43fc-8594-d691b7c7800c",
+    "period": "2020-10-16 存檔，2026-12-05 查",
+    "kind": "資料典藏，未取得金額列"
   }
 ]
