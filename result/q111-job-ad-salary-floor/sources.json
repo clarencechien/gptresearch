@@ -201,5 +201,54 @@
     "title": "全國法規資料庫｜就業服務法現行條文",
     "period": "截至 2026-12-05",
     "kind": "法規原文"
+  },
+  {
+    "id": "AD",
+    "url": "https://appealweb.mol.gov.tw/Appeal/AppealCaseDecisionContent?caseId=48239",
+    "title": "勞動部｜臺中接待專員聘僱合約與未揭示薪資訴願案",
+    "period": "2020-05-04 裁罰，2020-10-23 訴願決定",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "AE",
+    "url": "https://appealweb.mol.gov.tw/Appeal/AppealCaseDecisionContent?caseId=230155",
+    "title": "勞動部｜新北三峽門市營業員不實招募廣告訴願案",
+    "period": "2023 年職缺，2024-01-24 裁罰",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "AF",
+    "url": "https://www.mol.gov.tw/1607/1632/1640/86202/",
+    "title": "勞動部｜工業及服務業全時職缺平均最低僱用月薪，表 5 及註 3",
+    "period": "2025 年 6 月底",
+    "kind": "官方抽樣調查"
+  },
+  {
+    "id": "AG",
+    "url": "https://www.mol.gov.tw/1607/1632/1633/90149/",
+    "title": "勞動部｜114 年初任人員薪資統計結果及附表",
+    "period": "2025 年初任人員，2026-04-24 發布",
+    "kind": "行政資料串聯統計"
+  },
+  {
+    "id": "AH",
+    "url": "https://announcement.mol.gov.tw/cmpqry",
+    "title": "勞動部｜違反勞動法令事業單位查詢及就業服務法公告欄位",
+    "period": "2026-12-05 查閱",
+    "kind": "主管機關公告"
+  },
+  {
+    "id": "AI",
+    "url": "https://ivod.ly.gov.tw/Play/Full/1M/17868",
+    "title": "立法院議事轉播｜社福及衛環委員會第八次全體委員會議",
+    "period": "2026-12-02",
+    "kind": "立法院議事紀錄"
+  },
+  {
+    "id": "AJ",
+    "url": "https://docs.iza.org/dp16233.pdf",
+    "title": "Frimmel 等｜奧地利對外薪資揭露與性別薪資差距，IZA DP 16233",
+    "period": "2011 年改革，2023 年工作論文",
+    "kind": "研究者原文"
   }
 ]
