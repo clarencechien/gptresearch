@@ -1,0 +1,11 @@
+{
+  "input": "q113-tsmc-us-silicon-shield.md",
+  "input_sha256": "a80271b7a1540bdd072f831b372654fc2e9d06cd58c5c65d5d7177453acd82eb",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-05T13:48:29+00:00",
+  "active_seconds": 651,
+  "batch": 1,
+  "next_review_at": "2026-12-12T13:48:29+00:00"
+}

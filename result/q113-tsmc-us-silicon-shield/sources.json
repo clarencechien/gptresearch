@@ -1,0 +1,205 @@
+[
+  {
+    "id": "A",
+    "url": "https://pr.tsmc.com/english/news/3358",
+    "title": "台積電第五廠動土公告與南方園區說明",
+    "period": "2026-12-04",
+    "kind": "企業新聞稿"
+  },
+  {
+    "id": "B",
+    "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+    "title": "台積電亞利桑那專頁．投資總額與各廠進度",
+    "period": "截至 2026-12-05",
+    "kind": "企業計畫與進度"
+  },
+  {
+    "id": "C",
+    "url": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-groundbreaking-ceremony-at-tsmc-in-phoenix-az/",
+    "title": "白宮．總統出席台積電動土典禮影音",
+    "period": "2026-12-04",
+    "kind": "政府原始影音"
+  },
+  {
+    "id": "D",
+    "url": "https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-tsmc-groundbreaking-chip-expansion-arizona-december-4-2026/",
+    "title": "Factba.se．動土致詞逐字紀錄",
+    "period": "2026-12-04",
+    "kind": "致詞逐字稿"
+  },
+  {
+    "id": "E",
+    "url": "https://focustaiwan.tw/business/202612050002",
+    "title": "中央社．公司回應美國投資額、客戶出席談話",
+    "period": "2026-12-05",
+    "kind": "具名活動採訪及公司回應"
+  },
+  {
+    "id": "F",
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-07/547d1696765e05ce3adb81c108ce1c8c1682b80c/TSMC%202Q26%20Transcript.pdf#page=5",
+    "title": "台積電第二季法說．美台擴建內容",
+    "period": "2026-07-16",
+    "kind": "企業法說逐字稿"
+  },
+  {
+    "id": "G",
+    "url": "https://pr.tsmc.com/english/news/3311",
+    "title": "台積電董事會決議．亞利桑那子公司增資上限",
+    "period": "2026-05-12",
+    "kind": "董事會決議"
+  },
+  {
+    "id": "H",
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=123191",
+    "title": "經濟部．核准台積電增資美國子公司",
+    "period": "2026-07-02",
+    "kind": "政府投資審議公告"
+  },
+  {
+    "id": "I",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+    "title": "台積電向美國證管會申報第三季財報．轉投資事業資訊",
+    "period": "2026 年前三季",
+    "kind": "監管申報原表"
+  },
+  {
+    "id": "J",
+    "url": "https://investor.tsmc.com/sites/ir/financial-report/2025/TSMC%202025Q4%20Consolidated%20Financial%20Statements_E_0.pdf#page=88",
+    "title": "台積電 2025 年合併財報．被投資公司資訊",
+    "period": "2025 全年",
+    "kind": "查核財報"
+  },
+  {
+    "id": "K",
+    "url": "https://investor.tsmc.com/sites/ir/financial-report/2024/TSMC%202024Q4%20Consolidated%20Financial%20Statements_C.pdf#page=122",
+    "title": "台積電 2024 年合併財報．被投資公司資訊",
+    "period": "2024 全年",
+    "kind": "查核財報"
+  },
+  {
+    "id": "L",
+    "url": "https://www.knews.com.tw/news/FD324DD66AEF4B0D6CE53C2E6C4129AA",
+    "title": "知新聞蕭文康．逐年整理亞利桑那子公司損益",
+    "period": "2021 至 2025 年",
+    "kind": "財報採訪整理"
+  },
+  {
+    "id": "M",
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf#page=3",
+    "title": "台積電第三季法說．各地量產、海外廠與毛利率問答",
+    "period": "2026-10-15",
+    "kind": "企業法說逐字稿"
+  },
+  {
+    "id": "N",
+    "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html",
+    "title": "台積電 2025 年年報．技術開發與生產布局",
+    "period": "2025 年度",
+    "kind": "公司年報"
+  },
+  {
+    "id": "O",
+    "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/gigafab",
+    "title": "台積電超大型晶圓廠介紹．台中 A14 布局",
+    "period": "截至 2026-12-05",
+    "kind": "公司設施說明"
+  },
+  {
+    "id": "P",
+    "url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-01/51d09df96cd89ac19d65af39032b038dc2896a24/TSMC%204Q25%20Transcript.pdf#page=9",
+    "title": "台積電第四季法說．亞利桑那完工後的產能目標",
+    "period": "2026-01-15",
+    "kind": "企業法說逐字稿"
+  },
+  {
+    "id": "Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+    "title": "台積電美國證管會 20-F．按地區列示非流動資產、廠區及補助條款",
+    "period": "2024 至 2025 年底",
+    "kind": "監管申報及財務附註"
+  },
+  {
+    "id": "R",
+    "url": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2023-01/84f1ef6f66c6c90b05d2e581066a01a8f1c4f410/TSMC%204Q22%20Transcript.pdf#page=8",
+    "title": "台積電第四季法說．財務長比較廠房設施工程成本",
+    "period": "2023-01-12",
+    "kind": "企業法說逐字稿"
+  },
+  {
+    "id": "S",
+    "url": "https://www.nist.gov/chips/tsmc-arizona-phoenix",
+    "title": "美國商務部 NIST．台積電亞利桑那晶片法最終獎助",
+    "period": "2024 年簽約",
+    "kind": "政府獎助協議摘要"
+  },
+  {
+    "id": "T",
+    "url": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_C.pdf#page=60",
+    "title": "台積電第三季合併財報．政府補助與美國投資抵減",
+    "period": "截至 2026-09-30",
+    "kind": "財報附註"
+  },
+  {
+    "id": "U",
+    "url": "https://www.investing.com/news/stock-market-news/tsmc-confident-chips-act-funding-will-continue-under-trump-cfo-huang-tells-cnbc-3820140",
+    "title": "財務長黃仁昭接受 CNBC 訪問．首筆晶片法款項",
+    "period": "2024 年第四季收款、2025 年受訪",
+    "kind": "具名訪談報導"
+  },
+  {
+    "id": "V",
+    "url": "https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf#page=7",
+    "title": "美國半導體產業協會與波士頓顧問公司．先進邏輯產能地區情境",
+    "period": "2022 基期、2032 預測；2024 年發布",
+    "kind": "產業研究及推估"
+  },
+  {
+    "id": "W",
+    "url": "https://theses-dissertations.princeton.edu/entities/publication/42ef0b09-465a-478d-a42f-7e492c94cb29",
+    "title": "普林斯頓 Andrew Hsu．晶片依賴與聯合國投票研究",
+    "period": "2003 至 2024 年資料、2026 年論文",
+    "kind": "大學學位論文"
+  },
+  {
+    "id": "X",
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/9aa2415d-b902-45c6-9a7d-dd6df1efb49f?l=ch",
+    "title": "國科會．三大科學園區上半年營運",
+    "period": "2026 上半年",
+    "kind": "政府園區統計"
+  },
+  {
+    "id": "Y",
+    "url": "https://ppg.ly.gov.tw/ppg/PublicationOfficialGazettes/download/communique1/final/pdf/115/87/LCIDC01_1158701.pdf#page=161",
+    "title": "立法院公報．國科會業務報告的園區從業員工及營運資料",
+    "period": "2026 年 9 月底",
+    "kind": "官方業務報告"
+  },
+  {
+    "id": "Z",
+    "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11510/11510_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf#page=3",
+    "title": "財政部海關．115 年 10 月進出口貿易統計附表",
+    "period": "2026 年 10 月及 1 至 10 月",
+    "kind": "政府貨品貿易統計"
+  },
+  {
+    "id": "AA",
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&pid=249380",
+    "title": "立法院法制局．台積電赴美投資與 N-1 規範研析",
+    "period": "2025 年",
+    "kind": "國會法制研究"
+  },
+  {
+    "id": "AB",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5333975",
+    "title": "經濟部長龔明鑫說明台美先進製程時間差",
+    "period": "2026 年 2 月",
+    "kind": "具名政策說明"
+  },
+  {
+    "id": "AC",
+    "url": "https://www.semiconductors.org/wp-content/uploads/2024/05/Report_Emerging-Resilience-in-the-Semiconductor-Supply-Chain.pdf#page=10",
+    "title": "美國半導體產業協會與波士頓顧問公司．產業鏈專業化及群聚",
+    "period": "2024 年",
+    "kind": "產業分析"
+  }
+]
