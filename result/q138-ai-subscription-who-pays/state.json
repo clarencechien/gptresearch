@@ -1,0 +1,11 @@
+{
+  "input": "q138-ai-subscription-who-pays.md",
+  "input_sha256": "2bb53272eff29637ffaac150cd7fbddce29836221fd8fccfab4b8b162ffa76b0",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-07T12:47:41+00:00",
+  "active_seconds": 449,
+  "batch": 1,
+  "next_review_at": "2026-12-14T12:47:41+00:00"
+}

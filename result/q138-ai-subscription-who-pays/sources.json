@@ -1,0 +1,58 @@
+[
+  {
+    "id": "paper",
+    "title": "Egan、Russel、Shi、Yao，〈生成式 AI 的競爭：消費者需求證據〉作者完整 PDF",
+    "url": "https://github.com/domrussel/domrussel.github.io/blob/f79f7f1d3e376a96331a0bb4900776525a9a668d/assets/files/ERSY_AICompetition.pdf",
+    "period": "2026 年 10 月 16 日作者版",
+    "kind": "共同作者 Russel 的公開研究檔案，工作論文，尚非同儕審查定論"
+  },
+  {
+    "id": "nber",
+    "title": "NBER 工作論文 35953，〈生成式 AI 的競爭〉",
+    "url": "https://www.nber.org/papers/w35953",
+    "period": "2026 年 10 月",
+    "kind": "出版社摘要頁，以下同時提供擷取留存"
+  },
+  {
+    "id": "abs",
+    "title": "NBER 原摘要、作者及聲明的逐文留存",
+    "url": "https://github.com/TedTschopp/rss.tedt.org/blob/56a2b6f5caf4a77daf1a5c5a97a28184e74213ec/derived/article_archive/2026/11/www.nber.org/part-0001.json",
+    "period": "2026-11-02 擷取",
+    "kind": "出版社內容副本，與作者完整 PDF 核對"
+  },
+  {
+    "id": "tw",
+    "title": "公平會調查發布當日中央社潘姿羽報導全文",
+    "url": "https://github.com/agora0/news/blob/f9eaf511d36ab3cc7ca50f639742b867ae775ae9/_posts/_archive/2026-10-29-CNA-公平會調查-民眾生成式ai使用率50.5-近4成付費訂閱.html",
+    "period": "發布 2026-10-29，2026 年 5 月 6–28 日調查",
+    "kind": "具名記者轉述公平會說明，全文存檔"
+  },
+  {
+    "id": "gov",
+    "title": "來稿所引行政院轉載公平會調查",
+    "url": "https://www.ey.gov.tw/Page/88F151FFCE5C741E/fe5e07ca-fdc4-4b55-a0e0-09af8ac341c4",
+    "period": "2026-10-29",
+    "kind": "原稿所列官方出處，本次連線未取回問卷或加權表"
+  },
+  {
+    "id": "twn",
+    "title": "TWNIC《2025 台灣網路報告》",
+    "url": "https://report.twnic.tw/2025/",
+    "period": "2025 年版",
+    "kind": "待核對原題及基數，本次未取回網站正文"
+  },
+  {
+    "id": "word",
+    "title": "東華教學資源留存，〈有多少人在用 AI〉的題目措辭註記",
+    "url": "https://github.com/cwstedctw/ndhu-ted-course-hub/blob/c35538fa8f5718bfe22d58f74597c8871faec15e/public/shared/how-many-people-use-ai.html",
+    "period": "查核至 2026-12-07",
+    "kind": "二手教材，僅供辨認 8.54% 的詮釋衝突"
+  },
+  {
+    "id": "input",
+    "title": "Q138 來稿及待查說法",
+    "url": "https://github.com/clarencechien/gptresearch/blob/61421b6/inbox/q138-ai-subscription-who-pays.md",
+    "period": "2026-12-07",
+    "kind": "題目來源，未經獨立證實的主張另列"
+  }
+]
