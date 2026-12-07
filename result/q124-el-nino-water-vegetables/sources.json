@@ -138,5 +138,61 @@
     "title": "主計總處｜105 年 4 月份物價變動概況與分項指數",
     "period": "2016 年 4 月",
     "kind": "物價原表"
+  },
+  {
+    "id": "U",
+    "url": "https://www.tcdares.gov.tw/ws.php?id=1453",
+    "title": "臺中區農業改良場〈蔬菜價格資料庫之應用〉表 2–4，原農林廳物價月報查詢樣本",
+    "period": "1983 年，全台產地與都市零售價",
+    "kind": "官方歷史檔節錄，舊品級見表頭"
+  },
+  {
+    "id": "V",
+    "url": "https://eng.moa.gov.tw/upload/files/eng_web_structure/12831/154.pdf#page=2",
+    "title": "行政院農業委員會農業統計年報，蔬菜產地及都市零售價格",
+    "period": "1998 年全年列",
+    "kind": "官方年表，僅用來核對品項與年度均價"
+  },
+  {
+    "id": "W",
+    "url": "https://gordonchengfour.home.blog/2020/12/07/%E6%BC%AB%E8%AB%87%E5%8F%B0%E7%81%A3%E9%9B%BB%E6%A5%AD%E7%9A%84%E5%89%8D%E4%B8%96%E4%BB%8A%E7%94%9F%E5%85%AB-%E3%80%90%E4%BB%8A%E7%94%9F%E7%AF%876-%E5%8F%B0%E9%9B%BB%E5%85%AC%E5%8F%B8%E4%B8%83/",
+    "title": "前台電調度人員整理歷年水庫資料，逐年原圖 39、54",
+    "period": "1983、1998 年德基水庫",
+    "kind": "原任調度人員留存圖版，沒有逐日蓄水數表"
+  },
+  {
+    "id": "W83",
+    "url": "https://gordonchengfour.home.blog/wp-content/uploads/2020/12/72.jpg?w=584",
+    "title": "圖 39 德基水庫民國 72 年運用基準與實際貯存電能",
+    "period": "1983 全年",
+    "kind": "作者留存台電調度圖，直接讀取曲線"
+  },
+  {
+    "id": "W98",
+    "url": "https://gordonchengfour.home.blog/wp-content/uploads/2020/12/87.jpg?w=584",
+    "title": "圖 54 德基水庫民國 87 年運用基準線與實際運用曲線",
+    "period": "1998 全年",
+    "kind": "台電舊調度圖留存，圖例有別於 1983 版"
+  },
+  {
+    "id": "X",
+    "url": "https://github.com/owid/energy-data",
+    "title": "Our World in Data 能源資料庫，臺灣 hydro_electricity 年度 CSV",
+    "period": "1982、1983、1997、1998、2015、2016 年",
+    "kind": "獨立彙整 Ember、能源研究院等循年度資料"
+  },
+  {
+    "id": "Y",
+    "url": "https://ea01.moeaea.gov.tw/a0303/02/attachments/handbook/2025/docs/3-01.%E7%99%BC%E9%9B%BB%E9%87%8F%28114%29.pdf#page=6",
+    "title": "能源署能源統計手冊，台電發電量分抽蓄及慣常水力",
+    "period": "2015、2016 年台電公司",
+    "kind": "政府原始電力統計"
+  },
+  {
+    "id": "Z",
+    "url": "https://www-ws.gov.taipei/001/Upload/367/relfile/48245/8009961/ebf0f5c6-6d92-4005-bd02-62e6545091cc.pdf#page=1",
+    "title": "臺北市政府主計處翡翠水庫水源利用情形，表下注①",
+    "period": "1987 年後歷史統計，2014／2015 年交界變更",
+    "kind": "官方水庫統計時點定義"
   }
 ]
