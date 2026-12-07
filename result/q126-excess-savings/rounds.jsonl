@@ -1,0 +1,6 @@
+{"question": "預測的兩個年度怎麼從表 5 重算？", "finding": "逐欄核單位與分母，以 2027 年百萬元原數重算 11.683216 兆和 30.23%，並找出實務的統計差異。", "checked": ["ni"], "changed": true}
+{"question": "較小的消費占比是否代表絕對縮減？", "finding": "同版表 3-1、3-2 與前三季實質成長交叉檢驗，名目金額上升仍可占比下降，另核歷史順差。", "checked": ["ni", "hist", "long"], "changed": false}
+{"question": "跨境資金實際去了哪裡？", "finding": "逐欄拆央行 2026 年第三季金融帳，其他投資與貿易授信突出，外資撤出亦影響淨證券項目。", "checked": ["bop", "flow"], "changed": true}
+{"question": "誰留下增額？", "finding": "檢閱央行部門圖原圖及年報第 12 表，核實 2023 年投資後排名與 2024 年企業未分配盈餘；未取得 2026 年同期分解。", "checked": ["sect", "year", "def"], "changed": true}
+{"question": "低所得戶也同樣存很多嗎？", "finding": "全國家戶原表與主計總處發布交叉核對，五組中最低組為負。證實國家與家戶問題必須分開。", "checked": ["hh", "hhnews"], "changed": false}
+{"question": "順差是好事、警訊還是兩者都有條件？", "finding": "取美國財政部同年同表比較台日韓德中與新加坡，回對主計總處官員、央行解釋；機會成本與最新分配仍不能從總量識別。", "checked": ["tre", "cna", "sect", "ni"], "changed": false}

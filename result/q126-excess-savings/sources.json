@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ni",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236908/newstotal11511.pdf",
+    "title": "行政院主計總處國民所得統計及國內經濟情勢展望，表 1、3-1 至 3-4、5",
+    "period": "2026-11-27，2019–2025 年及 2026–2027 年預測",
+    "kind": "國民所得新聞稿與原始統計表"
+  },
+  {
+    "id": "bop",
+    "url": "https://www.cbc.gov.tw/tw/cp-302-194211-214bc-1.html",
+    "title": "中央銀行 115 年第 3 季國際收支",
+    "period": "2026 年第三季與前三季",
+    "kind": "國際收支統計"
+  },
+  {
+    "id": "sect",
+    "url": "https://www.cbc.gov.tw/dl-223319-3fd91f02647e4deeb27a0134cb7888ad.html#page=9",
+    "title": "中央銀行專題圖 2-8：台灣超額儲蓄之來源（部門別）；PDF 第 9 頁",
+    "period": "2023 年分部門標示及 2025 年底當時預測",
+    "kind": "央行原圖，引主計總處"
+  },
+  {
+    "id": "year",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11025/235627/nay.pdf#page=80",
+    "title": "主計總處 113 年國民所得統計年報，第 12 表國內資本形成之財源",
+    "period": "2020–2024 年，同版年報，百萬元",
+    "kind": "主計總處年報"
+  },
+  {
+    "id": "hh",
+    "url": "https://srda.sinica.edu.tw/file/de2c99c1-7989-4555-b037-ff1cf516dc56#page=86",
+    "title": "主計總處 114 年家庭收支調查報告，歷年第 10 表與所得五等分位收支分表",
+    "period": "2025 年，中央研究院調查研究專題中心留存",
+    "kind": "全國家庭調查原表"
+  },
+  {
+    "id": "hhnews",
+    "url": "https://ws.dgbas.gov.tw/Download.ashx?icon=.pdf&n=bmV3c3RvdGFsMTE1MDgucGRm&u=LzAwMS9VcGxvYWQvNDYzL3JlbGZpbGUvMTA5ODAvMjM2NTkxL25ld3N0b3RhbDExNTA4LnBkZg%3D%3D#page=12",
+    "title": "主計總處 114 年家庭收支調查結果",
+    "period": "2026 年 8 月發布，調查年度 2025",
+    "kind": "統計機關發布"
+  },
+  {
+    "id": "def",
+    "url": "https://www.stat.gov.tw/News_Content.aspx?n=2679&s=102976",
+    "title": "主計總處說明政府、企業與家庭儲蓄的定義",
+    "period": "國民所得統計定義，2026-12-07 查核",
+    "kind": "統計機關定義"
+  },
+  {
+    "id": "tre",
+    "url": "https://home.treasury.gov/system/files/206/July-2026-FX-Report.pdf#page=35",
+    "title": "美國財政部主要貿易夥伴總體經濟及匯率政策報告",
+    "period": "2026 年 7 月版，以 2025 全年比較",
+    "kind": "各國國際收支跨國整理"
+  },
+  {
+    "id": "hist",
+    "url": "https://ws.ndc.gov.tw/Download.ashx?icon=..pdf&n=MjAxMF%2FntpPlu7rmnINf6Ie654Gj55m85bGV5Lit5paH55Wr5YaKX%2BeAj%2BimvSlfX%2BWumueJiC5wZGY%3D&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjIwOS8yMDU4MS8wMDE0Nzg5LnBkZg%3D%3D#page=23",
+    "title": "經建會台灣經濟發展歷程與策略：投資與儲蓄",
+    "period": "2010 年出版，回顧 1980 年代",
+    "kind": "歷史政府統計解讀"
+  },
+  {
+    "id": "cna",
+    "url": "https://www.cna.com.tw/news/afe/202612030176.aspx",
+    "title": "中央社訪問主計總處官員談投資、消費與超額儲蓄",
+    "period": "2026-12-03",
+    "kind": "具名新聞機構轉述"
+  },
+  {
+    "id": "flow",
+    "url": "https://www.cbc.gov.tw/dl-223697-bf025d5ccd7444f599aa620edda6ae02.html#page=6",
+    "title": "中央銀行民國 113 年資金流量概況",
+    "period": "2024 年資金流量與年底各部門金融資產配置",
+    "kind": "央行部門統計"
+  },
+  {
+    "id": "long",
+    "url": "https://www.stat.gov.tw/News_Content.aspx?n=2676&s=236899",
+    "title": "主計總處國民所得統計摘要資料表下載",
+    "period": "2026 年 11 月更新",
+    "kind": "統計資料表目錄"
+  }
+]

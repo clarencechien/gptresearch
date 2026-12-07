@@ -1,0 +1,11 @@
+{
+  "input": "q126-excess-savings.md",
+  "input_sha256": "da78e2fa0ab4c6d9e3f233f108e37f66ab69f7bd041b1f9bf16434350662059b",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-07T01:20:17+00:00",
+  "active_seconds": 524,
+  "batch": 1,
+  "next_review_at": "2026-12-14T01:20:17+00:00"
+}
