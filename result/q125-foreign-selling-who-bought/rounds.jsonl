@@ -4,3 +4,7 @@
 {"question": "外資排名、指數權重和 ADR 能核到哪一天？", "finding": "單日持股約 68%、權重高於 15%；更新 12 月 4 日 ADR 收盤溢價為 4.61%，歷史排名仍依報導。", "checked": ["ratio", "bb", "em", "adr", "local"], "changed": true}
 {"question": "匯出與波動的反證成立嗎？", "finding": "年初至 11 月仍淨匯入；韓國危機及台灣當沖研究未提供下次價格波動方向。", "checked": ["fx", "kr", "fall"], "changed": false}
 {"question": "同口徑全年迄今投信與自營商能重算嗎？", "finding": "取歷月原欄相加扣 11 月 30 日日表，辨出兩項來稿金額差距，以證交所外陸資週報交叉檢查。", "checked": ["mo", "last", "tw"], "changed": true}
+{"question": "已有更長且可實際逐期核對的台積電外資持股嗎？", "finding": "2005–2025 的 21 個年末最低 70.9%，2004 年末為 58.0%。年末比較成立，歷史商品目錄與查詢說明不能替代逐日全檔。", "checked": ["yend", "hist", "den", "bb", "ratio"], "changed": true}
+{"question": "基金僅獲授權，還是已自行證實執行？", "finding": "11 月 21 日原文確認已進場。法定按季公告與此前任務釋股索引可定位後續文件，仍無當日單一股票數。", "checked": ["enter", "law", "prev", "mof"], "changed": true}
+{"question": "台積電、0050 的逐檔方向能否拆開？", "finding": "台積電原表核到股；0050 的券商與彙整排行分別支持外資及投信張數，分點客戶無法指定為基金。", "checked": ["stock", "esun", "etfd", "day"], "changed": true}
+{"question": "九日連賣與兩檔近九成的分子能否重作？", "finding": "週原表加四個日數約 4,708.43 億元；兩檔約 87.7% 可還原報導估算，仍缺原始淨成交金額與最終戶。", "checked": ["wk", "nine", "tw", "con"], "changed": true}

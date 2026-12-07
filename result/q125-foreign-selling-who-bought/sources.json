@@ -138,5 +138,89 @@
     "title": "集保戶股權分散表全市場 CSV 留存",
     "period": "2026-12-04",
     "kind": "可重算原表快照"
+  },
+  {
+    "id": "wk",
+    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261120&monthDate=20261101&response=html&type=week&weekDate=20261116",
+    "title": "證交所三大法人集中市場週交易金額原表",
+    "period": "2026/11/16–20",
+    "kind": "交易所原表"
+  },
+  {
+    "id": "nine",
+    "url": "https://daynews.app/investment/blog/2026-11-27/foreign-9-day-sell-4708-billion-nov-26-2026-active-etf-twse-taifex",
+    "title": "今日時報列出九個交易日的集中市場淨額",
+    "period": "2026/11/16–26",
+    "kind": "逐日轉錄，可由週表交叉核對"
+  },
+  {
+    "id": "stock",
+    "url": "https://wwwc.twse.com.tw/pdf/ch/2330_ch.pdf",
+    "title": "證交所台積電個股資訊第 2 頁，三大法人近月淨買賣",
+    "period": "2026/11/26，滾動檔",
+    "kind": "交易所逐股原表"
+  },
+  {
+    "id": "esun",
+    "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B3AB21FEE-EC63-4AFD-A4AB-9ED514AD0C3D%7D",
+    "title": "玉山證券刊載上市外資賣超排行，單位為張",
+    "period": "2026/11/26",
+    "kind": "券商刊載交易排行"
+  },
+  {
+    "id": "etfd",
+    "url": "https://www.signova.tw/newsletter/pdf/Signova_%E5%8F%B0%E8%82%A1%E6%99%9A%E5%A0%B1_2026-11-26.pdf#page=5",
+    "title": "Signova 收盤資料投信買超排行",
+    "period": "2026/11/26",
+    "kind": "引用交易所日報的次級彙整"
+  },
+  {
+    "id": "enter",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=722e9b57fd8c44efba51d94b1f7eb6e5",
+    "title": "財政部公布國安基金已進場執行任務",
+    "period": "2026/11/21",
+    "kind": "基金主管機關"
+  },
+  {
+    "id": "law",
+    "url": "https://law-out.mof.gov.tw/LawContent.aspx?id=GL008772&kw=%E8%A1%8C%E6%94%BF%E9%99%A2&media=print",
+    "title": "國家金融安定基金設置及管理條例第 12 條",
+    "period": "截至 2026/12/07",
+    "kind": "法規原文"
+  },
+  {
+    "id": "prev",
+    "url": "https://www.mof.gov.tw/multiplehtml/397",
+    "title": "財政部前次安定任務及釋股說明公告索引",
+    "period": "2025 年進場與其後釋股",
+    "kind": "官方歷次任務報告索引"
+  },
+  {
+    "id": "yend",
+    "url": "https://goodinfo.tw/tw/ShowBuySaleChart.asp?CHT_CAT=YEAR&PRICE_ADJ=F&SHEET=%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B3%A3%E5%BC%B5%E6%95%B8&STOCK_ID=2330",
+    "title": "Goodinfo 台積電歷年外資買賣與年末持股表",
+    "period": "2004–2025 完整年末",
+    "kind": "市場資料彙編，表末持股比例"
+  },
+  {
+    "id": "hist",
+    "url": "https://eshop.twse.com.tw/zh/product/detail/fc2ca33908244644b066e0f12cb8efe5",
+    "title": "臺灣證交所外資及陸資投資持股統計歷史商品與起始日",
+    "period": "2004/02/19 起",
+    "kind": "交易所歷史資料目錄"
+  },
+  {
+    "id": "den",
+    "url": "https://www.twse.com.tw/zh/trading/foreign/mi-qfiis.html?select2=28",
+    "title": "證交所外資及陸資投資持股統計及異動因素說明",
+    "period": "截至 2026/12/07",
+    "kind": "交易所統計方法"
+  },
+  {
+    "id": "con",
+    "url": "https://news.uurl.ws/tw-stocks/foreign-capital-taiwan-stocks-tsmc-record-selloff-2026-611000001.html",
+    "title": "媒體轉述阮慕驊對上市外資賣超集中的估算",
+    "period": "2026 年初至 11/27",
+    "kind": "具名估算的次級報導"
   }
 ]
