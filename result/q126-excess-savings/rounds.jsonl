@@ -4,3 +4,7 @@
 {"question": "誰留下增額？", "finding": "檢閱央行部門圖原圖及年報第 12 表，核實 2023 年投資後排名與 2024 年企業未分配盈餘；未取得 2026 年同期分解。", "checked": ["sect", "year", "def"], "changed": true}
 {"question": "低所得戶也同樣存很多嗎？", "finding": "全國家戶原表與主計總處發布交叉核對，五組中最低組為負。證實國家與家戶問題必須分開。", "checked": ["hh", "hhnews"], "changed": false}
 {"question": "順差是好事、警訊還是兩者都有條件？", "finding": "取美國財政部同年同表比較台日韓德中與新加坡，回對主計總處官員、央行解釋；機會成本與最新分配仍不能從總量識別。", "checked": ["tre", "cna", "sect", "ni"], "changed": false}
+{"question": "1980 年代以來有能用原數逐年重算的兩條曲線嗎？", "finding": "歷史版的 1980–2008 年都有名目 GDP、民間消費、儲蓄和投資。重算 1980 年差額占 −1.53%、1986 年 21.45%。", "checked": ["oldab", "hist"], "changed": true}
+{"question": "近年同版能延伸多遠？修訂影響有多大？", "finding": "2025 年 12 月摘要兩表重算 1998–2024。與早版重疊的 2008 年兩比率都有變化。查最新版 Excel 與官方 XML、API 未取回完整原表，保留分版曲線。", "checked": ["decab", "oldab", "long", "catalog", "sdmx", "ni"], "changed": true}
+{"question": "能否重建扣掉投資後的三個部門？", "finding": "依央行對投資歸類的原註，重算 2024 年版年報第 10、12 表；2020–2024 五年皆加回同版總額。2024 年家庭差額最大、企業占增額 61.7%。", "checked": ["alloc", "owner", "year", "decab", "sect"], "changed": true}
+{"question": "可否用資金流量補較新的部門分解、看出哪一戶買海外資產？", "finding": "家庭金融性投資淨額 4.990 兆元，與家庭儲蓄減投資 2.213 兆口徑不同。央行按其他部門資料估列家庭數；2024 資料 2026 年 1 月 20 日公布，不能推回本輪分配。", "checked": ["mat", "ffmeth", "dated", "release", "owner", "ni"], "changed": false}

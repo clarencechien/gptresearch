@@ -82,5 +82,75 @@
     "title": "主計總處國民所得統計摘要資料表下載",
     "period": "2026 年 11 月更新",
     "kind": "統計資料表目錄"
+  },
+  {
+    "id": "oldab",
+    "url": "https://ebook.dgbas.gov.tw/public/Data/352913275453.pdf",
+    "title": "行政院主計處國民所得統計摘要：表 3 當期價格 GDP、民間最終消費與國民儲蓄及國內投資表",
+    "period": "同一歷史版，年度至 2008（末年標 p）；圖取 1980–2008",
+    "kind": "政府歷史出版品及名目金額原表"
+  },
+  {
+    "id": "decab",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11025/235601/ni.pdf",
+    "title": "主計總處國民所得統計摘要（2025 年 12 月編製），表 3-1、16",
+    "period": "同一版逐年核對 1998–2024，末兩年有修訂標示",
+    "kind": "統計機關年表，使用新台幣百萬元原數"
+  },
+  {
+    "id": "owner",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11025/235627/nay.pdf#page=75",
+    "title": "主計總處 2024 國民所得年報，第 10 表依購買主體分固定投資及存貨變動",
+    "period": "2020–2024，當期價格，百萬元；PDF 第 75 頁",
+    "kind": "年報原表，與第 12 表為同一版本"
+  },
+  {
+    "id": "alloc",
+    "url": "https://www.cbc.gov.tw/tw/dl-29310-1a0746e29a854d39b0a24893f4632390.html#page=72",
+    "title": "央行理監事會參考資料比較台韓儲蓄與投資，表註釋台灣家庭部門的歸類",
+    "period": "2009–2017 年比較；2019 年公布",
+    "kind": "國民帳分部門計算方法"
+  },
+  {
+    "id": "mat",
+    "url": "https://www.cbc.gov.tw/dl-223697-bf025d5ccd7444f599aa620edda6ae02.html#page=28",
+    "title": "央行 2024 資金流量統計年報之年度交易矩陣，PDF 第 28–29 頁",
+    "period": "2024 全年交易，新台幣百萬元",
+    "kind": "當年資金用途與來源原表"
+  },
+  {
+    "id": "ffmeth",
+    "url": "https://www.cbc.gov.tw/dl-223707-e83685d6c69f46898041f02f7c603b56.html#page=6",
+    "title": "央行資金流量統計編製說明：部門來源、金融性投資淨額與家庭估計",
+    "period": "2024 年版",
+    "kind": "央行方法說明"
+  },
+  {
+    "id": "release",
+    "url": "https://www.stat.gov.tw/News_NoticeCalendar_Content_temp.aspx?MetaI_D=776&n=3717&year=2026",
+    "title": "資金流量統計預告發布時間表與範圍",
+    "period": "2026 年所列，每年 1 月 20 日，假日提前",
+    "kind": "統計公務時程"
+  },
+  {
+    "id": "dated",
+    "url": "https://www.cbc.gov.tw/tw/cp-728-189684-4d5e8-1.html",
+    "title": "央行 2024 資金流量年報檔案與公布日期",
+    "period": "2026/01/20 公布 2024 年資料",
+    "kind": "公布紀錄"
+  },
+  {
+    "id": "catalog",
+    "url": "https://data.gov.tw/dataset/44231",
+    "title": "政府開放資料國民所得、儲蓄與投資年表（44231）",
+    "period": "2026/12/07 檢視",
+    "kind": "官方 XML 目錄"
+  },
+  {
+    "id": "sdmx",
+    "url": "https://nstatdb.dgbas.gov.tw/dgbasAll/download/API%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6.pdf#page=1",
+    "title": "主計總處總體統計資料庫之 API 指南",
+    "period": "截至 2026/12/07",
+    "kind": "資料介面說明"
   }
 ]
