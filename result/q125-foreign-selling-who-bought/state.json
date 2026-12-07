@@ -1,0 +1,11 @@
+{
+  "input": "q125-foreign-selling-who-bought.md",
+  "input_sha256": "f08dd770c907f9c0f4bc6a7c28d135c29fc6337ab1a8c48a19b26855f0c1a8d4",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-07T01:11:22+00:00",
+  "active_seconds": 487,
+  "batch": 1,
+  "next_review_at": "2026-12-14T01:11:22+00:00"
+}

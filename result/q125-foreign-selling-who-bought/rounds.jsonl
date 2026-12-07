@@ -1,0 +1,6 @@
+{"question": "週報與單日集中市場原表是否支持轉述？", "finding": "截至 11 月 27 日外陸資賣超 3.491 兆，26 日另外兩類淨買總額須改為 340.78 億。", "checked": ["tw", "day"], "changed": true}
+{"question": "政策公告能否證明特定交易？", "finding": "11 月 6 日啟動任務，23 日資料未揭露個股成交。", "checked": ["mof", "fund"], "changed": false}
+{"question": "同檔持股級距變了多少？", "finding": "下載 3 期集保 CSV，重算 2330 人數與股數、0050 人數與單位，最後一週股數及單位走勢不同。", "checked": ["td", "arch", "2026-04-30", "2026-11-27", "2026-12-04"], "changed": true}
+{"question": "外資排名、指數權重和 ADR 能核到哪一天？", "finding": "單日持股約 68%、權重高於 15%；更新 12 月 4 日 ADR 收盤溢價為 4.61%，歷史排名仍依報導。", "checked": ["ratio", "bb", "em", "adr", "local"], "changed": true}
+{"question": "匯出與波動的反證成立嗎？", "finding": "年初至 11 月仍淨匯入；韓國危機及台灣當沖研究未提供下次價格波動方向。", "checked": ["fx", "kr", "fall"], "changed": false}
+{"question": "同口徑全年迄今投信與自營商能重算嗎？", "finding": "取歷月原欄相加扣 11 月 30 日日表，辨出兩項來稿金額差距，以證交所外陸資週報交叉檢查。", "checked": ["mo", "last", "tw"], "changed": true}

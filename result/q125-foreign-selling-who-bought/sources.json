@@ -1,0 +1,142 @@
+[
+  {
+    "id": "tw",
+    "url": "https://wwwc.twse.com.tw/staticFiles/news/news/tsecnews/8a8216d6a19afd9c01a22a7b91bb0660.pdf#page=1",
+    "title": "證交所外資及陸資交易與持股統計週報",
+    "period": "2026-11-23 至 11-27 與年初至 11-27",
+    "kind": "交易所原表"
+  },
+  {
+    "id": "day",
+    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261126&response=html&type=day",
+    "title": "證交所三大法人買賣金額統計表",
+    "period": "2026-11-26",
+    "kind": "交易所原表"
+  },
+  {
+    "id": "last",
+    "url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261130&response=html&type=day",
+    "title": "證交所三大法人買賣金額統計表",
+    "period": "2026-11-30",
+    "kind": "交易所原表"
+  },
+  {
+    "id": "mo",
+    "url": "https://goodinfo.tw/tw/ShowBuySaleChart.asp?CHT_CAT=MONTH&STOCK_ID=%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8",
+    "title": "Goodinfo 集中市場法人歷月買賣超（億元）",
+    "period": "2026 年 1 至 11 月",
+    "kind": "歷月資料彙整，顯示值有四捨五入"
+  },
+  {
+    "id": "td",
+    "url": "https://s.tdcc.com.tw/portal/zh/smWeb/qryStock",
+    "title": "集保結算所集保戶股權分散表與統計說明",
+    "period": "每週最後一個營業日",
+    "kind": "集保原始資料定義"
+  },
+  {
+    "id": "arch",
+    "url": "https://github.com/wirelessr/tdcc-opendata-archive",
+    "title": "集保開放資料 1-5 逐週 CSV 留存庫",
+    "period": "2026-04-30、11-27、12-04",
+    "kind": "第三方逐期留存集保原表"
+  },
+  {
+    "id": "ratio",
+    "url": "https://www.cnyes.com/twstock/QFII.aspx?code=2330",
+    "title": "鉅亨網台積電每日外資股數與比率",
+    "period": "2026-12-04",
+    "kind": "交易統計轉載"
+  },
+  {
+    "id": "bb",
+    "url": "https://bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
+    "title": "彭博報導台積電外資比重、主動基金及 ADR 價差",
+    "period": "2026-12-03 美國時間",
+    "kind": "新聞採訪，歷史排名未獨立重現"
+  },
+  {
+    "id": "bbtw",
+    "url": "https://money.udn.com/money/story/123398/9919380?from=edn_search_tag_result",
+    "title": "經濟日報轉述彭博台積電外資持股與 ADR",
+    "period": "2026-12-04",
+    "kind": "財經報導"
+  },
+  {
+    "id": "mof",
+    "url": "https://www.mof.gov.tw/singlehtml/383?cntId=9f3f6bab54e44038b427386b8acc63fa",
+    "title": "財政部公布國安基金決定啟動安定市場任務",
+    "period": "2026-11-06",
+    "kind": "主管機關"
+  },
+  {
+    "id": "fund",
+    "url": "https://www.mof.gov.tw/singlehtml/383?cntId=58e0f52932a1438ea831a664a433f724",
+    "title": "財政部分述公股銀行融資與國安基金安定市場任務",
+    "period": "2026-11-23",
+    "kind": "主管機關"
+  },
+  {
+    "id": "em",
+    "url": "https://www.msci.com/indexes/index/891800/msci-emerging-markets-index-2",
+    "title": "MSCI 新興市場指數成分股權重",
+    "period": "2026-11-30",
+    "kind": "指數編製機構"
+  },
+  {
+    "id": "adr",
+    "url": "https://tw.finance.yahoo.com/quote/2330/announcement",
+    "title": "中央社台積電 ADR 行情、匯價與普通股換算",
+    "period": "2026-12-04 美國收盤",
+    "kind": "行情彙整"
+  },
+  {
+    "id": "local",
+    "url": "https://taipeiticker.com/zh-tw/2026-12-05.html",
+    "title": "台北行情列同交易日台股及 ADR 收盤價",
+    "period": "2026-12-04",
+    "kind": "市場行情彙整"
+  },
+  {
+    "id": "fx",
+    "url": "https://udn.com/news/story/7239/9920995",
+    "title": "中央社引金管會外陸資實際匯出入統計",
+    "period": "2026 年 11 月與前 11 月",
+    "kind": "主管機關說明之報導"
+  },
+  {
+    "id": "kr",
+    "url": "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/0/30211/files/2016/05/foreign-investors-destabilize-13uo0br.pdf#page=1",
+    "title": "Choe、Kho、Stulz 研究韓國外資交易與價格反應",
+    "period": "1996–1997 年交易，1999 年發表",
+    "kind": "同儕審查研究原文"
+  },
+  {
+    "id": "fall",
+    "url": "https://jar.acct.nccu.edu.tw/vol_file.aspx?fid=20200206020228&lang=en",
+    "title": "《會計評論》調降當沖交易稅對臺灣市場的影響",
+    "period": "2017-04-28 制度變更前後各一年",
+    "kind": "台灣實證論文原文"
+  },
+  {
+    "id": "2026-04-30",
+    "url": "https://raw.githubusercontent.com/wirelessr/tdcc-opendata-archive/main/snapshots/2026/2026-04-30.csv",
+    "title": "集保戶股權分散表全市場 CSV 留存",
+    "period": "2026-04-30",
+    "kind": "可重算原表快照"
+  },
+  {
+    "id": "2026-11-27",
+    "url": "https://raw.githubusercontent.com/wirelessr/tdcc-opendata-archive/main/snapshots/2026/2026-11-27.csv",
+    "title": "集保戶股權分散表全市場 CSV 留存",
+    "period": "2026-11-27",
+    "kind": "可重算原表快照"
+  },
+  {
+    "id": "2026-12-04",
+    "url": "https://raw.githubusercontent.com/wirelessr/tdcc-opendata-archive/main/snapshots/2026/2026-12-04.csv",
+    "title": "集保戶股權分散表全市場 CSV 留存",
+    "period": "2026-12-04",
+    "kind": "可重算原表快照"
+  }
+]
