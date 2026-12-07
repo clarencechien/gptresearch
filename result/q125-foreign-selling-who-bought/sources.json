@@ -184,7 +184,7 @@
   {
     "id": "law",
     "url": "https://law-out.mof.gov.tw/LawContent.aspx?id=GL008772&kw=%E8%A1%8C%E6%94%BF%E9%99%A2&media=print",
-    "title": "國家金融安定基金設置及管理條例第 12 條",
+    "title": "財政部法規系統所載國家金融安定基金設置及管理條例",
     "period": "截至 2026/12/07",
     "kind": "法規原文"
   },
@@ -222,5 +222,54 @@
     "title": "媒體轉述阮慕驊對上市外資賣超集中的估算",
     "period": "2026 年初至 11/27",
     "kind": "具名估算的次級報導"
+  },
+  {
+    "id": "fr",
+    "url": "https://github.com/TrieKai/ptt-indicator/blob/7434f3aa302055a39571113596efdbf45bbf404f/data/foreign_inst.csv",
+    "title": "FinMind 取自證交所 BFI82U 的集中市場外資日淨額轉存",
+    "period": "2013/01/02–2026/12/04，3,399 筆",
+    "kind": "原始每日淨額（新台幣元）的二次轉存，另核週報"
+  },
+  {
+    "id": "px",
+    "url": "https://github.com/TrieKai/ptt-indicator/blob/7434f3aa302055a39571113596efdbf45bbf404f/data/taiex.csv",
+    "title": "證交所發行量加權股價指數日開高低收轉存",
+    "period": "2013/01/02–2026/12/04，3,399 筆",
+    "kind": "報價轉存，未含現金股利"
+  },
+  {
+    "id": "parser",
+    "url": "https://github.com/TrieKai/ptt-indicator/blob/7434f3aa302055a39571113596efdbf45bbf404f/scripts/backfill_history.py",
+    "title": "集中市場外資序列的篩選、單位及買減賣算法",
+    "period": "2026/12/07 查核",
+    "kind": "資料擷取程式"
+  },
+  {
+    "id": "same",
+    "url": "https://github.com/Jagon7/jagon-space-station/blob/4ea4b782b99f4820527789ebbbcd0044401d05c9/data/insti/2026-11-26.json",
+    "title": "11 月 26 日法人個股及市場淨額，保留當時提交版本",
+    "period": "2026/11/26 台北時間 18:32:33 已提交",
+    "kind": "交易所日表之當日第三方快照，市場為億元、個股為整張"
+  },
+  {
+    "id": "parse2",
+    "url": "https://github.com/Jagon7/jagon-space-station/blob/4ea4b782b99f4820527789ebbbcd0044401d05c9/scripts/fetch_institutional.py",
+    "title": "同次提交的交易所欄位及市場分類擷取程式",
+    "period": "2026/11/26",
+    "kind": "程式明列 BFI82U、T86；並非原始 HTTP 回應"
+  },
+  {
+    "id": "lawcopy",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/G0300040.json",
+    "title": "全國法規資料庫條例全文轉存：第 11、13、16 條",
+    "period": "條例 2016/11/09 異動；轉存資料庫標示 2026/11/20 更新",
+    "kind": "法規文本存檔，可循檔內法務部網址核對"
+  },
+  {
+    "id": "holder32",
+    "url": "https://github.com/wirelessr/tdcc-opendata-archive/tree/cc3fb43111539aba6fbe1a3f1798e4d85467765c/snapshots/2026",
+    "title": "集保 2026 年 32 期股權分散表 CSV，取 2330 第一級及 0050 第 17 級",
+    "period": "2026/04/30–12/04",
+    "kind": "原表逐期民間存檔，連假週日期不強制星期五"
   }
 ]

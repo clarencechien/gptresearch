@@ -8,3 +8,7 @@
 {"question": "基金僅獲授權，還是已自行證實執行？", "finding": "11 月 21 日原文確認已進場。法定按季公告與此前任務釋股索引可定位後續文件，仍無當日單一股票數。", "checked": ["enter", "law", "prev", "mof"], "changed": true}
 {"question": "台積電、0050 的逐檔方向能否拆開？", "finding": "台積電原表核到股；0050 的券商與彙整排行分別支持外資及投信張數，分點客戶無法指定為基金。", "checked": ["stock", "esun", "etfd", "day"], "changed": true}
 {"question": "九日連賣與兩檔近九成的分子能否重作？", "finding": "週原表加四個日數約 4,708.43 億元；兩檔約 87.7% 可還原報導估算，仍缺原始淨成交金額與最終戶。", "checked": ["wk", "nine", "tw", "con"], "changed": true}
+{"question": "能否用逐日元數重作九日及年初以來外資淨額？", "finding": "218 日合計重現證交所週報的 34,909.40 億賣超；11/16–26 九日是 4,708.43 億。", "checked": ["fr", "parser", "tw", "wk", "nine"], "changed": false}
+{"question": "當日晚間的另一個上市淨額檔，是否支持來稿 359 億？", "finding": "11/26 18:32 固定檔及同一提交的程式顯示 230.51＋128.65＝359.16 億。兩版投信差 18.38 億，不能沿用「359 億判錯」。資金額度的季報和任務後送交立院義務亦分別核對法條。", "checked": ["same", "parse2", "day", "stock", "lawcopy", "enter"], "changed": true}
+{"question": "真實急跌日外資一定淨賣嗎？", "finding": "對齊 3,399 個交易日、計算 3,398 個可得日報酬，九個跌至少 5% 的交易日中有一日外資淨買。", "checked": ["px", "fr", "parser"], "changed": true}
+{"question": "可比的集保持股快照在急跌週如何變？", "finding": "32 期組成 31 段，3 段指數跌逾 5%，小額持有人和該級距股數均升。存量不識別最終戶、先後與槓桿，仍待補。", "checked": ["holder32", "td", "px", "fr"], "changed": true}
