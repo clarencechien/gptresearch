@@ -3,3 +3,7 @@
 {"question": "台灣另一份 8.54% 能旁證當月付費嗎？", "finding": "核報告入口、查檔案及教學頁的原題註記，發現願付、已付二種解釋，沒有足以決定的原始交叉表。", "checked": ["twn", "word", "input"], "changed": false}
 {"question": "價格數及留存如何從原文辨識？", "finding": "從共同作者 Russel 網站的固定版本取回 10 月 16 日全文，核圖 5、表 3、第 5 節與附錄 A.1；新增主要卡樣本 8,200 萬、xAI 唯一品牌內調價與 −4.6 的來源。", "checked": ["paper", "abs"], "changed": true}
 {"question": "多工具或低留存能推營收，或推台灣實際退訂嗎？", "finding": "用作者的同卡網娛樂訂閱對照、個人及企業樣本界線，再對照台灣答題選項與多選題；可核對測量差別，現有資料無同口徑成人實付及實際漲價後的同批訂戶追蹤。", "checked": ["paper", "tw"], "changed": false}
+{"question": "台灣 8.54% 有沒有明確的原始題本？", "finding": "定位 TWNIC 中文摘要 PDF，並從 12 月 17 日當天留存查到 43.19% 使用率；另見指標彙編將 8.54% 作願付。無法重取原題，不將二手詮釋升格為實付。", "checked": ["twpdf", "twday", "adopt", "gov"], "changed": false}
+{"question": "有同一家平台按台美當月比較的原始資料嗎？", "finding": "下載 Anthropic 原 CSV 與說明，核 2026 年 4、5 月兩地活動占比與人口指數。原表明定 Free、Pro、Max 合併，找到同時同平台的用量反證，但沒有自付欄。", "checked": ["claudegeo", "claudemeta"], "changed": true}
+{"question": "同一份問卷能否區分誰付、花多少？", "finding": "開啟 State of AI 實際問句與兩張有效分母原表，分開計算公司或本人支付的品牌，以及個人支出正金額 3,846／6,378；國別公開摘要沒有台灣自付交叉。", "checked": ["devq", "devbrand", "devcost", "devcountry"], "changed": true}
+{"question": "另一銀行管道能補上跨國與漲價後的帳單缺口嗎？", "finding": "NPR 引美銀 2026 年 2 月客戶家庭約 3%，與作者文獻回顧相符，銀行客戶家庭與 Fiserv 活躍消費者人月仍異。回對台灣調查，沒有同批漲價後實際扣款；維持待補。", "checked": ["bank", "paper", "tw", "claudemeta"], "changed": false}

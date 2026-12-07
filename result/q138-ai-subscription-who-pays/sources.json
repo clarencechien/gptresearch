@@ -54,5 +54,75 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/61421b6/inbox/q138-ai-subscription-who-pays.md",
     "period": "2026-12-07",
     "kind": "題目來源，未經獨立證實的主張另列"
+  },
+  {
+    "id": "claudegeo",
+    "title": "Anthropic 公開 Claude 使用地理原表，2026 年 4、5 月",
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/release_2026_06_26/data/aei_claude_ai_2026-06-26.csv",
+    "period": "2026-06-26 發布",
+    "kind": "業者發布去識別地理匯總 CSV"
+  },
+  {
+    "id": "claudemeta",
+    "title": "Anthropic 經濟指標資料字典，使用占比與人口指數",
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/release_2026_06_26/data_documentation.md",
+    "period": "2026-06-26",
+    "kind": "第一手說明，Claude 聊天與 Cowork 合計 Free、Pro、Max"
+  },
+  {
+    "id": "devq",
+    "title": "State of AI 調查原始題本的英文措辭",
+    "url": "https://github.com/Devographics/locale-en-US/blob/6d40f64736e15b0abfbca65b20e962c21a6234bf/state_of_ai/state_of_ai.yml",
+    "period": "2026 年 4 月 8 日至 5 月 8 日",
+    "kind": "調查方原始問句；費用題包括自營者工作與私人開支"
+  },
+  {
+    "id": "devbrand",
+    "title": "State of AI 2026，實際支付模型費用的複選題原表",
+    "url": "https://github.com/Devographics/surveys/blob/3bf0f3b38f7906c7f82aaa5cf3b6f1d296a8f4e9/state_of_ai/ai2026/results/data/models/models_paid_for.json",
+    "period": "2026 年 4 月 8 日至 5 月 8 日",
+    "kind": "調查方公開選項、題目有效數與人數"
+  },
+  {
+    "id": "devcost",
+    "title": "State of AI 2026，個人每月 AI 支出原表",
+    "url": "https://github.com/Devographics/surveys/blob/3bf0f3b38f7906c7f82aaa5cf3b6f1d296a8f4e9/state_of_ai/ai2026/results/data/usage/ai_personal_expenses.json",
+    "period": "2025、2026 兩版答卷，2026 年調查於 4–5 月進行",
+    "kind": "調查方公開各年度題目基數、零元與各金額級距"
+  },
+  {
+    "id": "devcountry",
+    "title": "State of AI 2026 受訪國別資料",
+    "url": "https://github.com/Devographics/surveys/blob/3bf0f3b38f7906c7f82aaa5cf3b6f1d296a8f4e9/state_of_ai/ai2026/results/data/user_info/country.json",
+    "period": "2026 年 4 月 8 日至 5 月 8 日",
+    "kind": "公開國別邊際分布，沒有台灣按支出的交叉表"
+  },
+  {
+    "id": "twpdf",
+    "title": "TWNIC《2025 台灣網路報告》中文摘要原檔位置",
+    "url": "https://report.twnic.tw/2025/en/assets/download/TWNIC_TaiwanInternetReport_2025_CH_summary.pdf",
+    "period": "2025 年版",
+    "kind": "從公開來源清單辨認；本次未能獨立讀取原檔"
+  },
+  {
+    "id": "twday",
+    "title": "2025 年 12 月 17 日中央社對 TWNIC 的當日報導摘要留存",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2025-12-17%23yf.json",
+    "period": "2025-12-17",
+    "kind": "具名記者趙敏雅；僅收錄當日導言"
+  },
+  {
+    "id": "adopt",
+    "title": "台灣 AI 採用指標資料表，第 C4_TW 列附中央社原報導網址",
+    "url": "https://github.com/YinchenChang/company-models/blob/fb4bff8c0cd61604b5d6189ccdcb21fb635c6dc4/software_ai/adoptonomics/data/indicators.csv",
+    "period": "2025 年資料",
+    "kind": "二手轉錄，作者註記為部分證實"
+  },
+  {
+    "id": "bank",
+    "title": "NPR 訪問及引用美國銀行研究所的家庭付款統計，具名報導全文",
+    "url": "https://github.com/byte-pipe/tech-news/blob/573a96175c5b2e1f2e2f77b5cd16180f4c13a2b6/data/2026-06-04/content/newsfeed-a-handful-of-americans-pay-for-ai-will-you-have-to.md",
+    "period": "2026-06-04 報導，資料截至 2026-02",
+    "kind": "記者 Stephan Bisaha；銀行資料與 Fiserv 為不同來源，無法做客戶去重"
   }
 ]

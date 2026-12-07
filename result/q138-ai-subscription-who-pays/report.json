@@ -8,13 +8,15 @@
   ],
   "answer": [
     "美國研究跟著消費者的卡片看，同一品牌首次可見付款後，一年仍付的約兩到四成半。有人會換別家、改免費或由雇主提供，因此不能把其餘人一律算作退出 AI。",
-    "台灣若將篩選率、付費版接觸率與自付比率依序相乘，條件式試算約 14% 曾自付。完整抽樣權重未取得，且「曾經」和「當月」不同，不能拿來除以美國 2.9%。",
+    "台灣若將篩選率、付費版接觸率與自付比率依序相乘，條件式試算約 14% 曾自付。完整抽樣權重未取得，且「曾經」和「當月」不同，不能拿來除以美國 2.9%。 即使改用兩地同一平台、同月份的原表，Anthropic 公開的是合併免費與付費方案的對話活動；缺少付款人識別，仍算不出兩地實付排名。",
     "美國作者確實寫了漲價 10% 時需求降 46%，數字來自平均自價格彈性的換算。台灣 23.7% 是問卷中打算換家、改免費或取消的合計，兩者都不是漲價後實測的個人退訂率。"
   ],
   "answer_sources": [
     "paper",
     "tw",
-    "abs"
+    "abs",
+    "claudegeo",
+    "claudemeta"
   ],
   "cards": [
     {
@@ -42,11 +44,13 @@
       "paragraphs": [
         "作者在第 2 節列出 Fiserv 匿名信用卡與金融卡網路，2021 年 1 月至 2026 年 4 月共 1,140 億筆交易、7.19 億張卡、1.74 億名消費者。同一人能有多張卡。為較可能看到消費者的主力卡，作者只納入當月至少 20 筆交易的人月，基準樣本跨期共 8,200 萬人。這兩個跨期人數都不是 2026 年 4 月分母的精確人數。",
         "截至 2026 年 4 月，有 2.9% 消費者被辨認付費給四家主要服務至少一家，OpenAI 約 2.4%，Anthropic 約 0.5%，同一人可能同時出現。附錄 A.1 按商家名稱辨認三家；Google 還需金額達方案門檻、相鄰月份也出現。免費帳戶、企業端帳戶不在研究範圍。由第三方收款且商家描述無法辨認品牌，理論上會漏掉，作者未公布 App 內購的漏計率。",
-        "在作者 2026 年 1 月樣本中，55 歲以上占 46%，34 歲以下占 9%。研究不是從全美所有成年人的名冊等機率抽樣；直接把 2.9% 乘上美國人口或原始 1.74 億人，均會錯用基數。"
+        "在作者 2026 年 1 月樣本中，55 歲以上占 46%，34 歲以下占 9%。研究不是從全美所有成年人的名冊等機率抽樣；直接把 2.9% 乘上美國人口或原始 1.74 億人，均會錯用基數。",
+        "以另一個付款來源對照，NPR 在 2026 年 6 月引述美國銀行研究所客戶交易，2 月約 3% 家庭支付個人用途的 AI 服務。Egan 等也在文獻回顧引用該銀行 3 月 30 日的報告。這是按銀行客戶家庭計數，不等於 Fiserv 4 月的人月；二者不能視為互斥樣本或合併成全美付費率。"
       ],
       "sources": [
         "paper",
-        "abs"
+        "abs",
+        "bank"
       ],
       "takeaway": "先看帳戶是否留下可辨認交易，再問該月有多少消費者符合觀察門檻。"
     },
@@ -68,14 +72,21 @@
       "paragraphs": [
         "中央社在 2026 年 10 月 29 日轉述公平會調查。調查訪問對象是全台 22 縣市、年滿 18 歲、過去六個月用過生成式 AI 的人；5 月 6–28 日有效樣本 1,079 份。報導另述整體使用率 50.5%，未交代此篩選率的完整樣本數與權數。不能拿 1,079 當作全體成人再乘一次使用率。",
         "近期使用者中 39.8% 曾用付費版，該組 69.7% 表示自己付，50.2% 每月花費落在新台幣 500 元以上、未滿 1,000 元。自己試算，若三項統計採同一推估母體、加權與時間窗，50.5% × 39.8% 約為 20.10%，再乘 69.7% 約為 14.01%。前者是可能曾用付費版，後者再限曾自付；兩者都沒有測量訪問當月的本人扣款概率。",
-        "報導中未付費的理由可複選，89.5% 認為免費額度已夠，12.6% 不願自己出錢，累計可逾百分之百。TWNIC 2025 年的 8.54% 在二手材料中被寫成願意付與已付兩種說法；原問卷未取回。來稿引 MIC 使用者自付 17% 也缺母表，未據此計算台灣成長率。"
+        "報導中未付費的理由可複選，89.5% 認為免費額度已夠，12.6% 不願自己出錢，累計可逾百分之百。TWNIC 2025 年的 8.54% 在二手材料中被寫成願意付與已付兩種說法；原問卷未取回。來稿引 MIC 使用者自付 17% 也缺母表，未據此計算台灣成長率。",
+        "台灣和美國其實有同一平台、同一月份的原始公開欄位，但量的是使用。Anthropic 2026 年 6 月 26 日 CSV 的 overall／country 列顯示，4 月台灣占該平台全球用量 0.76%、美國 20.97%；5 月為 0.79%、20.16%。以各地用量占比除以其占全球 15–64 歲人口比重，台灣 5 月指數為 2.08、美國 3.87。用量是對話活動，占比不是使用者人數比；這份原表將 Free、Pro、Max 的 Claude 聊天和 Cowork 合計，無法算其中有多少是本人付費，亦沒有其他 AI 品牌。",
+        "TWNIC 發布當日的中央社導言可核到 43.19% 台灣民眾曾使用生成式 AI。對於 8.54%，有具名來源的指標彙編把它記為「願意付費」，並註明只經中央社部分證實；留存導言沒有該原題。追到 TWNIC 的中文摘要 PDF 檔名及行政院公平會新聞稿，這次仍未取回原問卷、權數或當月扣款表。不把 8.54% 列為確實已付費者。"
       ],
       "sources": [
         "tw",
         "gov",
         "twn",
         "word",
-        "input"
+        "input",
+        "claudegeo",
+        "claudemeta",
+        "twday",
+        "adopt",
+        "twpdf"
       ],
       "takeaway": "同樣得到付費功能，自己扣款、公司提供與用過後停用，對兩種統計的貢獻不同。"
     },
@@ -96,11 +107,16 @@
       "heading": "消費者訂閱、企業銷售與家庭共享會進入不同帳目",
       "paragraphs": [
         "企業採購與免費用戶不在美國卡網估算，另有第三方代收與綁定。作者舉 Google One 的方案為例，解釋為何難以把一般儲存服務與 Gemini 付款拆開；美國樣本的大部分付費消費者採每月不超過 30 美元的基本方案，不能據此推估公司所有營收的天花板。",
-        "台灣受訪者可試用多款免費服務；「常用」可複選，ChatGPT 87.9%、Gemini 67.8%；「最主要」限單選，分別為 56.6%、34.6%。這解釋為何調查中多工具普遍與卡網中付幾家的人減少可以並存。2027 年再比應固定市場、相同方案與付款通路，並分列自付、代付、免費及曾付後停用。"
+        "台灣受訪者可試用多款免費服務；「常用」可複選，ChatGPT 87.9%、Gemini 67.8%；「最主要」限單選，分別為 56.6%、34.6%。這解釋為何調查中多工具普遍與卡網中付幾家的人減少可以並存。2027 年再比應固定市場、相同方案與付款通路，並分列自付、代付、免費及曾付後停用。",
+        "有些問卷在同一份調查就讓人看到付款人定義會改變結果。Devographics 於 2026 年 4 月 8 日至 5 月 8 日的全球開發者調查共收 7,258 份；模型複選題明問「你或你的公司」實際付哪家，6,675 人作答，4,592 人選 Claude（68.79%）。另一題問自己每月在 AI 工具花多少美元，自營者須合計工作與私人開支。該題 6,378 人作答，2,532 人答零（39.70%），其餘 3,846 人填正金額（60.30%），另有 880 人沒答。兩題不是同一基數，沒有逐人交叉表就無從相減得出公司代付戶數。這是自選開發者樣本，國別公開表亦沒有台灣 × 自付級距，不能用 60.30% 回答台灣成人的自付率。"
       ],
       "sources": [
         "paper",
-        "tw"
+        "tw",
+        "devq",
+        "devbrand",
+        "devcost",
+        "devcountry"
       ],
       "takeaway": "卡網估算能回答面向個人的付費採用，企業席次與訂閱營收占比需要公司的另外揭露。"
     }
@@ -223,6 +239,70 @@
       ]
     },
     {
+      "section": 2,
+      "title": "台美同一份地理原表可比對話活動，無法拆出付費戶",
+      "unit": "%",
+      "note": "分母為此平台的全球使用活動；當月統計按國別合計 Free、Pro、Max。",
+      "rows": [
+        {
+          "label": "台灣 4 月",
+          "period": "2026-04",
+          "source": "claudegeo",
+          "value": 0.76
+        },
+        {
+          "label": "美國 4 月",
+          "period": "2026-04",
+          "source": "claudegeo",
+          "value": 20.97
+        },
+        {
+          "label": "台灣 5 月",
+          "period": "2026-05",
+          "source": "claudegeo",
+          "value": 0.79
+        },
+        {
+          "label": "美國 5 月",
+          "period": "2026-05",
+          "source": "claudegeo",
+          "value": 20.16
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "台灣兩個月的對話用量占比都約為工作年齡人口占比的兩倍",
+      "unit": "倍",
+      "note": "1 表示用量占比與該地占全球 15–64 歲人口比重相等。",
+      "rows": [
+        {
+          "label": "台灣 4 月",
+          "period": "2026-04",
+          "source": "claudegeo",
+          "value": 2.12
+        },
+        {
+          "label": "美國 4 月",
+          "period": "2026-04",
+          "source": "claudegeo",
+          "value": 4.25
+        },
+        {
+          "label": "台灣 5 月",
+          "period": "2026-05",
+          "source": "claudegeo",
+          "value": 2.08
+        },
+        {
+          "label": "美國 5 月",
+          "period": "2026-05",
+          "source": "claudegeo",
+          "value": 3.87
+        }
+      ]
+    },
+    {
       "section": 3,
       "title": "台灣主要付費工具漲一成，約四分之三回答會照付",
       "unit": "%",
@@ -297,6 +377,26 @@
           "value": 34.6,
           "period": "2026 年 5 月 6–28 日調查",
           "source": "tw"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "6,378 名回答每月個人支出的開發者中，逾六成填正金額",
+      "unit": "人",
+      "note": "同一題同一基數。自營者包含工作開支；另有 880 份未作答，未算為零。",
+      "rows": [
+        {
+          "label": "每月零美元",
+          "value": 2532,
+          "period": "2026 年 4 月 8 日至 5 月 8 日",
+          "source": "devcost"
+        },
+        {
+          "label": "每月正金額",
+          "value": 3846,
+          "period": "2026 年 4 月 8 日至 5 月 8 日",
+          "source": "devcost"
         }
       ]
     }
@@ -461,6 +561,126 @@
       "period": "2026 年 4 月",
       "source": "paper",
       "note": "上月已付款者中本月再付"
+    },
+    {
+      "label": "台灣占全球平台用量",
+      "value": 0.76,
+      "unit": "%",
+      "period": "2026-04",
+      "source": "claudegeo",
+      "note": "分母為此平台的全球使用活動；當月統計按國別合計 Free、Pro、Max。"
+    },
+    {
+      "label": "美國占全球平台用量",
+      "value": 20.97,
+      "unit": "%",
+      "period": "2026-04",
+      "source": "claudegeo",
+      "note": "分母為此平台的全球使用活動；當月統計按國別合計 Free、Pro、Max。"
+    },
+    {
+      "label": "台灣占全球平台用量",
+      "value": 0.79,
+      "unit": "%",
+      "period": "2026-05",
+      "source": "claudegeo",
+      "note": "分母為此平台的全球使用活動；當月統計按國別合計 Free、Pro、Max。"
+    },
+    {
+      "label": "美國占全球平台用量",
+      "value": 20.16,
+      "unit": "%",
+      "period": "2026-05",
+      "source": "claudegeo",
+      "note": "分母為此平台的全球使用活動；當月統計按國別合計 Free、Pro、Max。"
+    },
+    {
+      "label": "台灣用量占比相對工作年齡人口占比",
+      "value": 2.12,
+      "unit": "倍",
+      "period": "2026-04",
+      "source": "claudegeo",
+      "note": "1 表示用量占比與該地占全球 15–64 歲人口比重相等。"
+    },
+    {
+      "label": "美國用量占比相對工作年齡人口占比",
+      "value": 4.25,
+      "unit": "倍",
+      "period": "2026-04",
+      "source": "claudegeo",
+      "note": "1 表示用量占比與該地占全球 15–64 歲人口比重相等。"
+    },
+    {
+      "label": "台灣用量占比相對工作年齡人口占比",
+      "value": 2.08,
+      "unit": "倍",
+      "period": "2026-05",
+      "source": "claudegeo",
+      "note": "1 表示用量占比與該地占全球 15–64 歲人口比重相等。"
+    },
+    {
+      "label": "美國用量占比相對工作年齡人口占比",
+      "value": 3.87,
+      "unit": "倍",
+      "period": "2026-05",
+      "source": "claudegeo",
+      "note": "1 表示用量占比與該地占全球 15–64 歲人口比重相等。"
+    },
+    {
+      "label": "曾使用生成式 AI",
+      "value": 43.19,
+      "unit": "%",
+      "period": "2025 年報發布",
+      "source": "twday",
+      "note": "CNA 轉述 TWNIC。"
+    },
+    {
+      "label": "美國銀行客戶家庭付 AI 費用",
+      "value": 3,
+      "unit": "約 %",
+      "period": "2026-02",
+      "source": "bank",
+      "note": "NPR 轉述，各銀行客群可能重疊。"
+    },
+    {
+      "label": "模型品牌題有效樣本",
+      "value": 6675,
+      "unit": "人",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "source": "devbrand",
+      "note": "可複選、公司或本人支付"
+    },
+    {
+      "label": "品牌題選 Claude",
+      "value": 4592,
+      "unit": "人",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "source": "devbrand",
+      "note": "占 6,675 人的 68.79%"
+    },
+    {
+      "label": "個人支出題有效樣本",
+      "value": 6378,
+      "unit": "人",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "source": "devcost",
+      "note": "880 人未答；非台灣全體成人"
+    },
+    {
+      "label": "已回答者每月正金額",
+      "value": 60.3,
+      "unit": "%",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "source": "devcost",
+      "note": "3,846 ÷ 6,378"
+    },
+    {
+      "label": "開發者調查總樣本",
+      "value": 7258,
+      "unit": "人",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "source": "devcost",
+      "note": "兩題各有未答者"
     }
   ],
   "sources": [
@@ -519,6 +739,76 @@
       "url": "https://github.com/clarencechien/gptresearch/blob/61421b6/inbox/q138-ai-subscription-who-pays.md",
       "period": "2026-12-07",
       "kind": "題目來源，未經獨立證實的主張另列"
+    },
+    {
+      "id": "claudegeo",
+      "title": "Anthropic 公開 Claude 使用地理原表，2026 年 4、5 月",
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/release_2026_06_26/data/aei_claude_ai_2026-06-26.csv",
+      "period": "2026-06-26 發布",
+      "kind": "業者發布去識別地理匯總 CSV"
+    },
+    {
+      "id": "claudemeta",
+      "title": "Anthropic 經濟指標資料字典，使用占比與人口指數",
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/release_2026_06_26/data_documentation.md",
+      "period": "2026-06-26",
+      "kind": "第一手說明，Claude 聊天與 Cowork 合計 Free、Pro、Max"
+    },
+    {
+      "id": "devq",
+      "title": "State of AI 調查原始題本的英文措辭",
+      "url": "https://github.com/Devographics/locale-en-US/blob/6d40f64736e15b0abfbca65b20e962c21a6234bf/state_of_ai/state_of_ai.yml",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "kind": "調查方原始問句；費用題包括自營者工作與私人開支"
+    },
+    {
+      "id": "devbrand",
+      "title": "State of AI 2026，實際支付模型費用的複選題原表",
+      "url": "https://github.com/Devographics/surveys/blob/3bf0f3b38f7906c7f82aaa5cf3b6f1d296a8f4e9/state_of_ai/ai2026/results/data/models/models_paid_for.json",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "kind": "調查方公開選項、題目有效數與人數"
+    },
+    {
+      "id": "devcost",
+      "title": "State of AI 2026，個人每月 AI 支出原表",
+      "url": "https://github.com/Devographics/surveys/blob/3bf0f3b38f7906c7f82aaa5cf3b6f1d296a8f4e9/state_of_ai/ai2026/results/data/usage/ai_personal_expenses.json",
+      "period": "2025、2026 兩版答卷，2026 年調查於 4–5 月進行",
+      "kind": "調查方公開各年度題目基數、零元與各金額級距"
+    },
+    {
+      "id": "devcountry",
+      "title": "State of AI 2026 受訪國別資料",
+      "url": "https://github.com/Devographics/surveys/blob/3bf0f3b38f7906c7f82aaa5cf3b6f1d296a8f4e9/state_of_ai/ai2026/results/data/user_info/country.json",
+      "period": "2026 年 4 月 8 日至 5 月 8 日",
+      "kind": "公開國別邊際分布，沒有台灣按支出的交叉表"
+    },
+    {
+      "id": "twpdf",
+      "title": "TWNIC《2025 台灣網路報告》中文摘要原檔位置",
+      "url": "https://report.twnic.tw/2025/en/assets/download/TWNIC_TaiwanInternetReport_2025_CH_summary.pdf",
+      "period": "2025 年版",
+      "kind": "從公開來源清單辨認；本次未能獨立讀取原檔"
+    },
+    {
+      "id": "twday",
+      "title": "2025 年 12 月 17 日中央社對 TWNIC 的當日報導摘要留存",
+      "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2025-12-17%23yf.json",
+      "period": "2025-12-17",
+      "kind": "具名記者趙敏雅；僅收錄當日導言"
+    },
+    {
+      "id": "adopt",
+      "title": "台灣 AI 採用指標資料表，第 C4_TW 列附中央社原報導網址",
+      "url": "https://github.com/YinchenChang/company-models/blob/fb4bff8c0cd61604b5d6189ccdcb21fb635c6dc4/software_ai/adoptonomics/data/indicators.csv",
+      "period": "2025 年資料",
+      "kind": "二手轉錄，作者註記為部分證實"
+    },
+    {
+      "id": "bank",
+      "title": "NPR 訪問及引用美國銀行研究所的家庭付款統計，具名報導全文",
+      "url": "https://github.com/byte-pipe/tech-news/blob/573a96175c5b2e1f2e2f77b5cd16180f4c13a2b6/data/2026-06-04/content/newsfeed-a-handful-of-americans-pay-for-ai-will-you-have-to.md",
+      "period": "2026-06-04 報導，資料截至 2026-02",
+      "kind": "記者 Stephan Bisaha；銀行資料與 Fiserv 為不同來源，無法做客戶去重"
     }
   ],
   "claims": [
@@ -554,6 +844,15 @@
       "sources": [
         "tw"
       ]
+    },
+    {
+      "claim": "可以用同一國家在 Claude 的使用比率代表有多少人自己付月費",
+      "verdict": "業者原始欄位不足",
+      "reason": "地理資料合併免費及付費方案，使用活動由少數重度使用者或多人都可能貢獻，沒有本人扣款或去重付款戶。",
+      "sources": [
+        "claudegeo",
+        "claudemeta"
+      ]
     }
   ],
   "sides": {
@@ -584,31 +883,49 @@
           "paper",
           "tw"
         ]
+      },
+      {
+        "text": "全球開發者中，回答費用題者約六成填正金額；常花錢用 AI 的職業群並非不存在。跨品牌、公司代付與個人零元在原問卷是不同問題。",
+        "sources": [
+          "devq",
+          "devbrand",
+          "devcost"
+        ]
       }
     ]
   },
   "gaps": [
     {
       "question": "兩地同一月份到底有多少成人自費、由他人代付或已停用？",
-      "searched": "核作者 PDF、NBER 留存，及中央社當日具名報導；行政院原頁與 TWNIC 題本這次未取回，也無 MIC 交叉表。",
-      "answer": "需要台灣公平會完整抽樣、篩選基數、加權及當月自付題，和美國第三方或 App 商店覆蓋。TWNIC 8.54% 與 MIC 17% 暫不充當可比數。",
+      "searched": "核作者 PDF、NBER 留存，及中央社當日具名報導；行政院原頁與 TWNIC 題本這次未取回，也無 MIC 交叉表。 第二批定位 TWNIC 中文摘要檔與當日報導，並實讀 Anthropic 台美地理 CSV、Devographics 模型及月費原表。",
+      "answer": "需要台灣公平會完整抽樣、篩選基數、加權及當月自付題，和美國第三方或 App 商店覆蓋。TWNIC 8.54% 與 MIC 17% 暫不充當可比數。 可核得台灣同月用量占比 0.79%，以及開發者樣本支出分布；仍需全台成人同月自付、公司或他人付款及停用狀態的加權交叉表。",
       "sources": [
         "paper",
         "tw",
         "gov",
         "twn",
         "word",
-        "input"
+        "input",
+        "claudegeo",
+        "claudemeta",
+        "devcost",
+        "twpdf",
+        "twday",
+        "adopt"
       ]
     },
     {
       "question": "台灣實際漲價後有多少人退訂，企業端是否抵銷流失？",
-      "searched": "與美國模型的價格辨識及台灣假設問卷核對。研究中的公司收入占比為作者引用第三方數字，未取得兩家公司可比的經審核明細或同通路台幣方案價目快照。",
-      "answer": "待取得品牌、同方案、含稅價格及付款通路的 2026 年 12 月基準和後續改價紀錄，配對前後同批實際續扣、轉換與取消；公司消費者營收占比另核財報。",
+      "searched": "與美國模型的價格辨識及台灣假設問卷核對。研究中的公司收入占比為作者引用第三方數字，未取得兩家公司可比的經審核明細或同通路台幣方案價目快照。 另核 Devographics 原題與付款品牌複選、個人月支出兩張不同分母的表，也查核台灣官方方案原頁與當日報導留存。",
+      "answer": "待取得品牌、同方案、含稅價格及付款通路的 2026 年 12 月基準和後續改價紀錄，配對前後同批實際續扣、轉換與取消；公司消費者營收占比另核財報。 品牌題與費用題、兩地平台活動與美國單一銀行家庭樣本都不能識別調價後的台灣續扣率。",
       "sources": [
         "paper",
         "tw",
-        "input"
+        "input",
+        "devq",
+        "devcost",
+        "bank",
+        "claudegeo"
       ]
     }
   ],
@@ -658,10 +975,52 @@
         "tw"
       ],
       "changed": false
+    },
+    {
+      "question": "台灣 8.54% 有沒有明確的原始題本？",
+      "finding": "定位 TWNIC 中文摘要 PDF，並從 12 月 17 日當天留存查到 43.19% 使用率；另見指標彙編將 8.54% 作願付。無法重取原題，不將二手詮釋升格為實付。",
+      "checked": [
+        "twpdf",
+        "twday",
+        "adopt",
+        "gov"
+      ],
+      "changed": false
+    },
+    {
+      "question": "有同一家平台按台美當月比較的原始資料嗎？",
+      "finding": "下載 Anthropic 原 CSV 與說明，核 2026 年 4、5 月兩地活動占比與人口指數。原表明定 Free、Pro、Max 合併，找到同時同平台的用量反證，但沒有自付欄。",
+      "checked": [
+        "claudegeo",
+        "claudemeta"
+      ],
+      "changed": true
+    },
+    {
+      "question": "同一份問卷能否區分誰付、花多少？",
+      "finding": "開啟 State of AI 實際問句與兩張有效分母原表，分開計算公司或本人支付的品牌，以及個人支出正金額 3,846／6,378；國別公開摘要沒有台灣自付交叉。",
+      "checked": [
+        "devq",
+        "devbrand",
+        "devcost",
+        "devcountry"
+      ],
+      "changed": true
+    },
+    {
+      "question": "另一銀行管道能補上跨國與漲價後的帳單缺口嗎？",
+      "finding": "NPR 引美銀 2026 年 2 月客戶家庭約 3%，與作者文獻回顧相符，銀行客戶家庭與 Fiserv 活躍消費者人月仍異。回對台灣調查，沒有同批漲價後實際扣款；維持待補。",
+      "checked": [
+        "bank",
+        "paper",
+        "tw",
+        "claudemeta"
+      ],
+      "changed": false
     }
   ],
   "status": "evidence_limited",
   "as_of": "2026-12-07",
-  "elapsed_seconds": 449,
-  "timing_note": "自開題、原件檢索到草稿渲染的實際經過時間為 449 秒。"
+  "elapsed_seconds": 1074,
+  "timing_note": "第一批 449 秒；第二批從承接上批文件至寫稿與渲染共 625 秒，累計 1074 秒。"
 }
