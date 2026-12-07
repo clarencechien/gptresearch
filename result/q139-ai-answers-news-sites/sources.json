@@ -1,0 +1,121 @@
+[
+  {
+    "id": "pew",
+    "title": "Pew 研究中心，〈Google 顯示 AI 摘要時，使用者較少點擊連結〉",
+    "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+    "period": "2025-07-22",
+    "kind": "Pew 研究原文，已透過下列逐文留存核讀"
+  },
+  {
+    "id": "pewcopy",
+    "title": "Pew 正文與「研究如何進行」完整留存",
+    "url": "https://github.com/AramZS/aramzs.xyz/blob/baffc9b7b5e4030c5ef2588f3d0be4f5b07bb58e/src/content/amplify/2025/07/28/2025-07-28-httpswwwpewresearchorgshort-reads20250722google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-resultsref404mediaco.md",
+    "period": "2025-07-28 留存",
+    "kind": "研究機構方法與結果逐文副本"
+  },
+  {
+    "id": "ag",
+    "title": "Agarwal、Sen，〈Google AI 摘要對出版者流量與使用者體驗的影響〉",
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6513059",
+    "period": "2026 年，SSRN 6513059",
+    "kind": "工作論文登錄；此次未取回該論文全文"
+  },
+  {
+    "id": "review",
+    "title": "RevScope：作者註明讀過六月版論文的數據與實驗組說明",
+    "url": "https://github.com/kzinmr/ai-topics/blob/d505beb7743ec6fa061d96edccc59d9be9901119/wiki/raw/articles/2026-11-18_revscope_google-ai-overviews-clicks-40pct.md",
+    "period": "2026-11-09 報導之留存",
+    "kind": "二手逐文副本，精確百分比來自該篇對六月稿的轉述"
+  },
+  {
+    "id": "design",
+    "title": "Agarwal、Sen 實驗的分組、追蹤與限制整理",
+    "url": "https://github.com/baobab-tech/unsurrendered/blob/df01d34030ba1e83cbbefae4c5a873d550f8ba01/src/content/studies/agarwal-sen-ai-overviews-clicks-2026.md",
+    "period": "2026 年，整理頁註記七月稿",
+    "kind": "二手讀稿；不能代替隨機分派表與附錄"
+  },
+  {
+    "id": "wang",
+    "title": "Wang、Gleason 等，〈搜尋中的 AI 減少出版者導流〉完整預印本，附表 S1",
+    "url": "https://raw.githubusercontent.com/tartarusxie-hash/geo-papers/a76b5a4617f100150a2959c664885a82bc135b72/04_AI%E6%90%9C%E7%B4%A2%E5%AE%9E%E8%AF%81/04_AI%E6%90%9C%E7%B4%A2%E5%AE%9E%E8%AF%81_AI_in_Search_Reduces_Publisher_Referrals_Without_Improving_User_Experience_Experimental_Evidence.pdf",
+    "period": "2026 年 3 月招募，8 月 18 日預印本",
+    "kind": "研究全文的定版 PDF，arXiv:2608.18352v1"
+  },
+  {
+    "id": "wiki",
+    "title": "Khosravi、Yoganarasimhan，〈AI 搜尋摘要對網站流量的影響〉全文",
+    "url": "https://github.com/SichangHe/paper_collection/blob/876f00128ff3a18be190803bd21f08923f51eafe/Impact%20of%20AI%20Search%20Summaries%20on%20Website%20Traffic-%20Evidence%20from%20Google%20AI%20Overviews%20and%20Wikipedia%2C%20Mehrzad%20Khosravi%2C%20Hema%20Yoganarasimhan%2C%20arXiv%2C%202026/Impact%20of%20AI%20Search%20Summaries%20on%20Website%20Traffic-%20Evidence%20from%20Google%20AI%20Overviews%20and%20Wikipedia%2C%20Mehrzad%20Khosravi%2C%20Hema%20Yoganarasimhan%2C%20arXiv%2C%202026.md",
+    "period": "2026-09-04 稿，arXiv:2602.18455v6",
+    "kind": "作者研究全文逐字轉檔，使用按月外部搜尋導流"
+  },
+  {
+    "id": "d25",
+    "title": "路透新聞研究所《數位新聞報告 2025》，方法、Q7a 及台灣頁 154–155",
+    "url": "https://raw.githubusercontent.com/lonardonifabio/tech_documents/5c108596f483851aded04a1ecdf388c9f1bd4d2b/documents/Reuters_Institute_Digital_News_Report_2025_1751573983.pdf",
+    "period": "2025 年 1–2 月台灣網路問卷",
+    "kind": "研究機構完整原版 PDF 留存"
+  },
+  {
+    "id": "d26",
+    "title": "路透新聞研究所《數位新聞報告 2026》，方法、Q7a 與台灣篇",
+    "url": "https://github.com/nicolaiberk/media_pluralism/blob/dc13c44d2aefb605daa197b3e3353ddc73df563f/data_collection/DNRs/Digital-News-Report-2026.pdf",
+    "period": "2026 年 1–2 月台灣網路問卷",
+    "kind": "研究機構完整原版 PDF 留存"
+  },
+  {
+    "id": "dcode",
+    "title": "2026 數位新聞報告各市場統計的公開逐頁擷取程式",
+    "url": "https://github.com/skywitness/map/blob/90087838a5f8045652088f3c4d6cb7357b3f7ef6/pipeline/topics/news_dnr.py",
+    "period": "2026 年 11 月擷取",
+    "kind": "附原版 PDF 路徑、付費欄與每週新聞來源欄擷取規則"
+  },
+  {
+    "id": "twrep",
+    "title": "《報導者》〈告別流量成癮〉，台灣新聞媒體訪談",
+    "url": "https://www.twreporter.org/a/taiwan-news-media-faces-survival-battle-against-generative-ai-wave",
+    "period": "2026 年 2 月",
+    "kind": "此輪僅取回原站文章索引；兩個流量數為來稿轉述"
+  },
+  {
+    "id": "idx",
+    "title": "《報導者》文章索引原始資料留存",
+    "url": "https://github.com/yoyo930021/tw_reporter_app/blob/5d1d51055751572d665c842ba7e44f9ba31a3952/research/posts_list.json",
+    "period": "2026 年 2 月條目",
+    "kind": "索引含標題與摘要；條目無全文"
+  },
+  {
+    "id": "google",
+    "title": "Google 搜尋主管 Liz Reid 對搜尋流量的說明",
+    "url": "https://blog.google/products/search/ai-search-driving-more-queries-higher-quality-clicks/",
+    "period": "2025 年 8 月",
+    "kind": "公司說法；原文關鍵段落見下一則具名引述"
+  },
+  {
+    "id": "gquote",
+    "title": "Search Engine Roundtable 對 Google 全網點擊與品質定義的直接引述",
+    "url": "https://github.com/AramZS/aramzs.xyz/blob/baffc9b7b5e4030c5ef2588f3d0be4f5b07bb58e/src/content/amplify/2025/08/07/2025-08-07-httpswwwseroundtablecomgoogle-clicks-stable-with-ai-overviews-39900html.md",
+    "period": "2025-08-07 留存",
+    "kind": "具名媒體引述 Google 原文"
+  },
+  {
+    "id": "bi",
+    "title": "Business Insider 執行長 Baesler 公開說明公司方向",
+    "url": "https://www.businessinsider.com/the-next-chapter-of-business-insider",
+    "period": "2026-12-02",
+    "kind": "公司文件網址，另核下列引述留存"
+  },
+  {
+    "id": "birec",
+    "title": "Business Insider 裁員紀錄與引自執行長的原句",
+    "url": "https://github.com/mrhemsing/ai-layoffs/blob/a74f601651c262ea2134881c482b4440af81e8d2/data/entries/business-insider-2026-12-02.json",
+    "period": "2026-12-02 公布，12-03 彙整",
+    "kind": "公開事件索引，附公司及 Reuters 具名報導與日期"
+  },
+  {
+    "id": "input",
+    "title": "Q139 來稿，含尚未核到原件的媒體數字",
+    "url": "https://github.com/clarencechien/gptresearch/blob/61421b6/inbox/q139-ai-answers-news-sites.md",
+    "period": "2026-12-07",
+    "kind": "來稿說法，未經獨立證實者在附錄註明"
+  }
+]
