@@ -117,5 +117,68 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/61421b6/inbox/q139-ai-answers-news-sites.md",
     "period": "2026-12-07",
     "kind": "來稿說法，未經獨立證實者在附錄註明"
+  },
+  {
+    "id": "reg",
+    "title": "AEA 隨機試驗登錄 17393，Agarwal 與 Sen 的事前研究設計",
+    "url": "https://www.socialscienceregistry.org/trials/17393",
+    "period": "2026 年 1 月 6 日登錄，1 月 9 日版本",
+    "kind": "作者登錄。站內原文以公開匯出檔核對"
+  },
+  {
+    "id": "regfile",
+    "title": "AEA 登錄匯出整理檔，依試驗識別碼 AEARCTR-0017393 及 DOI 查列",
+    "url": "https://github.com/difang-huang/aea-plan-tracker/blob/f91073255effc4733d3b611bb372904ad0c7d66a/data/plans/plans_2026.csv",
+    "period": "作者紀錄最後更新 2026 年 1 月 9 日",
+    "kind": "原登錄的公開資料鏡像，保留設計與結果欄位"
+  },
+  {
+    "id": "regcode",
+    "title": "AEA 登錄整理檔的來源與處理方式",
+    "url": "https://github.com/difang-huang/aea-plan-tracker/blob/f91073255effc4733d3b611bb372904ad0c7d66a/README.md",
+    "period": "截至 2026 年 12 月 7 日所見存檔",
+    "kind": "資料典藏說明"
+  },
+  {
+    "id": "tse",
+    "title": "土魯斯經濟學院研討會所連結的研究稿",
+    "url": "https://www.tse-fr.eu/sites/default/files/TSE/documents/sem2026/eco_platforms/agarwal_google_search_aio.pdf",
+    "period": "2026 年研討稿",
+    "kind": "找到學院檔案位置，本次連線未取得內文"
+  },
+  {
+    "id": "tseindex",
+    "title": "連至土魯斯經濟學院研究稿的具名讀稿紀錄",
+    "url": "https://github.com/chrisabraham/weblog/blob/fb44d06c9ad1f5dc59f1662fa57a4a3d26e59cd6/src/posts/2026-11-01-ai-overviews-causal-click-loss.html",
+    "period": "2026 年 11 月 1 日",
+    "kind": "二手引文與研究原件位置"
+  },
+  {
+    "id": "udnseries",
+    "title": "GeneHong 新聞流量表逐月資料、原列與來源檔指紋",
+    "url": "https://github.com/skyhong2002/tag.observe.tw/blob/792ecfe0b4d07b5c006d520398299369be2c6f0d/app/data/media-traffic.json",
+    "period": "2026 年 1–8 月，10 月 3 日擷取",
+    "kind": "民間保存的第三方估計，同名列可重算"
+  },
+  {
+    "id": "udndoc",
+    "title": "台灣新聞流量整理表的單位、範圍與匯入說明",
+    "url": "https://github.com/skyhong2002/tag.observe.tw/blob/792ecfe0b4d07b5c006d520398299369be2c6f0d/docs/media-traffic.md",
+    "period": "2026 年公開版本",
+    "kind": "維護者比對另一來源所作的單位說明"
+  },
+  {
+    "id": "ych",
+    "title": "Yahoo 奇摩股市的 Similarweb 來源分布原始畫面",
+    "url": "https://github.com/skyhong2002/traffic.observe.tw/blob/0730c3e1528e8b2bcb34659a4213653535a737df/test/fixtures/manual-ocr/channels.png",
+    "period": "2026 年 10 月",
+    "kind": "第三方平台估計的原始截圖"
+  },
+  {
+    "id": "yctx",
+    "title": "截圖的網域、期間、裝置範圍及提供日期",
+    "url": "https://github.com/skyhong2002/traffic.observe.tw/blob/0730c3e1528e8b2bcb34659a4213653535a737df/test/fixtures/manual-ocr/README.md",
+    "period": "2026 年 11 月 8 日提供",
+    "kind": "公開存檔說明。留存者登記網域，非站方後台"
   }
 ]

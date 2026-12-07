@@ -3,3 +3,7 @@
 {"question": "台灣 6%、14% 到底指網站還是人，有更新嗎？", "finding": "下載並閱讀 2025、2026 路透原報台灣頁、Q7a 及基礎樣本，另核 PDF 擷取程式與輸出；證實 AI 新聞來源 6%→7%，付費 14%→10%。", "checked": ["d25", "d26", "dcode"], "changed": true}
 {"question": "有獨立隨機實驗、實際出版者的量測能否反查？", "finding": "取得 Wang 等預印本 PDF 附表 S1，分派與實際曝光的估計大小與不確定性不同；用另一組研究的維基語言對照檢查整站導流幅度。", "checked": ["wang", "wiki"], "changed": true}
 {"question": "全網穩定、單站流量與裁員能否同時成立？", "finding": "核 Google 公司原話的具名引述、Business Insider 事件紀錄所附公司與 Reuters 出處及美國日期；另查《報導者》索引全文狀態。未取得證明台灣網站或公司裁員的 AI 歸因比例。", "checked": ["gquote", "google", "birec", "bi", "idx", "twrep", "input"], "changed": false}
+{"question": "作者在實驗開始前登錄了什麼？原稿數字能確認到哪裡？", "finding": "在 AEA 登錄年檔按識別碼找到作者完整設計與更新時間；核實個人隨機、三組、約 1,500 人的目標及預先指定點擊與停留。另追學院 PDF 位址，仍未讀到結果附表。登錄與六月結果轉述分列。", "checked": ["reg", "regfile", "regcode", "tse", "tseindex", "review"], "changed": true}
+{"question": "台灣媒體有可重算的按月站級資料嗎？", "finding": "逐月核同名 UDN 列、8 月網域、單位說明與原始列註記，1–8 月由 43.56 變 39.01，下降 10.45%，中間反彈。這是另一期間、另一指標，不能核算 2025 年自家頁覽。", "checked": ["udnseries", "udndoc", "idx"], "changed": true}
+{"question": "有台灣網站在同一月份分出自然搜尋與 AI 導流嗎？", "finding": "找到有網域註記的 Yahoo 奇摩股市 10 月 Similarweb 截圖，核對數值與渠道標籤的位置。全球所有裝置的自然搜尋 35.20%、生成式 AI 0.23%；沒有獨立的搜尋摘要曝光欄。", "checked": ["ych", "yctx"], "changed": true}
+{"question": "獨立問卷中的品牌變化方向是否一致，能補齊商業結果嗎？", "finding": "重讀兩年原報台灣品牌頁，比對四個線上品牌的每週觸及；三家比率上升，一家下降。跨年獨立樣本未提供同一人續用或同站收益。與外部造訪資料交叉核對，仍缺可識別的台灣站級 AI 收入損失。", "checked": ["d25", "d26", "udnseries", "ych"], "changed": false}
