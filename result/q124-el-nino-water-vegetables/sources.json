@@ -194,5 +194,47 @@
     "title": "臺北市政府主計處翡翠水庫水源利用情形，表下注①",
     "period": "1987 年後歷史統計，2014／2015 年交界變更",
     "kind": "官方水庫統計時點定義"
+  },
+  {
+    "id": "cpi3",
+    "url": "https://github.com/p09323028/CPIforecast/blob/c9e4d43b5b3f47c9edaec26995b7eff38ec09b2f/backend/data/forecasts/runs/2026-10-11T07-58-29Z/raw_cpi.csv",
+    "title": "主計總處蔬菜類月 CPI 歷史觀測轉存，取 vegetable 欄",
+    "period": "1981/01 起，2026/10 存檔；2021 年＝100",
+    "kind": "政府資料民間下載原表；使用模型輸入觀測值"
+  },
+  {
+    "id": "cpiimpl",
+    "url": "https://github.com/p09323028/CPIforecast/blob/c9e4d43b5b3f47c9edaec26995b7eff38ec09b2f/backend/forecast/categories.py",
+    "title": "同一資料專案的欄碼對照，59 為蔬菜",
+    "period": "2026/12/07 核碼",
+    "kind": "下載程式與分類"
+  },
+  {
+    "id": "cpi2",
+    "url": "https://github.com/t14210184/twd-living-cost/blob/73105233b3121ef55fd7362021dc20288b333bf2/site/data/cpi.json",
+    "title": "主計總處資料集 9158 的另一份轉存，高頻項目分開編碼",
+    "period": "2013/01–2026/09 與長表共有 165 個月",
+    "kind": "獨立保存，同一原始統計"
+  },
+  {
+    "id": "rspan",
+    "url": "https://github.com/CQD/reservoir/tree/fd00c71f4d8ab9941215ac2a98995a25e23995ed/public/reservoir-history",
+    "title": "水利署水情歷史檔案轉存，逐年 TSV 第 2 欄容量、第 3 欄蓄水量",
+    "period": "各年 6/1，2011–2025 同日比較",
+    "kind": "官方日資料之固定版本民間檔"
+  },
+  {
+    "id": "rorig",
+    "url": "https://github.com/waynehuangplus/Taiwan_Reservoir/blob/47fc69ec9b2923f3039af413acbfe1d077f57ee4/%E6%89%80%E6%9C%89%E6%B0%B4%E5%BA%AB/2014/6-1.json",
+    "title": "另一團隊逐日保存水利署水庫管理中心各庫回報，原欄含觀測時間",
+    "period": "2014/06/01",
+    "kind": "同一官方觀測的獨立轉存"
+  },
+  {
+    "id": "eprice",
+    "url": "https://github.com/overflowingshiawase/heatbill-energy-burden-forecast/blob/d7fb84ba3bf85b565775112faae4f54411814ee9/data/raw/taipower_price.csv",
+    "title": "台電歷年售電量、電燈用戶數、平均單價統計轉存",
+    "period": "1951–2025；取事件跨年兩個曆年",
+    "kind": "政府統計之民間存檔，只用原始年度欄"
   }
 ]
