@@ -8,3 +8,7 @@
 {"question": "近年同版能延伸多遠？修訂影響有多大？", "finding": "2025 年 12 月摘要兩表重算 1998–2024。與早版重疊的 2008 年兩比率都有變化。查最新版 Excel 與官方 XML、API 未取回完整原表，保留分版曲線。", "checked": ["decab", "oldab", "long", "catalog", "sdmx", "ni"], "changed": true}
 {"question": "能否重建扣掉投資後的三個部門？", "finding": "依央行對投資歸類的原註，重算 2024 年版年報第 10、12 表；2020–2024 五年皆加回同版總額。2024 年家庭差額最大、企業占增額 61.7%。", "checked": ["alloc", "owner", "year", "decab", "sect"], "changed": true}
 {"question": "可否用資金流量補較新的部門分解、看出哪一戶買海外資產？", "finding": "家庭金融性投資淨額 4.990 兆元，與家庭儲蓄減投資 2.213 兆口徑不同。央行按其他部門資料估列家庭數；2024 資料 2026 年 1 月 20 日公布，不能推回本輪分配。", "checked": ["mat", "ffmeth", "dated", "release", "owner", "ni"], "changed": false}
+{"question": "年報本身能否把同版雙曲線推回 1980 年代？", "finding": "從公開留存取回主計總處 2024 年報，核對下載清單 SHA-256，再抽取第一編表 5 和 12。重算 1987–2024 逐年 38 組並核對原表差額占比；1981 另單列，中間有缺年。", "checked": ["archyear", "srcmap", "oldab", "decab"], "changed": true}
+{"question": "用同一份統計摘要可將三部門重建到哪一年？", "finding": "核 2026 年 5 月版表 11、15-1、16，依央行歸類驗證 1999–2024 全部 26 年，家庭均最大，企業有 8 年為負，政府有 14 年為負。2025 年已有總體修訂數，表 15-1 尚無同年部門數。", "checked": ["archmay", "srcmap", "alloc", "owner", "year", "ni"], "changed": true}
+{"question": "由海外交易對手的統計能看到什麼不同去向？", "finding": "開啟美國財政部 TIC 表 1 與表 3 的定版文字檔。按台灣代碼逐月加總，八個月美國長期證券淨買入、長期公債淨賣出；逐月核對兩張表的長期公債淨交易。八月估值與淨交易方向不同。", "checked": ["usltarch", "uslt3", "uslt", "bop"], "changed": true}
+{"question": "這些長序列與交易對手資料能否結清 2026、2027 的成果？", "finding": "對照 5 月、11 月版國民所得總額、部門財源最末列與央行年報排程，確認總量先於分部門結果。美國月表只覆蓋一地一類資產，2027 年實績尚未發生；保留待補。", "checked": ["archmay", "ni", "dated", "release", "usltarch"], "changed": false}

@@ -12,7 +12,7 @@
   "answer": [
     "2026 年 11 月版國民所得統計估計，2027 年國民儲蓄毛額為 21.41 兆元，扣掉國內投資 9.73 兆元，差額占 GDP 的 30.23%。家庭、企業、政府都有份；進口商還沒付清台灣出口商的貨款，也能使台灣的對外債權增加。",
     "從已發生的交易看，2026 年第三季央行列出直接投資淨增 112.0 億美元、證券投資 191.8 億、其他投資 311.0 億。從已調查的家庭看，2025 年平均每戶儲蓄 289,970 元，但所得最低兩成每戶平均倒貼 17,703 元。把三成國家差額換成每人多存三成，會給家庭一個錯的答案。",
-    "在可用同一版重算的 2024 年，超額儲蓄 4.076 兆元中，家庭占 2.213 兆元、企業 1.345 兆、政府 0.518 兆；比 2023 年多出的 0.695 兆元，企業貢獻約 61.7%。消費正成長、占比下降，與企業獲利增加可以並存。最新預測沒有 2026 年分部門明細，家庭與企業各自留住多少本輪增額仍待更新。"
+    "在可用同一版重算的 2024 年，超額儲蓄 4.076 兆元中，家庭占 2.213 兆元、企業 1.345 兆、政府 0.518 兆；比 2023 年多出的 0.695 兆元，企業貢獻約 61.7%。消費正成長、占比下降，與企業獲利增加可以並存。最新預測沒有 2026 年分部門明細，家庭與企業各自留住多少本輪增額仍待更新。 將相同部門算法回溯到 1999 年，有完整資料的 26 個年度都以家庭差額最大，這項歷史規律仍不能代替當年的部門帳。"
   ],
   "answer_sources": [
     "ni",
@@ -23,7 +23,8 @@
     "owner",
     "year",
     "alloc",
-    "decab"
+    "decab",
+    "archmay"
   ],
   "as_of": "2026-12-07",
   "status": "evidence_limited",
@@ -68,13 +69,18 @@
         "主計總處同份報告量出 2026 年前三季實質民間消費較上年同期增加 5.36%；各季年增為 4.78%、5.78%、5.50%。全年實質 GDP 成長 13.28% 與次年 6.51% 則是預測。實質成長率描述扣掉價格變動後的產出增幅，並非一筆可直接分發的現金。",
         "2026、2027 年商品與服務輸出占名目 GDP 預測為 89.57%、97.04%，進口占 64.72%、69.09%。GDP 的支出式用淨輸出；不能解讀成明年有 97% 的國內增加值全流到海外。經建會曾以較早版本記載 1986 年超額儲蓄占 GDP 20.4%，可用下列歷史圖檢查同一年的其他版本。",
         "用同一本主計處歷史摘要的當期價格金額重算，1980 年民間消費占 GDP 51.63%、儲蓄減投資占 GDP −1.53%；1986 年兩者為 47.95%、21.45%。先用新台幣金額相減再除當年名目 GDP，可避開舊表曾以國民生產毛額列百分比的分母差異。1980 年呈投資高於儲蓄，1986 年已轉為高額順差，兩條線都曾逆轉。",
-        "另一張逐年圖採主計總處 2025 年 12 月版，1998–2024 每年用同一版兩表。2008 年民間消費占比由早版 61.43% 改為 55.28%，超額儲蓄占比由 6.73% 改為 5.24%。這個重疊年展示重編資料的影響。即使同是 2024 年，2025 年 12 月版超額儲蓄占 15.84%，隔年 11 月版為 16.17%。"
+        "另一張逐年圖採主計總處 2025 年 12 月版，1998–2024 每年用同一版兩表。2008 年民間消費占比由早版 61.43% 改為 55.28%，超額儲蓄占比由 6.73% 改為 5.24%。這個重疊年展示重編資料的影響。即使同是 2024 年，2025 年 12 月版超額儲蓄占 15.84%，隔年 11 月版為 16.17%。",
+        "從主計總處 2024 年年報第一編表 5 與 12，可將同一版本的連續比較向前延到 1987 年。當年民間消費占名目 GDP 45.90%、儲蓄減投資占 16.53%；1998 年分別為 54.62%、0.89%；2024 年回到 46.95%、15.84%。38 個連續年度均以同年同版 GDP 為分母。該版另單列 1981 年，沒有逐年列出 1980、1982–1986；圖表保留原版本與年份界線。",
+        "修訂會改變歷史數。主計總處 2026 年 5 月版表 16 將 2025 年差額列為 5.697511 兆元、占 GDP 19.84%；11 月版表 5 為約 5.76 兆元、19.98%。兩者都對應 2025 年；新版占比增加 0.14 個百分點。"
       ],
       "sources": [
         "ni",
         "hist",
         "oldab",
-        "decab"
+        "decab",
+        "archyear",
+        "archmay",
+        "srcmap"
       ],
       "takeaway": "同一分母膨脹，正成長的消費額仍會顯得占比變小。"
     },
@@ -83,11 +89,16 @@
       "paragraphs": [
         "央行的 2026 年第三季國際收支以億美元表示。經常帳順差 687.9，由商品 +709.5、服務 −27.9、初次所得 +28.9、二次所得 −22.7 構成；小計差 0.1 億是刊載位數。金融帳一般項目淨資產增加 622.1，另列央行準備資產增加 31.0。兩帳還涉及資本帳、淨誤差與遺漏，不能直接把差額當成一筆未找回的錢。",
         "金融帳四項裡，其他投資增加 311.0 億，主要是民間貿易授信增加。出口商出貨、讓買方稍後付款，已取得對海外的請求權，當期未必有匯款。直接投資淨增 112.0 億，是居民對外增加 155.1 億減外資來台增加 43.1 億；證券投資淨增 191.8 億，包含居民增持境外證券 135.2 億，也包含外資減持台灣證券 56.6 億。衍生金融商品淨增 7.3 億。",
-        "把時間拉到 2026 年前三季，經常帳順差 1,889.2 億美元，金融帳淨資產增加 1,787.0 億，央行準備資產反而減少 7.7 億。這些已發生的交易說明去向機制，無法換算為 2027 年 11.68 兆元的配置表。"
+        "把時間拉到 2026 年前三季，經常帳順差 1,889.2 億美元，金融帳淨資產增加 1,787.0 億，央行準備資產反而減少 7.7 億。這些已發生的交易說明去向機制，無法換算為 2027 年 11.68 兆元的配置表。",
+        "海外去向還能用交易對方的帳核對。將美國財政部 TIC 表 1 台灣列的 2026 年 1–8 月逐月加總，美方向台灣居民淨售長期證券 181.26 億美元。按美方分類，長期公債為 −68.64 億，機構債為 ＋102.13 億，公司及其他債為 ＋26.61 億，股票為 ＋121.16 億。負數代表台灣居民對美方淨賣回。長期公債在同份發布的表 3 可逐月核對。",
+        "2026 年 8 月單月，台灣列的美國長期證券交易為 −9.16 億美元，估值變動卻為 ＋131.31 億美元；期末部位由 7 月的 8,887.39 億升到 9,023.18 億美元。期末金額同時受估值、交易及其他調整影響。TIC 涵蓋美國申報體系辨認的持有人或交易對方所在地，無法完整穿透跨國保管與最終受益人；統計也未涵蓋台灣對其他國家的證券、直接投資或出口授信。不可把這八個月的淨交易除以 2027 年預測，當成台灣順差的分配比例。"
       ],
       "sources": [
         "bop",
-        "ni"
+        "ni",
+        "uslt",
+        "usltarch",
+        "uslt3"
       ],
       "takeaway": "淨資產增加可以來自海外資產增加，也可以來自在台外債或外資持股減少。"
     },
@@ -100,7 +111,9 @@
         "另看主計總處 2024 年國民所得年報第 12 表的儲蓄來源。公司與準公司企業未分配盈餘由 2023 年 2.502705 兆升到 2024 年 3.716172 兆；家庭及民間非營利機構儲蓄由 1.975764 升到 2.213098 兆；政府由 0.649765 升至 0.744788 兆元。三項合計的增額 1.545824 兆中，企業增額 1.213467 兆約占 78.5%。這裡是同版年報的儲蓄、尚未扣各部門投資，固定資本消耗另列；不是企業占當年超額儲蓄的比例。",
         "企業可以保留盈餘、投資國內設備、在海外設廠或配發股利，各有不同帳項。家戶買保單或存款後，金融機構也可再運用資金。央行資金流量資料顯示 2024 年底家庭的存款加上壽險與退休基金準備合占該部門資產配置 58.93%。這是年底存量；問一戶存款最後買了哪國證券，還得有金融中介穿透資料。",
         "央行資金流量矩陣另量金融資產淨取得減負債淨增加。2024 年家庭及非營利團體為 ＋4.990 兆元、民營企業 ＋1.538 兆、公營事業 ＋0.084 兆、政府 ＋0.470 兆。計入金融機構後國內全體為 ＋2.700 兆，國外對應 −2.700 兆。央行按其他部門對家庭的債權債務估列家庭數；不能用這份金融交易統計拆分國民帳的 4.076 兆元。",
-        "主計總處 2024 年國民所得年報封面為 2026 年 1 月，央行 2024 年資金流量年報於 2026 年 1 月 20 日公布，距該年結束逾一年。央行預告採每年 1 月 20 日公布、遇假日提前，下一份適合追的是 2025 年矩陣。主計總處 2026 年 11 月摘要仍將資本形成財源表第 15-1、15-2 列為施工中。2027 年 11 月總量對帳時，須另記可用的部門年度。"
+        "主計總處 2024 年國民所得年報封面為 2026 年 1 月，央行 2024 年資金流量年報於 2026 年 1 月 20 日公布，距該年結束逾一年。央行預告採每年 1 月 20 日公布、遇假日提前，下一份適合追的是 2025 年矩陣。主計總處 2026 年 11 月摘要仍將資本形成財源表第 15-1、15-2 列為施工中。2027 年 11 月總量對帳時，須另記可用的部門年度。",
+        "2026 年 5 月《國民所得統計摘要》表 11 列固定投資購買主體與存貨，表 15-1 列資本形成財源，表 16 列全國儲蓄投資差額。依前述央行分攤口徑重算，1999–2024 年的三部門差額有 26 年可逐年相加核對，全數吻合表 16。家庭與服務家庭非營利機構合計，26 年均是三者中最大的一項；企業有 8 年差額為負，政府有 14 年為負。這也解釋為什麼單一部門有時比全國合計還大。例如 2008 年家庭 1.304 兆元，企業 −0.426 兆，政府 −0.190 兆，全國合計約 0.688 兆元。",
+        "這份 5 月摘要在 2025 年已有總體儲蓄與國內投資，表 15-1 的企業、政府及家庭財源明細只列到 2024 年。全國加總可以先公布；在同一年度部門明細可核對前，仍無法從總量斷定 2025、2026 年由誰帶動。"
       ],
       "sources": [
         "sect",
@@ -114,7 +127,9 @@
         "ffmeth",
         "release",
         "dated",
-        "long"
+        "long",
+        "archmay",
+        "srcmap"
       ],
       "takeaway": "誰留下最多，要看當年各部門差額；誰帶動增加，要算相鄰兩年的差。"
     },
@@ -136,7 +151,7 @@
       "paragraphs": [
         "同看美國財政部 2026 年 7 月報告中的 2025 年國際收支經常帳占 GDP，台灣 19.6%、新加坡 16.7%、韓國 6.6%、日本 4.8%、德國 4.5%、中國 3.8%。這組比較支持台灣順差相對大，不是全球名次。台灣同年度在主計總處 11 月版表 5 為 19.98%，兩者有統計口徑及編製時間差異。",
         "主計總處官員 12 月 3 日向中央社指出，順差擴大時國內投資仍達高點。央行則解釋，半導體投資回升時儲蓄可以上升得更快，並提醒長期儲蓄與投資落差；美國財政部把 2025 年台灣順差擴大主要歸於商品貿易及科技需求。把依賴外需、低所得戶購買力、國內投資報酬與對外資產風險放在一起評估，比把單一比率稱為健康或警訊更有根據。對匯率也一樣，還有雙向資本流與政策，無法據此給出升貶預測。",
-        "截至 2026 年 12 月 7 日，已能重算 2020–2024 的部門差額，並看到 2024 年企業帶動增量。2026 年增額屬於哪些部門、2027 年實際金融交易流向何種境外資產，仍待同年度資料。2027 年 11 月可先對帳國民所得修訂；完整金融帳與部門年報須待各自的統計期與公布日。"
+        "截至 2026 年 12 月 7 日，歷史部門帳已能從 1999 年逐年核回全國額，美國財政部月表另可辨認台灣居民對美國證券的淨交易與估值。2026 年各部門對新增差額的貢獻，以及 2027 年的實際交易與消費占比，仍缺同年度資料，維持待補。2027 年 11 月先檢查總量預測，再依央行及主計總處各自的年報、季度發布日追查。"
       ],
       "sources": [
         "tre",
@@ -147,7 +162,10 @@
         "bop",
         "owner",
         "release",
-        "mat"
+        "mat",
+        "archyear",
+        "archmay",
+        "usltarch"
       ],
       "takeaway": "順差是對外淨放款能力的表現；是否犧牲了更好的國內用途，還需要機會成本與分配資料。"
     }
@@ -196,12 +214,21 @@
         "decab",
         "alloc"
       ]
+    },
+    {
+      "claim": "台灣持有美國證券的帳面值增加，就表示當期淨買入",
+      "verdict": "2026 年 8 月觀察到相反方向",
+      "reason": "美國 TIC 表 1 台灣列，8 月長期證券淨賣回美方 9.16 億美元，估值增加 131.31 億，期末帳面值高於 7 月。",
+      "sources": [
+        "usltarch",
+        "uslt"
+      ]
     }
   ],
   "gaps": [
     {
       "question": "2026 年增加的超額儲蓄究竟由哪個部門貢獻？",
-      "searched": "以年報第 10、12 表重建 2020–2024 家庭、企業與政府差額，並以 2024 央行資金流量金融交易交叉查核。2026 年 11 月摘要的資本形成財源表仍標施工中。",
+      "searched": "以年報第 10、12 表重建 2020–2024 家庭、企業與政府差額，並以 2024 央行資金流量金融交易交叉查核。2026 年 11 月摘要的資本形成財源表仍標施工中。 第三批取回 2026 年 5 月統計摘要原檔，完成 26 個年度的三部門加總核驗；表 15-1 已公布欄位止於 2024。",
       "answer": "要辨認 2026 年實際增量，需 2025、2026 同版企業與政府固定資本消耗、家庭及部門儲蓄、按購買主體分的資本形成及存貨。公布後按正文公式逐年驗證。",
       "sources": [
         "owner",
@@ -209,32 +236,40 @@
         "alloc",
         "long",
         "mat",
-        "dated"
+        "dated",
+        "archmay",
+        "srcmap"
       ]
     },
     {
       "question": "2027 年最終有多少，是否流到同一批海外資產？",
-      "searched": "核央行資金流量年報實際公布日期、固定排程與家庭金融資產估列方法。",
-      "answer": "2027 年 11 月先核 2026 年總量與 2027 年最新預測，再等 2027 年第四季國際收支與後續年度矩陣。依現行排程，2027 年 1 月先追 2025 年金融流量；機構部門統計仍不識別個別家庭最終持有的海外資產。",
+      "searched": "核央行資金流量年報實際公布日期、固定排程與家庭金融資產估列方法。 另自美國財政部 TIC 留存的表 1、3 台灣列核對至 2026 年 8 月的美國長期證券交易，區分估值、持有及交易。",
+      "answer": "2027 年 11 月先核 2026 年總量與 2027 年最新預測，再等 2027 年第四季國際收支與後續年度矩陣。依現行排程，2027 年 1 月先追 2025 年金融流量；機構部門統計仍不識別個別家庭最終持有的海外資產。 TIC 八個月部位也不能識別 2027 年台灣各部門的全球資產流向。",
       "sources": [
         "ni",
         "bop",
         "dated",
         "release",
-        "ffmeth"
+        "ffmeth",
+        "uslt",
+        "usltarch",
+        "uslt3"
       ]
     },
     {
       "question": "1980 年代到現在兩條逐年曲線能否用同一版統計比較？",
-      "searched": "開啟主計處至 2008 年歷史原表與主計總處 2025 年 12 月版，分別重算 1980–2008、1998–2024。對照 2026 年 11 月公告的 Excel、開放資料 XML、總體庫 API，未取回可解析的最新完整長表。",
-      "answer": "1980 年以來已可逐年查到兩條線；每張圖內使用同一版本，保留重疊期。待最新版兩張電子原表全期可下載，重新按同一版名目 GDP 計算。來稿 EP07 節目未取得可核對公開頁。",
+      "searched": "開啟主計處至 2008 年歷史原表與主計總處 2025 年 12 月版，分別重算 1980–2008、1998–2024。對照 2026 年 11 月公告的 Excel、開放資料 XML、總體庫 API，未取回可解析的最新完整長表。 第三批從定版留存取回 2024 年原年報，第一編表 5 與 12 同時涵蓋 1987–2024 連續 38 年，並單列 1981。2026 年 5 月摘要能核對 2025 年修訂數。",
+      "answer": "尚缺同一版自 1980 起的完整雙序列。此次年報跳過 1980、1982–1986，不能把其他版的年度填進圖。待全期電子原表可取時，以年度、版次與 GDP 核對。來稿 EP07 節目仍缺可核對的公開頁。",
       "sources": [
         "oldab",
         "decab",
         "ni",
         "long",
         "catalog",
-        "sdmx"
+        "sdmx",
+        "archyear",
+        "archmay",
+        "srcmap"
       ]
     }
   ],
@@ -392,6 +427,48 @@
       "title": "主計總處總體統計資料庫之 API 指南",
       "period": "截至 2026/12/07",
       "kind": "資料介面說明"
+    },
+    {
+      "id": "archyear",
+      "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/raw/dgbas_national_accounts_yearbook.pdf",
+      "title": "主計總處《民國 113 年國民所得統計年報》原檔留存，第一編表 5、12",
+      "period": "2024 年版，2026 年 1 月出版；逐年段 1987–2024",
+      "kind": "官方 PDF 的定版副本，已核 SHA-256 與來源清單"
+    },
+    {
+      "id": "archmay",
+      "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/raw/dgbas_national_accounts_abstract.pdf",
+      "title": "主計總處 2026 年 5 月英文《國民所得統計摘要》表 9、11、15-1、16",
+      "period": "1999–2024 年完整部門明細；2025 年國家總量修訂值",
+      "kind": "官方 PDF 的定版副本，已核 SHA-256 與來源清單"
+    },
+    {
+      "id": "srcmap",
+      "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/source_manifest.csv",
+      "title": "兩份主計總處原始 PDF 的下載來源、日期、位元組數與校驗碼",
+      "period": "留存紀錄 2026-08-09",
+      "kind": "研究資料庫的來源清單"
+    },
+    {
+      "id": "uslt",
+      "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table1.txt",
+      "title": "美國財政部國際資本資料 TIC，SLT 表 1，各地居民持有及淨買賣美國長期證券",
+      "period": "月資料，本文計算到 2026-08",
+      "kind": "官方現行表網址，回查數字另用定版文字檔"
+    },
+    {
+      "id": "usltarch",
+      "url": "https://github.com/brexitmiyagi/japan-tic-intervention-split/blob/d3232e521afb2409593e961080d6d96e95ada4fe/data/slt_table1.txt",
+      "title": "TIC 表 1 原始文字檔，含台灣代碼 46302 的持有、淨銷售及估值欄",
+      "period": "定版檔最末月 2026-08，百萬美元",
+      "kind": "財政部統計的公開留存檔，表首附官方網址與正負號定義"
+    },
+    {
+      "id": "uslt3",
+      "url": "https://github.com/brexitmiyagi/japan-tic-intervention-split/blob/d3232e521afb2409593e961080d6d96e95ada4fe/data/slt_table3.txt",
+      "title": "美國財政部 TIC 表 3 原始文字檔，美國公債依長短期拆分",
+      "period": "定版檔最末月 2026-08，百萬美元",
+      "kind": "財政部統計留存，長期公債的同欄交叉檢查"
     }
   ],
   "figures": [
@@ -1291,6 +1368,471 @@
       "chart": "line"
     },
     {
+      "section": 1,
+      "title": "同一版 38 年資料中，消費占比與順差占比都曾逆轉",
+      "unit": "%",
+      "note": "2024 年版國民所得年報第一編表 5、12。取 1987–2024 連續完整段；早年零星列示不連線。與其他版本有重疊，不重複計年。",
+      "rows": [
+        {
+          "label": "民間消費占 GDP",
+          "value": 45.9,
+          "source": "archyear",
+          "period": "1987"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 16.53,
+          "source": "archyear",
+          "period": "1987"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 48.92,
+          "source": "archyear",
+          "period": "1988"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 7.82,
+          "source": "archyear",
+          "period": "1988"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 51.71,
+          "source": "archyear",
+          "period": "1989"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 7.97,
+          "source": "archyear",
+          "period": "1989"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 52.33,
+          "source": "archyear",
+          "period": "1990"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 6.62,
+          "source": "archyear",
+          "period": "1990"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 52.25,
+          "source": "archyear",
+          "period": "1991"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 6.49,
+          "source": "archyear",
+          "period": "1991"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 52.94,
+          "source": "archyear",
+          "period": "1992"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 3.07,
+          "source": "archyear",
+          "period": "1992"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 53.25,
+          "source": "archyear",
+          "period": "1993"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 2.81,
+          "source": "archyear",
+          "period": "1993"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 54.79,
+          "source": "archyear",
+          "period": "1994"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 2.61,
+          "source": "archyear",
+          "period": "1994"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 53.7,
+          "source": "archyear",
+          "period": "1995"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 1.97,
+          "source": "archyear",
+          "period": "1995"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 54.44,
+          "source": "archyear",
+          "period": "1996"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 3.57,
+          "source": "archyear",
+          "period": "1996"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 54.48,
+          "source": "archyear",
+          "period": "1997"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 2.27,
+          "source": "archyear",
+          "period": "1997"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 54.62,
+          "source": "archyear",
+          "period": "1998"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 0.89,
+          "source": "archyear",
+          "period": "1998"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.02,
+          "source": "archyear",
+          "period": "1999"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 2.31,
+          "source": "archyear",
+          "period": "1999"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.24,
+          "source": "archyear",
+          "period": "2000"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 2.4,
+          "source": "archyear",
+          "period": "2000"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 56.88,
+          "source": "archyear",
+          "period": "2001"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 5.72,
+          "source": "archyear",
+          "period": "2001"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.99,
+          "source": "archyear",
+          "period": "2002"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 7.56,
+          "source": "archyear",
+          "period": "2002"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.83,
+          "source": "archyear",
+          "period": "2003"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 8.86,
+          "source": "archyear",
+          "period": "2003"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.95,
+          "source": "archyear",
+          "period": "2004"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 5.49,
+          "source": "archyear",
+          "period": "2004"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 56.33,
+          "source": "archyear",
+          "period": "2005"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 5.21,
+          "source": "archyear",
+          "period": "2005"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.22,
+          "source": "archyear",
+          "period": "2006"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 6.57,
+          "source": "archyear",
+          "period": "2006"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 53.81,
+          "source": "archyear",
+          "period": "2007"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 7.62,
+          "source": "archyear",
+          "period": "2007"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.28,
+          "source": "archyear",
+          "period": "2008"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 5.24,
+          "source": "archyear",
+          "period": "2008"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 55.44,
+          "source": "archyear",
+          "period": "2009"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 9.83,
+          "source": "archyear",
+          "period": "2009"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 53.21,
+          "source": "archyear",
+          "period": "2010"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 8.72,
+          "source": "archyear",
+          "period": "2010"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 54.51,
+          "source": "archyear",
+          "period": "2011"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 8.36,
+          "source": "archyear",
+          "period": "2011"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 54.61,
+          "source": "archyear",
+          "period": "2012"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 8.66,
+          "source": "archyear",
+          "period": "2012"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 53.98,
+          "source": "archyear",
+          "period": "2013"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 10.71,
+          "source": "archyear",
+          "period": "2013"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 52.91,
+          "source": "archyear",
+          "period": "2014"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 12.71,
+          "source": "archyear",
+          "period": "2014"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 51.52,
+          "source": "archyear",
+          "period": "2015"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 14.64,
+          "source": "archyear",
+          "period": "2015"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 51.73,
+          "source": "archyear",
+          "period": "2016"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 14.48,
+          "source": "archyear",
+          "period": "2016"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 51.93,
+          "source": "archyear",
+          "period": "2017"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 15.33,
+          "source": "archyear",
+          "period": "2017"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 52.44,
+          "source": "archyear",
+          "period": "2018"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 13.18,
+          "source": "archyear",
+          "period": "2018"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 52.42,
+          "source": "archyear",
+          "period": "2019"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 11.86,
+          "source": "archyear",
+          "period": "2019"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 48.3,
+          "source": "archyear",
+          "period": "2020"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 15.83,
+          "source": "archyear",
+          "period": "2020"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 44.96,
+          "source": "archyear",
+          "period": "2021"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 16.47,
+          "source": "archyear",
+          "period": "2021"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 45.85,
+          "source": "archyear",
+          "period": "2022"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 14.61,
+          "source": "archyear",
+          "period": "2022"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 48.7,
+          "source": "archyear",
+          "period": "2023"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 14.33,
+          "source": "archyear",
+          "period": "2023"
+        },
+        {
+          "label": "民間消費占 GDP",
+          "value": 46.95,
+          "source": "archyear",
+          "period": "2024"
+        },
+        {
+          "label": "超額儲蓄占 GDP",
+          "value": 15.84,
+          "source": "archyear",
+          "period": "2024"
+        }
+      ],
+      "chart": "line"
+    },
+    {
       "section": 2,
       "title": "第三季對外淨資產增加涵蓋四種交易",
       "unit": "億美元",
@@ -1319,6 +1861,44 @@
           "value": 311,
           "source": "bop",
           "period": "2026 年第三季"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "台灣對美方淨賣回長期公債，同期仍淨買進美國長期證券",
+      "unit": "億美元",
+      "note": "2026 年 1–8 月逐月淨交易。末列為前四項合計。統計按申報地區，不能辨認最終出資部門。",
+      "rows": [
+        {
+          "label": "長期公債",
+          "value": -68.64,
+          "source": "usltarch",
+          "period": "2026 年 1–8 月"
+        },
+        {
+          "label": "機構債",
+          "value": 102.13,
+          "source": "usltarch",
+          "period": "2026 年 1–8 月"
+        },
+        {
+          "label": "公司及其他債",
+          "value": 26.61,
+          "source": "usltarch",
+          "period": "2026 年 1–8 月"
+        },
+        {
+          "label": "股票",
+          "value": 121.16,
+          "source": "usltarch",
+          "period": "2026 年 1–8 月"
+        },
+        {
+          "label": "長期證券合計",
+          "value": 181.26,
+          "source": "usltarch",
+          "period": "2026 年 1–8 月"
         }
       ]
     },
@@ -1486,6 +2066,483 @@
           "label": "政府",
           "value": 0.518,
           "source": "owner",
+          "period": "2024"
+        }
+      ],
+      "chart": "line"
+    },
+    {
+      "section": 3,
+      "title": "連續 26 年家庭的差額居首，企業及政府則有負值年份",
+      "unit": "兆元",
+      "note": "2026 年 5 月摘要，1999–2024 的全國與部門同版。投資依央行歸類；家庭含服務家庭的非營利機構。",
+      "rows": [
+        {
+          "label": "家庭",
+          "value": 1.133,
+          "source": "archmay",
+          "period": "1999"
+        },
+        {
+          "label": "企業",
+          "value": -0.514,
+          "source": "archmay",
+          "period": "1999"
+        },
+        {
+          "label": "政府",
+          "value": -0.393,
+          "source": "archmay",
+          "period": "1999"
+        },
+        {
+          "label": "家庭",
+          "value": 1.221,
+          "source": "archmay",
+          "period": "2000"
+        },
+        {
+          "label": "企業",
+          "value": -0.679,
+          "source": "archmay",
+          "period": "2000"
+        },
+        {
+          "label": "政府",
+          "value": -0.295,
+          "source": "archmay",
+          "period": "2000"
+        },
+        {
+          "label": "家庭",
+          "value": 1.209,
+          "source": "archmay",
+          "period": "2001"
+        },
+        {
+          "label": "企業",
+          "value": -0.119,
+          "source": "archmay",
+          "period": "2001"
+        },
+        {
+          "label": "政府",
+          "value": -0.511,
+          "source": "archmay",
+          "period": "2001"
+        },
+        {
+          "label": "家庭",
+          "value": 1.081,
+          "source": "archmay",
+          "period": "2002"
+        },
+        {
+          "label": "企業",
+          "value": 0.155,
+          "source": "archmay",
+          "period": "2002"
+        },
+        {
+          "label": "政府",
+          "value": -0.432,
+          "source": "archmay",
+          "period": "2002"
+        },
+        {
+          "label": "家庭",
+          "value": 0.996,
+          "source": "archmay",
+          "period": "2003"
+        },
+        {
+          "label": "企業",
+          "value": 0.249,
+          "source": "archmay",
+          "period": "2003"
+        },
+        {
+          "label": "政府",
+          "value": -0.277,
+          "source": "archmay",
+          "period": "2003"
+        },
+        {
+          "label": "家庭",
+          "value": 0.91,
+          "source": "archmay",
+          "period": "2004"
+        },
+        {
+          "label": "企業",
+          "value": -0.084,
+          "source": "archmay",
+          "period": "2004"
+        },
+        {
+          "label": "政府",
+          "value": -0.189,
+          "source": "archmay",
+          "period": "2004"
+        },
+        {
+          "label": "家庭",
+          "value": 0.862,
+          "source": "archmay",
+          "period": "2005"
+        },
+        {
+          "label": "企業",
+          "value": -0.134,
+          "source": "archmay",
+          "period": "2005"
+        },
+        {
+          "label": "政府",
+          "value": -0.1,
+          "source": "archmay",
+          "period": "2005"
+        },
+        {
+          "label": "家庭",
+          "value": 1.154,
+          "source": "archmay",
+          "period": "2006"
+        },
+        {
+          "label": "企業",
+          "value": -0.338,
+          "source": "archmay",
+          "period": "2006"
+        },
+        {
+          "label": "政府",
+          "value": 0.01,
+          "source": "archmay",
+          "period": "2006"
+        },
+        {
+          "label": "家庭",
+          "value": 1.27,
+          "source": "archmay",
+          "period": "2007"
+        },
+        {
+          "label": "企業",
+          "value": -0.287,
+          "source": "archmay",
+          "period": "2007"
+        },
+        {
+          "label": "政府",
+          "value": 0.036,
+          "source": "archmay",
+          "period": "2007"
+        },
+        {
+          "label": "家庭",
+          "value": 1.304,
+          "source": "archmay",
+          "period": "2008"
+        },
+        {
+          "label": "企業",
+          "value": -0.426,
+          "source": "archmay",
+          "period": "2008"
+        },
+        {
+          "label": "政府",
+          "value": -0.19,
+          "source": "archmay",
+          "period": "2008"
+        },
+        {
+          "label": "家庭",
+          "value": 1.011,
+          "source": "archmay",
+          "period": "2009"
+        },
+        {
+          "label": "企業",
+          "value": 0.603,
+          "source": "archmay",
+          "period": "2009"
+        },
+        {
+          "label": "政府",
+          "value": -0.344,
+          "source": "archmay",
+          "period": "2009"
+        },
+        {
+          "label": "家庭",
+          "value": 1.093,
+          "source": "archmay",
+          "period": "2010"
+        },
+        {
+          "label": "企業",
+          "value": 0.352,
+          "source": "archmay",
+          "period": "2010"
+        },
+        {
+          "label": "政府",
+          "value": -0.219,
+          "source": "archmay",
+          "period": "2010"
+        },
+        {
+          "label": "家庭",
+          "value": 0.98,
+          "source": "archmay",
+          "period": "2011"
+        },
+        {
+          "label": "企業",
+          "value": 0.222,
+          "source": "archmay",
+          "period": "2011"
+        },
+        {
+          "label": "政府",
+          "value": -0.009,
+          "source": "archmay",
+          "period": "2011"
+        },
+        {
+          "label": "家庭",
+          "value": 1.108,
+          "source": "archmay",
+          "period": "2012"
+        },
+        {
+          "label": "企業",
+          "value": 0.339,
+          "source": "archmay",
+          "period": "2012"
+        },
+        {
+          "label": "政府",
+          "value": -0.176,
+          "source": "archmay",
+          "period": "2012"
+        },
+        {
+          "label": "家庭",
+          "value": 1.018,
+          "source": "archmay",
+          "period": "2013"
+        },
+        {
+          "label": "企業",
+          "value": 0.719,
+          "source": "archmay",
+          "period": "2013"
+        },
+        {
+          "label": "政府",
+          "value": -0.102,
+          "source": "archmay",
+          "period": "2013"
+        },
+        {
+          "label": "家庭",
+          "value": 1.4,
+          "source": "archmay",
+          "period": "2014"
+        },
+        {
+          "label": "企業",
+          "value": 0.605,
+          "source": "archmay",
+          "period": "2014"
+        },
+        {
+          "label": "政府",
+          "value": 0.062,
+          "source": "archmay",
+          "period": "2014"
+        },
+        {
+          "label": "家庭",
+          "value": 1.447,
+          "source": "archmay",
+          "period": "2015"
+        },
+        {
+          "label": "企業",
+          "value": 0.884,
+          "source": "archmay",
+          "period": "2015"
+        },
+        {
+          "label": "政府",
+          "value": 0.166,
+          "source": "archmay",
+          "period": "2015"
+        },
+        {
+          "label": "家庭",
+          "value": 1.192,
+          "source": "archmay",
+          "period": "2016"
+        },
+        {
+          "label": "企業",
+          "value": 1.11,
+          "source": "archmay",
+          "period": "2016"
+        },
+        {
+          "label": "政府",
+          "value": 0.24,
+          "source": "archmay",
+          "period": "2016"
+        },
+        {
+          "label": "家庭",
+          "value": 1.364,
+          "source": "archmay",
+          "period": "2017"
+        },
+        {
+          "label": "企業",
+          "value": 1.273,
+          "source": "archmay",
+          "period": "2017"
+        },
+        {
+          "label": "政府",
+          "value": 0.125,
+          "source": "archmay",
+          "period": "2017"
+        },
+        {
+          "label": "家庭",
+          "value": 1.551,
+          "source": "archmay",
+          "period": "2018"
+        },
+        {
+          "label": "企業",
+          "value": 0.729,
+          "source": "archmay",
+          "period": "2018"
+        },
+        {
+          "label": "政府",
+          "value": 0.147,
+          "source": "archmay",
+          "period": "2018"
+        },
+        {
+          "label": "家庭",
+          "value": 1.603,
+          "source": "archmay",
+          "period": "2019"
+        },
+        {
+          "label": "企業",
+          "value": 0.478,
+          "source": "archmay",
+          "period": "2019"
+        },
+        {
+          "label": "政府",
+          "value": 0.169,
+          "source": "archmay",
+          "period": "2019"
+        },
+        {
+          "label": "家庭",
+          "value": 2.162,
+          "source": "archmay",
+          "period": "2020"
+        },
+        {
+          "label": "企業",
+          "value": 1.352,
+          "source": "archmay",
+          "period": "2020"
+        },
+        {
+          "label": "政府",
+          "value": -0.344,
+          "source": "archmay",
+          "period": "2020"
+        },
+        {
+          "label": "家庭",
+          "value": 2.535,
+          "source": "archmay",
+          "period": "2021"
+        },
+        {
+          "label": "企業",
+          "value": 0.873,
+          "source": "archmay",
+          "period": "2021"
+        },
+        {
+          "label": "政府",
+          "value": 0.177,
+          "source": "archmay",
+          "period": "2021"
+        },
+        {
+          "label": "家庭",
+          "value": 2.862,
+          "source": "archmay",
+          "period": "2022"
+        },
+        {
+          "label": "企業",
+          "value": 0.147,
+          "source": "archmay",
+          "period": "2022"
+        },
+        {
+          "label": "政府",
+          "value": 0.324,
+          "source": "archmay",
+          "period": "2022"
+        },
+        {
+          "label": "家庭",
+          "value": 1.976,
+          "source": "archmay",
+          "period": "2023"
+        },
+        {
+          "label": "企業",
+          "value": 0.916,
+          "source": "archmay",
+          "period": "2023"
+        },
+        {
+          "label": "政府",
+          "value": 0.489,
+          "source": "archmay",
+          "period": "2023"
+        },
+        {
+          "label": "家庭",
+          "value": 2.213,
+          "source": "archmay",
+          "period": "2024"
+        },
+        {
+          "label": "企業",
+          "value": 1.345,
+          "source": "archmay",
+          "period": "2024"
+        },
+        {
+          "label": "政府",
+          "value": 0.518,
+          "source": "archmay",
           "period": "2024"
         }
       ],
@@ -4374,6 +5431,2710 @@
       "period": "2024",
       "source": "mat",
       "note": "央行金融性投資淨額，另有金融機構，國外為國內的對應。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 3344935,
+      "unit": "新台幣百萬元",
+      "period": "1987",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 1535269,
+      "unit": "新台幣百萬元",
+      "period": "1987",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 1344238,
+      "unit": "新台幣百萬元",
+      "period": "1987",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 791187,
+      "unit": "新台幣百萬元",
+      "period": "1987",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 553051,
+      "unit": "新台幣百萬元",
+      "period": "1987",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 3615662,
+      "unit": "新台幣百萬元",
+      "period": "1988",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 1768771,
+      "unit": "新台幣百萬元",
+      "period": "1988",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 1324959,
+      "unit": "新台幣百萬元",
+      "period": "1988",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 1042267,
+      "unit": "新台幣百萬元",
+      "period": "1988",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 282692,
+      "unit": "新台幣百萬元",
+      "period": "1988",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 4032464,
+      "unit": "新台幣百萬元",
+      "period": "1989",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 2085275,
+      "unit": "新台幣百萬元",
+      "period": "1989",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 1349040,
+      "unit": "新台幣百萬元",
+      "period": "1989",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 1027552,
+      "unit": "新台幣百萬元",
+      "period": "1989",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 321488,
+      "unit": "新台幣百萬元",
+      "period": "1989",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 4474288,
+      "unit": "新台幣百萬元",
+      "period": "1990",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 2341481,
+      "unit": "新台幣百萬元",
+      "period": "1990",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 1436159,
+      "unit": "新台幣百萬元",
+      "period": "1990",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 1139822,
+      "unit": "新台幣百萬元",
+      "period": "1990",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 296337,
+      "unit": "新台幣百萬元",
+      "period": "1990",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 5018019,
+      "unit": "新台幣百萬元",
+      "period": "1991",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 2621689,
+      "unit": "新台幣百萬元",
+      "period": "1991",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 1626808,
+      "unit": "新台幣百萬元",
+      "period": "1991",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 1301069,
+      "unit": "新台幣百萬元",
+      "period": "1991",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 325739,
+      "unit": "新台幣百萬元",
+      "period": "1991",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 5609357,
+      "unit": "新台幣百萬元",
+      "period": "1992",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 2969752,
+      "unit": "新台幣百萬元",
+      "period": "1992",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 1753308,
+      "unit": "新台幣百萬元",
+      "period": "1992",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 1580936,
+      "unit": "新台幣百萬元",
+      "period": "1992",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 172372,
+      "unit": "新台幣百萬元",
+      "period": "1992",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 6200154,
+      "unit": "新台幣百萬元",
+      "period": "1993",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 3301452,
+      "unit": "新台幣百萬元",
+      "period": "1993",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 1950617,
+      "unit": "新台幣百萬元",
+      "period": "1993",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 1776268,
+      "unit": "新台幣百萬元",
+      "period": "1993",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 174349,
+      "unit": "新台幣百萬元",
+      "period": "1993",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 6779396,
+      "unit": "新台幣百萬元",
+      "period": "1994",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 3714693,
+      "unit": "新台幣百萬元",
+      "period": "1994",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 2072504,
+      "unit": "新台幣百萬元",
+      "period": "1994",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 1895460,
+      "unit": "新台幣百萬元",
+      "period": "1994",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 177044,
+      "unit": "新台幣百萬元",
+      "period": "1994",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 7391062,
+      "unit": "新台幣百萬元",
+      "period": "1995",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 3969095,
+      "unit": "新台幣百萬元",
+      "period": "1995",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 2215286,
+      "unit": "新台幣百萬元",
+      "period": "1995",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2069690,
+      "unit": "新台幣百萬元",
+      "period": "1995",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 145596,
+      "unit": "新台幣百萬元",
+      "period": "1995",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 8031305,
+      "unit": "新台幣百萬元",
+      "period": "1996",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 4372030,
+      "unit": "新台幣百萬元",
+      "period": "1996",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 2328041,
+      "unit": "新台幣百萬元",
+      "period": "1996",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2041379,
+      "unit": "新台幣百萬元",
+      "period": "1996",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 286662,
+      "unit": "新台幣百萬元",
+      "period": "1996",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 8705149,
+      "unit": "新台幣百萬元",
+      "period": "1997",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 4742938,
+      "unit": "新台幣百萬元",
+      "period": "1997",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 2512940,
+      "unit": "新台幣百萬元",
+      "period": "1997",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2314943,
+      "unit": "新台幣百萬元",
+      "period": "1997",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 197997,
+      "unit": "新台幣百萬元",
+      "period": "1997",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 9366337,
+      "unit": "新台幣百萬元",
+      "period": "1998",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 5116174,
+      "unit": "新台幣百萬元",
+      "period": "1998",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 2651302,
+      "unit": "新台幣百萬元",
+      "period": "1998",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2567924,
+      "unit": "新台幣百萬元",
+      "period": "1998",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 83378,
+      "unit": "新台幣百萬元",
+      "period": "1998",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 9804503,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 5393982,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 2825795,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2599622,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 226173,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 10328549,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 5705842,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3059738,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2811556,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 248182,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 10119429,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 5755500,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 2751155,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2172026,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 579129,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 10630911,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 5952563,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3041535,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2238126,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 803409,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 10924029,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 6098448,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3342728,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2374960,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 967768,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 11596241,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 6488097,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3588749,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2951854,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 636895,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 12036675,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 6780122,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3583935,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2956293,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 627642,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 12572587,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 6942614,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3932113,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3106159,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 825954,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 13363917,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 7191198,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 4253509,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3235197,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 1018312,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 13115096,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 7250351,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3915409,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3227647,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 687762,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 12919445,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 7162577,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 3849753,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 2580325,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 1269428,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 14060345,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 7481002,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 4752900,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3527466,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 1225434,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 14262201,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 7774972,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 4559451,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3366687,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 1192764,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 14677765,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 8015850,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 4601328,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3330452,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 1270876,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 15270728,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 8242378,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 5076461,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3441464,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 1634997,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 16258047,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 8602842,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 5735107,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3668439,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 2066668,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 17055080,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 8787564,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 6203508,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3706196,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 2497312,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 17555268,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 9082075,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 6339620,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3797566,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 2542054,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 18012387,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 9352991,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 6529240,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 3767724,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 2761516,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 18420039,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 9659710,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 6503376,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 4076470,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 2426906,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 18974097,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 9945837,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 6715049,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 4464415,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 2250634,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 20023752,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 9671562,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 7959762,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 4789797,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 3169965,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 21773291,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 9789345,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 9532498,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 5947201,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 3585297,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 22820430,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 10462359,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 9728141,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 6395095,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 3333046,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 23598348,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 11492384,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 9160530,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 5779485,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 3381045,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "名目 GDP",
+      "value": 25737088,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "民間消費",
+      "value": 12084225,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國民儲蓄毛額",
+      "value": 10987428,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "國內投資毛額",
+      "value": 6911749,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "儲蓄減投資",
+      "value": 4075679,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archyear",
+      "note": "2024 年版第一編表 5、12，雙線圖的分子及分母。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1132779,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -513742,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -392864,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 226173,
+      "unit": "新台幣百萬元",
+      "period": "1999",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1221452,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -678664,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -294606,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 248182,
+      "unit": "新台幣百萬元",
+      "period": "2000",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1208854,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -118627,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -511098,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 579129,
+      "unit": "新台幣百萬元",
+      "period": "2001",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1080938,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 154770,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -432299,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 803409,
+      "unit": "新台幣百萬元",
+      "period": "2002",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 995811,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 249347,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -277390,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 967768,
+      "unit": "新台幣百萬元",
+      "period": "2003",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 910314,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -84431,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -188988,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 636895,
+      "unit": "新台幣百萬元",
+      "period": "2004",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 861713,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -134265,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -99806,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 627642,
+      "unit": "新台幣百萬元",
+      "period": "2005",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1154401,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -338143,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 9696,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 825954,
+      "unit": "新台幣百萬元",
+      "period": "2006",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1269644,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -286879,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 35547,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 1018312,
+      "unit": "新台幣百萬元",
+      "period": "2007",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1303829,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": -425859,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -190208,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 687762,
+      "unit": "新台幣百萬元",
+      "period": "2008",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1010640,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 603177,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -344389,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 1269428,
+      "unit": "新台幣百萬元",
+      "period": "2009",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1092700,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 351576,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -218842,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 1225434,
+      "unit": "新台幣百萬元",
+      "period": "2010",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 979574,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 222273,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -9083,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 1192764,
+      "unit": "新台幣百萬元",
+      "period": "2011",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1107592,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 339292,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -176008,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 1270876,
+      "unit": "新台幣百萬元",
+      "period": "2012",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1018051,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 718718,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -101772,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 1634997,
+      "unit": "新台幣百萬元",
+      "period": "2013",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1400150,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 604501,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 62017,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 2066668,
+      "unit": "新台幣百萬元",
+      "period": "2014",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1447402,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 884036,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 165874,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 2497312,
+      "unit": "新台幣百萬元",
+      "period": "2015",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1191608,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 1110017,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 240429,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 2542054,
+      "unit": "新台幣百萬元",
+      "period": "2016",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1364065,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 1272681,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 124770,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 2761516,
+      "unit": "新台幣百萬元",
+      "period": "2017",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1550550,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 729344,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 147012,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 2426906,
+      "unit": "新台幣百萬元",
+      "period": "2018",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1603408,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 477945,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 169281,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 2250634,
+      "unit": "新台幣百萬元",
+      "period": "2019",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 2161872,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 1352321,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": -344228,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 3169965,
+      "unit": "新台幣百萬元",
+      "period": "2020",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 2535058,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 872993,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 177246,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 3585297,
+      "unit": "新台幣百萬元",
+      "period": "2021",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 2862294,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 146629,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 324123,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 3333046,
+      "unit": "新台幣百萬元",
+      "period": "2022",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 1975764,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 916039,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 489242,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 3381045,
+      "unit": "新台幣百萬元",
+      "period": "2023",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "家庭差額",
+      "value": 2213098,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "企業差額",
+      "value": 1344892,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "政府差額",
+      "value": 517689,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "全國差額",
+      "value": 4075679,
+      "unit": "新台幣百萬元",
+      "period": "2024",
+      "source": "archmay",
+      "note": "表 11 與 15-1 依正文公式計，各年部門加總核對表 16。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": 911,
+      "unit": "百萬美元",
+      "period": "2026-01",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": -6373,
+      "unit": "百萬美元",
+      "period": "2026-02",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": 1993,
+      "unit": "百萬美元",
+      "period": "2026-03",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": 1690,
+      "unit": "百萬美元",
+      "period": "2026-04",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": -2477,
+      "unit": "百萬美元",
+      "period": "2026-05",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": 1306,
+      "unit": "百萬美元",
+      "period": "2026-06",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": -209,
+      "unit": "百萬美元",
+      "period": "2026-07",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期公債淨交易",
+      "value": -3705,
+      "unit": "百萬美元",
+      "period": "2026-08",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1122,
+      "unit": "百萬美元",
+      "period": "2026-01",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1182,
+      "unit": "百萬美元",
+      "period": "2026-02",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1305,
+      "unit": "百萬美元",
+      "period": "2026-03",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1165,
+      "unit": "百萬美元",
+      "period": "2026-04",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1259,
+      "unit": "百萬美元",
+      "period": "2026-05",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1496,
+      "unit": "百萬美元",
+      "period": "2026-06",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1488,
+      "unit": "百萬美元",
+      "period": "2026-07",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "機構債淨交易",
+      "value": 1196,
+      "unit": "百萬美元",
+      "period": "2026-08",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": 1298,
+      "unit": "百萬美元",
+      "period": "2026-01",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": -330,
+      "unit": "百萬美元",
+      "period": "2026-02",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": -547,
+      "unit": "百萬美元",
+      "period": "2026-03",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": 924,
+      "unit": "百萬美元",
+      "period": "2026-04",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": 995,
+      "unit": "百萬美元",
+      "period": "2026-05",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": -100,
+      "unit": "百萬美元",
+      "period": "2026-06",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": 257,
+      "unit": "百萬美元",
+      "period": "2026-07",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "公司及其他債淨交易",
+      "value": 164,
+      "unit": "百萬美元",
+      "period": "2026-08",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": 2586,
+      "unit": "百萬美元",
+      "period": "2026-01",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": -1750,
+      "unit": "百萬美元",
+      "period": "2026-02",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": 408,
+      "unit": "百萬美元",
+      "period": "2026-03",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": 3271,
+      "unit": "百萬美元",
+      "period": "2026-04",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": 1193,
+      "unit": "百萬美元",
+      "period": "2026-05",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": 1414,
+      "unit": "百萬美元",
+      "period": "2026-06",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": 3565,
+      "unit": "百萬美元",
+      "period": "2026-07",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "股票淨交易",
+      "value": 1429,
+      "unit": "百萬美元",
+      "period": "2026-08",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": 5917,
+      "unit": "百萬美元",
+      "period": "2026-01",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": -7271,
+      "unit": "百萬美元",
+      "period": "2026-02",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": 3159,
+      "unit": "百萬美元",
+      "period": "2026-03",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": 7050,
+      "unit": "百萬美元",
+      "period": "2026-04",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": 970,
+      "unit": "百萬美元",
+      "period": "2026-05",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": 4116,
+      "unit": "百萬美元",
+      "period": "2026-06",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": 5101,
+      "unit": "百萬美元",
+      "period": "2026-07",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券合計淨交易",
+      "value": -916,
+      "unit": "百萬美元",
+      "period": "2026-08",
+      "source": "usltarch",
+      "note": "台灣列；美方淨售為正。各分項為長期證券。"
+    },
+    {
+      "label": "長期證券期末持有",
+      "value": 888739,
+      "unit": "百萬美元",
+      "period": "2026-07",
+      "source": "usltarch",
+      "note": "美國財政部 TIC 台灣列，期末存量與當月估值分列。"
+    },
+    {
+      "label": "長期證券估值變動",
+      "value": -34246,
+      "unit": "百萬美元",
+      "period": "2026-07",
+      "source": "usltarch",
+      "note": "美國財政部 TIC 台灣列，期末存量與當月估值分列。"
+    },
+    {
+      "label": "長期證券期末持有",
+      "value": 902318,
+      "unit": "百萬美元",
+      "period": "2026-08",
+      "source": "usltarch",
+      "note": "美國財政部 TIC 台灣列，期末存量與當月估值分列。"
+    },
+    {
+      "label": "長期證券估值變動",
+      "value": 13131,
+      "unit": "百萬美元",
+      "period": "2026-08",
+      "source": "usltarch",
+      "note": "美國財政部 TIC 台灣列，期末存量與當月估值分列。"
     }
   ],
   "rounds": [
@@ -4480,6 +8241,53 @@
         "ni"
       ],
       "changed": false
+    },
+    {
+      "question": "年報本身能否把同版雙曲線推回 1980 年代？",
+      "finding": "從公開留存取回主計總處 2024 年報，核對下載清單 SHA-256，再抽取第一編表 5 和 12。重算 1987–2024 逐年 38 組並核對原表差額占比；1981 另單列，中間有缺年。",
+      "checked": [
+        "archyear",
+        "srcmap",
+        "oldab",
+        "decab"
+      ],
+      "changed": true
+    },
+    {
+      "question": "用同一份統計摘要可將三部門重建到哪一年？",
+      "finding": "核 2026 年 5 月版表 11、15-1、16，依央行歸類驗證 1999–2024 全部 26 年，家庭均最大，企業有 8 年為負，政府有 14 年為負。2025 年已有總體修訂數，表 15-1 尚無同年部門數。",
+      "checked": [
+        "archmay",
+        "srcmap",
+        "alloc",
+        "owner",
+        "year",
+        "ni"
+      ],
+      "changed": true
+    },
+    {
+      "question": "由海外交易對手的統計能看到什麼不同去向？",
+      "finding": "開啟美國財政部 TIC 表 1 與表 3 的定版文字檔。按台灣代碼逐月加總，八個月美國長期證券淨買入、長期公債淨賣出；逐月核對兩張表的長期公債淨交易。八月估值與淨交易方向不同。",
+      "checked": [
+        "usltarch",
+        "uslt3",
+        "uslt",
+        "bop"
+      ],
+      "changed": true
+    },
+    {
+      "question": "這些長序列與交易對手資料能否結清 2026、2027 的成果？",
+      "finding": "對照 5 月、11 月版國民所得總額、部門財源最末列與央行年報排程，確認總量先於分部門結果。美國月表只覆蓋一地一類資產，2027 年實績尚未發生；保留待補。",
+      "checked": [
+        "archmay",
+        "ni",
+        "dated",
+        "release",
+        "usltarch"
+      ],
+      "changed": false
     }
   ],
   "sides": {
@@ -4510,9 +8318,16 @@
           "year",
           "alloc"
         ]
+      },
+      {
+        "text": "依主計總處 2026 年 5 月版重算，1999–2024 年有 8 年企業的投資超過部門儲蓄；全國順差可以與企業部門赤字同時出現。",
+        "sources": [
+          "archmay",
+          "alloc"
+        ]
       }
     ]
   },
-  "elapsed_seconds": 1206,
-  "timing_note": "第一批 524 秒，本批自讀取原稿與前批資料至查證、寫稿及渲染 682 秒，採實際經過時間，兩批相加。"
+  "elapsed_seconds": 1622,
+  "timing_note": "前兩批累計 1206 秒，本批自讀取原稿與前批資料至查證、寫稿及渲染 416 秒，採實際經過時間，三批相加。"
 }

@@ -152,5 +152,47 @@
     "title": "主計總處總體統計資料庫之 API 指南",
     "period": "截至 2026/12/07",
     "kind": "資料介面說明"
+  },
+  {
+    "id": "archyear",
+    "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/raw/dgbas_national_accounts_yearbook.pdf",
+    "title": "主計總處《民國 113 年國民所得統計年報》原檔留存，第一編表 5、12",
+    "period": "2024 年版，2026 年 1 月出版；逐年段 1987–2024",
+    "kind": "官方 PDF 的定版副本，已核 SHA-256 與來源清單"
+  },
+  {
+    "id": "archmay",
+    "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/raw/dgbas_national_accounts_abstract.pdf",
+    "title": "主計總處 2026 年 5 月英文《國民所得統計摘要》表 9、11、15-1、16",
+    "period": "1999–2024 年完整部門明細；2025 年國家總量修訂值",
+    "kind": "官方 PDF 的定版副本，已核 SHA-256 與來源清單"
+  },
+  {
+    "id": "srcmap",
+    "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/source_manifest.csv",
+    "title": "兩份主計總處原始 PDF 的下載來源、日期、位元組數與校驗碼",
+    "period": "留存紀錄 2026-08-09",
+    "kind": "研究資料庫的來源清單"
+  },
+  {
+    "id": "uslt",
+    "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table1.txt",
+    "title": "美國財政部國際資本資料 TIC，SLT 表 1，各地居民持有及淨買賣美國長期證券",
+    "period": "月資料，本文計算到 2026-08",
+    "kind": "官方現行表網址，回查數字另用定版文字檔"
+  },
+  {
+    "id": "usltarch",
+    "url": "https://github.com/brexitmiyagi/japan-tic-intervention-split/blob/d3232e521afb2409593e961080d6d96e95ada4fe/data/slt_table1.txt",
+    "title": "TIC 表 1 原始文字檔，含台灣代碼 46302 的持有、淨銷售及估值欄",
+    "period": "定版檔最末月 2026-08，百萬美元",
+    "kind": "財政部統計的公開留存檔，表首附官方網址與正負號定義"
+  },
+  {
+    "id": "uslt3",
+    "url": "https://github.com/brexitmiyagi/japan-tic-intervention-split/blob/d3232e521afb2409593e961080d6d96e95ada4fe/data/slt_table3.txt",
+    "title": "美國財政部 TIC 表 3 原始文字檔，美國公債依長短期拆分",
+    "period": "定版檔最末月 2026-08，百萬美元",
+    "kind": "財政部統計留存，長期公債的同欄交叉檢查"
   }
 ]
