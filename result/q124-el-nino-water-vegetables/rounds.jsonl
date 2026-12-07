@@ -1,0 +1,6 @@
+{"question": "海溫觀測、WMO 與研究的破紀錄機率是否相同？", "finding": "分別讀診斷存檔、WMO 與作者表 1；週值、重疊季值與假設峰值各有時間窗。", "checked": ["A", "B", "C", "D", "K"], "changed": true}
+{"question": "三次台灣冬春雨量可否按同一測站重算？", "finding": "下載臺中、嘉義逐月原始欄，重算兩季及各 30 年常年值，三次皆偏多。", "checked": ["H", "E", "G"], "changed": true}
+{"question": "普通聖嬰也一樣嗎？", "finding": "六站資料與獨立的十事件研究給出不同條件下的結果，不能一概而論。", "checked": ["I", "J"], "changed": true}
+{"question": "三個春季雨量能否翻成同庫蓄水率？", "finding": "查水庫原表及歷史檔；只在 2016 找到相鄰日兩庫有效量與容量，未補造 1983、1998。", "checked": ["G", "L", "M", "S"], "changed": true}
+{"question": "同品項與零售蔬菜是否同向？", "finding": "農業部兩次事件的胡瓜產地月價走勢不同。主計總處 2016/4 同比上漲、環比下跌。", "checked": ["N", "O", "P", "T"], "changed": true}
+{"question": "全球糧價及電價可否充當家庭帳單？", "finding": "FAO 的籃子與能源署的計價方式均要求另外的價格或用量資料，尚不能把家庭成本變動歸於聖嬰。", "checked": ["Q", "R"], "changed": false}

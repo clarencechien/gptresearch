@@ -1,0 +1,142 @@
+[
+  {
+    "id": "A",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf#page=1",
+    "title": "美國 NOAA 氣候預測中心｜11 月 ENSO 診斷存檔",
+    "period": "2026-11-12",
+    "kind": "官方預報原件"
+  },
+  {
+    "id": "B",
+    "url": "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026",
+    "title": "世界氣象組織｜11 月聖嬰與反聖嬰展望",
+    "period": "2026 年 11 月期、12 月發布",
+    "kind": "官方多模式預報"
+  },
+  {
+    "id": "C",
+    "url": "https://www.unimelb.edu.au/newsroom/news/2026/december/climate-change-made-record-breaking-el-nino-six-times-more-likely%2C-study-finds",
+    "title": "墨爾本大學｜研究團隊說明 2026–27 年聖嬰事件歸因",
+    "period": "2026-12-01",
+    "kind": "研究機構說明"
+  },
+  {
+    "id": "D",
+    "url": "https://eartharxiv.org/repository/object/14692/download/26969/#page=8",
+    "title": "Sengupta 等｜強聖嬰事件歸因，作者公開稿表 1",
+    "period": "2026 年預測與控制氣候模擬",
+    "kind": "作者原稿"
+  },
+  {
+    "id": "E",
+    "url": "https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=dc90a378-7e32-4f7a-b43f-0198f3745231",
+    "title": "中央氣象署｜超強聖嬰持續發展，冬季氣溫及雨量展望",
+    "period": "2026-11-26",
+    "kind": "交通部發布氣象署原文"
+  },
+  {
+    "id": "F",
+    "url": "https://www.cna.com.tw/news/ahel/202611260059.aspx",
+    "title": "中央社｜氣象署秋季統計記者會",
+    "period": "2026-11-26",
+    "kind": "具名轉述"
+  },
+  {
+    "id": "G",
+    "url": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=128651#page=11",
+    "title": "經濟部｜水情簡報、災防中心三次超強聖嬰春雨圖",
+    "period": "2026-11-11",
+    "kind": "政府原件"
+  },
+  {
+    "id": "H",
+    "url": "https://github.com/tcy521/TW_historical_weather",
+    "title": "臺灣歷史氣象觀測資料庫｜氣象署逐站逐月 CSV",
+    "period": "1982–2020 年選定測站及月份",
+    "kind": "氣象署觀測之學術鏡像"
+  },
+  {
+    "id": "I",
+    "url": "https://www.twaes.org.tw/AE/htmdata/06504001.pdf#page=6",
+    "title": "農業工程學報｜西半部六站春雨與季前環流之關聯，表 1",
+    "period": "1982–2017 年",
+    "kind": "同儕審查實證研究"
+  },
+  {
+    "id": "J",
+    "url": "https://asrad.pccu.edu.tw/dbar/doc_journal/%E8%81%96%E5%AC%B0%E7%8F%BE%E8%B1%A1%E8%88%871998%E5%B9%B4%E5%8F%B0%E7%81%A3%E7%95%B0%E5%B8%B8%E6%B0%A3%E5%80%99%EF%BC%9A%E5%85%A8%E5%B9%B4%E5%81%8F%E6%9A%96%E8%88%87%E6%98%A5%E9%9B%A8%E5%81%8F/",
+    "title": "陳昭銘等｜聖嬰現象與 1998 年台灣異常氣候",
+    "period": "1970–1998 年",
+    "kind": "同儕審查實證研究"
+  },
+  {
+    "id": "K",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/",
+    "title": "NOAA｜相對海洋聖嬰指數各年重疊三月季值",
+    "period": "1950–2026 年，截至查核日",
+    "kind": "官方歷史序列"
+  },
+  {
+    "id": "L",
+    "url": "https://data.gov.tw/dataset/41568",
+    "title": "水利署｜水庫每日營運狀況及欄位",
+    "period": "2026-12-07 查閱",
+    "kind": "政府資料字典"
+  },
+  {
+    "id": "M",
+    "url": "https://github.com/CQD/reservoir/blob/master/public/reservoir-history/2016.tsv",
+    "title": "台灣水庫歷史資料｜2016 年逐日存檔",
+    "period": "2016-06-01",
+    "kind": "水情資料民間鏡像"
+  },
+  {
+    "id": "N",
+    "url": "https://data.moa.gov.tw/Service/OpenData/DataFileService.aspx?UnitId=652",
+    "title": "農業部｜農產品產地月平均價格，資料集 652 原始 JSON",
+    "period": "1998、2016 年 2–4 月",
+    "kind": "官方月資料"
+  },
+  {
+    "id": "O",
+    "url": "https://www.moa.gov.tw/ws.php?id=2504909",
+    "title": "農業部｜105 年 4 月農業產銷概況",
+    "period": "2016 年 4 月",
+    "kind": "市場成交統計"
+  },
+  {
+    "id": "P",
+    "url": "https://ws.ndc.gov.tw/Download.ashx?icon=.pdf&n=55W25YmN57aT5r%2Bf5oOF5Yui57Ch5aCxcjIucGRm&u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTYxMS8yNTc2Ni80N2QxZDFjOS04NzcwLTRmMTMtYWYyYi01MmQ5OWJlZTNjZTYucGRm#page=19",
+    "title": "國發會據主計總處｜2016 年 4 月物價變動",
+    "period": "2016 年 4 月",
+    "kind": "政府統計彙整"
+  },
+  {
+    "id": "Q",
+    "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices/",
+    "title": "聯合國糧農組織｜全球糧價指數 11 月公告",
+    "period": "2026 年 11 月",
+    "kind": "國際組織原件"
+  },
+  {
+    "id": "R",
+    "url": "https://ea01.moeaea.gov.tw/e0408/upload/ebook/202607291625480.pdf#page=25",
+    "title": "經濟部能源署｜家庭電費與用電分析",
+    "period": "2026 年發布",
+    "kind": "官方用電統計"
+  },
+  {
+    "id": "S",
+    "url": "https://asrad.pccu.edu.tw/dbar/doc_journal/2020-2021%E8%87%BA%E7%81%A3%E7%99%BE%E5%B9%B4%E5%A4%A7%E6%97%B1%E5%8E%9F%E5%9B%A0%E5%88%86%E6%9E%90/",
+    "title": "大氣科學研究｜2020–2021 臺灣乾旱的成因",
+    "period": "2020–2021 年",
+    "kind": "獨立事件研究"
+  },
+  {
+    "id": "T",
+    "url": "https://ws.dgbas.gov.tw/public/data/dgbas03/bs3/news/10504/newstotal10504.pdf",
+    "title": "主計總處｜105 年 4 月份物價變動概況與分項指數",
+    "period": "2016 年 4 月",
+    "kind": "物價原表"
+  }
+]
