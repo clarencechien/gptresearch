@@ -145,5 +145,47 @@
     "url": "https://github.com/xperiments/k7/blob/77a3cc60b5b1a7d066db644648061489569a1f7b/docs/archive/marketing/market-2026-11-03.md",
     "period": "2025 年全球；2026 年彙整",
     "kind": "二手報表索引；非平台向台灣歌手付款憑證"
+  },
+  {
+    "id": "dk",
+    "title": "Lamanna 公開的 DistroKid 原始結算匯出，逐筆列通路、銷售地與美元收入",
+    "url": "https://github.com/dlamanna10/snapshot/blob/cef823f9cdf019897028969a482a43a0065b35e8/data/DistroKid_1715837441571",
+    "period": "2020-11 至 2024-03，銷售地 TW 的資料期間",
+    "kind": "自行公開的發行商結算檔，按銷售地 TW 篩選，與同庫整理版加總相符；非銀行收款單"
+  },
+  {
+    "id": "band",
+    "title": "Nolan Eley 公開的前樂團匿名版權結算明細",
+    "url": "https://github.com/nolaneley/analysis_my_streaming_royalties/blob/f57f8270641e59610c949beda7b4a96d52762d13/anonymized_royalties.csv",
+    "period": "2017-09-15 至 2023-05-31，交付地 TW 的資料期間",
+    "kind": "發行商匯出後作者匿名化，本文據銷售日、交付地、通路與交易類型逐筆重算"
+  },
+  {
+    "id": "bandmethod",
+    "title": "Nolan Eley 說明明細來源、匿名化處理、篩選與金額單位",
+    "url": "https://github.com/nolaneley/analysis_my_streaming_royalties/blob/f57f8270641e59610c949beda7b4a96d52762d13/README.md",
+    "period": "原表銷售日跨 2013 至 2023 年",
+    "kind": "權利人自行說明，按曲目移除識別資訊與專輯銷售；金額依作者原記號 $"
+  },
+  {
+    "id": "churn",
+    "title": "Kvamme 等，KKBOX WSDM 流失研究的交易轉換程式與納入條件",
+    "url": "https://github.com/havakv/pycox/blob/3eccdd7fd9844a060f50fdcc315659f33a2d2dc1/pycox/datasets/from_kkbox.py",
+    "period": "2017 年競賽歷史交易；2019 年研究版",
+    "kind": "研究團隊程式碼，交代個人代碼、再次訂閱、逾 30 日及樣本篩選"
+  },
+  {
+    "id": "kkcard",
+    "title": "KKBOX 歷史訂閱資料公開衍生版的資料字典、列數與欄位",
+    "url": "https://huggingface.co/datasets/pytorch-survival/kkbox/blob/65880311c678a39b2c87445c834549b5d12c1e46/README.md",
+    "period": "2023-05-15 資料卡版本",
+    "kind": "公開衍生資料中繼資料；列數不等於獨立訂戶"
+  },
+  {
+    "id": "repl",
+    "title": "獨立程式庫 musicdetect 重作生成音樂辨識並以簡單分類器對照",
+    "url": "https://github.com/CedricDada/music_detect/blob/decf08bd5896a6cc72b6be989cc62825b1d705f0/README.md",
+    "period": "截至 2026-12-08 讀取之固定版本",
+    "kind": "作者自行公開的實驗、模型與測試結果；非商業系統稽核"
   }
 ]

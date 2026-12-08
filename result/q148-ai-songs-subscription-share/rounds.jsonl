@@ -3,3 +3,7 @@
 {"question": "辨認到生成痕跡，是否等於所有曲目都已下架？", "finding": "團隊研究本身是商用系統的一部分，另有上架標示、推薦、詐欺及無播放移除條件；未找出全面下架證據。", "checked": ["detect", "dz", "excerpt", "toggle"], "changed": false}
 {"question": "全球或其他平台的統計能直接變成台灣歌手收入嗎？", "finding": "Spotify 年報列多個支付變數；IFPI 全球產業收入沒有台灣逐曲淨分配。", "checked": ["sec", "ifpi", "ifs"], "changed": false}
 {"question": "台灣有何原文約束實際分配？美國指引是否同一權利？", "finding": "著作權法、集管條例第 38 條核實權利與分配表；可定位智慧局曲目函釋，未得台灣業者受款明細。美國 MLC 文件限其特定授權。", "checked": ["act", "cmo", "tipom", "tipo", "tindex", "us", "mlc", "usq"], "changed": true}
+{"question": "台灣銷售市場的權利人能直接核到 YouTube 的兩種結算嗎？", "finding": "比對逐筆原始匯出與同庫整理檔，TW 各有 110 個廣告、321 個 Red 單位及兩筆可重算的美元合計。個案早於新規。", "checked": ["dk"], "changed": true}
+{"question": "另一份獨立的音樂人帳單能否覆核市場、通路與金額？", "finding": "自述前樂團的發行商檔案含 1,232 列交付地 TW；KKBOX 5 列合計 14 次、小計 $0.052413995689；同表 YouTube 子類別無法逐筆對應訂閱。", "checked": ["band", "bandmethod"], "changed": true}
+{"question": "KKBOX 公開真實訂閱資料能否直接補足台灣現有付費戶？", "finding": "公開衍生版 1,786,358 列；程式說明一人可有多段訂閱。資料為歷史競賽交易，沒有 2026 年全市場戶數或 AI 分配。", "checked": ["kkcard", "churn"], "changed": false}
+{"question": "獨立重做生成辨識能確認真實平台完全 AI 的比率嗎？", "finding": "讀研究的訓練、測試與簡單對照。生成器與真實陰性來自不同資料集，測試排序成績不能校正 Deezer 全庫、台灣帳單或 6 月逐日上架分母。", "checked": ["repl", "detect", "excerpt"], "changed": false}
