@@ -1,0 +1,149 @@
+[
+  {
+    "id": "yt",
+    "title": "YouTube，音樂創作者保護與訂閱分潤公告",
+    "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+    "period": "2026-12-04",
+    "kind": "平台原頁此次直連受限，公告原句核對具名報導所引公司主管"
+  },
+  {
+    "id": "quote",
+    "title": "韓國時報，YouTube 音樂主管公告直接引語及訪談報導，全文存本",
+    "url": "https://github.com/ellisonblackpeak-bit/africa-eyes/blob/1beb82e000f31423204065d2a2c60f03cc4b8fa7/data/raw/article_687d5ba2e962785e.json",
+    "period": "2026-12-08",
+    "kind": "具名媒體轉載主管原話；廣告部分為採訪轉述"
+  },
+  {
+    "id": "mb",
+    "title": "Music Business Worldwide，YouTube 訂閱分潤與人聲仿冒偵測",
+    "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+    "period": "2026-12-05",
+    "kind": "來稿提供的產業媒體報導；廣告訪談以另一媒體交叉對讀，未取得平台廣告契約"
+  },
+  {
+    "id": "dz",
+    "title": "Deezer，AI 上傳量在尖峰日首度過半，新聞稿與 FAQ",
+    "url": "https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/",
+    "period": "2026-07-21，描述 2026 年 6 月及 2025 年異常播放",
+    "kind": "公司來源端點直連受限，以下逐段節錄存本核開頭、編者註與 FAQ"
+  },
+  {
+    "id": "excerpt",
+    "title": "Deezer 七月新聞稿逐段公開摘錄，標明單位與原文位置",
+    "url": "https://github.com/atlas-ignota/Atlas-Research-Library/blob/bb6556d03673d7f96c8037e34ce337591ccf9c1b/sources/Epistemics and persuasion/2026-10-19/Deezer AI music surpasses half of daily uploads at June 2026 peaks.md",
+    "period": "2026-07-21 公告，2026-10-19 整理",
+    "kind": "二手查核筆記，含原文片段；不是逐日原始數據"
+  },
+  {
+    "id": "jan",
+    "title": "Deezer 2025 年首次公布 AI 辨識的數量與比例，具原句的摘要",
+    "url": "https://github.com/atlas-ignota/Atlas-Research-Library/blob/bb6556d03673d7f96c8037e34ce337591ccf9c1b/sources/Epistemics and persuasion/2026-10-19/Deezer deploys cutting-edge AI detection tool for music streaming.md",
+    "period": "2025-01-24",
+    "kind": "公司公告逐段摘錄；屬公司自報"
+  },
+  {
+    "id": "apr",
+    "title": "TechCrunch，Deezer 公布四月每日上傳比例與數量",
+    "url": "https://techcrunch.com/2026/04/20/deezer-says-44-of-songs-uploaded-to-its-platform-daily-are-ai-generated/",
+    "period": "2026-04-20",
+    "kind": "產業媒體轉述，與下列連結該報導的存本核對"
+  },
+  {
+    "id": "aprclip",
+    "title": "四月報導引文與十月平台篩選功能公告連結",
+    "url": "https://github.com/mule-ai/muleai.io/blob/aede08c388dac47da6f69cd3c8ee9d45f26d2c0d/content/blog/2026-12-05-forty-four-percent-of-uploads-are-ai-the-label-is-a-claim-not-a-fact.md",
+    "period": "四月數據、十月政策；2026-12-05 整理",
+    "kind": "二手引用；四月數非七月重測"
+  },
+  {
+    "id": "detect",
+    "title": "Deezer 研究者，ISMIR 2025 偵測研究、方法及資料分割",
+    "url": "https://github.com/deezer/ismir25-ai-music-detector/blob/dc8713a24bc3a593ac44fef96897cdde67e93d26/README.md",
+    "period": "2025 年研究及 2025-06 標示功能",
+    "kind": "研究團隊原始資料庫，研究只是商用系統的一個組成部分"
+  },
+  {
+    "id": "toggle",
+    "title": "Deezer，讓訂戶選擇篩掉 AI 音樂的功能公告",
+    "url": "https://newsroom-deezer.com/2026/10/deezer-ai-music-toggle/",
+    "period": "2026 年 10 月",
+    "kind": "平台原頁與發布狀態以二手節錄核對；不推定已在所有台灣帳戶開放"
+  },
+  {
+    "id": "sec",
+    "title": "Spotify 2024 年報，Premium、廣告及音樂授權金說明",
+    "url": "https://github.com/TimWeckbach/VPN-Data-Extraction-and-Analysis/blob/96e0950e1a75d78185f74ce31bfb7a41cfeb8dc1/Quantitative DATA/Extracted_Transcripts/24-Annual-Report_Spotify.txt",
+    "period": "截至 2024-12-31 會計年度",
+    "kind": "公司年報文字存本；揭露支付第三方、地域、產品與契約等變數"
+  },
+  {
+    "id": "act",
+    "title": "台灣《著作權法》，法務部全國法規資料庫逐條轉存",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/J0070017.json",
+    "period": "轉存版本最近異動 2022-06-15",
+    "kind": "法律原文，核第 3、5、10、11、12 條"
+  },
+  {
+    "id": "cmo",
+    "title": "台灣《著作權集體管理團體條例》，法務部逐條轉存",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/J0070019.json",
+    "period": "轉存版本最近異動 2022-05-18",
+    "kind": "法律原文，第 3、38 條可查授權、管理及分配方法"
+  },
+  {
+    "id": "tipo",
+    "title": "智慧財產局智著字第 11510010450 號，AI 歌曲可著作性",
+    "url": "https://www.tipo.gov.tw/tw/copyright/692-87800.html",
+    "period": "2026-06-29",
+    "kind": "正式函釋入口；直取受限，文號及要旨據公開索引"
+  },
+  {
+    "id": "tipom",
+    "title": "智慧財產局電子郵件 1140310，Suno 生成歌曲疑義",
+    "url": "https://www.tipo.gov.tw/tw/copyright/692-33499.html",
+    "period": "2025-03-10",
+    "kind": "正式解釋入口；未取得原頁全文"
+  },
+  {
+    "id": "tindex",
+    "title": "逐件列台灣智慧局函號、網址及核對日期的公開索引",
+    "url": "https://github.com/x812033727/travel_scanner/blob/c70b9691ac6b8c79635d362d0995677fec678086/apps/api/app/guides/content/ai-and-copyright-law-taiwan.json",
+    "period": "2026-09-15 索引核查日",
+    "kind": "二手法律整理，與法規本文分列"
+  },
+  {
+    "id": "us",
+    "title": "美國著作權局《Copyright and Artificial Intelligence》第 2 部",
+    "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf",
+    "period": "2025 年 1 月",
+    "kind": "主管機關原件網址，以下引文存本交叉核對"
+  },
+  {
+    "id": "mlc",
+    "title": "美國著作權局給機械授權集管機構 MLC 的指引函",
+    "url": "https://www.copyright.gov/ai/USCO-Guidance-Letter-to-The-MLC-Letter-on-AI-Created-Works.pdf",
+    "period": "美國音樂著作之機械授權指引",
+    "kind": "函件原址，據下列公開存本核辨所處理的權利種類"
+  },
+  {
+    "id": "usq",
+    "title": "美國著作權局報告與致 MLC 函關於人類投入的逐字引文",
+    "url": "https://github.com/Stephenuffugus/lucid-winds/blob/0e9bcb093e7ddecbff926ecf1a2da7e300fd9ee1/PUB-MUSIC-DISTRO.md",
+    "period": "截至 2026-12-08 查核",
+    "kind": "二手彙編保留兩份官方原件引文與連結"
+  },
+  {
+    "id": "ifpi",
+    "title": "IFPI《全球音樂報告 2026》，錄製音樂產業收入",
+    "url": "https://www.ifpi.org/wp-content/uploads/2024/03/GMR2026_SOTI2.pdf",
+    "period": "2025 年全球；2026 年發表",
+    "kind": "產業協會報告入口；本次查到標示表名與全球金額的轉述"
+  },
+  {
+    "id": "ifs",
+    "title": "全球錄製音樂收入數據及 IFPI 各表出處存本",
+    "url": "https://github.com/xperiments/k7/blob/77a3cc60b5b1a7d066db644648061489569a1f7b/docs/archive/marketing/market-2026-11-03.md",
+    "period": "2025 年全球；2026 年彙整",
+    "kind": "二手報表索引；非平台向台灣歌手付款憑證"
+  }
+]

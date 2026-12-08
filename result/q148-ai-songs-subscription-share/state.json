@@ -1,0 +1,11 @@
+{
+  "input": "q148-ai-songs-subscription-share.md",
+  "input_sha256": "c92627bce8fb182e542f9a0fa9813cb4dd97e2489fb43e73f2d8b4b25782be05",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-08T13:14:22+00:00",
+  "active_seconds": 734,
+  "batch": 1,
+  "next_review_at": "2026-12-15T13:14:22+00:00"
+}

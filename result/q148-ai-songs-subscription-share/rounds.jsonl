@@ -1,0 +1,5 @@
+{"question": "YouTube 是否已全面生效且廣告也不付？", "finding": "主管直接引語核為「正在推出」，只點名訂閱。廣告來自另一路訪談轉述。", "checked": ["yt", "quote", "mb"], "changed": true}
+{"question": "過半、九萬、1–3% 和 85% 是同一分母嗎？", "finding": "各公告、編者註與 FAQ 指向尖峰日、曲目量、全部播放及上年完全 AI 播放等不同範圍。九萬首代表日期仍不夠清楚。", "checked": ["jan", "apr", "aprclip", "dz", "excerpt"], "changed": true}
+{"question": "辨認到生成痕跡，是否等於所有曲目都已下架？", "finding": "團隊研究本身是商用系統的一部分，另有上架標示、推薦、詐欺及無播放移除條件；未找出全面下架證據。", "checked": ["detect", "dz", "excerpt", "toggle"], "changed": false}
+{"question": "全球或其他平台的統計能直接變成台灣歌手收入嗎？", "finding": "Spotify 年報列多個支付變數；IFPI 全球產業收入沒有台灣逐曲淨分配。", "checked": ["sec", "ifpi", "ifs"], "changed": false}
+{"question": "台灣有何原文約束實際分配？美國指引是否同一權利？", "finding": "著作權法、集管條例第 38 條核實權利與分配表；可定位智慧局曲目函釋，未得台灣業者受款明細。美國 MLC 文件限其特定授權。", "checked": ["act", "cmo", "tipom", "tipo", "tindex", "us", "mlc", "usq"], "changed": true}
