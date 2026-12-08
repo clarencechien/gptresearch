@@ -187,5 +187,47 @@
     "url": "https://github.com/CedricDada/music_detect/blob/decf08bd5896a6cc72b6be989cc62825b1d705f0/README.md",
     "period": "截至 2026-12-08 讀取之固定版本",
     "kind": "作者自行公開的實驗、模型與測試結果；非商業系統稽核"
+  },
+  {
+    "id": "ern",
+    "title": "DDEX 音樂發行通知 ERN 4.3.2 規格原檔，錄音與貢獻者的 AI 欄位",
+    "url": "https://github.com/miqwit/dedex/blob/09c8d6e36431ed3b7f32986790da7fa17528e38e/xsd/release_notification/432/release-notification.xsd",
+    "period": "ERN 4.3.2，核至 2026-12-09",
+    "kind": "產業標準 XML 結構的公開轉存，可查資料層級與是否必填"
+  },
+  {
+    "id": "av",
+    "title": "DDEX 允許值清單，ContainsAI 的三項定義",
+    "url": "https://github.com/miqwit/dedex/blob/09c8d6e36431ed3b7f32986790da7fa17528e38e/xsd/release_notification/432/avs432.xsd",
+    "period": "與 ERN 4.3.2 配套的允許值快照",
+    "kind": "標準檔轉存，列 All、Partly、None"
+  },
+  {
+    "id": "cred",
+    "title": "C2PA 2.4，音樂內容憑證與發行中介資料的適用範圍",
+    "url": "https://github.com/c2pa-org/specifications/blob/d936d1f0af3355ba88ef8f7180898a598731379b/build/site/specifications/2.4/music/guidance_applying_content_credential_music_assets.html.md",
+    "period": "2.4 版，核至 2026-12-09",
+    "kind": "標準組織原始發布庫，音樂指引第 4.1 節等"
+  },
+  {
+    "id": "annan",
+    "title": "臺南市安南區公所，110 年里社區活動中心伴唱機公開演出授權決標公告",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/ef7ea390a0b3e26554ebb5eb325726ead7cdf18a/docs/data/2021/04/2021-04-13_7757105.json",
+    "period": "2021-04-12 決標、04-15 公告；授權 2021 全年",
+    "kind": "機關原始決標全文轉存，案號 31100325，含得標人、標的、授權起迄與金額"
+  },
+  {
+    "id": "police",
+    "title": "臺灣高等法院 99 年度上易字第 1630 號，警廣授權協商證詞及法院判斷",
+    "url": "https://github.com/kiang/bribes_map/blob/754549bf4f65f8df19ec7062ba614249aa01916a/2016/raw/黃珊珊/TPH-M-99-上易-1630-1.txt",
+    "period": "2010-09-30 判決，回述 1999 年起契約及 2007 年協商",
+    "kind": "法院判決全文轉存；所列歷年金額來自證人，案件為刑事誹謗爭議，並非判給授權金"
+  },
+  {
+    "id": "ccfilm",
+    "title": "台灣創用 CC 計畫，黨雯嫻記錄獨立影像作品的音樂授權過程",
+    "url": "https://github.com/Ti-wb/creativecommon-tw/blob/f816725f093d2f67f28faeee67ddc41d1a4e0f20/node/943.html",
+    "period": "2014-05-02",
+    "kind": "利用人第一人稱紀錄，得辨識她聯繫的詞曲、集管及錄音權利窗口；不能推及其他作品"
   }
 ]

@@ -7,3 +7,7 @@
 {"question": "另一份獨立的音樂人帳單能否覆核市場、通路與金額？", "finding": "自述前樂團的發行商檔案含 1,232 列交付地 TW；KKBOX 5 列合計 14 次、小計 $0.052413995689；同表 YouTube 子類別無法逐筆對應訂閱。", "checked": ["band", "bandmethod"], "changed": true}
 {"question": "KKBOX 公開真實訂閱資料能否直接補足台灣現有付費戶？", "finding": "公開衍生版 1,786,358 列；程式說明一人可有多段訂閱。資料為歷史競賽交易，沒有 2026 年全市場戶數或 AI 分配。", "checked": ["kkcard", "churn"], "changed": false}
 {"question": "獨立重做生成辨識能確認真實平台完全 AI 的比率嗎？", "finding": "讀研究的訓練、測試與簡單對照。生成器與真實陰性來自不同資料集，測試排序成績不能校正 Deezer 全庫、台灣帳單或 6 月逐日上架分母。", "checked": ["repl", "detect", "excerpt"], "changed": false}
+{"question": "台灣是否有能核對權利種類、承約團體和金額的個案？", "finding": "安南區公所的原始決標可確定 2021 年公開演出概括授權 266,760 元由 MÜST 得標。權利範圍、期間與得標額俱在，未列作者實付。", "checked": ["annan", "cmo"], "changed": true}
+{"question": "法院紀錄及利用人能否確認，報價、授權和最後收款其實相同？", "finding": "警廣的七成調漲要求未照原幅度簽約；另一利用人可定位詞曲窗口，錄音權仍待釐清。兩者均不屬線上訂閱對帳。", "checked": ["police", "ccfilm"], "changed": false}
+{"question": "是否有可傳遞「完全 AI」的標準欄？標記能直接決定收益嗎？", "finding": "核對 DDEX 結構與值表，錄音可選填三種值，另可填貢獻者層級。C2PA 原指引將內容來源與實際授權、付款分開。未見 YouTube 公布逐曲採用規則。", "checked": ["ern", "av", "cred", "yt"], "changed": true}
+{"question": "能從歷史出表時點、目前查到的發行資料推定 12 月新規的第一筆實收嗎？", "finding": "新重算 TW 的 88 個 YouTube 結算列，銷售到列帳的年月差為 1–3 個月。查新制帳務未取得逐曲分類、銷售地及實付相連的資料。", "checked": ["dk", "yt", "ern"], "changed": false}
