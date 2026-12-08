@@ -7,3 +7,6 @@
 {"question": "有同一家平台按台美當月比較的原始資料嗎？", "finding": "下載 Anthropic 原 CSV 與說明，核 2026 年 4、5 月兩地活動占比與人口指數。原表明定 Free、Pro、Max 合併，找到同時同平台的用量反證，但沒有自付欄。", "checked": ["claudegeo", "claudemeta"], "changed": true}
 {"question": "同一份問卷能否區分誰付、花多少？", "finding": "開啟 State of AI 實際問句與兩張有效分母原表，分開計算公司或本人支付的品牌，以及個人支出正金額 3,846／6,378；國別公開摘要沒有台灣自付交叉。", "checked": ["devq", "devbrand", "devcost", "devcountry"], "changed": true}
 {"question": "另一銀行管道能補上跨國與漲價後的帳單缺口嗎？", "finding": "NPR 引美銀 2026 年 2 月客戶家庭約 3%，與作者文獻回顧相符，銀行客戶家庭與 Fiserv 活躍消費者人月仍異。回對台灣調查，沒有同批漲價後實際扣款；維持待補。", "checked": ["bank", "paper", "tw", "claudemeta"], "changed": false}
+{"question": "台灣有可重算的使用者回答，能否辨別付款？", "finding": "另查政府數位近用路徑，並找到 Stack Overflow 2026 原始問卷與回覆；下載檔和官方 Git 大檔識別碼的 SHA-256 相符。篩出 56 名填台灣的開發者，43 名答使用題、僅 2 名答成本欄。", "checked": ["soraw", "soq", "som", "tw"], "changed": true}
+{"question": "行動 App 的實際收款可以提供另一種一年留存嗎？", "finding": "比對 RevenueCat 報告入口、同期具名報導及讀稿，依月繳／年繳分開以相同一年追蹤解讀，不能替代同品牌台灣個人卡網。", "checked": ["rc", "rcnews", "rcnotes", "paper"], "changed": true}
+{"question": "台灣實際到期原因是從未記錄，還是尚缺公開人數？", "finding": "Apple 官方程式庫分列下期價格、漲價同意和到期原因。欄位可以區分部分實際結果，公開檔沒有客戶交易；沒有將私人資料的缺漏當零或推估續訂。", "checked": ["appledata", "appleend", "soraw", "soq"], "changed": false}

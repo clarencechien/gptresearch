@@ -124,5 +124,61 @@
     "url": "https://github.com/byte-pipe/tech-news/blob/573a96175c5b2e1f2e2f77b5cd16180f4c13a2b6/data/2026-06-04/content/newsfeed-a-handful-of-americans-pay-for-ai-will-you-have-to.md",
     "period": "2026-06-04 報導，資料截至 2026-02",
     "kind": "記者 Stephan Bisaha；銀行資料與 Fiserv 為不同來源，無法做客戶去重"
+  },
+  {
+    "id": "soraw",
+    "title": "Stack Overflow 2026 開發者問卷，逐人去識別回覆",
+    "url": "https://github.com/StackExchange/Survey/blob/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2026/survey_results_public.csv",
+    "period": "2026 年調查，10 月公布",
+    "kind": "主辦者原表，逐列重算，下載檔 SHA-256 與官方相符"
+  },
+  {
+    "id": "soq",
+    "title": "Stack Overflow 2026 變數字典與原始問句",
+    "url": "https://github.com/StackExchange/Survey/blob/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2026/survey_results_schema.csv",
+    "period": "2026 年調查",
+    "kind": "原始問句、複選及缺答定義"
+  },
+  {
+    "id": "som",
+    "title": "Stack Overflow 2026 原檔說明",
+    "url": "https://github.com/StackExchange/Survey/blob/9dd5c163b7ec09ce5503f711c37a99dbd80ff3c7/packages/archive/2026/README.md",
+    "period": "2026 年調查",
+    "kind": "主辦單位資料字典與研究檔說明"
+  },
+  {
+    "id": "rc",
+    "title": "RevenueCat《2026 訂閱 App 現況》，報告入口",
+    "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+    "period": "2026 年 3 月公布",
+    "kind": "第三方收款平台的自有交易基準，當次未取回整份網頁"
+  },
+  {
+    "id": "rcnews",
+    "title": "TechCrunch 記者 Sarah Perez 對 RevenueCat 報告的同期逐文留存",
+    "url": "https://github.com/byte-pipe/tech-news/blob/573a96175c5b2e1f2e2f77b5cd16180f4c13a2b6/data/2026-03/2026-03-11/content/newsfeed-ai-powered-apps-struggle-with-long-term-retention.md",
+    "period": "2026 年 3 月 10 日",
+    "kind": "具名二手轉述，不能當獨立複驗"
+  },
+  {
+    "id": "rcnotes",
+    "title": "RevenueCat 報告章節、方案期間、母體和圖文口徑記錄",
+    "url": "https://github.com/effe-exe/techne/blob/c7e4fe6cc937e582baa842dd12ac8e60996a6bfd/skills/techne/references/books/revenuecat-sosa-2026.md",
+    "period": "2026 年版",
+    "kind": "另一份原報讀稿，非另一個資料集"
+  },
+  {
+    "id": "appledata",
+    "title": "Apple 官方的 App Store 自動續訂資訊欄位",
+    "url": "https://github.com/apple/app-store-server-library-python/blob/fc339a4afa55b99b83887cd666ef43b00fc0616d/appstoreserverlibrary/models/JWSRenewalInfoDecodedPayload.py",
+    "period": "截至 2026 年 12 月 8 日的程式庫版本",
+    "kind": "平台原始欄位定義，無個別交易"
+  },
+  {
+    "id": "appleend",
+    "title": "Apple 官方對訂閱過期原因的分類",
+    "url": "https://github.com/apple/app-store-server-library-python/blob/fc339a4afa55b99b83887cd666ef43b00fc0616d/appstoreserverlibrary/models/ExpirationIntent.py",
+    "period": "截至 2026 年 12 月 8 日的程式庫版本",
+    "kind": "平台原始欄位定義，無個別交易"
   }
 ]
