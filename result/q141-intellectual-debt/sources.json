@@ -271,5 +271,68 @@
     "url": "https://huggingface.co/datasets/moncefem/clinical-trials-ai-2000-2025/blob/c89fd0bc402cea9b9c84d75d84e8e055d3a7a4e1/final_dataset.csv",
     "period": "2000–2025 年收錄範圍",
     "kind": "節錄編碼，不含具名國家或完整結果，不能用來排除台灣研究"
+  },
+  {
+    "id": "cnpa",
+    "title": "Strömberg、Lei、Wu，中國中學生生成式 AI 使用與學業表現",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/Stromberg%20et%20al%20%282026%29%20-%20Generative%20AI%20Learning%20Penalty.pdf",
+    "period": "2022 年 9 月至 2025 年 6 月的學期資料；2026 年 6 月稿",
+    "kind": "工作論文原稿公開存本，核圖 2–3 與第 2–4 節"
+  },
+  {
+    "id": "aleks",
+    "title": "Rismanchian 等，線上數學平台練習與受監督測驗",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/Rismanchian%20et%20al%20%282026%29%20-%20Faster%20Completion%20Less%20Learning.pdf",
+    "period": "學習紀錄 2015Q3–2025Q3；監考保留題 2020Q3–2025Q4；2026-07-13 第三版",
+    "kind": "預印本原稿；作者包括平台公司研究人員"
+  },
+  {
+    "id": "ngteach",
+    "title": "De Simone 等，世界銀行奈及利亞中學生課後教學試驗，工作論文 11125",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/De%20Simone%20et%20al%20%282025%29%20-%20From%20Chalkboards%20to%20Chatbots.pdf",
+    "period": "2024 年 6–7 月試驗；2025 年 12 月修訂稿",
+    "kind": "研究團隊原稿公開存本，核表 2、14、隨機分派與學校期末考"
+  },
+  {
+    "id": "medquiz",
+    "title": "Kalam 等，醫學生用三種資源做題、七天後撤除資源重考",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/Kalam%20et%20al%20%282025%29%20-%20ChatGPT%20as%20Learning%20Tool%20Medical%20Students.pdf",
+    "period": "2025 年 4 月試驗，2025-06-11 發表",
+    "kind": "期刊論文原件，DOI 10.7759/cureus.85767；核分派、兩週分數、附錄"
+  },
+  {
+    "id": "mlcsv",
+    "title": "METR 後續開源工作實驗，逐件分派、工時與狀態",
+    "url": "https://github.com/METR/Measuring-Late-2025-AI-on-OSS-Devs/blob/55f007216a26493f0a9b7650ab3191cad7fb9e7f/data.csv",
+    "period": "2025-08-12 至 2026-02-23 分派日期",
+    "kind": "研究機構固定版本 CSV，本次重算"
+  },
+  {
+    "id": "mlreg",
+    "title": "METR 後續實驗，完整任務篩選與迴歸原始碼",
+    "url": "https://github.com/METR/Measuring-Late-2025-AI-on-OSS-Devs/blob/55f007216a26493f0a9b7650ab3191cad7fb9e7f/regression.py",
+    "period": "2026 年 2 月後續研究公開版",
+    "kind": "官方分析程式，依列明公式重作"
+  },
+  {
+    "id": "mlread",
+    "title": "METR 後續實驗說明書與樣本選擇警語",
+    "url": "https://github.com/METR/Measuring-Late-2025-AI-on-OSS-Devs/blob/55f007216a26493f0a9b7650ab3191cad7fb9e7f/README.md",
+    "period": "2026 年 2 月更新",
+    "kind": "研究機構資料字典與解釋界線"
+  },
+  {
+    "id": "twgi",
+    "title": "三軍總醫院大腸鏡電腦輔助偵測試驗 NCT03842059，登錄 XML 存本",
+    "url": "https://github.com/HadiKhansaa/Clinical-Trials-IR-System/blob/ab249bf2f28dd8a6711813f828b55478c4581810/trials_query10/NCT03842059.xml",
+    "period": "2019-02-15 登錄更新；2021-04-27 匯出",
+    "kind": "院方提供給 ClinicalTrials.gov 的登錄欄位，歷史存檔；核兩組、主要終點及預計人數"
+  },
+  {
+    "id": "twe",
+    "title": "臺大醫院 VeriSee DR 試驗 NCT04160988，登錄資料匯出",
+    "url": "https://github.com/ai-index-hai-stanford/AI-Index-2020/blob/1fcd029693b90c35ce800a2960ddce0240c1cdbc/DATASETS/4. Special Topic/ClinicalTrails/artificial intelligence.csv",
+    "period": "2019-11-13 首登；該筆 2020-07-09 更新",
+    "kind": "史丹佛 AI Index 2020 保存的 ClinicalTrials.gov 原始欄位；依 NCT 號定位，未列檢測結果數值"
   }
 ]

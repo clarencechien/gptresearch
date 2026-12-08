@@ -9,3 +9,8 @@
 {"question": "開發者的即時效率與學到的程式技能能分開測嗎？", "finding": "讀 Shen、Tamkin 原稿與機構發布原文；核實理解考禁用 AI、樣本與排除規則，並發現機構均分和工作論文原分換算不完全一致。", "checked": ["shpdf", "shweb", "prereg", "ma"], "changed": true}
 {"question": "台灣寫在規章中的無 AI 評量，有沒有實際施測結果？", "finding": "取得 Chung 等完整研究、考試附錄和分析表；核台北十校實施五個月後的現場閉卷考、三階段排除及兩種回歸的樣本和標準誤。控制組也使用 AI。", "checked": ["twexam", "tw"], "changed": true}
 {"question": "醫師當下獲得幫助，能不能當成停用後保有能力的反證？", "finding": "在 NLM 公開資料快照依 PMID 40816301 與 PMCID PMC11780016 定位兩筆原始作者摘要。波蘭觀察分子分母和區間確認；義大利胸片三種條件測輔助判讀，不是延遲撤除測驗。台灣院所或資料整理檔未補上相同比較。", "checked": ["nlmb", "nlmbcopy", "sav", "savcopy", "regsample", "hosp"], "changed": false}
+{"question": "跨月閉卷考是否已證實停用後仍有落差？", "finding": "中國九校 30 個教學月的相對變化，以及 ALEKS 題型比較均支持在部分情境下有落差。兩個時鐘分別從首次採用與工具上線起算；沒有長期停用處置。", "checked": ["cnpa", "aleks"], "changed": true}
+{"question": "不同任務能否出現正向成效？", "finding": "世界銀行原表 2 與時程表 14 顯示，教師搭配 Copilot 的六週方案亦提高校內學期考，636 筆、0.206 個標準差；只在課程結束隔天考。", "checked": ["ngteach"], "changed": true}
+{"question": "臨床相關教育有無明確撤除所有資源的延遲對照？", "finding": "美國醫學生一週後禁用資源重考原題，33 人三組整體 p＝0.118；不能解讀為等效，也沒有新病例診斷。", "checked": ["medquiz"], "changed": false}
+{"question": "能否由 METR 後續原檔分出回鍋、新人及有效任務？", "finding": "依官方程式的完整任務定義與 HC3 估計重算，827 件、53 人整體 −5.8%，原班底 137 件、新人 690 件，三組區間均跨零。", "checked": ["mlcsv", "mlreg", "mlread"], "changed": true}
+{"question": "台灣是否已有登錄試驗直接測停機之後的醫師能力？", "finding": "查 NCT03842059、NCT04160988 登錄原始欄位。三總比較當次腺瘤偵測，臺大醫院回溯測軟體效能；跨月撤機的醫師能力仍待有此終點的文件。", "checked": ["twgi", "twe"], "changed": false}
