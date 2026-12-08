@@ -1,0 +1,5 @@
+{"question": "實際停在同一牌價的是哪十二週？", "finding": "從 9/14 的調高日起向後逐週查 12 次公告轉述，各週 92 及柴油相同。", "checked": ["sept", "w0928", "w1005", "w1012", "w1019", "w1026", "w1102", "w1109", "w1116", "nov", "w1130", "w1207", "w0914"], "changed": true}
+{"question": "國際桶價和每公升售價如何銜接？", "finding": "原油權重、匯率、稅前批售價及平穩措施不同層。12 月完整試算還缺。", "checked": ["formula", "mech", "dec", "udn"], "changed": false}
+{"question": "法定減稅能直接等於週報的零售效果嗎？", "finding": "行政院明列 3.415／1.995，週報列 3.7／2.1；汽油按單純加稅換算仍有差。", "checked": ["tax", "dec"], "changed": true}
+{"question": "立院通過了什麼，期限和金額如何？", "finding": "補貼與增資均通過；院會另有到 2028 年 1 月底的主決議，與當週定價不同。", "checked": ["budget", "floor", "plan"], "changed": true}
+{"question": "長期累虧、吸收及實際撥款能否對帳？", "finding": "10 月公聽會核得 6,740 億與 910 億的分別定義，不支持確定起算年。查無可核支付日、金額與年終決算。", "checked": ["loss", "plan", "budget", "dec"], "changed": false}

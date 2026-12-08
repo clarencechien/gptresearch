@@ -1,0 +1,156 @@
+[
+  {
+    "id": "dec",
+    "title": "中央社，12 月 7 日起牌價及中油各項吸收說明",
+    "url": "https://github.com/agora0/news/blob/74e30f1c71ac20dfbaaf4dcfe8a8957fad62d1ae/_posts/2026-12-05-CNA-中油-12-7起汽柴油價格不調整-累計吸收逾370億元.html",
+    "period": "2026-12-05（12/7–13 牌價、累計至 12/6）",
+    "kind": "具名採訪全文存本，轉述中油週公告"
+  },
+  {
+    "id": "udn",
+    "title": "聯合報，連十二凍及當週指標油價",
+    "url": "https://udn.com/news/story/7266/9922360",
+    "period": "2026-12-05",
+    "kind": "來稿引用，原頁本次連線受限；未獨立讀到指標桶價與歷年紀錄"
+  },
+  {
+    "id": "tax",
+    "title": "行政院穩定物價小組第十八波延長減稅公告存本",
+    "url": "https://github.com/frank890417/taiwan-md/blob/95ee522cd0ee58f1a0931c35d69f921c9f24d453/reports/research/2026-09/%E5%8F%B0%E7%81%A3%E6%B2%B9%E5%83%B9%E6%A9%9F%E5%88%B6%E8%88%87%E4%B8%AD%E6%B2%B9-sources/ey-20260916-wave18.txt",
+    "period": "2026-09-16 公布；延長至 2027-03-31",
+    "kind": "行政院公告原文轉存，可核每公升法定減徵"
+  },
+  {
+    "id": "formula",
+    "title": "公平交易季刊，浮動油價的計價沿革與公式",
+    "url": "https://github.com/frank890417/taiwan-md/blob/95ee522cd0ee58f1a0931c35d69f921c9f24d453/reports/research/2026-09/%E5%8F%B0%E7%81%A3%E6%B2%B9%E5%83%B9%E6%A9%9F%E5%88%B6%E8%88%87%E4%B8%AD%E6%B2%B9-sources/ftc-floating-price-2011.txt",
+    "period": "2011 年刊，歷史公式",
+    "kind": "公平會學術刊物原文存本；核 7D3B 與以匯率還原的稅前批售價"
+  },
+  {
+    "id": "mech",
+    "title": "台灣中油浮動油價調整機制索引及調幅、計算表欄位",
+    "url": "https://github.com/frank890417/taiwan-md/blob/95ee522cd0ee58f1a0931c35d69f921c9f24d453/reports/research/2026-09/%E5%8F%B0%E7%81%A3%E6%B2%B9%E5%83%B9%E6%A9%9F%E5%88%B6%E8%88%87%E4%B8%AD%E6%B2%B9-sources/cpc-floating-mechanism.txt",
+    "period": "2026 年公開頁面存本",
+    "kind": "公司原頁轉存，現週試算表未一併保存"
+  },
+  {
+    "id": "plan",
+    "title": "經濟部，追加預算分項與中油財務說明存本",
+    "url": "https://github.com/frank890417/taiwan-md/blob/95ee522cd0ee58f1a0931c35d69f921c9f24d453/reports/research/2026-09/%E5%8F%B0%E7%81%A3%E6%B2%B9%E5%83%B9%E6%A9%9F%E5%88%B6%E8%88%87%E4%B8%AD%E6%B2%B9-sources/ey-moea-4217.txt",
+    "period": "2026 年 9 月追加預算案",
+    "kind": "行政院網站保存的經濟部說明稿；此為提案階段"
+  },
+  {
+    "id": "budget",
+    "title": "中央社，立院三讀及凍漲主決議全文報導",
+    "url": "https://github.com/agora0/news/blob/74e30f1c71ac20dfbaaf4dcfe8a8957fad62d1ae/_posts/_archive/2026-11-20-CNA-立院三讀追加預算撥補中油台電-2028年1月底前油電全凍漲.html",
+    "period": "2026-11-20",
+    "kind": "院會現場報導，有分項金額與決議措辭，非撥款憑證"
+  },
+  {
+    "id": "floor",
+    "title": "立法院 11 月 20 日院會發言時間碼存本",
+    "url": "https://github.com/baize404/ly-analysis/blob/d2a4aa4c0418a4e4c6e1b1e778e2ddce9a51556b/data/meetings/2026-11-20-plenary-11-6-8/transcript.txt",
+    "period": "2026-11-20",
+    "kind": "院會發言第三方逐字整理；與現場報導交叉核對"
+  },
+  {
+    "id": "loss",
+    "title": "中央社，經濟部次長於立院公聽會說明累虧及各類油氣成本",
+    "url": "https://github.com/agora0/news/blob/74e30f1c71ac20dfbaaf4dcfe8a8957fad62d1ae/_posts/_archive/2026-10-19-CNA-中油台電虧損-經部強調撥補刻不容緩-學者指能源政策錯誤.html",
+    "period": "2026-10-19，數據截至 9 月底",
+    "kind": "具名公聽會轉述，核「近年」與「各類油氣」"
+  },
+  {
+    "id": "sept",
+    "title": "台視、自由時報等對中油 9 月 21 日起牌價的報導存本",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-09-19#yf.json",
+    "period": "2026-09-19",
+    "kind": "具名新聞轉述，逐週檢查第一週"
+  },
+  {
+    "id": "nov",
+    "title": "11 月 23 日汽柴油牌價，當週各家報導存本",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-11-21#yf.json",
+    "period": "2026-11-21",
+    "kind": "具名新聞轉述，核第十週與分油品牌價"
+  },
+  {
+    "id": "w0914",
+    "title": "中央社當週存本，中油 2026-09-14 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202609120142.aspx",
+    "period": "2026-09-14 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w0928",
+    "title": "中央社當週存本，中油 2026-09-28 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202609260157.aspx",
+    "period": "2026-09-28 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1005",
+    "title": "中央社當週存本，中油 2026-10-05 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202610030137.aspx",
+    "period": "2026-10-05 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1012",
+    "title": "中央社當週存本，中油 2026-10-12 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202610100149.aspx",
+    "period": "2026-10-12 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1019",
+    "title": "中央社當週存本，中油 2026-10-19 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202610170134.aspx",
+    "period": "2026-10-19 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1026",
+    "title": "中央社當週存本，中油 2026-10-26 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202610240145.aspx",
+    "period": "2026-10-26 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1102",
+    "title": "中央社當週存本，中油 2026-11-02 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202610310152.aspx",
+    "period": "2026-11-02 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1109",
+    "title": "中央社當週存本，中油 2026-11-09 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202611070135.aspx",
+    "period": "2026-11-09 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1116",
+    "title": "中央社當週存本，中油 2026-11-16 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202611140163.aspx",
+    "period": "2026-11-16 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1130",
+    "title": "中央社當週存本，中油 2026-11-30 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202611280091.aspx",
+    "period": "2026-11-30 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "w1207",
+    "title": "中央社當週存本，中油 2026-12-07 起汽柴油牌價",
+    "url": "https://www.cna.com.tw/news/ahel/202612050177.aspx",
+    "period": "2026-12-07 起一週",
+    "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  }
+]

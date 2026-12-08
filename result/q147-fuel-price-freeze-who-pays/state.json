@@ -1,0 +1,11 @@
+{
+  "input": "q147-fuel-price-freeze-who-pays.md",
+  "input_sha256": "39ed123a72300c889be87185f8c4a05f63f9c633af1b4e6da4c8af08afe30311",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-08T13:01:59+00:00",
+  "active_seconds": 492,
+  "batch": 1,
+  "next_review_at": "2026-12-15T13:01:59+00:00"
+}
