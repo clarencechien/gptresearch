@@ -180,5 +180,89 @@
     "url": "https://github.com/skyhong2002/traffic.observe.tw/blob/0730c3e1528e8b2bcb34659a4213653535a737df/test/fixtures/manual-ocr/README.md",
     "period": "2026 年 11 月 8 日提供",
     "kind": "公開存檔說明。留存者登記網域，非站方後台"
+  },
+  {
+    "id": "gcj",
+    "title": "Google 公布搜尋與探索的生成式 AI 曝光報告，含 8 月更新",
+    "url": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports",
+    "period": "2026 年 6 月 3 日，8 月 31 日更新",
+    "kind": "平台第一手公告"
+  },
+  {
+    "id": "gcjcopy",
+    "title": "Google 6 月公告與 8 月更新全文留存",
+    "url": "https://github.com/Develata/AI-Barking/blob/7c94bfeabbd0e85c6c04f9369b1e71eb2b23748a/docs/2612/1201/sources/c-c9-gsc-genai-reports-june.txt",
+    "period": "2026 年 6–8 月",
+    "kind": "平台原文存檔"
+  },
+  {
+    "id": "gcd",
+    "title": "Google 公布生成式 AI 點擊、點擊率、查詢群組與曝光占比",
+    "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    "period": "2026 年 12 月 1 日",
+    "kind": "平台第一手公告"
+  },
+  {
+    "id": "gcdcopy",
+    "title": "Google 12 月 1 日公告全文留存",
+    "url": "https://github.com/Develata/AI-Barking/blob/7c94bfeabbd0e85c6c04f9369b1e71eb2b23748a/docs/2612/1201/sources/c-c9-gsc-genai-insights.txt",
+    "period": "2026 年 12 月 1 日",
+    "kind": "平台原文存檔"
+  },
+  {
+    "id": "dmg",
+    "title": "DMG Media 回覆英國競爭與市場管理局的書面意見",
+    "url": "https://assets.publishing.service.gov.uk/media/68a5aa50a6acbbc7fb96a3b2/DMG_Media.pdf",
+    "period": "2025 年 7 月，內含 6–7 月資料",
+    "kind": "出版商提交監管機關；此輪原 PDF 未取回"
+  },
+  {
+    "id": "dmgfig",
+    "title": "DMG 書面意見第 4 頁圖 2、3 的逐格讀稿",
+    "url": "https://github.com/atlas-ignota/Atlas-Research-Library/blob/bb6556d03673d7f96c8037e34ce337591ccf9c1b/sources/Epistemics%20and%20persuasion/2026-10-18/DMG%20Media%20-%20Google%20Search%20and%20AI%20Overviews%20CMA%20response%20July%202025.md",
+    "period": "2025 年 6–7 月圖表",
+    "kind": "二手圖表抄錄與來源定位，未收原始搜尋次數"
+  },
+  {
+    "id": "dmgq",
+    "title": "DMG 文件連結與英國桌面圖表四捨五入摘錄",
+    "url": "https://github.com/VictorOsondu/awesome-ai-search-readiness/blob/74126894b6e3c919f60d616d1c3ce99af5931484/README.md",
+    "period": "2025 年英國資料",
+    "kind": "二手摘錄，同一份出版商意見"
+  },
+  {
+    "id": "chart",
+    "title": "路透新聞研究所 2026 年新聞、媒體與科技趨勢報告",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026",
+    "period": "2026 年 1 月，平台變動截至 2025 年 11 月",
+    "kind": "研究機構報告入口"
+  },
+  {
+    "id": "chartpg",
+    "title": "Press Gazette 同期報導，含 Chartbeat 原圖圖說與數字留存",
+    "url": "https://github.com/gtcode-dot-com/l/blob/2161fb979e86c10222ddf4dc5c9712e8e600723c/hugo-site/content/news/comp-journalism/google-traffic-dropped-by-a-third-in-2025-new-chartbeat-data-show/index.md",
+    "period": "2026 年 1 月 12 日",
+    "kind": "具名產業報導與原圖連結"
+  },
+  {
+    "id": "trfund",
+    "title": "《報導者》文章頁的贊助說明與付款入口原始碼",
+    "url": "https://github.com/twreporter/twreporter-npm-packages/blob/e1c7412f70f97da1a426261b65277db26fcbcfc0/packages/react-article-components/src/components/donation-box.js",
+    "period": "截至 2026 年 12 月 8 日可核版本",
+    "kind": "出版者第一手對營運模式的說明"
+  },
+  {
+    "id": "trimpact",
+    "title": "《報導者》2024 年影響力資料，路透台灣篇註 140 所引原件",
+    "url": "https://www.twreporter.org/a/impact-and-annual-report",
+    "period": "2024 年報告；2025 年路透台灣篇引述",
+    "kind": "基金會原件入口，數字由路透原報核對"
+  },
+  {
+    "id": "fundtab",
+    "title": "台灣資料整理者對《報導者》年度募款收入欄的抄錄",
+    "url": "https://github.com/frank890417/taiwan-md/blob/5c0f203b28670af11e4b175738372ebe54fc7c18/reports/research/2026-04/%E5%A0%B1%E5%B0%8E%E8%80%85.md",
+    "period": "2022–2025 年各年度",
+    "kind": "二手抄錄，會計科目與財報原表尚待覆核"
   }
 ]

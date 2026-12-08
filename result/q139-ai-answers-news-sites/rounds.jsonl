@@ -7,3 +7,7 @@
 {"question": "台灣媒體有可重算的按月站級資料嗎？", "finding": "逐月核同名 UDN 列、8 月網域、單位說明與原始列註記，1–8 月由 43.56 變 39.01，下降 10.45%，中間反彈。這是另一期間、另一指標，不能核算 2025 年自家頁覽。", "checked": ["udnseries", "udndoc", "idx"], "changed": true}
 {"question": "有台灣網站在同一月份分出自然搜尋與 AI 導流嗎？", "finding": "找到有網域註記的 Yahoo 奇摩股市 10 月 Similarweb 截圖，核對數值與渠道標籤的位置。全球所有裝置的自然搜尋 35.20%、生成式 AI 0.23%；沒有獨立的搜尋摘要曝光欄。", "checked": ["ych", "yctx"], "changed": true}
 {"question": "獨立問卷中的品牌變化方向是否一致，能補齊商業結果嗎？", "finding": "重讀兩年原報台灣品牌頁，比對四個線上品牌的每週觸及；三家比率上升，一家下降。跨年獨立樣本未提供同一人續用或同站收益。與外部造訪資料交叉核對，仍缺可識別的台灣站級 AI 收入損失。", "checked": ["d25", "d26", "udnseries", "ych"], "changed": false}
+{"question": "實驗結果原稿、附錄或另一份作者副本能否取得？", "finding": "按 SSRN 編號、作者、最終搜尋數與會議 PDF 檔名追原件，另查第二存放處。兩個原站拒絕連線，未讀到可覆核精確樣本流程的作者結果表；登錄設計與六月稿二手數字繼續分開。", "checked": ["ag", "regfile", "tse", "tseindex"], "changed": false}
+{"question": "台灣新聞機構是否只能靠付費新聞訂戶養活？", "finding": "查報導者出版者原始碼的贊助說明、路透台灣篇的年度捐款與民間年度募款表。可證實另一種經營模式，兩種金額欠調節項，不能當相同收入欄。", "checked": ["trfund", "trimpact", "d25", "fundtab"], "changed": true}
+{"question": "英國的 89% 與跨新聞站年度降幅量的是同一回事嗎？", "finding": "定位出版商提交監管機關的 PDF 及兩份圖表摘錄，重算英國兩類桌面搜尋點擊率相對差；另核 Chartbeat 跨站搜尋和探索的年度渠道變化，不以客戶整體前後變化辨認摘要因果。", "checked": ["dmg", "dmgfig", "dmgq", "chart", "chartpg"], "changed": true}
+{"question": "截至 12 月，台灣新聞站能從搜尋後台直接看什麼？", "finding": "取得 Google 6 月 3 日公告（含 8 月 31 日更新）和 12 月 1 日原文，確認站方已可見生成式點擊與點擊率、查詢群組另分批。檢索台灣新聞站發布的可配對收入檔未果，更新能追查的第一手報表與因果界線。", "checked": ["gcj", "gcjcopy", "gcd", "gcdcopy", "udnseries", "ych"], "changed": true}
