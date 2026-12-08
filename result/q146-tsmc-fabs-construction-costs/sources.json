@@ -1,0 +1,72 @@
+[
+  {
+    "id": "main",
+    "title": "主計總處營造工程物價指數 XML 資料網址",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/230553/pr0501a1m.xml",
+    "period": "110 年＝100",
+    "kind": "官方發布端點，本次直連受限；數值由下列兩份逐月存本核對"
+  },
+  {
+    "id": "xml",
+    "title": "全國及地方物價逐月表，逐列保留政府來源及擷取日期",
+    "url": "https://github.com/lijingchiu/SteelWeb/blob/f4f0fa27faa059a43ce874321797fb5df62c3745/data/materials.json",
+    "period": "本版擷取 2026-12-08；全國、雙北截至 2026-10",
+    "kind": "政府資料轉存，地方系列分別取自各市主計或開放資料"
+  },
+  {
+    "id": "csv",
+    "title": "主計總處 A030502015 統計庫逐月欄位，獨立轉存",
+    "url": "https://github.com/raei-2748/caplet-investment/blob/53a556324c6354bd262fa40c0f3567f880e6c94b/keel/final_report/research/cards/data/Q131_cci_parts_ntd_monthly.csv",
+    "period": "1991-01 至 2026-10",
+    "kind": "公開 CSV；核工資、總指數與材料，不把同一官方統計算兩項調查"
+  },
+  {
+    "id": "dev",
+    "title": "經濟日報，許崑泰談台北雙星可能延期",
+    "url": "https://udn.com/news/story/7240/9920081",
+    "period": "2026-12-04",
+    "kind": "來稿指向的採訪；直連受限；以新聞存檔比對歸言"
+  },
+  {
+    "id": "clip",
+    "title": "媒體索引留存許崑泰對完工時間的說法",
+    "url": "https://github.com/wenchiehlee-money/GoogleAlertManager/blob/3e949cc6a81e72b73b3097a0202a0ed1e31e2e09/data/alerts/2026-12-05/2330.json",
+    "period": "2026-12-05",
+    "kind": "新聞標題與摘要存檔，不能證明工期正式變更"
+  },
+  {
+    "id": "progress",
+    "title": "台北雙星公司開發進度頁",
+    "url": "https://www.taipeitwins.com/tw/developmentProgress",
+    "period": "2026-12-08 查核",
+    "kind": "公司頁此次未能取得正式修訂工期或用工清冊"
+  },
+  {
+    "id": "company",
+    "title": "台積電 2024 年報，廠區及環境工程文字存本",
+    "url": "https://github.com/sneha-afk/cse291a-proj/blob/61b72808365e178dd54242f88cee5359996ac340/dataset/tsmc/NYSE_TSM_2024.txt",
+    "period": "2024 年報",
+    "kind": "公司年報部分頁面文字轉存，核二十廠與二十二廠"
+  },
+  {
+    "id": "model",
+    "title": "公共工程採購契約範本第 5 條修正對照表，歷史原件",
+    "url": "https://github.com/lijingchiu/SteelWeb/blob/f4f0fa27faa059a43ce874321797fb5df62c3745/data/laws/reference-archive/02_行政規則與函釋/工程會政府公開資料目錄/工程採購契約範本(98_04_21修正) _ 修正明細對照(980421) _ 修正明細對照(970516) _ 修正明細對照(970415) _ 修正明細對照_2b7bba.txt",
+    "period": "民國 98 年（2009）範本檔案",
+    "kind": "工程會原表文字存本；說明機制，實際適用應看各案契約"
+  },
+  {
+    "id": "audit",
+    "title": "桃園市立美術館等公共工程的預算、流標及審核資料彙整",
+    "url": "https://github.com/raei-2748/caplet-investment/blob/53a556324c6354bd262fa40c0f3567f880e6c94b/keel/final_report/research/cards/Q145_taiwan_cultural_building_overruns.md",
+    "period": "引 2024 年度前後審核與個案歷程",
+    "kind": "二手資料，含審計部報告引文及原件連結"
+  },
+  {
+    "id": "ly",
+    "title": "立法院預算中心，近年公共工程推動之相關問題探討",
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56050&pid=252671",
+    "period": "2025 年 7 月",
+    "kind": "官方調查出處；本次未取得可重算的 2025／2027 年同口徑率"
+  }
+]

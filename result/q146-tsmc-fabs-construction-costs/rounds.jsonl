@@ -1,0 +1,4 @@
+{"question": "9 月工資近一成是否算得出？", "finding": "兩份同源月表逐格核對，8 月 8.12%、9 月 9.29%、10 月 7.70%。", "checked": ["main", "xml", "csv"], "changed": true}
+{"question": "材料和地方是否同步等幅上漲？", "finding": "機電、塑膠、水泥不同方向或幅度，雙北與全國總指數也不同。", "checked": ["xml", "csv"], "changed": true}
+{"question": "廠區與雙星能否連出轉工人數或延期歸因？", "finding": "年報證實廠區、採訪索引能證實發言，兩邊未提供分包商調度與正式工序。", "checked": ["company", "dev", "clip", "progress"], "changed": false}
+{"question": "買房者或納稅人必然全數負擔嗎？", "finding": "歷史工程契約範本含調價選項；桃園採購案例可見減項與預算等其他原因。未得同口徑的年度流標表。", "checked": ["model", "audit", "ly"], "changed": true}
