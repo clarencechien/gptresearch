@@ -4,3 +4,8 @@
 {"question": "2026 年是否有能覆寫原工程師計時的同口徑結果？", "finding": "核 METR 原始資料、2026 年 2 月全文和 11 月在 Anthropic 的另一設計，確認續批選擇偏差及信賴區間。", "checked": ["met", "ma", "upd", "nov"], "changed": true}
 {"question": "知識工作與腦電是否獨立測了持久能力？", "finding": "取得 CHI 第一作者 PDF 核 555／936 自報，並核作文試驗作者摘要中第四次完成者。", "checked": ["lee", "mit"], "changed": false}
 {"question": "台灣可找到真的要求解釋的課程，或導入後的撤機結果嗎？", "finding": "取得逢甲教師原始課程大綱，核對明文條款、口試與分數。分開已公布規則與尚未發生的評量；院所導入與法院提醒均不能替代成效。", "checked": ["tw", "edu", "hosp", "court"], "changed": true}
+{"question": "有超過一個月的實際追蹤嗎？", "finding": "依文獻索引取得巴西期刊全文，以方法、表 2 及圖 8 核對 45 天、43／42 回測者及 11 點差。沒有把示意圖的第零天當實測，也標明監考與工具控管層次。", "checked": ["br", "brdoi"], "changed": true}
+{"question": "允許用現成 ChatGPT 可能改善之後獨立表現嗎？", "finding": "核共同作者資料庫的美國工作論文。兩場實體監考，211 人參加第一場、204 人完成兩場，約一週後仍有 +5.1 點分派優勢。與巴西試驗的任務和時距分開。", "checked": ["usknow", "br"], "changed": true}
+{"question": "開發者的即時效率與學到的程式技能能分開測嗎？", "finding": "讀 Shen、Tamkin 原稿與機構發布原文；核實理解考禁用 AI、樣本與排除規則，並發現機構均分和工作論文原分換算不完全一致。", "checked": ["shpdf", "shweb", "prereg", "ma"], "changed": true}
+{"question": "台灣寫在規章中的無 AI 評量，有沒有實際施測結果？", "finding": "取得 Chung 等完整研究、考試附錄和分析表；核台北十校實施五個月後的現場閉卷考、三階段排除及兩種回歸的樣本和標準誤。控制組也使用 AI。", "checked": ["twexam", "tw"], "changed": true}
+{"question": "醫師當下獲得幫助，能不能當成停用後保有能力的反證？", "finding": "在 NLM 公開資料快照依 PMID 40816301 與 PMCID PMC11780016 定位兩筆原始作者摘要。波蘭觀察分子分母和區間確認；義大利胸片三種條件測輔助判讀，不是延遲撤除測驗。台灣院所或資料整理檔未補上相同比較。", "checked": ["nlmb", "nlmbcopy", "sav", "savcopy", "regsample", "hosp"], "changed": false}

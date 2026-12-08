@@ -187,5 +187,89 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/85bd4f4/inbox/q141-intellectual-debt.md",
     "period": "2026 年 12 月 7 日",
     "kind": "來稿待查主張"
+  },
+  {
+    "id": "br",
+    "title": "Barcaui，巴西大學生 45 天後的知識測驗，期刊全文與附表",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/Barcaui%20%282025%29%20-%20ChatGPT%20as%20Cognitive%20Crutch.pdf",
+    "period": "2025 年 1 月延遲測驗，2025 年期刊論文",
+    "kind": "期刊 PDF 公開存本，核表 2、方法及圖 8"
+  },
+  {
+    "id": "brdoi",
+    "title": "Barcaui，ChatGPT 作為認知支撐及知識保留",
+    "url": "https://doi.org/10.1016/j.ssaho.2025.102287",
+    "period": "2025 年期刊",
+    "kind": "出版者識別碼"
+  },
+  {
+    "id": "usknow",
+    "title": "Contractor 與 Reyes，生成式 AI 的學習效果，作者公開工作論文",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/Contractor%20%26%20Reyes%20%282026%29%20-%20AI%20Learning%20RCT.pdf",
+    "period": "PDF 內頁為 2026 年 7 月版",
+    "kind": "共同作者資料庫保存的原件，核監考流程、表格與估計"
+  },
+  {
+    "id": "twexam",
+    "title": "Chung 等，台灣十校 Python 課程個人化 AI 導師，原稿與補充資料",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/Chung%20et%20al%20%282025%29%20-%20Personalized%20AI%20Tutors%20via%20LLM-Guided%20RL.pdf",
+    "period": "2025 年 1–6 月授課及結業考，2026 年工作論文",
+    "kind": "完整研究與考試指示；圖 2、補充表 6"
+  },
+  {
+    "id": "shpdf",
+    "title": "Shen、Tamkin，AI 如何影響技能形成，實驗論文與附錄",
+    "url": "https://github.com/germanr/ai-skill-atlas/blob/04c521981463b6a1747f2c930dc2233551747d78/public/pdfs/Shen%20%26%20Tamkin%20%282026%29%20-%20How%20AI%20Impacts%20Skill%20Formation.pdf",
+    "period": "2026 年 1 月預印本",
+    "kind": "作者原稿存本，主實驗第 5.2 節、圖 6"
+  },
+  {
+    "id": "shweb",
+    "title": "Anthropic 發布 Shen、Tamkin 主實驗，附分組測驗均分的全文留存",
+    "url": "https://github.com/aiyinyuedejustin/ai-learning-playbook/blob/9023dc06b58116fae24ef8d69703436abc2f0c91/sources/raw/web/03-code/anthropic-research-ai-assistance-coding-skills.md",
+    "period": "2026 年 1 月",
+    "kind": "研究機構原文存檔，非第二個樣本"
+  },
+  {
+    "id": "prereg",
+    "title": "Shen、Tamkin 主實驗的事前登錄連結",
+    "url": "https://osf.io/w49e7",
+    "period": "2026 年論文所引",
+    "kind": "依論文腳註定位；未單獨驗證完整登錄歷史"
+  },
+  {
+    "id": "nlmb",
+    "title": "Budzyń 等，波蘭未輔助大腸鏡研究的 PubMed 作者結構摘要",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40816301/",
+    "period": "2021 年 9 月至 2022 年 3 月，2025 年發表",
+    "kind": "作者摘要，已由 NLM 資料快照核實原文"
+  },
+  {
+    "id": "nlmbcopy",
+    "title": "NLM PubMed 原始書目與摘要快照，資料列 PMID 40816301",
+    "url": "https://huggingface.co/datasets/haydn-jones/PubMed-Metadata/blob/7181e66c2473f42b4672a81b547214b9cffafa5f/data/train-00204-of-00212.parquet",
+    "period": "2025 年期刊論文之 NLM 資料",
+    "kind": "核對識別碼、DOI、完整作者摘要，含兩期臨床分子與分母"
+  },
+  {
+    "id": "sav",
+    "title": "Savardi 等，義大利放射科住院醫師於不同 AI 輔助條件下判讀胸片",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39881013/",
+    "period": "2025 年期刊論文",
+    "kind": "作者原始摘要，指定 PMID 及 DOI 檢索"
+  },
+  {
+    "id": "savcopy",
+    "title": "NLM PubMed 資料快照，Savardi 等作者摘要、PMCID 與 DOI",
+    "url": "https://huggingface.co/datasets/haydn-jones/PubMed-Metadata/blob/7181e66c2473f42b4672a81b547214b9cffafa5f/data/train-00183-of-00212.parquet",
+    "period": "2025 年期刊論文之 NLM 資料",
+    "kind": "核對 PMC11780016 資料列，屬不同任務與族群"
+  },
+  {
+    "id": "regsample",
+    "title": "臨床試驗公開整理檔，保留國家數及研究特徵",
+    "url": "https://huggingface.co/datasets/moncefem/clinical-trials-ai-2000-2025/blob/c89fd0bc402cea9b9c84d75d84e8e055d3a7a4e1/final_dataset.csv",
+    "period": "2000–2025 年收錄範圍",
+    "kind": "節錄編碼，不含具名國家或完整結果，不能用來排除台灣研究"
   }
 ]
