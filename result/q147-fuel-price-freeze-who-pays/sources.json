@@ -180,5 +180,33 @@
     "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/raw/3638.md",
     "period": "2008 年立院議事紀錄，述及民國 96 年 12 月",
     "kind": "國會公報存本，記載當年月檢討制度下的凍漲政策；非逐週價目表"
+  },
+  {
+    "id": "history",
+    "title": "中油歷史調價表，保留部分油品調價與空欄的兩頁合併存檔",
+    "url": "https://github.com/Wayne0104/cycu_ai2024/blob/701cc55c86a34c10c4c3bb90b50124998f39f18d/20240305/oil_prices.csv",
+    "period": "1999-01-06 至 2024-03-11",
+    "kind": "公開轉存 CSV，原始資料來自中油的現行及 2019 年以前兩頁；存表者非中油"
+  },
+  {
+    "id": "pullhistory",
+    "title": "歷史表轉存程式，列出中油兩個網址與欄位拼接程序",
+    "url": "https://github.com/Wayne0104/cycu_ai2024/blob/701cc55c86a34c10c4c3bb90b50124998f39f18d/20240305/11272012_2.py",
+    "period": "2024 年 3 月存本",
+    "kind": "取得官方資料表並串接前五欄的作者程式"
+  },
+  {
+    "id": "energyyear",
+    "title": "能源統計 9-01 國內能源價格（油品），含表註與中油來源",
+    "url": "https://github.com/thomasdalton9/Energy-public/blob/24f7e04b6856a59858fb7eb29b53e3d020503ff6/discovery_archive/results/taiwan/esist/9_1.json",
+    "period": "2007–2025 年底，本次對讀 2007–2023",
+    "kind": "能源統計表轉存；年資料採十二月底，並註明 2014 年柴油品規變更"
+  },
+  {
+    "id": "esgid",
+    "title": "綠色公民行動聯盟公開名單，台灣中油統編及公司代號",
+    "url": "https://github.com/gcaa-org-tw/carbon-watch/blob/6b5d180ae5d3e57dd9abd20af6afc22007fedacf/raw-data/排碳大戶表_Data.csv",
+    "period": "2024 年度企業資料",
+    "kind": "公開識別碼，便於再查交易所財務報告；本表沒有 2026 年補貼及增資付款欄"
   }
 ]

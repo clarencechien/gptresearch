@@ -7,3 +7,6 @@
 {"question": "更早的凍漲是否能按同一口徑計週？", "finding": "國會公報記載 2007 年底已有凍漲；當年月調機制不同，2019 年以前仍缺完整可比價表。", "checked": ["par08", "formula"], "changed": false}
 {"question": "獨立日價能否重現 88.42 及 91.54 兩桶價？", "finding": "五日各以 7:3 加權，得到 89.45、91.33，方向相同，數字與來稿不合。需當週中油報價來源與取樣日。", "checked": ["energy", "fetcher", "udn", "formula"], "changed": true}
 {"question": "牌價原檔或資本登記是否補足減稅與實際撥付？", "finding": "牌價原欄標含貨物稅、營業稅 5，但無扣稅前基價。國庫、公司實收與補貼未取得可勾稽兩端。", "checked": ["cpcraw", "tax", "dec", "budget", "plan"], "changed": false}
+{"question": "2008 年至 2018 年的四種牌價能重建嗎？", "finding": "找到中油歷史和近年兩頁的原欄轉存、擷取程式。逐品沿用生效日，2008 年八月恢復週調至 2018 年底，最長 49 日。", "checked": ["history", "pullhistory", "formula"], "changed": true}
+{"question": "如用制度與另一官方統計反查，最長紀錄仍成立嗎？", "finding": "月調時期有 208 個同價日；早期週調試辦最長 21 日。17 個年底與能源統計一致，另 272 個重疊觀測日對新版能源署序列全符。", "checked": ["energyyear", "history", "energy", "formula"], "changed": true}
+{"question": "公司識別與國庫端能證實 11 月追加預算已匯入嗎？", "finding": "以統編及公司代號追財報、實現數與收款；公司名單可定位企業，未取得兩端日期金額相符的付款文件。最新一週桶價與法定稅額的還原試算亦未取得。", "checked": ["esgid", "budget", "plan", "cpcraw"], "changed": false}
