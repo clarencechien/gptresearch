@@ -3,3 +3,7 @@
 {"question": "法定減稅能直接等於週報的零售效果嗎？", "finding": "行政院明列 3.415／1.995，週報列 3.7／2.1；汽油按單純加稅換算仍有差。", "checked": ["tax", "dec"], "changed": true}
 {"question": "立院通過了什麼，期限和金額如何？", "finding": "補貼與增資均通過；院會另有到 2028 年 1 月底的主決議，與當週定價不同。", "checked": ["budget", "floor", "plan"], "changed": true}
 {"question": "長期累虧、吸收及實際撥款能否對帳？", "finding": "10 月公聽會核得 6,740 億與 910 億的分別定義，不支持確定起算年。查無可核支付日、金額與年終決算。", "checked": ["loss", "plan", "budget", "dec"], "changed": false}
+{"question": "從多年同口徑週價看，連十二次排名第幾？", "finding": "重算能源署 415 筆日期，四價同時相同的七日比較最多 12 次、其次 11 次；中油原始牌價另核對最後一週。", "checked": ["energy", "fetcher", "cpcraw"], "changed": true}
+{"question": "更早的凍漲是否能按同一口徑計週？", "finding": "國會公報記載 2007 年底已有凍漲；當年月調機制不同，2019 年以前仍缺完整可比價表。", "checked": ["par08", "formula"], "changed": false}
+{"question": "獨立日價能否重現 88.42 及 91.54 兩桶價？", "finding": "五日各以 7:3 加權，得到 89.45、91.33，方向相同，數字與來稿不合。需當週中油報價來源與取樣日。", "checked": ["energy", "fetcher", "udn", "formula"], "changed": true}
+{"question": "牌價原檔或資本登記是否補足減稅與實際撥付？", "finding": "牌價原欄標含貨物稅、營業稅 5，但無扣稅前基價。國庫、公司實收與補貼未取得可勾稽兩端。", "checked": ["cpcraw", "tax", "dec", "budget", "plan"], "changed": false}

@@ -152,5 +152,33 @@
     "url": "https://www.cna.com.tw/news/ahel/202612050177.aspx",
     "period": "2026-12-07 起一週",
     "kind": "讀到中央社保留全文，文首附原文網址；轉述中油公告"
+  },
+  {
+    "id": "energy",
+    "title": "能源署油價資訊管理與分析系統，2019–2026 零售序列與 2026 年底原油日價轉存",
+    "url": "https://github.com/stwater20/oil-price-predictor/blob/a8b675cc0f4ca974b78f36d67f1ef0b05d0181ea/data.json",
+    "period": "2019-01-07 至 2026-12-07，此版 12 月 7 日產生",
+    "kind": "取能源署資料的第三方 JSON；只用逐期實際零售及原油行情，未引用網站預測"
+  },
+  {
+    "id": "fetcher",
+    "title": "能源署零售欄位、日期、原油品別的下載與編碼程式",
+    "url": "https://github.com/stwater20/oil-price-predictor/blob/a8b675cc0f4ca974b78f36d67f1ef0b05d0181ea/fetch-data.mjs",
+    "period": "固定版本，2026-12-07 資料",
+    "kind": "公開程式可核來源端點、價格乘十存成整數及日期；預測參數非中油官方公式"
+  },
+  {
+    "id": "cpcraw",
+    "title": "台灣中油 12 月 7 日生效的參考牌價，開放資料原欄位轉存",
+    "url": "https://github.com/research1power-collab/oil-price-observatory/blob/12742aaad85b2f4f342f2e73511bff60e1433e49/state/raw/cpc_retail.json",
+    "period": "牌價生效日期 1151207",
+    "kind": "含產品、元／公升、牌價、營業稅欄及「貨物稅內含」欄"
+  },
+  {
+    "id": "par08",
+    "title": "立法院公報，關於 2007 年底油價凍漲的提案文字",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/raw/3638.md",
+    "period": "2008 年立院議事紀錄，述及民國 96 年 12 月",
+    "kind": "國會公報存本，記載當年月檢討制度下的凍漲政策；非逐週價目表"
   }
 ]
