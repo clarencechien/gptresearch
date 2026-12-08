@@ -2,3 +2,7 @@
 {"question": "材料和地方是否同步等幅上漲？", "finding": "機電、塑膠、水泥不同方向或幅度，雙北與全國總指數也不同。", "checked": ["xml", "csv"], "changed": true}
 {"question": "廠區與雙星能否連出轉工人數或延期歸因？", "finding": "年報證實廠區、採訪索引能證實發言，兩邊未提供分包商調度與正式工序。", "checked": ["company", "dev", "clip", "progress"], "changed": false}
 {"question": "買房者或納稅人必然全數負擔嗎？", "finding": "歷史工程契約範本含調價選項；桃園採購案例可見減項與預算等其他原因。未得同口徑的年度流標表。", "checked": ["model", "audit", "ly"], "changed": true}
+{"question": "具名捷運區段標是否量得同案超支？", "finding": "北環資料列和南環承攬公告有金額與日期；區段、年度及工項不同，不能相減。", "checked": ["north", "south"], "changed": true}
+{"question": "能否從流標追到資金來源與實際通車？", "finding": "臨安橋同案核到兩次流標、重招 4.55 億、中央全額補助約 5 億及主橋先通車，後續道路另有公告。", "checked": ["tn21", "tn25", "tnjun"], "changed": true}
+{"question": "是否有可辨別的非建廠變更原因？", "finding": "佳里第二活動中心因基地高程、基礎與文化遺址等變更工法，市府具體列 1,200 萬元及簽准日。", "checked": ["tnhall"], "changed": true}
+{"question": "承攬商人數能否當作其他工地失去的人數？", "finding": "台積公司揭露每日 50,567 人，涵蓋多個地區與既有及新建工地，沒有分包商來源或未建廠對照。", "checked": ["gate", "tn21"], "changed": false}

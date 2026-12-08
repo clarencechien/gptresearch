@@ -68,5 +68,54 @@
     "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56050&pid=252671",
     "period": "2025 年 7 月",
     "kind": "官方調查出處；本次未取得可重算的 2025／2027 年同口徑率"
+  },
+  {
+    "id": "tn21",
+    "title": "臺南市政府，臨安橋兩次流標與重招金額",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2021/07/2021-07-19_7785331.json",
+    "period": "2021-07-19",
+    "kind": "新聞及國際關係處正式回應，保留市府原文與網址"
+  },
+  {
+    "id": "tn25",
+    "title": "臺南市政府，台 17 線臨安橋主橋通車與中央補助",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2025/01/2025-01-24_8719168.json",
+    "period": "2025-01-24",
+    "kind": "市府新聞稿全文存本；說明橋體、剩餘工序與補助者"
+  },
+  {
+    "id": "tnjun",
+    "title": "臺南市工務局，臨安橋周邊配合道路銜接工程",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2025/06/2025-06-13_8748509.json",
+    "period": "新聞稿 2025-06-12，公布頁 06-13",
+    "kind": "市府工務局施工交維公告全文存本，非驗收單"
+  },
+  {
+    "id": "tnhall",
+    "title": "臺南市政府，佳里第二活動中心變更工法與經費",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2023/10/2023-10-26_8598423.json",
+    "period": "2023-10-26，10-13 簽准",
+    "kind": "市府民政局具名說明，保留原頁網址"
+  },
+  {
+    "id": "gate",
+    "title": "台積公司 2023 年永續報告書，承攬商入廠與統計範圍",
+    "url": "https://github.com/yaowen225/esg_compliance_multi-agent/blob/0422c9d020bcac03da97112c692f6a1a1170c6c4/data/report_md/2023年永續報告書(中)台積電2330_203, 303, 403.md",
+    "period": "民國 112 年，職安管理段及註 5、6",
+    "kind": "公司原報告節錄文字存本；含台灣及境外指定廠區"
+  },
+  {
+    "id": "north",
+    "title": "皇昌營造得標資料彙整，北環段 Y20–Y23 土建及水電環控工程",
+    "url": "https://github.com/fhopecc/fhopecc.github.io/blob/78ed51390c2cc8d29db1a7d9661f8bfc4453870b/gov_buy/2543.html",
+    "period": "2022-12-28 資料列；2023-07-09 更新",
+    "kind": "公開採購決標資料轉存，非估驗付款清冊"
+  },
+  {
+    "id": "south",
+    "title": "欣陸投控談大陸工程承攬台北捷運南環段 CF670，具名報導存本",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2024-12-25.csv",
+    "period": "2024-12-25 企業說明",
+    "kind": "媒體轉述公司，具含稅金額、履約期限與範圍"
   }
 ]
