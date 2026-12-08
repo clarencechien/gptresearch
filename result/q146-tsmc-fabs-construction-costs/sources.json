@@ -117,5 +117,54 @@
     "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2024-12-25.csv",
     "period": "2024-12-25 企業說明",
     "kind": "媒體轉述公司，具含稅金額、履約期限與範圍"
+  },
+  {
+    "id": "march",
+    "title": "臺南市工務局，臨安橋三月公開招標公告",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2021/03/2021-03-26_7753906.json",
+    "period": "2021-03-29",
+    "kind": "機關公告或議會議案原文公開轉存，內有原機關欄位"
+  },
+  {
+    "id": "july",
+    "title": "臺南市工務局，臨安橋七月公開招標公告",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2021/07/2021-07-01_7781583.json",
+    "period": "2021-07-02",
+    "kind": "機關公告或議會議案原文公開轉存，內有原機關欄位"
+  },
+  {
+    "id": "sept",
+    "title": "臺南市工務局，臨安橋九月公開招標公告",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2021/09/2021-09-10_7798540.json",
+    "period": "2021-09-11",
+    "kind": "機關公告或議會議案原文公開轉存，內有原機關欄位"
+  },
+  {
+    "id": "award22",
+    "title": "臺南市工務局，臨安橋 11100304 決標公告",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/24888586444202fbec0f437429d96f93c497ccb3/docs/data/2022/02/2022-02-16_7872937.json",
+    "period": "2022-02-15 決標、02-17 公告",
+    "kind": "機關公告或議會議案原文公開轉存，內有原機關欄位"
+  },
+  {
+    "id": "light",
+    "title": "臺南市議會工務類提案 113，便橋照明及市府辦理情形",
+    "url": "https://github.com/kiang/tncc/blob/2ec1df2f320c3b02d187513632f50211889fa7be/motions/4/case_d4de4dfc-785b-449c-b635-7ada1579133c.json",
+    "period": "2024-06-20 市府書面答覆",
+    "kind": "機關公告或議會議案原文公開轉存，內有原機關欄位"
+  },
+  {
+    "id": "siteapr",
+    "title": "中央社，北捷局與桃捷說明機捷 A1 站開挖區積水事件",
+    "url": "https://github.com/agora0/2604/blob/79c036a4ff477d5db3acec2f59385a676ea3c826/_posts/2026-04-03-CNA-台北雙子星工程積水-機捷台北車站b1漏水緊急處理.html",
+    "period": "2026-04-03",
+    "kind": "通訊社現場報導存本，兩機關說明各自負責部分"
+  },
+  {
+    "id": "milestone",
+    "title": "台北雙星新建典禮及 C1 棟鋼構進度的逐句引文與原出處",
+    "url": "https://github.com/frank890417/taiwan-md/blob/f395b38a0831498e51cec1b7a8b11eac4cd80c28/reports/factcheck/2026-11/pr1972-台灣鐵路地下化.md",
+    "period": "2022-11-11 典禮；2026 年 7 月中旬鋼構、11 月查核存本",
+    "kind": "二手引文；鋼構 40 樓來自房地產媒體轉述公告，未讀到施工日誌"
   }
 ]

@@ -6,3 +6,6 @@
 {"question": "能否從流標追到資金來源與實際通車？", "finding": "臨安橋同案核到兩次流標、重招 4.55 億、中央全額補助約 5 億及主橋先通車，後續道路另有公告。", "checked": ["tn21", "tn25", "tnjun"], "changed": true}
 {"question": "是否有可辨別的非建廠變更原因？", "finding": "佳里第二活動中心因基地高程、基礎與文化遺址等變更工法，市府具體列 1,200 萬元及簽准日。", "checked": ["tnhall"], "changed": true}
 {"question": "承攬商人數能否當作其他工地失去的人數？", "finding": "台積公司揭露每日 50,567 人，涵蓋多個地區與既有及新建工地，沒有分包商來源或未建廠對照。", "checked": ["gate", "tn21"], "changed": false}
+{"question": "C1/D1 已發生哪些可定位的工地事件？", "finding": "兩機關說明四月開挖區漏水、列車正常；七月 C1 鋼構至 40 樓僅可核至具出處引文。未取得全案正式展延文件。", "checked": ["siteapr", "milestone"], "changed": true}
+{"question": "可否重算同案、同欄位的公共工程調價？", "finding": "三份市府原公告案號及期限一致，3 月至 9 月預算增加 111,870,744 元，32.98%。未列新增部分的完整數量與單價分解。", "checked": ["march", "july", "sept"], "changed": true}
+{"question": "最後由誰得標，預算與實付差多少？", "finding": "決標 4.511 億、僅一廠投標；物調欄有條件，未見觸發後的付款。2024 年議會回文證實便橋照明完成，未列增付金額。", "checked": ["award22", "light", "tn25"], "changed": false}
