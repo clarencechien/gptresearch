@@ -1,0 +1,191 @@
+[
+  {
+    "id": "b",
+    "title": "Bastani 等，高中數學與生成式 AI 的班級實驗",
+    "url": "https://doi.org/10.1073/pnas.2422633122",
+    "period": "2025 年 PNAS 論文",
+    "kind": "同行審查；核對作者公開的資料與分析"
+  },
+  {
+    "id": "bd",
+    "title": "Bastani 作者的逐學生、逐課次成績資料",
+    "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/final_data.csv",
+    "period": "2025 年論文分享資料",
+    "kind": "作者原始分析表"
+  },
+  {
+    "id": "bc",
+    "title": "作者主分析，見最前面的兩條按原分派回歸",
+    "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/main_analysis.R",
+    "period": "2025 年論文分享程式",
+    "kind": "作者分析程式"
+  },
+  {
+    "id": "bud",
+    "title": "Budzyń 等，波蘭四中心回溯研究",
+    "url": "https://doi.org/10.1016/S2468-1253(25)00133-5",
+    "period": "2021 年 9 月至 2022 年 3 月；2025 年發表",
+    "kind": "期刊原件入口；本次未直接取回全文"
+  },
+  {
+    "id": "bt",
+    "title": "臨床資料與限制的公開讀稿，附分子與分母",
+    "url": "https://github.com/jmeier1963/omegawiki-insilico-socialscience/blob/ee96655c15c52b4433efbc9fc0e2e207c96ba251/wiki/papers/endoscopist-deskilling-risk-after-exposure-artificial.md",
+    "period": "2025 年論文，2026 年留存",
+    "kind": "二手原文閱讀筆記，與其他帳冊交叉核對"
+  },
+  {
+    "id": "audit",
+    "title": "臨床論文、作者手稿與期刊更正的具體文件帳冊",
+    "url": "https://github.com/fju7/parity-poc/blob/04bdc54e2276b1103ad941167027b762570f6066/issues/WHU-003-deskilling/sources.json",
+    "period": "2025 年 9 月更正；2026 年資料帳冊",
+    "kind": "公開讀稿與文件來源記錄"
+  },
+  {
+    "id": "corr",
+    "title": "期刊對 Budzyń 等附表所發更正",
+    "url": "https://doi.org/10.1016/S2468-1253(25)00294-8",
+    "period": "2025 年 9 月 11 日",
+    "kind": "期刊更正，內容由文件帳冊交叉核對"
+  },
+  {
+    "id": "met",
+    "title": "METR 作者的開發者實驗、公開分析說明",
+    "url": "https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/7ff2d7670235f531dff77eff58355bd77392f396/README.md",
+    "period": "2025 年 2–6 月工具，7 月發表",
+    "kind": "作者資料與分析"
+  },
+  {
+    "id": "ma",
+    "title": "METR 原始論文摘要留存",
+    "url": "https://huggingface.co/papers/2507.09089",
+    "period": "2025 年 7 月",
+    "kind": "作者摘要"
+  },
+  {
+    "id": "upd",
+    "title": "METR 說明生產力研究變更設計，附前後兩批估計之全文留存",
+    "url": "https://github.com/rjanardan/knowledge-bundles/blob/6565fa7f99ff26d360c358836aa400cb716b7d2e/future-of-software-dev/references/captures/metr-org-blog-2026-02-24-uplift-update.txt",
+    "period": "2026 年 2 月 24 日",
+    "kind": "研究機構原文留存"
+  },
+  {
+    "id": "nov",
+    "title": "METR 對 Anthropic 研發加速的獨立評估原文留存",
+    "url": "https://github.com/Lens-Academy/lens-edu-production/blob/d578e98345f5190da37de194f3687a67850070a9/articles/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026.md",
+    "period": "評估 2026 年 10 月，11 月 5 日發表",
+    "kind": "研究機構原文留存；機構與工作不同"
+  },
+  {
+    "id": "lee",
+    "title": "Lee 等，知識工作者自評批判思考，第一作者保存的 CHI 全文",
+    "url": "https://github.com/hankhplee/hankhplee.github.io/blob/8eb3c9f1aa5f6dcc1bcdcd1d4cd85a949338af47/papers/genai_critical_thinking.pdf",
+    "period": "2025 年 CHI",
+    "kind": "作者原始 PDF，方法與表格"
+  },
+  {
+    "id": "mit",
+    "title": "Kosmyna 等，輔助作文時腦電與回憶變化，作者摘要",
+    "url": "https://huggingface.co/papers/2506.08872",
+    "period": "2025 年 6 月預印本",
+    "kind": "作者原始摘要留存，非期刊定論"
+  },
+  {
+    "id": "liu",
+    "title": "Liu 等，AI 協助後的堅持與獨立表現，作者摘要",
+    "url": "https://huggingface.co/papers/2604.04721",
+    "period": "2026 年預印本",
+    "kind": "獨立研究團隊，隨機實驗摘要"
+  },
+  {
+    "id": "no",
+    "title": "James O’Sullivan〈生成式 AI 之後的智識債〉",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "period": "2026 年 12 月初",
+    "kind": "評論原站入口"
+  },
+  {
+    "id": "nof",
+    "title": "O’Sullivan 文章全文的同期公開留存",
+    "url": "https://github.com/kevinfd/ai-news-discourse/blob/10cac2d33709b26f83a79919364467eccb653da5/articles/2026/12/04/Intellectual%20Debt%20After%20Generative%20AI%20%5B25e8d717%5D.md",
+    "period": "2026 年 12 月 4 日已收錄",
+    "kind": "全文存檔，收錄日不等於原站刊出時間"
+  },
+  {
+    "id": "ward",
+    "title": "Ward Cunningham，WyCash 投資組合管理系統",
+    "url": "https://doi.org/10.1145/157709.157715",
+    "period": "1992 年",
+    "kind": "會議文獻，原句及書目另見公開留存"
+  },
+  {
+    "id": "wardq",
+    "title": "WyCash 報告與作者其後說明的書目與引句",
+    "url": "https://github.com/haydenbleasel/ultracite/blob/3005ae545f33ee7431d6d54524a420ee38eb433f/research/bibliography/todo-comments.md",
+    "period": "1992 年原文、2009 年作者說明",
+    "kind": "書目及原文引句留存"
+  },
+  {
+    "id": "zit",
+    "title": "Jonathan Zittrain，〈自動化思考的隱藏成本〉",
+    "url": "https://www.newyorker.com/tech/annals-of-technology/the-hidden-costs-of-automated-thinking",
+    "period": "2019 年",
+    "kind": "署名評論，核對同期引用"
+  },
+  {
+    "id": "zitq",
+    "title": "Zittrain 原文摘引與連結",
+    "url": "https://github.com/gbrettmiller/gbrettmiller.blog/blob/0f8b99a4969092406118da24c1cc6c5b7e5a1f12/_posts/2019/2019-08-04-the-hidden-costs-of-automated-thinking.md",
+    "period": "2019 年 8 月 4 日摘引",
+    "kind": "同期原文留存"
+  },
+  {
+    "id": "comp",
+    "title": "Addy Osmani 的工程設計說明對理解債的用法",
+    "url": "https://github.com/addyosmani/factory/blob/8af116567166a0a16588b7ab1b9934ece0b775bc/ARCHITECTURE.md",
+    "period": "截至 2026 年 12 月所見版本",
+    "kind": "作者實例，未確定詞源首創"
+  },
+  {
+    "id": "tw",
+    "title": "逢甲大學郭士煒〈資料科學實務〉課程大綱與 AI 使用規則",
+    "url": "https://github.com/swguo/swguo.github.io/blob/0a37df830c1ee1b7d8c635777f7daea7c3ee8651/course/1151/DS.html",
+    "period": "115 學年度第 1 學期",
+    "kind": "授課教師公開原件"
+  },
+  {
+    "id": "edu",
+    "title": "臺灣學術倫理教育資源中心教學與研究專題",
+    "url": "https://ethics.moe.edu.tw/packagepost/detail/5/",
+    "period": "截至 2026 年 12 月所查",
+    "kind": "官方資源入口，未取回全國強制口試規定"
+  },
+  {
+    "id": "hosp",
+    "title": "華碩稱 EndoAim 導入國內醫療院所的具名同期報導留存",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2023-03-24.csv",
+    "period": "2023 年 3 月 24 日",
+    "kind": "鉅亨網轉述廠商，非醫院撤機成效研究"
+  },
+  {
+    "id": "php",
+    "title": "PHP Foundation 說明 2024 年稽核與 2026 年修正",
+    "url": "https://github.com/ThePHPF/thephp.foundation/blob/4128f22e51385bb8ec282e62f2f6b4c7bbcabde7/source/_posts/2026-10-21-todays-php-security-release-and-how-were-strengthening-php-security.md",
+    "period": "2026 年 10 月 21 日",
+    "kind": "基金會第一手時序說明"
+  },
+  {
+    "id": "court",
+    "title": "桃園地院 115 年度訴字第 867 號民事判決",
+    "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TYDV%2C115%2C%E8%A8%B4%2C867%2C20260724%2C1",
+    "period": "2026 年 7 月 24 日",
+    "kind": "法院原件，參照本庫 Q05 已查判決"
+  },
+  {
+    "id": "in",
+    "title": "Q141 原來稿與待查引文",
+    "url": "https://github.com/clarencechien/gptresearch/blob/85bd4f4/inbox/q141-intellectual-debt.md",
+    "period": "2026 年 12 月 7 日",
+    "kind": "來稿待查主張"
+  }
+]

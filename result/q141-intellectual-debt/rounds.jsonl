@@ -1,0 +1,6 @@
+{"question": "評論到底是哪一篇，概念是否等於能力指標？", "finding": "核全文的同期留存、Zittrain 同期摘引、Cunningham 會議書目與工程文件用法，分開評論、術語與測量。", "checked": ["nof", "zitq", "wardq", "comp"], "changed": true}
+{"question": "一般組與提示組的分母和絕對成績差多少？", "finding": "讀作者主分析程式並重跑兩條主要回歸，依對照均分換算相對值；比較另一個短時停用的隨機實驗。", "checked": ["b", "bd", "bc", "liu"], "changed": true}
+{"question": "臨床偵測率的分母及更正改了什麼？", "finding": "循 DOI、醫學資料庫與作者手稿線索查找，以可讀文件帳冊和逐期分子分母重算。將分期觀察的差距與無法識別的個人因果分開。", "checked": ["bud", "bt", "audit", "corr"], "changed": true}
+{"question": "2026 年是否有能覆寫原工程師計時的同口徑結果？", "finding": "核 METR 原始資料、2026 年 2 月全文和 11 月在 Anthropic 的另一設計，確認續批選擇偏差及信賴區間。", "checked": ["met", "ma", "upd", "nov"], "changed": true}
+{"question": "知識工作與腦電是否獨立測了持久能力？", "finding": "取得 CHI 第一作者 PDF 核 555／936 自報，並核作文試驗作者摘要中第四次完成者。", "checked": ["lee", "mit"], "changed": false}
+{"question": "台灣可找到真的要求解釋的課程，或導入後的撤機結果嗎？", "finding": "取得逢甲教師原始課程大綱，核對明文條款、口試與分數。分開已公布規則與尚未發生的評量；院所導入與法院提醒均不能替代成效。", "checked": ["tw", "edu", "hosp", "court"], "changed": true}
