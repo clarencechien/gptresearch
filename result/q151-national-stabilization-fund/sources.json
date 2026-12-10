@@ -124,5 +124,61 @@
     "url": "https://ndltd.ncl.edu.tw/",
     "period": "截至 2026-12-10",
     "kind": "循來稿線索查詢，原站此次連線受限，未取得三篇方法全文"
+  },
+  {
+    "id": "audit03",
+    "title": "立法院第五屆第四會期第五次院會，蘇振平審計長答覆錢林慧君委員",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/raw/3316.md",
+    "period": "2003-10-14；含 2002 年度與年底數",
+    "kind": "立法院公報逐字稿公開存本，審計長親述可取得的資料"
+  },
+  {
+    "id": "oct12",
+    "title": "立法院財政委員會，張盛和財政部長答覆歐債任務尚餘持股",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/2/FIN/7.md",
+    "period": "2012-10-24",
+    "kind": "立法院公報逐字稿；確認剩餘存量，未標成本或市值"
+  },
+  {
+    "id": "euro",
+    "title": "黃悅嬌報導，國安基金第四季例會通過財報並公布第五次釋股結果",
+    "url": "https://github.com/aRthur08701244/Intern-in-CTBC/blob/258f42aa4502b458b11fcb96f875cdd80266df3f/AI_Investment/OpenIEStanza_EventEmbedding/input/EB_EventExtraction2/20131_2.csv",
+    "period": "2013-01-15 新聞資料列 20130115_154，結算至 2012-11-15",
+    "kind": "當期署名報導全文，明引行政院國家金融安定基金公告；非原始試算表"
+  },
+  {
+    "id": "euroalt",
+    "title": "同期報導〈國安基金持股全出清 獲利逾35億〉全文存本",
+    "url": "https://github.com/aRthur08701244/Intern-in-CTBC/blob/258f42aa4502b458b11fcb96f875cdd80266df3f/AI_Investment/OpenIEStanza_EventEmbedding/input/EB_EventExtraction2/20131_1.csv",
+    "period": "2013-01-15 新聞資料列 20130115_4",
+    "kind": "同日另一篇新聞，亦顯示市場漲幅易被誤寫為基金報酬"
+  },
+  {
+    "id": "oldpx",
+    "title": "台灣加權價格指數收盤歷史轉存，含資料提供者與標的代號",
+    "url": "https://github.com/nevervans/Indices-Tracker/blob/36eeb51257815df1d434e3547b1df59d5b47d9cc/history/taiex_taiwan__pri.csv",
+    "period": "2011-12-20、2012-04-20、2012-11-15",
+    "kind": "來源標示 Yahoo ^TWII；按交易日，以價格指數重算"
+  },
+  {
+    "id": "review",
+    "title": "財政部次長吳當傑談基金是否啟動，並回顧當時五次事件的報導",
+    "url": "https://github.com/aRthur08701244/Intern-in-CTBC/blob/258f42aa4502b458b11fcb96f875cdd80266df3f/AI_Investment/OpenIEStanza_EventEmbedding/input/EB_EventExtraction2/20158_19.csv",
+    "period": "2015-08-24 資料列 20150824_1882",
+    "kind": "歷史新聞全文轉存，未附每次損益"
+  },
+  {
+    "id": "novsync",
+    "title": "11 月 21 日基金進場說明與限空措施的同日新聞留存",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-11-21#yf.json",
+    "period": "2026-11-21",
+    "kind": "具名媒體索引、報導段落與來源連結；無基金借款分項"
+  },
+  {
+    "id": "newtw",
+    "title": "證交所 11 月 21 日擴大價格限制公告",
+    "url": "https://twse-regulation.twse.com.tw/tw/int/DAT01.aspx?FLCODE=FE402062",
+    "period": "2026-11-21 公告，11-23 起",
+    "kind": "本專案先前核讀的證交所原公告，本批另核當時報導"
   }
 ]

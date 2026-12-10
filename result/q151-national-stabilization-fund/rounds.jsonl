@@ -3,3 +3,7 @@
 {"question": "近四次有沒有出清後的金額、股息和費用？", "finding": "核讀第六至九次的具名報導與歷史期中披露，取得同口徑本金和淨利。第八次的第三季資料與最後結果可分開。", "checked": ["six", "seven", "q8", "eight", "nine"], "changed": true}
 {"question": "第十次有官方執行證據或已揭露的總金額嗎？", "finding": "比對財政部過去已核讀的三份公告、來稿媒體估計與出借方的資料入口；確認執行與分點歸戶證據層級不同。", "checked": ["mof", "enter", "fund", "est", "law"], "changed": false}
 {"question": "同期間市場在台灣和海外各自怎麼走？能否排除其他解釋？", "finding": "以兩份日期行情檔重算 12 月 7 日與期間表現，並檢查 2025 年關稅同日變動及論文路徑。找到替代解釋，仍無可靠反事實。", "checked": ["prices", "global", "tariff", "ndl", "nine"], "changed": true}
+{"question": "早期兩次是否有主管機關或審計首長核過的逐次損益？", "finding": "調閱多份歷史院會。審計長 2003 年親述 2002 年底投資 1,862 億，帳上累虧約 400 億，並說明只有總數，未獲逐筆。年度出售利益另為 78 億。", "checked": ["audit03", "hist", "audit", "review"], "changed": true}
+{"question": "能否取得第五次出清後的本金及收益率？", "finding": "核對 2012 年 10 月部長答詢與 2013 年 1 月的第四季例會報導。找到淨利約 35 億、收益率 8.14%，釐清 424 億為扣股息後成本。", "checked": ["oct12", "euro", "euroalt"], "changed": true}
+{"question": "第五次同期新聞的 12.7% 能否從大盤重算？", "finding": "逐日收盤相除得 12.67%，吻合大盤而非基金收益。仍缺前四次完整結算，不能推估九次合計金額。", "checked": ["oldpx", "euro", "euroalt", "audit03"], "changed": true}
+{"question": "第十次有新下單或基金借款原帳嗎？是否有同時政策？", "finding": "查國庫署、審計部、財政部與 12 月報導，無可核基金借款分項；另查 11 月 21 日公告存檔及同期新聞，確認另一項放空措施有不同生效日。", "checked": ["novsync", "newtw", "enter", "law", "prev"], "changed": false}
