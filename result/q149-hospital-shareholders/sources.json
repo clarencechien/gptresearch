@@ -1,0 +1,93 @@
+[
+  {
+    "id": "med",
+    "title": "《醫療法》全文、總統令與修法沿革",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/L0020021.json",
+    "period": "2026-09-23 公布版本",
+    "kind": "全國法規資料庫逐條轉存；核第 5、21、22、49、50、53、123 條"
+  },
+  {
+    "id": "std",
+    "title": "《中央法規標準法》第 13 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/A0030133.json",
+    "period": "核對至 2026-12-10",
+    "kind": "法律原文，公布施行與生效的計算"
+  },
+  {
+    "id": "ins",
+    "title": "《保險法》第 146 條及相關資金運用條文",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/G0390002.json",
+    "period": "2025-06-18 修正版本",
+    "kind": "法律原文；須另辨個案適用的資金運用類別"
+  },
+  {
+    "id": "moh",
+    "title": "衛福部，立法院三讀通過醫療法修正案",
+    "url": "https://www.mohw.gov.tw/cp-16-87578-1.html",
+    "period": "2026-08-25",
+    "kind": "來稿引述的機關新聞稿，原頁直連受限；其後公布內容以法律原文核對"
+  },
+  {
+    "id": "plan",
+    "title": "經濟日報，部長談法人入股醫療社團的時程",
+    "url": "https://udn.com/news/story/7238/9925864",
+    "period": "2026-12-08",
+    "kind": "來稿所引具名報導；本次未能直接取回，時程僅作受訪預估"
+  },
+  {
+    "id": "us",
+    "title": "Kannan、Bruch、Song，美國私募收購醫院與病人不良事件",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38147093/",
+    "period": "2009–2019 年美國 Medicare 住院",
+    "kind": "JAMA 2023 作者原摘要，由 PubMed Metadata 存檔依 PMID 核全文數字"
+  },
+  {
+    "id": "jo",
+    "title": "Joynt 等，美國醫院改為營利與臨床、財務結果",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25335146/",
+    "period": "2003–2010 年轉型；觀察前後各兩年",
+    "kind": "JAMA 2014 作者原摘要，依 DOI 從 PubMed 存檔取回"
+  },
+  {
+    "id": "pm",
+    "title": "PubMed 作者摘要公開存檔",
+    "url": "https://huggingface.co/datasets/haydn-jones/PubMed-Metadata",
+    "period": "兩篇原論文出版於 2014、2023 年",
+    "kind": "以 PMID 38147093 及 DOI 10.1001/jama.2014.13336 定位原始摘要欄"
+  },
+  {
+    "id": "meta",
+    "title": "Devereaux 等 2002 年營利與非營利醫院死亡率統合分析資料索引",
+    "url": "https://github.com/ARWTucker13/hs-site/blob/ad6a9eaf8de837f540a269d3c638f48dbcfec314/data/literature.json",
+    "period": "2002 年發表，15 項觀察研究",
+    "kind": "研究資料庫二手摘要；不可解讀為改革後新增的風險"
+  },
+  {
+    "id": "cen",
+    "title": "健保署特約醫學中心原始名冊存本",
+    "url": "https://github.com/Gray-Tu/tw_hospital_map/blob/176342a4e79cfa86ba0862c4ae56f7ed018cb6b8/data/raw/nhi_medical_center.csv",
+    "period": "2026-09-01 存本（非許可生效日）",
+    "kind": "逐筆院所代碼；政府資料集 39280"
+  },
+  {
+    "id": "reg",
+    "title": "健保署特約區域醫院原始名冊存本",
+    "url": "https://github.com/Gray-Tu/tw_hospital_map/blob/176342a4e79cfa86ba0862c4ae56f7ed018cb6b8/data/raw/nhi_regional.csv",
+    "period": "2026-09-01 存本（非許可生效日）",
+    "kind": "逐筆院所代碼；政府資料集 39281"
+  },
+  {
+    "id": "dis",
+    "title": "健保署特約地區醫院原始名冊存本",
+    "url": "https://github.com/Gray-Tu/tw_hospital_map/blob/176342a4e79cfa86ba0862c4ae56f7ed018cb6b8/data/raw/nhi_district.csv",
+    "period": "2026-09-01 存本（非許可生效日）",
+    "kind": "逐筆院所代碼；政府資料集 39282"
+  },
+  {
+    "id": "mat",
+    "title": "健保署地區醫院原始資料，自付差額特材數量占率",
+    "url": "https://github.com/chunyenHuang/nhi-open-data-tool/blob/477527f18831c2aaff9f7e66baca691fd4882e93/data/latest/原始資料-自付差額特材數量佔率-地區醫院.csv",
+    "period": "健保署 202312 資料年月",
+    "kind": "依院所、材料品類揭露之數量占率／同儕平均；未列收入或個案必要性"
+  }
+]

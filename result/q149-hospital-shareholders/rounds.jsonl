@@ -1,0 +1,5 @@
+{"question": "修法是否已生效且保險業自動取得權利？", "finding": "公布與第三日生效可核；資格、上限及個案須依授權辦法和許可。", "checked": ["med", "std", "ins", "moh", "plan"], "changed": true}
+{"question": "10% 分母與董事權力怎麼算？", "finding": "逐條區分第 50、53 條的席次、結餘及當次分派。", "checked": ["med"], "changed": true}
+{"question": "台灣醫院及自費支出有無可觀察的基準？", "finding": "三張署名冊合 488 院所代碼，名稱含社團者 61、其中三個委託。特材表是數量占率。", "checked": ["cen", "reg", "dis", "mat"], "changed": true}
+{"question": "美國病人不良事件如何量？", "finding": "原摘要區分相對 25.4% 和每萬住院增加 4.6 件，30 日死亡未見差。", "checked": ["us", "pm"], "changed": true}
+{"question": "另一種所有權轉換是否也惡化病人結果？", "finding": "營利轉型院利潤率改善，流程及死亡差的區間跨零，不能外推台灣。", "checked": ["jo", "pm", "meta"], "changed": false}

@@ -1,0 +1,11 @@
+{
+  "input": "q149-hospital-shareholders.md",
+  "input_sha256": "5bc74dade5d70764a8f15c80aabbf3fdff216258833fcb130704955e9f166bfd",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-10T08:06:03+00:00",
+  "active_seconds": 494,
+  "batch": 1,
+  "next_review_at": "2026-12-17T08:06:03+00:00"
+}
