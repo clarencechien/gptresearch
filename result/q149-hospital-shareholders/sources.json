@@ -152,5 +152,40 @@
     "url": "https://github.com/chunyenHuang/nhi-open-data-tool/commit/ac7e4b86c9b353252361a55601fe8d84c5b495e5",
     "period": "2024-01-29",
     "kind": "程式庫歷史，非醫院當天調價證明"
+  },
+  {
+    "id": "register",
+    "title": "《醫療法施行細則》第 32、33、36、37 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/L0020023.json",
+    "period": "2024-07-30 修正之版本",
+    "kind": "中央法規逐條轉存；早於新法，僅用於定位法人文件"
+  },
+  {
+    "id": "act73",
+    "title": "《全民健康保險法》第 73 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/L0060001.json",
+    "period": "2023-06-28 修正之版本",
+    "kind": "中央法規逐條轉存"
+  },
+  {
+    "id": "finrule",
+    "title": "《全民健康保險醫事服務機構提報財務報告辦法》第 3–8 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/L0060036.json",
+    "period": "2013-06-07 發布；依條文分年調整門檻",
+    "kind": "中央法規逐條轉存"
+  },
+  {
+    "id": "dmset",
+    "title": "2026 年第一季健保糖尿病照護指標逐院資料之公開轉存",
+    "url": "https://github.com/Weilyjen/dm-quality-finder/blob/3a9603a556bafa403476f64d7b7d799cbf57c2ed/dm_clinics_115q1.json",
+    "period": "2026 年第 1 季，改革前",
+    "kind": "資料整理者註明來源為健保署；逐院分子分母可重算，非原報表"
+  },
+  {
+    "id": "dmlabel",
+    "title": "逐院糖尿病資料欄位、代碼及健保明細入口",
+    "url": "https://github.com/Weilyjen/dm-quality-finder/blob/3a9603a556bafa403476f64d7b7d799cbf57c2ed/index.html",
+    "period": "2026 年第 1 季",
+    "kind": "據作者顯示程式核對「收案人數」與「總糖尿病患」欄位；查兩院健保原站頁面受限"
   }
 ]

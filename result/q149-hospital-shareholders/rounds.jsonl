@@ -6,3 +6,6 @@
 {"question": "既行設院、增床辦法能證明本次入社許可嗎？", "finding": "核對第 4 條對象；查公報、預告平臺與醫事司，未取得新法授權令或個案許可。", "checked": ["permold", "gaz", "consult", "med"], "changed": false}
 {"question": "台灣能否找出同代碼、具名兩院的改革前價格？", "finding": "比對比價網來源與逐院檔，兩院有 11 個共同代碼，兩款人工水晶體的價差方向不同；另核檔案歷史。", "checked": ["srcmed", "chung", "kuang", "chdate", "kdate"], "changed": true}
 {"question": "法人財報可從哪一欄讀出支付結構？病人結果可否比對？", "finding": "準則列健保與非健保八類醫務收入、前十大非健保服務。尚無許可院級逐期實收或成對病人結果。", "checked": ["rfin", "mat", "chung", "kuang"], "changed": true}
+{"question": "要用哪種法人檔案辨認一筆企業投資？", "finding": "追蹤法人登記與股東持分，醫療法及施行細則指向主管機關許可、法人名冊與出資日期；未取得具名新案。", "checked": ["register", "med", "consult"], "changed": false}
+{"question": "上批兩家具有醫材標價的醫院，也有同一季的照護分母嗎？", "finding": "以院所代碼配對 2026Q1 健保資料公開轉存與欄位實作，重算兩院糖尿病照護參與率。兩院官方明細受限，無個案臨床結局。", "checked": ["dmset", "dmlabel", "chung", "kuang"], "changed": true}
+{"question": "一年後能否已取得 2027 年整年財報？", "finding": "核健保法第 73 條與提報辦法，分出申報門檻與次年 10 月底的截止日期，不能把許可與完整年報放在同一天驗收。", "checked": ["act73", "finrule", "rfin"], "changed": true}
