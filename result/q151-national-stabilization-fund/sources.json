@@ -1,0 +1,128 @@
+[
+  {
+    "id": "mof",
+    "url": "https://www.mof.gov.tw/singlehtml/383?cntId=9f3f6bab54e44038b427386b8acc63fa",
+    "title": "財政部公布國安基金決定啟動安定市場任務",
+    "period": "2026-11-06",
+    "kind": "主管機關原公告，本專案先前核讀；本次原站連線受限"
+  },
+  {
+    "id": "fund",
+    "url": "https://www.mof.gov.tw/singlehtml/383?cntId=58e0f52932a1438ea831a664a433f724",
+    "title": "財政部分述公股銀行融資與國安基金安定市場任務",
+    "period": "2026-11-23",
+    "kind": "主管機關原公告，本專案先前核讀；本次原站連線受限"
+  },
+  {
+    "id": "enter",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=722e9b57fd8c44efba51d94b1f7eb6e5",
+    "title": "財政部公布國安基金已進場執行任務",
+    "period": "2026/11/21",
+    "kind": "主管機關原公告，本專案先前核讀；本次原站連線受限"
+  },
+  {
+    "id": "prev",
+    "url": "https://www.mof.gov.tw/multiplehtml/397",
+    "title": "財政部前次安定任務及釋股說明公告索引",
+    "period": "2025 年進場與其後釋股",
+    "kind": "主管機關原公告，本專案先前核讀；本次原站連線受限"
+  },
+  {
+    "id": "law",
+    "title": "法務部法規資料原文之轉存，《國家金融安定基金設置及管理條例》第 4、8、9、11–13、16 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/G0300040.json",
+    "period": "2016-11-09 修正第 8、11 條之文本",
+    "kind": "法條全文，可核對條號"
+  },
+  {
+    "id": "hist",
+    "title": "立法院第 5 屆第 2 會期第 4 次院會，林信義答覆早期進場紀錄",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/raw/3255.md",
+    "period": "2002-10-11、15",
+    "kind": "立法院公報逐字稿公開存本"
+  },
+  {
+    "id": "audit",
+    "title": "立法院財政委員會，審計長報告 99 年度決算、國庫署長說明仍持有部位",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/1/FIN/7.txt",
+    "period": "2012-04-25",
+    "kind": "公報逐字稿，兩段發言分屬不同會計期間"
+  },
+  {
+    "id": "list",
+    "title": "股板貼文轉錄之早期歷次表，作者自述引自維基百科",
+    "url": "https://github.com/ji08kk44/BDSE26_TEAM3/blob/13882587753f5db835cd98a1e2f43c8203fc5f11/ptt/ptt_data/4193.json",
+    "period": "2021-10-04",
+    "kind": "社群轉抄，僅用於核對流傳說法；未附結算報告"
+  },
+  {
+    "id": "six",
+    "title": "自由財經鄭琪芳報導，回查第六、七次官方持股及扣費損益",
+    "url": "https://github.com/bofrankbo/LLM-Predict-Stock/blob/3d2baa6e1e966b7fe29e53bee806e908e34f910a/history_data/tw/stock_news/2880/2880_news/20220713",
+    "period": "2022-07-13 回顧",
+    "kind": "署名報導全文存本，轉述國安基金資料"
+  },
+  {
+    "id": "seven",
+    "title": "自由財經巫其倫報導，第七次處分後公布 19 檔持股",
+    "url": "https://github.com/bofrankbo/LLM-Predict-Stock/blob/3d2baa6e1e966b7fe29e53bee806e908e34f910a/history_data/tw/stock_news/2880/2880_news/20210113",
+    "period": "2021-01-13",
+    "kind": "當日署名報導全文存本，轉述基金公布資料"
+  },
+  {
+    "id": "eight",
+    "title": "第八次出清後公布逐檔明細，自由財經及中央社報導存本",
+    "url": "https://github.com/bofrankbo/LLM-Predict-Stock/blob/3d2baa6e1e966b7fe29e53bee806e908e34f910a/history_data/tw/stock_news/2308/2308_news/20240126",
+    "period": "2024-01-26",
+    "kind": "具名媒體轉述官方結算，同一官方來源"
+  },
+  {
+    "id": "q8",
+    "title": "鉅亨網報導，第八次開始出脫後的第三季財報",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2023-10-11.csv",
+    "period": "2023-10-11，資料截至 2023-09-30",
+    "kind": "財經新聞全文存本，轉述基金財報；期中"
+  },
+  {
+    "id": "nine",
+    "title": "中央社呂晏慈報導，第九次國安基金公布出售股票統計",
+    "url": "https://github.com/agora0/news/blob/8429844564a640317d0ae9bf7949f7872e2905ea/_posts/_archive/2026-08-06-CNA-國安基金史上最長護盤買8檔個股-靠台積電賺77億最多.html",
+    "period": "2026-08-06，處分截至 2026-05-06",
+    "kind": "署名全文存本，文末註記並連結財政部原表圖"
+  },
+  {
+    "id": "prices",
+    "title": "台股及櫃買逐日指數公開資料，market_index.csv",
+    "url": "https://github.com/user01ju/sector_gainer/blob/c4327e386ab001013102df5c5a849a1bdcda1e95/data/market_index.csv",
+    "period": "2026-11-06 至 12-09",
+    "kind": "逐日行情轉存，日期與收盤可重算"
+  },
+  {
+    "id": "global",
+    "title": "PulseDataLabs 歷史各市場指數 CSV，取參考日與收盤價",
+    "url": "https://github.com/PulseDataLabs/PulseFlat/blob/589281ef2c470d4f08f500ea1db29b94c69ec0d0/data/yahoo_indices_globais.csv",
+    "period": "參考日 2026-11-06、12-04、12-07",
+    "kind": "Yahoo 行情轉存，不用檔案擷取日冒充交易日"
+  },
+  {
+    "id": "tariff",
+    "title": "鉅亨網 2025 年 4 月 10 日盤前、開盤與盤後報導",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-04-10.csv",
+    "period": "2025-04-09 至 04-10",
+    "kind": "具名媒體行情與政策時序，日內共時事件"
+  },
+  {
+    "id": "est",
+    "title": "經濟日報，國安基金護盤一個月已砸 2,000 億（來稿所引）",
+    "url": "https://udn.com/news/story/7238/9925984",
+    "period": "2026-12-08",
+    "kind": "來稿轉述記者按券商據點估計，本次未能重取全文；無官方歸戶表"
+  },
+  {
+    "id": "ndl",
+    "title": "國家圖書館臺灣博碩士論文知識加值系統",
+    "url": "https://ndltd.ncl.edu.tw/",
+    "period": "截至 2026-12-10",
+    "kind": "循來稿線索查詢，原站此次連線受限，未取得三篇方法全文"
+  }
+]

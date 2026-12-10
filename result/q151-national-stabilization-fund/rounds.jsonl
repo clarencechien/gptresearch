@@ -1,0 +1,5 @@
+{"question": "上限、虧損和出借基金的收益究竟歸誰？", "finding": "核讀法條第 4、8、9、11–13、16 條，確認多類出借方共用額度與收益公式。", "checked": ["law"], "changed": true}
+{"question": "早期九次成績單可逐筆引用嗎？", "finding": "逐次轉抄沒有成本註記。議事原文可確認早期進場、年度賸餘與期中持股，並非逐次結算。", "checked": ["list", "hist", "audit", "prev"], "changed": true}
+{"question": "近四次有沒有出清後的金額、股息和費用？", "finding": "核讀第六至九次的具名報導與歷史期中披露，取得同口徑本金和淨利。第八次的第三季資料與最後結果可分開。", "checked": ["six", "seven", "q8", "eight", "nine"], "changed": true}
+{"question": "第十次有官方執行證據或已揭露的總金額嗎？", "finding": "比對財政部過去已核讀的三份公告、來稿媒體估計與出借方的資料入口；確認執行與分點歸戶證據層級不同。", "checked": ["mof", "enter", "fund", "est", "law"], "changed": false}
+{"question": "同期間市場在台灣和海外各自怎麼走？能否排除其他解釋？", "finding": "以兩份日期行情檔重算 12 月 7 日與期間表現，並檢查 2025 年關稅同日變動及論文路徑。找到替代解釋，仍無可靠反事實。", "checked": ["prices", "global", "tariff", "ndl", "nine"], "changed": true}

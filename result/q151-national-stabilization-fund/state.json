@@ -1,0 +1,11 @@
+{
+  "input": "q151-national-stabilization-fund.md",
+  "input_sha256": "303410e393e758eb4f5e6429d4d11056bc203d3d2a40f511c605a5b9ee88022f",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-10T08:25:46+00:00",
+  "active_seconds": 708,
+  "batch": 1,
+  "next_review_at": "2026-12-17T08:25:46+00:00"
+}
