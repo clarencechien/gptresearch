@@ -3,3 +3,6 @@
 {"question": "台灣醫院及自費支出有無可觀察的基準？", "finding": "三張署名冊合 488 院所代碼，名稱含社團者 61、其中三個委託。特材表是數量占率。", "checked": ["cen", "reg", "dis", "mat"], "changed": true}
 {"question": "美國病人不良事件如何量？", "finding": "原摘要區分相對 25.4% 和每萬住院增加 4.6 件，30 日死亡未見差。", "checked": ["us", "pm"], "changed": true}
 {"question": "另一種所有權轉換是否也惡化病人結果？", "finding": "營利轉型院利潤率改善，流程及死亡差的區間跨零，不能外推台灣。", "checked": ["jo", "pm", "meta"], "changed": false}
+{"question": "既行設院、增床辦法能證明本次入社許可嗎？", "finding": "核對第 4 條對象；查公報、預告平臺與醫事司，未取得新法授權令或個案許可。", "checked": ["permold", "gaz", "consult", "med"], "changed": false}
+{"question": "台灣能否找出同代碼、具名兩院的改革前價格？", "finding": "比對比價網來源與逐院檔，兩院有 11 個共同代碼，兩款人工水晶體的價差方向不同；另核檔案歷史。", "checked": ["srcmed", "chung", "kuang", "chdate", "kdate"], "changed": true}
+{"question": "法人財報可從哪一欄讀出支付結構？病人結果可否比對？", "finding": "準則列健保與非健保八類醫務收入、前十大非健保服務。尚無許可院級逐期實收或成對病人結果。", "checked": ["rfin", "mat", "chung", "kuang"], "changed": true}

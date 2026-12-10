@@ -89,5 +89,68 @@
     "url": "https://github.com/chunyenHuang/nhi-open-data-tool/blob/477527f18831c2aaff9f7e66baca691fd4882e93/data/latest/原始資料-自付差額特材數量佔率-地區醫院.csv",
     "period": "健保署 202312 資料年月",
     "kind": "依院所、材料品類揭露之數量占率／同儕平均；未列收入或個案必要性"
+  },
+  {
+    "id": "rfin",
+    "title": "《醫療法人財務報告編製準則》第 7、27 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/L0020123.json",
+    "period": "2024-12-20 修正文本",
+    "kind": "法務部法規逐條轉存"
+  },
+  {
+    "id": "permold",
+    "title": "《醫院設立或擴充許可辦法》第 4 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/L0020163.json",
+    "period": "2025-02-04 修正文本",
+    "kind": "法規原文轉存，規範設院與擴床"
+  },
+  {
+    "id": "srcmed",
+    "title": "健保署醫材比價網資料擷取程式",
+    "url": "https://github.com/chunyenHuang/nhi-open-data-tool/blob/477527f18831c2aaff9f7e66baca691fd4882e93/data/getSources.js",
+    "period": "兩檔資料轉存之取得方法",
+    "kind": "從健保開放資料分類 34 下載資料"
+  },
+  {
+    "id": "consult",
+    "title": "公共政策網路參與平臺，眾開講法規草案查詢",
+    "url": "https://join.gov.tw/policies/index",
+    "period": "查核 2026-12-10",
+    "kind": "官方入口，本次連線受限"
+  },
+  {
+    "id": "gaz",
+    "title": "行政院公報資訊網",
+    "url": "https://gazette.nat.gov.tw/",
+    "period": "查核 2026-12-10",
+    "kind": "官方公報入口，本次連線受限"
+  },
+  {
+    "id": "chung",
+    "title": "健保署醫材比價資料轉存，中山醫療社團法人中山醫院",
+    "url": "https://github.com/chunyenHuang/nhi-open-data-tool/blob/477527f18831c2aaff9f7e66baca691fd4882e93/data/latest/自付差額品項收費/醫事機構/中山醫療社團法人中山醫院.json",
+    "period": "檔案最後變動 2023-11-01",
+    "kind": "改革前留存的特約院所收費欄位，非病人收據"
+  },
+  {
+    "id": "kuang",
+    "title": "健保署醫材比價資料轉存，光田醫療社團法人光田綜合醫院",
+    "url": "https://github.com/chunyenHuang/nhi-open-data-tool/blob/477527f18831c2aaff9f7e66baca691fd4882e93/data/latest/自付差額品項收費/醫事機構/光田醫療社團法人光田綜合醫院.json",
+    "period": "檔案最後變動 2024-01-29",
+    "kind": "改革前留存的特約院所收費欄位，非病人收據"
+  },
+  {
+    "id": "chdate",
+    "title": "中山醫院逐院價格檔最後異動紀錄",
+    "url": "https://github.com/chunyenHuang/nhi-open-data-tool/commit/01d9cd34a42482d16859b44f9784a2b2a50a57d7",
+    "period": "2023-11-01",
+    "kind": "程式庫歷史，非醫院當天調價證明"
+  },
+  {
+    "id": "kdate",
+    "title": "光田綜合醫院逐院價格檔最後異動紀錄",
+    "url": "https://github.com/chunyenHuang/nhi-open-data-tool/commit/ac7e4b86c9b353252361a55601fe8d84c5b495e5",
+    "period": "2024-01-29",
+    "kind": "程式庫歷史，非醫院當天調價證明"
   }
 ]
