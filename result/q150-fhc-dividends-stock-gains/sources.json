@@ -82,5 +82,75 @@
     "url": "https://finance.technews.tw/2026/05/03/financial-holdings-profits-released/",
     "period": "2026-05-03",
     "kind": "來稿引述之二手彙計；2025 年的 3,080 億元亦列此口徑"
+  },
+  {
+    "id": "p25",
+    "title": "公開資訊觀測站股利分派情形，113 年度各股別逐列申報",
+    "url": "https://github.com/of2607/stock_screener_project/blob/7510118cd24dad346f718173cce8f97b99703ec8/app/datas/raw_data/dividend/113/t05st09_new_20251113_031729647.csv",
+    "period": "2025-11-13 出表存檔",
+    "kind": "發行人申報原欄位轉存；以現金總額原幣元加總"
+  },
+  {
+    "id": "p26",
+    "title": "公開資訊觀測站股利分派情形，114 年度各股別逐列申報",
+    "url": "https://github.com/of2607/stock_screener_project/blob/7510118cd24dad346f718173cce8f97b99703ec8/app/datas/raw_data/dividend/114/t05st09_new_20261210_160608217.csv",
+    "period": "2026-12-10 出表存檔",
+    "kind": "發行人申報原欄位轉存；以現金總額原幣元加總"
+  },
+  {
+    "id": "sf1",
+    "title": "公開資訊觀測站金控業綜合損益彙總表，第 1 季",
+    "url": "https://github.com/of2607/stock_screener_project/blob/7510118cd24dad346f718173cce8f97b99703ec8/app/datas/raw_data/income_statement/115/t163sb04_20261210_154615410.csv",
+    "period": "2026 年 1–3 月；2026-12-10 出表",
+    "kind": "13 家上市發行人申報彙總 CSV；數字單位核對季報為新臺幣千元"
+  },
+  {
+    "id": "sf2",
+    "title": "公開資訊觀測站金控業綜合損益彙總表，第 2 季",
+    "url": "https://github.com/of2607/stock_screener_project/blob/7510118cd24dad346f718173cce8f97b99703ec8/app/datas/raw_data/income_statement/115/t163sb04_20261210_154623984.csv",
+    "period": "2026 年 1–6 月；2026-12-10 出表",
+    "kind": "13 家上市發行人申報彙總 CSV；數字單位核對季報為新臺幣千元"
+  },
+  {
+    "id": "sf3",
+    "title": "公開資訊觀測站金控業綜合損益彙總表，第 3 季",
+    "url": "https://github.com/of2607/stock_screener_project/blob/7510118cd24dad346f718173cce8f97b99703ec8/app/datas/raw_data/income_statement/115/t163sb04_20261210_154630882.csv",
+    "period": "2026 年 1–9 月；2026-12-10 出表",
+    "kind": "13 家上市發行人申報彙總 CSV；數字單位核對季報為新臺幣千元"
+  },
+  {
+    "id": "sixfil",
+    "title": "六家金控 115 年第 2 季財報指定頁逐字轉存",
+    "url": "https://github.com/twCarllin/10k-analysis/blob/fd5b62f88e1f00ae0cdb4511f8c7ad125b36cb92/tests/fixtures/tw_equity/fh_statements_pages.json",
+    "period": "2026 年上半年，國泰金第 10、12、13 頁等",
+    "kind": "來源為公司財報的頁面文字；未保留所有附註或國泰金權益變動表"
+  },
+  {
+    "id": "f25",
+    "title": "鉅亨網，富邦人壽公告主管機關審核後縮減擬發現金股利",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-06-09.csv",
+    "period": "2025-06-09，分派 2024 年度盈餘",
+    "kind": "新聞全文轉述公司公告；明載尚待董事會"
+  },
+  {
+    "id": "f26",
+    "title": "經濟日報，富邦人壽上繳現金股利 114 億元、金管會點頭",
+    "url": "https://money.udn.com/money/story/5613/9541459",
+    "period": "2026-06-02",
+    "kind": "留存標題及時間，原站受限；核准非已撥款"
+  },
+  {
+    "id": "findex",
+    "title": "經濟日報 2026 年 6 月 2 日報導索引及原文連結",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-udn/2026-06-02#udn.json",
+    "period": "2026-06-02 19:08",
+    "kind": "可確認標題，無匯款、除息或收款文件"
+  },
+  {
+    "id": "c20",
+    "title": "工商時報，國泰金公告籌資與子公司已上繳款項之當時報導",
+    "url": "https://github.com/ji08kk44/BDSE26_TEAM3/blob/13882587753f5db835cd98a1e2f43c8203fc5f11/ptt/ptt_data/1378.json",
+    "period": "2020-03-27 報導；3 月 29 日全文轉留",
+    "kind": "報導留存，原連結在內；具名付款方為國泰世華銀行，非壽險或當期入帳證明"
   }
 ]
