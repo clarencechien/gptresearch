@@ -152,5 +152,47 @@
     "url": "https://github.com/ji08kk44/BDSE26_TEAM3/blob/13882587753f5db835cd98a1e2f43c8203fc5f11/ptt/ptt_data/1378.json",
     "period": "2020-03-27 報導；3 月 29 日全文轉留",
     "kind": "報導留存，原連結在內；具名付款方為國泰世華銀行，非壽險或當期入帳證明"
+  },
+  {
+    "id": "c23pdf",
+    "title": "國泰金融控股 2023 年度經查核財報原 PDF（股票代號 2882）",
+    "url": "https://huggingface.co/datasets/andynoodles/Taiwan-Financial/resolve/main/source_pdfs/202304_2882_AI1.pdf",
+    "period": "2023 全年，含 2022 比較欄",
+    "kind": "公開資訊觀測站原始申報 PDF 的留存；以原生文字核對頁 11、106、159–160，SHA-256 與存放清冊一致"
+  },
+  {
+    "id": "f23pdf",
+    "title": "富邦金融控股 2023 年度經查核財報原 PDF（股票代號 2881）",
+    "url": "https://huggingface.co/datasets/andynoodles/Taiwan-Financial/resolve/main/source_pdfs/202304_2881_AI1.pdf",
+    "period": "2023 全年，含 2022 比較欄",
+    "kind": "公開資訊觀測站原始申報 PDF 的留存；核合併權益變動表及母公司頁 348–349，SHA-256 與清冊一致"
+  },
+  {
+    "id": "f20orig",
+    "title": "富邦金代富邦人壽公告董事會盈餘分配案",
+    "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2881_109.csv",
+    "period": "2020-04-17",
+    "kind": "公司重大訊息逐筆轉存，原欄為發放股利種類及金額"
+  },
+  {
+    "id": "c20orig",
+    "title": "國泰金代國泰人壽、國泰世華銀行分別公告 108 年度盈餘分派案",
+    "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2882_109.csv",
+    "period": "2020-03-11",
+    "kind": "兩份各主體董事會原公告轉存，可區分文件及撥款"
+  },
+  {
+    "id": "inscodes",
+    "title": "公開發行公司代號、名稱與統一編號名冊存本",
+    "url": "https://github.com/frafishen/CSR-Report-Crawler/blob/fa306ca9f87a60ab49dea8e7cfb6527564375a7c/bin/company_name_number.csv",
+    "period": "歷史名冊，本批以公司全名及編號定位",
+    "kind": "查找壽險公司個體報告的線索，非股東分派資料"
+  },
+  {
+    "id": "etfcash",
+    "title": "交易所 ETF 收益分配公告逐筆檔，115 年度",
+    "url": "https://github.com/of2607/stock_screener_project/blob/7510118cd24dad346f718173cce8f97b99703ec8/app/datas/raw_data/etf_dividend/115/etf_dividend_2026.csv",
+    "period": "2026 年公告；按收益分配發放日與查核日 12-10 比對",
+    "kind": "逐列金額、基準日、發放日與分配標準；不含個人收款紀錄"
   }
 ]
