@@ -180,5 +180,33 @@
     "url": "https://twse-regulation.twse.com.tw/tw/int/DAT01.aspx?FLCODE=FE402062",
     "period": "2026-11-21 公告，11-23 起",
     "kind": "本專案先前核讀的證交所原公告，本批另核當時報導"
+  },
+  {
+    "id": "auwritten",
+    "title": "審計部致立法院，台審部壹字第0920004993號，所附答復表第298–299頁",
+    "url": "https://huggingface.co/datasets/andynoodles/Taiwan-LegislativeYuanPublication/resolve/20755ce72093c0fe71d03682b60dfa8cf9ae66f3/source_pdfs/v092_i059_b02.pdf#page=298",
+    "period": "2003-11-10，關於2000及2001年度決算",
+    "kind": "立法院公報第92卷第59期原版PDF轉存；審計長蘇振平署名"
+  },
+  {
+    "id": "etfaction",
+    "title": "行政院院臺專字第0920062427號，財政部答沈智慧委員，第197–198頁",
+    "url": "https://huggingface.co/datasets/andynoodles/Taiwan-LegislativeYuanPublication/resolve/20755ce72093c0fe71d03682b60dfa8cf9ae66f3/source_pdfs/v092_i059_b02.pdf#page=198",
+    "period": "2003-11-18",
+    "kind": "立法院公報原版PDF，同冊另一公文，財政部說明以持股轉換指數股票型基金"
+  },
+  {
+    "id": "hsu18",
+    "title": "臺灣50 ETF成立15周年，證交所董事長許璋瑤公開回顧國安基金釋股及繳庫",
+    "url": "https://github.com/aRthur08701244/Intern-in-CTBC/blob/258f42aa4502b458b11fcb96f875cdd80266df3f/AI_Investment/OpenIEStanza_EventEmbedding/input/EB_EventExtraction2/20186_19.csv",
+    "period": "2018-06-25，新聞資料列20180625_1858，回顧2000至2008年",
+    "kind": "當日報導全文保存，直接引述當事機構首長的事後回憶；未附決算勾稽表"
+  },
+  {
+    "id": "lyvol",
+    "title": "立法院公報原頁選輯，公開存檔之卷期目錄",
+    "url": "https://huggingface.co/datasets/andynoodles/Taiwan-LegislativeYuanPublication/tree/20755ce72093c0fe71d03682b60dfa8cf9ae66f3/source_pdfs",
+    "period": "實查第92、93、97、98卷所收部分公報；2026-12-10擷取",
+    "kind": "檔案目錄非全國公報全集；只用以界定調閱範圍"
   }
 ]
