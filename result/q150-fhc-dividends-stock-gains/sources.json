@@ -1,0 +1,86 @@
+[
+  {
+    "id": "q1",
+    "title": "富邦金控 115 年第一季合併財報全文轉存",
+    "url": "https://github.com/a9303001/FinancialReport/blob/201af44e8bba77aded47007843e8233d10ce1758/2881富邦金/202601_2881_AI1.md",
+    "period": "2026 年第 1 季",
+    "kind": "公司財報轉文字，查 FVOCI 權益工具處分附註，單位千元"
+  },
+  {
+    "id": "q2",
+    "title": "富邦金控 115 年第二季合併財報、附註與母公司現金流量表",
+    "url": "https://github.com/a9303001/FinancialReport/blob/201af44e8bba77aded47007843e8233d10ce1758/2881富邦金/2881_Quarter_2026Q2.md",
+    "period": "2026 年上半年",
+    "kind": "公司財報轉文字，核附註稅後處分利益、母公司現金流、股東會決議與普通／特別股"
+  },
+  {
+    "id": "annual",
+    "title": "富邦金控 2025 年股東會年報，盈餘分配提案",
+    "url": "https://github.com/a9303001/FinancialReport/blob/201af44e8bba77aded47007843e8233d10ce1758/2881富邦金/2025_2881_20260612F04.md",
+    "period": "2025 年度盈餘、2026 年股東會",
+    "kind": "年報全文轉存；提案另用後續財報核決議"
+  },
+  {
+    "id": "m6",
+    "title": "13 家上市金控六月自結與附來源的調整數整理",
+    "url": "https://github.com/MllePallas/tw_fhcs_tracker/blob/96229cfdaa6aa322d47bd10c9da365f8780620bc/docs/data/115-06.json",
+    "period": "2026 年上半年",
+    "kind": "Mandy Chao，台灣金控月自結獲利追蹤（CC BY 4.0）；轉錄公開資訊觀測站，非整套核閱財報，附加欄來自公司說明及新聞"
+  },
+  {
+    "id": "m9",
+    "title": "13 家上市金控九月自結與附來源的調整數整理",
+    "url": "https://github.com/MllePallas/tw_fhcs_tracker/blob/96229cfdaa6aa322d47bd10c9da365f8780620bc/docs/data/115-09.json",
+    "period": "2026 年 1–9 月自結",
+    "kind": "Mandy Chao，台灣金控月自結獲利追蹤（CC BY 4.0）；本文只重算原值與有引文的欄，缺值留白"
+  },
+  {
+    "id": "kg",
+    "title": "中央社，12 月 3 日凱基金法說會，財務長談保留盈餘與配息",
+    "url": "https://github.com/agora0/news/blob/8429844564a640317d0ae9bf7949f7872e2905ea/_posts/2026-12-03-CNA-凱基金看ai產業基本面未變-估台灣明年經濟成長逾6.html",
+    "period": "2026-12-03 引述前十月",
+    "kind": "具名記者法說會現場報導全文轉存，非決議"
+  },
+  {
+    "id": "ins",
+    "title": "《保險法》第 143-5 條，資本等級與分配限制",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/G0390002.json",
+    "period": "2025-06-18 修正版本",
+    "kind": "全國法規資料庫原文轉存"
+  },
+  {
+    "id": "corp",
+    "title": "《公司法》第 232、241 條，盈餘與特定公積分派",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/J0080001.json",
+    "period": "核對至 2026-12-10",
+    "kind": "法律原文，具體金控另查章程、監理規範"
+  },
+  {
+    "id": "report",
+    "title": "經濟日報，13 家金控及 2027 年配息估計",
+    "url": "https://money.udn.com/money/story/5607/9926111",
+    "period": "2026-12-08",
+    "kind": "來稿所引媒體估計；未取得涵蓋 13 家的原始試算工作表"
+  },
+  {
+    "id": "mid",
+    "title": "經濟日報，13 家金控上半年處分利益與可分配基礎",
+    "url": "https://money.udn.com/money/story/5613/9725764",
+    "period": "2026-08-31",
+    "kind": "來稿引述的媒體彙計；非 13 家同欄核閱加總"
+  },
+  {
+    "id": "ydiv",
+    "title": "經濟日報，13 家金控總股息 3,422 億報導標題與原出處",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-udn/2026-05-01#udn.json",
+    "period": "2026-05-01 索引",
+    "kind": "當日標題存本，可確認市場彙計的說法，未附每檔普通及特別股的對帳表"
+  },
+  {
+    "id": "tech",
+    "title": "科技新報，金融股 2026 年配息彙計",
+    "url": "https://finance.technews.tw/2026/05/03/financial-holdings-profits-released/",
+    "period": "2026-05-03",
+    "kind": "來稿引述之二手彙計；2025 年的 3,080 億元亦列此口徑"
+  }
+]

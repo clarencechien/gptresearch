@@ -1,0 +1,5 @@
+{"question": "金控處分股票究竟進什麼科目？", "finding": "富邦連兩季財報可核處分金額、稅後處分利益、歸母淨利及轉入保留盈餘的差別。", "checked": ["q1", "q2"], "changed": true}
+{"question": "13 家半年淨利和九月處分利益能否全量重算？", "finding": "13 家半年淨利自結共 4,403.34 億；調整欄只在三至四家有數字，全體處分與期末餘額未封口。", "checked": ["m6", "m9", "mid"], "changed": true}
+{"question": "過半賣股利益就一定上繳嗎？", "finding": "母公司收到的現金股利另列，保險法 143-5 對資本不足的發放有限制。", "checked": ["q2", "ins", "corp"], "changed": true}
+{"question": "法說會有沒有承諾下一年的現金股利？", "finding": "凱基金公布兩項近千億的當期貢獻，管理層仍保留政策不確定性。", "checked": ["kg", "report"], "changed": false}
+{"question": "既有 2026 配息與 2027 預估是否同層級？", "finding": "富邦股東會已決議上年分配；13 家 3,422 億為市場彙計，4,000 億尚未決議。", "checked": ["annual", "q2", "tech", "ydiv", "report"], "changed": false}

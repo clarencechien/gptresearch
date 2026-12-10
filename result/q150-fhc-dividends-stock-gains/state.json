@@ -1,0 +1,11 @@
+{
+  "input": "q150-fhc-dividends-stock-gains.md",
+  "input_sha256": "cda018f062f6551fcb191a3c7d62c61b33accd5e0319dc6a4e006b1798f4e727",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-10T08:13:40+00:00",
+  "active_seconds": 451,
+  "batch": 1,
+  "next_review_at": "2026-12-17T08:13:40+00:00"
+}
