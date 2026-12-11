@@ -166,5 +166,40 @@
     "url": "https://taic.moda.gov.tw/content/license",
     "period": "截至查核日，主管機關業務頁所連",
     "kind": "條款入口；本次原站拒絕連線"
+  },
+  {
+    "id": "s1txt",
+    "title": "Anthropic 申報註冊文件，Bartz案或有事項及負債附註原文摘錄，含申報網址及雜湊",
+    "url": "https://github.com/XueSongTap/XueSongTap.github.io/blob/66e1884bb91af3a3188f80641bafd81b54bf9085/_article_assets/2026/10/2026-10-26-anthropic-s1-analysis/source/source-excerpts.txt",
+    "period": "2026/10/26申報；2025/12/31期末",
+    "kind": "公司申報文件原文摘錄轉存，SEC原站本次回403"
+  },
+  {
+    "id": "edgar",
+    "title": "美國證管會 EDGAR，Anthropic註冊文件",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+    "period": "2026/10/26",
+    "kind": "公司申報原件入口，本次由摘錄讀取"
+  },
+  {
+    "id": "private",
+    "title": "數發部115年9月15日民間語料徵集公告與具名簽約者、書名",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/20640.html",
+    "period": "2026/9/15",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "draft1",
+    "title": "數發部預告制定促進資料創新利用發展條例，附草案及公告檔",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/bulletin/16444.html",
+    "period": "2025/6/16公告，2026/9/16頁面更新",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "draft2",
+    "title": "數發部資料創新司：草案重點及提報行政院時程",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/major-policies/ai/data/19250.html",
+    "period": "2026/3提報，4/29頁面更新",
+    "kind": "主管機關原件"
   }
 ]

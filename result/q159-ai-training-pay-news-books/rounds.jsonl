@@ -6,3 +6,6 @@
 {"question": "能從訴方文件核實哪項Grok請求？", "finding": "找到附下載資訊與檔指紋的起訴狀原句摘錄，確認模型訓練與銷毀請求；法院PDF直取仍受限，不能當判決。", "checked": ["excerpt", "gdoc"], "changed": true}
 {"question": "哪些作者可能申領？另有具名款已付嗎？", "finding": "核工會完整資格說明、卷宗引文、出版社漏登記的另案補償承諾。進一步釐清作品和權利人分母；未取得第二個具名收款或全體已付總數。", "checked": ["how", "stamp", "money"], "changed": true}
 {"question": "台灣模型是否有可指名的新聞來源及價格？", "finding": "直接取TAIDE模型卡，核清三家媒體及資料期間；另查主管機關條款與11、12月指引公告，未取得新法規文號、具名合同及付款。核心支付缺口仍在。", "checked": ["card", "lic", "tlic", "pol"], "changed": false}
+{"question": "民間是否真的授權，可核到哪些書、什麼價金條件？", "finding": "數發部徵集原件明列首批簽署者、兩部具名捐書與當階段無償授權原則；未見個別出版社分帳。", "checked": ["private"], "changed": true}
+{"question": "資創條例草案有無正式預告及提報，而智慧局指引走到哪一步？", "finding": "數發部預告及時程原文可核到2025年徵詢、2026年3月提報行政院；仍未取得立法院案號或智慧局定稿。", "checked": ["draft1", "draft2", "pol"], "changed": true}
+{"question": "從義務人申報能否對到本金，與管理人全體實付如何區別？", "finding": "Anthropic申報附註載2025財年已付3億、年底流動負債7.5億及非流動負債4.5億美元，核回15億；本次仍無分配後全體兌領金額。", "checked": ["s1txt", "edgar", "money", "nov"], "changed": true}
