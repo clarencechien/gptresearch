@@ -131,5 +131,26 @@
     "url": "https://www.twse.com.tw/rwd/zh/afterTrading/TWT53U?date=20261207&response=json",
     "period": "2026-12-07",
     "kind": "原站連線受限；不得充作當日盤中行情"
+  },
+  {
+    "id": "rankraw",
+    "title": "證交所定期定額前十名交易戶數，含回應標頭與原始欄位的公開存檔",
+    "url": "https://github.com/jieyou-chyu/SwaggerAPISample/blob/3d9b9d8b94a9ed581a5b2b2dc1952bc8512669f4/docs/swagger/twse/GET__ETFReport_ETFRank.json",
+    "period": "2025/11/23擷取，回應無統計月份",
+    "kind": "交易所 API 回應存本"
+  },
+  {
+    "id": "ranknov",
+    "title": "工商時報12月10日兩篇引述證交所11月定期定額統計，當日報紙索引",
+    "url": "https://github.com/akitata928/ctee-paper-daily-pages/blob/e5ec09370e3d2e2be3d94bc206eaa9f637d01224/ctee-paper-daily/2026-12-10.html",
+    "period": "2026/11，12/10刊登",
+    "kind": "新聞摘要存檔"
+  },
+  {
+    "id": "tick",
+    "title": "永豐金證券 Shioaji 台股行情文件，2890整股與盤中零股的輸出示例",
+    "url": "https://github.com/Sinotrade/Sinotrade.github.io/blob/a35e6097c3c534d506ce13fc4d3e39be464d908d/zh/tutor/market_data/streaming/stocks/index.md",
+    "period": "範例2026/5/21",
+    "kind": "券商開發文件原件"
   }
 ]
