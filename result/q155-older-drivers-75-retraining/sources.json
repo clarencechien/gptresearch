@@ -89,5 +89,54 @@
     "url": "https://www.chinatimes.com/realtimenews/20261208003556-260405",
     "period": "2026-12-08",
     "kind": "未核到公報附件或持照人數分母"
+  },
+  {
+    "id": "city24",
+    "title": "臺北市交通警察大隊113年死傷交通事故明細，所有順位原列",
+    "url": "https://github.com/chester931225/DSSI2026-group-2/blob/3d241884d5e8563075e756eaf68f7fe022907c60/econ-5166-student-kit/data/raw/113年-臺北市死傷交通事故明細.csv",
+    "period": "2024年1–12月，51,810筆當事人列",
+    "kind": "警察局開放CSV轉存，有當事者個人年齡、受傷程度、車種及順位"
+  },
+  {
+    "id": "city25",
+    "title": "臺北市交通警察大隊114年死傷交通事故明細，本次取得之版本",
+    "url": "https://github.com/Wilkinsonemily/taipei-traffic-accident-data-mining-final-project/blob/d81762fd87e94e0ff687d157181f2f15e3398b0f/data/raw_data/114年-臺北市死傷交通事故明細.csv",
+    "period": "2025年1–12月，22,762筆，全部為第一當事者",
+    "kind": "警察局開放CSV轉存，機關與資源檔由同存來源目錄對照"
+  },
+  {
+    "id": "coded",
+    "title": "交通事故調查對照表，受傷程度與當事者車種代碼",
+    "url": "https://github.com/chester931225/DSSI2026-group-2/blob/3d241884d5e8563075e756eaf68f7fe022907c60/econ-5166-student-kit/data/raw/事故對照表.pdf",
+    "period": "本批核讀第3頁及當事者區分類別",
+    "kind": "原表PDF，可查24小時、2至30日死亡、車種與行人身分"
+  },
+  {
+    "id": "catcity",
+    "title": "政府資料目錄130110，臺北市死傷交通事故資料原始資源及日期",
+    "url": "https://github.com/Wilkinsonemily/taipei-traffic-accident-data-mining-final-project/blob/d81762fd87e94e0ff687d157181f2f15e3398b0f/data/raw_data/130110.ttl",
+    "period": "資料目錄更新2026-06-11",
+    "kind": "政府目錄RDF公開存本，含北市下載資源連結"
+  },
+  {
+    "id": "heur",
+    "title": "以最易受傷者推定事故受害者的公開圖表處理程式",
+    "url": "https://github.com/yunching0513/taiwan-mobility-atlas/blob/79cc45c05c658a80319853ab2f0c5964257e7b1a/build_age_type.py",
+    "period": "本批核讀函式與涵蓋年份",
+    "kind": "民間分析原始碼；用於檢查其死者身分是否為觀測值"
+  },
+  {
+    "id": "nation",
+    "title": "交通部向立院說明高齡換照進度，中央社余曉涵報導",
+    "url": "https://github.com/agora0/news/blob/fcac5a259c46813761db0301fef9884ec7983e92/_posts/_archive/2026-11-04-CNA-駕照管理新制-75歲以上違規肇事12月須自費訓練換照.html",
+    "period": "截至2026年9月底，11月4日公布",
+    "kind": "具名全文，轉述交通部；人數為約數"
+  },
+  {
+    "id": "survey",
+    "title": "交通部開放調查名錄，自用小客車6306、機車6216、日常用運具6248",
+    "url": "https://github.com/OpenData-TW/data.gov.tw/blob/d6610be2c2209a6c76d191efb2f30fd223323200/Stats/資料清單/2020-09-25_466_行政院+交通部.csv",
+    "period": "2020-09目錄快照，含較早歷次調查",
+    "kind": "交通部開放資料目錄轉存，可定位調查母體，並非現期交通暴露量"
   }
 ]
