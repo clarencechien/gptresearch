@@ -110,5 +110,40 @@
     "url": "https://money.udn.com/money/story/7307/9930724",
     "period": "2026-12-10",
     "kind": "次年第二季的說法待核原註記"
+  },
+  {
+    "id": "judge",
+    "title": "最高行政法院104年度裁字第2160號裁定，所引核二乾貯設施決標公告",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/90367d6f1e7e7807bdbfd3e6b11c445c8c9946ce/最高行政法院/2015/104年度裁字第2160號裁定.md",
+    "period": "2015-12-23裁定，決標日期2010年11月",
+    "kind": "司法院裁判書全文轉存，明列原審卷184–185頁"
+  },
+  {
+    "id": "proc",
+    "title": "核三廠室內乾貯採購，台電5月17日文字回應的當日新聞存本",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-05-17#yf.json",
+    "period": "2026-05-17",
+    "kind": "中央社及其他媒體當日引述台電；137億為媒體報導預算，非台電核定重啟經費"
+  },
+  {
+    "id": "sched",
+    "title": "台灣電力公司電價表，第5頁住宅用非時間電價",
+    "url": "https://github.com/JUN-WEI-DING/taipower-tou/blob/6274e549ae6f1bbb841b7caba6e8692217a270a7/src/taipower_tou/data/詳細電價表.pdf",
+    "period": "2025-10-01起適用，經濟部2025-11-17函同意備查",
+    "kind": "台電正式PDF轉存，表列夏月、非夏月及兩月抄表規則"
+  },
+  {
+    "id": "septbill",
+    "title": "9月18日電價費率審議會會後說明，中央社報導",
+    "url": "https://github.com/agora0/news/blob/fcac5a259c46813761db0301fef9884ec7983e92/_posts/_archive/2026-09-18-CNA-電價凍漲至年底-台電全年估虧損逾711億元.html",
+    "period": "2026-09-18",
+    "kind": "會後政府與台電具名說明；僅決議第四季"
+  },
+  {
+    "id": "novbill",
+    "title": "經濟部說明撥補台電及下次電價審議會立場",
+    "url": "https://github.com/agora0/news/blob/fcac5a259c46813761db0301fef9884ec7983e92/_posts/_archive/2026-11-20-CNA-經部-將於12月電價審議會表達民生用電不漲價立場.html",
+    "period": "2026-11-20",
+    "kind": "中央社轉述經濟部；追加預算通過與實際入帳另核"
   }
 ]

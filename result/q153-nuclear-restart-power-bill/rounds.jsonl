@@ -3,3 +3,6 @@
 {"question": "行政院與地方爭點有改變程序嗎？", "finding": "院會通過草案仍待立法，34團體要求地方實質參與。", "checked": ["cab", "civil", "lic"], "changed": false}
 {"question": "歷史成本、未來支出與報導的降價能對帳嗎？", "finding": "取得台電逐年原表及管制收費原條文，重算540億元與兩種成本口徑，尚缺工程預算。", "checked": ["cost", "fee", "case", "est", "alt"], "changed": true}
 {"question": "成本能否傳到住家帳單？", "finding": "電業法和11月院會說法均要區分成本、審議及適用級距，無可用來算實際家庭降價的決議。", "checked": ["rate", "freeze", "est"], "changed": false}
+{"question": "能否找到具名工程及法院實際核過的契約價？", "finding": "最高行政法院裁定引具名決標公告，核二乾貯約20億元、2010年簽；核三另有2026年採購流程，報導預算與實付分開。", "checked": ["judge", "proc"], "changed": true}
+{"question": "普通住宅300與500度依正式表算多少？", "finding": "回原PDF逐級乘算夏月及非夏月，用電相同也有季節差；每兩月抄表級距加倍。", "checked": ["sched"], "changed": true}
+{"question": "台電吸收燃料費會自動轉嫁嗎？", "finding": "核9月費率審議決議與11月經部說明，第四季凍漲、追加撥補及下次主張各是不同階段。", "checked": ["septbill", "novbill", "rate"], "changed": false}
