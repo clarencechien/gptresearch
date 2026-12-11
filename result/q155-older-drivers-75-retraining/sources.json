@@ -1,0 +1,93 @@
+[
+  {
+    "id": "law",
+    "title": "道路交通安全規則第52-2條，含分齡換照及自12月31日起的條件",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/K0040013.json",
+    "period": "2026-11-06法規版本；條文明列2026-05-31及12-31",
+    "kind": "法規資料庫條文與沿革轉存"
+  },
+  {
+    "id": "proposal",
+    "title": "交通部就訓練機構辦法預告的文字說明，中央社報導",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/2026-12-08-CNA-滿75歲違規肇事換照須上2小時駕訓-擬12-31起實施.html",
+    "period": "2026-12-07預告、12-08報導",
+    "kind": "中央社具名全文，記載班別、費用負擔及場地一對一"
+  },
+  {
+    "id": "taipei",
+    "title": "臺北市道安會報，監理所說明換照及繳回合計辦理數",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/_archive/2026-08-21-CNA-北市高齡換照辦理率32.8-道安委員建議增服務據點.html",
+    "period": "2026年6–7月通知，8月21日報告",
+    "kind": "具名新聞全文轉述臺北市監理所報告"
+  },
+  {
+    "id": "all26",
+    "title": "道安資訊查詢網，115年9月全國30日死亡縣市分項",
+    "url": "https://github.com/kiang/roadsafety.tw/blob/b4bd0885cc9cb307a1c348d2068a807fa85f1653/raw/GetCitiesAreaAccDataStatistics/ALL/115_09.json",
+    "period": "2026年1–9月累計",
+    "kind": "官方API原始回傳之公開存本；查得擷取參數"
+  },
+  {
+    "id": "all25",
+    "title": "道安資訊查詢網，114年12月全國30日死亡縣市分項",
+    "url": "https://github.com/kiang/roadsafety.tw/blob/b4bd0885cc9cb307a1c348d2068a807fa85f1653/raw/GetCitiesAreaAccDataStatistics/ALL/114_12.json",
+    "period": "2025全年",
+    "kind": "官方API原始回傳之公開存本"
+  },
+  {
+    "id": "how",
+    "title": "道安資料擷取程式，明定回傳指標為30日死亡人數",
+    "url": "https://github.com/kiang/roadsafety.tw/blob/b4bd0885cc9cb307a1c348d2068a807fa85f1653/scripts/02_update.php",
+    "period": "本批核對兩期資料擷取欄位",
+    "kind": "可重現參數，含區域別與截至月份"
+  },
+  {
+    "id": "acc",
+    "title": "警政署A1交通事故當事者資料 CSV，2026年存本",
+    "url": "https://github.com/kiang/NPA_TMA/blob/fc57af047aa024f3860299aeb507d31d36175db7/data/2026/a1.csv",
+    "period": "擷取2026年1月1日至9月30日",
+    "kind": "公開資料轉存，含當事者順位、年齡、車種與全案死傷數"
+  },
+  {
+    "id": "tab",
+    "title": "道安資訊查詢網，年齡與運具交叉表",
+    "url": "https://github.com/kiang/roadsafety.tw/blob/b4bd0885cc9cb307a1c348d2068a807fa85f1653/raw/GetStaticData/ALL/115年/年齡與運具.json",
+    "period": "115年存本，年份涵蓋多期",
+    "kind": "官方API原始回傳，指標未標為30日死亡，未用以計算死者身分"
+  },
+  {
+    "id": "dash",
+    "title": "交通部道安資訊查詢網，統計快覽",
+    "url": "https://roadsafety.tw/Dashboard/Custom?type=%E7%B5%B1%E8%A8%88%E5%BF%AB%E8%A6%BD",
+    "period": "來稿2026-12-10查閱；數字為2026年1–9月",
+    "kind": "本批直連受限；總數可獨立重算，911及1208為來稿所見欄位"
+  },
+  {
+    "id": "jp",
+    "title": "Inada等，換照認知篩檢與交通事故、步行及騎車受傷；PubMed識別碼36695020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36695020/",
+    "period": "日本2012-07至2019-12；2023年發表",
+    "kind": "已從美國國家醫學圖書館2025基準資料公開轉存讀到原作者摘要"
+  },
+  {
+    "id": "mirror",
+    "title": "美國國家醫學圖書館PubMed 2025基準資料轉存，第7分片（PMID 36695020）",
+    "url": "https://huggingface.co/datasets/janbakker/pubmed25/blob/4a2e9be1e87694543f5b2ce1158526c2b73ed245/data-00007-of-00080.arrow",
+    "period": "收錄2023論文",
+    "kind": "完整原摘要，資料列辨認年齡、比較組、期間、分母及信賴區間；未取全文"
+  },
+  {
+    "id": "audit",
+    "title": "審計部統計的中天報導（來稿所引）",
+    "url": "https://ctinews.com/news/items/JmxNm9Bma8",
+    "period": "2026-08-09轉述2023–2025年",
+    "kind": "來稿數列待對審計部原表，未當作本批已獨立核實"
+  },
+  {
+    "id": "draft",
+    "title": "中時新聞網關於預告期間、持照人數版本（來稿所引）",
+    "url": "https://www.chinatimes.com/realtimenews/20261208003556-260405",
+    "period": "2026-12-08",
+    "kind": "未核到公報附件或持照人數分母"
+  }
+]
