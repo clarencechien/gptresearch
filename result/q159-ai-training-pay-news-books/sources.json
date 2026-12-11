@@ -131,5 +131,40 @@
     "url": "https://www.ctee.com.tw/news/20260805701974-430503",
     "period": "2026/8/5",
     "kind": "來稿線索，須對照10月機關原件"
+  },
+  {
+    "id": "excerpt",
+    "title": "紐時對SpaceX Super Intelligence的訴狀摘錄，保留來源及原PDF雜湊",
+    "url": "https://github.com/EveMissLab/agiright-evidence/blob/ef991726a9a275d5514eefd6fa2e326e00b3a55f/sources/2026-12-08/p375_new_york_times_v_spacex_super_intelligence_complaint_december_7_2026_quoted_passages.txt",
+    "period": "2026/12/7起訴，12/8摘存",
+    "kind": "訴方文件的第三方摘錄，非全文"
+  },
+  {
+    "id": "how",
+    "title": "美國作家工會：作者應知道的和解資格、登記及權利分配",
+    "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-guild-need-to-know.txt",
+    "period": "2026/11/23更新",
+    "kind": "權利人團體正式說明轉存"
+  },
+  {
+    "id": "stamp",
+    "title": "法院裁定、類別通知及文件原文逐段核對，含文件231檔戳與初步核准原句",
+    "url": "https://github.com/PipFoweraker/pdoom-data/blob/b2951e57371991cef3e9876585c8519a8c024e1f/data/curated/watchlist/SOURCING_2026-08-19.md",
+    "period": "2025/6裁定、9月初步核准，2026/8核對",
+    "kind": "二手逐字引證，附原始卷宗指標"
+  },
+  {
+    "id": "card",
+    "title": "TAIDE開發團隊：Llama-3.1-TAIDE-LX-8B-Chat模型卡，訓練資料表",
+    "url": "https://huggingface.co/taide/Llama-3.1-TAIDE-LX-8B-Chat",
+    "period": "模型頁最後更新2025/6/9；各資料期見列",
+    "kind": "開發團隊原始資料說明"
+  },
+  {
+    "id": "tlic",
+    "title": "數發部主權AI訓練語料庫授權條款入口",
+    "url": "https://taic.moda.gov.tw/content/license",
+    "period": "截至查核日，主管機關業務頁所連",
+    "kind": "條款入口；本次原站拒絕連線"
   }
 ]
