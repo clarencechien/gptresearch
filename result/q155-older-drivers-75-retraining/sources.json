@@ -138,5 +138,75 @@
     "url": "https://github.com/OpenData-TW/data.gov.tw/blob/d6610be2c2209a6c76d191efb2f30fd223323200/Stats/資料清單/2020-09-25_466_行政院+交通部.csv",
     "period": "2020-09目錄快照，含較早歷次調查",
     "kind": "交通部開放資料目錄轉存，可定位調查母體，並非現期交通暴露量"
+  },
+  {
+    "id": "tn1",
+    "title": "臺南市警察局臺南市113年上半年道路交通事故當事者區分統計，原欄位轉存",
+    "url": "https://github.com/tyj513/traffic/blob/c248993f184f2c2a0e191e8628324b0b7720160c/dataset_csv/臺南市道路交通事故當事者區分統計/臺南市113年上半年道路交通事故當事者區分統計.csv",
+    "period": "2024上半年",
+    "kind": "市警資料轉存 CSV"
+  },
+  {
+    "id": "tn1c",
+    "title": "臺南市警察局臺南市113年上半年道路交通事故原因傷亡統計，原欄位轉存",
+    "url": "https://github.com/tyj513/traffic/blob/c248993f184f2c2a0e191e8628324b0b7720160c/dataset_csv/臺南市道路交通事故原因傷亡統計/臺南市113年上半年道路交通事故原因傷亡統計.csv",
+    "period": "2024上半年",
+    "kind": "市警資料轉存 CSV"
+  },
+  {
+    "id": "tn2",
+    "title": "臺南市警察局臺南市113年下半年道路交通事故當事者區分統計，原欄位轉存",
+    "url": "https://github.com/tyj513/traffic/blob/c248993f184f2c2a0e191e8628324b0b7720160c/dataset_csv/臺南市道路交通事故當事者區分統計/臺南市113年下半年道路交通事故當事者區分統計.csv",
+    "period": "2024下半年",
+    "kind": "市警資料轉存 CSV"
+  },
+  {
+    "id": "tn2c",
+    "title": "臺南市警察局臺南市113年下半年道路交通事故原因傷亡統計，原欄位轉存",
+    "url": "https://github.com/tyj513/traffic/blob/c248993f184f2c2a0e191e8628324b0b7720160c/dataset_csv/臺南市道路交通事故原因傷亡統計/臺南市113年下半年道路交通事故原因傷亡統計.csv",
+    "period": "2024下半年",
+    "kind": "市警資料轉存 CSV"
+  },
+  {
+    "id": "tn3",
+    "title": "臺南市警察局臺南市114年上半年道路交通事故當事者區分統計，原欄位轉存",
+    "url": "https://github.com/tyj513/traffic/blob/c248993f184f2c2a0e191e8628324b0b7720160c/dataset_csv/臺南市道路交通事故當事者區分統計/臺南市114年上半年道路交通事故當事者區分統計.csv",
+    "period": "2025上半年",
+    "kind": "市警資料轉存 CSV"
+  },
+  {
+    "id": "tn3c",
+    "title": "臺南市警察局臺南市114年上半年道路交通事故原因傷亡統計，原欄位轉存",
+    "url": "https://github.com/tyj513/traffic/blob/c248993f184f2c2a0e191e8628324b0b7720160c/dataset_csv/臺南市道路交通事故原因傷亡統計/臺南市114年上半年道路交通事故原因傷亡統計.csv",
+    "period": "2025上半年",
+    "kind": "市警資料轉存 CSV"
+  },
+  {
+    "id": "tnsrc",
+    "title": "政府開放資料目錄，臺南市政府警察局兩項資料集與資源網址",
+    "url": "https://github.com/caasi/tw-odc/blob/b7ea6d81d57c1d80999a9e949d07689bfaeda585/soa_tainan_gov_tw_386d928b/manifest.json",
+    "period": "目錄項目102769、98278",
+    "kind": "政府目錄轉存"
+  },
+  {
+    "id": "tntot",
+    "title": "道安資訊查詢網，113年12月累計30日死亡縣市表",
+    "url": "https://github.com/kiang/roadsafety.tw/blob/b4bd0885cc9cb307a1c348d2068a807fa85f1653/raw/GetCitiesAreaAccDataStatistics/ALL/113_12.json",
+    "period": "2024全年",
+    "kind": "道安網原始回應轉存"
+  },
+  {
+    "id": "drschool",
+    "title": "民營汽車駕駛人訓練機構管理辦法 K0040031，含法規沿革",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/K0040031.json",
+    "period": "取得版本最後異動2026/6/29",
+    "kind": "全國法規資料庫轉存"
+  },
+  {
+    "id": "vis",
+    "title": "楊旻洲等，高齡者對交通號誌辨識性之研究，國科會專題計畫成果報告",
+    "url": "https://github.com/chihsuan/search-engine/blob/9dcdd3e644469883f53565740f0ba8ff617c5120/Data/4CC1F097-2BB5-46B1-A1EF-F88439EEC94B.txt",
+    "period": "2009/8–2010/12",
+    "kind": "研究團隊報告轉存"
   }
 ]
