@@ -1,0 +1,135 @@
+[
+  {
+    "id": "gref",
+    "title": "Grok案文件索引及訴狀段落引述",
+    "url": "https://github.com/agentspulse/agentspulse.github.io/blob/0309988c557f2fbe5bbb1f52bbaabc9a34e4b6fd/_tutorials/grok-copyright-lawsuit.md",
+    "period": "2026/12/7提出",
+    "kind": "二手索引；非判決"
+  },
+  {
+    "id": "gdoc",
+    "title": "紐時訴SpaceX Super Intelligence，北加州聯邦法院文件1",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf",
+    "period": "2026/12/7",
+    "kind": "訴狀原檔連結，本次無法直接取回"
+  },
+  {
+    "id": "wrap",
+    "title": "TheWrap報導紐時起訴Grok公司，來稿所引",
+    "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/",
+    "period": "2026/12/8",
+    "kind": "來稿轉述"
+  },
+  {
+    "id": "brave",
+    "title": "紐時訴 Brave Software，紐約南區法院文件1全文",
+    "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2611/1102/sources/c-brave-nyt-complaint.txt",
+    "period": "2026/11/2",
+    "kind": "原件文字存本"
+  },
+  {
+    "id": "amicus",
+    "title": "維基媒體基金會向紐約南區法院提交法庭之友意見，文件2361",
+    "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2610/1029/sources/d-d2-amicus-pdf.txt",
+    "period": "2026/10/29",
+    "kind": "原件文字存本"
+  },
+  {
+    "id": "case",
+    "title": "美國AI著作權案件索引，Bartz欄附終局裁定連結",
+    "url": "https://github.com/f0rzainter/ai-copyright-case-map/blob/b947689f71bc133faaab828abf5a3ea044e5c82e/public/src/app.js",
+    "period": "2026/7/20裁定",
+    "kind": "二手案件整理"
+  },
+  {
+    "id": "order",
+    "title": "Bartz訴Anthropic北加州聯邦法院裁定，文件680",
+    "url": "https://law.justia.com/cases/federal/district-courts/california/candce/4%3A2024cv05417/434709/680/",
+    "period": "2026/7/20",
+    "kind": "裁定原件索引，原站受限"
+  },
+  {
+    "id": "apr",
+    "title": "美國作家工會4月和解進度，認領率及基金繳款",
+    "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-guild-apr-update.txt",
+    "period": "2026/4",
+    "kind": "原件文字存本"
+  },
+  {
+    "id": "nov",
+    "title": "美國作家工會11月23日說明首期金額、爭議及分配方式",
+    "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-guild-nov-update.txt",
+    "period": "2026/11/23",
+    "kind": "原件文字存本"
+  },
+  {
+    "id": "money",
+    "title": "Bloomsbury投資人關係公告：首筆收到930萬美元",
+    "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-bloomsbury-ir.txt",
+    "period": "2026/12/7",
+    "kind": "原件文字存本"
+  },
+  {
+    "id": "rns",
+    "title": "倫敦證交所RNS 0765G披露索引",
+    "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-rns-lse.txt",
+    "period": "2026/12/7",
+    "kind": "原件文字存本"
+  },
+  {
+    "id": "twlaw",
+    "title": "台灣著作權法第9、65條等條文",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/J0070017.json",
+    "period": "截至查核日取得版本",
+    "kind": "法規原文轉存"
+  },
+  {
+    "id": "first",
+    "title": "數發部：臺灣主權AI訓練語料庫上線",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/18314.html",
+    "period": "2025/12/24",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "now",
+    "title": "數發部：主權語料庫成果及應用交流會",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/21730.html",
+    "period": "2026/12/4",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "pol",
+    "title": "數發部：跨部會與權利人意見交流會",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/21142.html",
+    "period": "2026/10",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "lic",
+    "title": "數發部業務說明與第1版語料授權條款入口",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/digital-affairs/plural-innovation/operations/18874.html",
+    "period": "截至查核日取得版本",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "vol",
+    "title": "數發部解釋徵集採自願無償原則，中央社報導",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-08-30-CNA-資服等業者申請使用主權ai訓練語料庫-數發部擴增民間內容.html",
+    "period": "2026/8/30",
+    "kind": "主管機關說明轉述"
+  },
+  {
+    "id": "rep",
+    "title": "報導者專題：和解案後，未解的台灣主權AI語料困局",
+    "url": "https://www.twreporter.org/a/taiwan-sovereign-ai-zhtw-llm-copyright-conflict",
+    "period": "2026/3/22",
+    "kind": "來稿引述採訪；本次未取得簽約明細"
+  },
+  {
+    "id": "guide",
+    "title": "工商時報關於生成式AI著作權指引的版本",
+    "url": "https://www.ctee.com.tw/news/20260805701974-430503",
+    "period": "2026/8/5",
+    "kind": "來稿線索，須對照10月機關原件"
+  }
+]

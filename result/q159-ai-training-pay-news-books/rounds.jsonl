@@ -1,0 +1,5 @@
+{"question": "12月Grok是否確有訴訟？是否與Brave同案？", "finding": "找到Grok案號與文件1原連結，直取受限；另直接核Brave訴狀、MDL第三方文件，程序與訴方不同。", "checked": ["gref", "gdoc", "brave", "amicus"], "changed": true}
+{"question": "15億美元與每部作品的金額指什麼？", "finding": "核終局裁定索引及作家工會4月、11月公開說明；作品申領、分期及分帳有別。", "checked": ["case", "order", "apr", "nov"], "changed": true}
+{"question": "分配究竟只是預計，或已有實際收款？", "finding": "找到上市出版商12月7日公告及證交所披露索引，720萬英鎊已收，未揭最終作者分派。", "checked": ["money", "rns"], "changed": true}
+{"question": "台灣指引、法條與授權範本是同一份嗎？", "finding": "核著作權法與數發部法制會議原件，10月稱指引及條例為草案，平台第1版授權條款則已發。", "checked": ["twlaw", "pol", "lic", "guide"], "changed": true}
+{"question": "政府語料庫的組成、取得方式、支付有可核單據嗎？", "finding": "讀上線及12月官方成果、徵集說明；能量詞元與自願授權原則，缺台灣個案價金與作者實收，仍待補。", "checked": ["first", "now", "pol", "vol", "rep"], "changed": false}

@@ -1,0 +1,612 @@
+{
+  "title": "AI用了新聞或書，誰已經拿到錢？",
+  "thesis": "法院認定、一次性和解與未來授權各有不同條件；美國已有出版商實收，台灣語料規模仍無從推算作者稿酬。",
+  "lead": "英國出版商 Bloomsbury 於 12 月 7 日向投資人確認，已收到 Bartz 訴 Anthropic 和解的首期款 720 萬英鎊（930 萬美元）。同一筆錢用兩種幣別表示。這能證實至少一家公司收到款，不能證明每位作者都拿到錢。",
+  "lead_sources": [
+    "money",
+    "rns",
+    "nov"
+  ],
+  "answer": [
+    "紐時控告 Grok 公司的線索可對到北加州聯邦案號 5:26-cv-15533、12 月 7 日文件 1。訴方指控訓練與輸出侵權；截至查核讀到的是提告資料，並無此案的賠償或授權費判決。",
+    "Bartz 的 15 億美元是特定書籍集體和解基金的最低規模。工會說無爭議作品首期約 2,203.56 美元，還要依作者、出版社、共同權利人分配。台灣作者能否申領須查作品及權利資格；台灣一般創作者沒有因此取得自動請款權。",
+    "數發部 12 月 4 日公布語料庫已達 65 億詞元，政府資料優先，也有自願授權。主管機關公布授權機制與詞元數，沒有逐件合約價、已付款、最終支付給作者的對帳表。"
+  ],
+  "answer_sources": [
+    "gref",
+    "gdoc",
+    "apr",
+    "nov",
+    "money",
+    "now",
+    "pol",
+    "lic"
+  ],
+  "cards": [
+    {
+      "value": "930萬美元",
+      "label": "Bloomsbury公告實收首期",
+      "period": "2026/12/7",
+      "source": "money"
+    },
+    {
+      "value": "2,203.56美元",
+      "label": "無爭議作品的首期總額，待分權利人",
+      "period": "2026/11/23",
+      "source": "nov"
+    },
+    {
+      "value": "65億詞元",
+      "label": "台灣主權語料庫規模",
+      "period": "2026/12/4",
+      "source": "now"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "紐時的Grok案能對到案號，告狀仍是原告的主張",
+      "paragraphs": [
+        "來稿對「有沒有起訴」說法不一。案件索引指向北加州聯邦法院 5:26-cv-15533，2026 年 12 月 7 日文件 1，原告 The New York Times Company，被告 SpaceX Super Intelligence LLC。全文索引描述 41 頁起訴狀，主張模型利用作品及輸出重現文章，請求損害賠償等救濟。法院存檔連結辨認得到，但本次直接下載回應拒絕連線；41 頁與銷毀模型等具體請求仍屬訴狀索引及採訪轉述，沒有逐頁獨立核對。",
+        "另讀到 11 月 2 日另一份訴狀全文。紐約南區 1:26-cv-09549 文件 1 是紐時對 Brave Software，頁首只列該報為原告，指控 Brave 複製、散布新聞內容。其他報紙是否另有案件須另對案號，不能把媒體的「四家報紙提告」解作這份案件有四名原告。",
+        "紐時與 OpenAI 等的合併程序 MDL 3143 又是另一案。10 月 29 日文件 2361 中，維基媒體基金會以不支持特定一方的立場，要求兼顧開放知識的取得與再利用。這是法庭之友意見，沒有代替法官決定合理使用。來稿所稱司法部另提意見、Ross 案9月上訴判決、紐時與 Amazon 價金，這次未取得相應原件，均不採為本案結論。"
+      ],
+      "sources": [
+        "gref",
+        "gdoc",
+        "wrap",
+        "brave",
+        "amicus"
+      ],
+      "takeaway": "確認哪一篇作品、哪一種利用、哪個被告後，才能談責任或價金。"
+    },
+    {
+      "heading": "Bartz案已有實收，15億美元不等同全數分完",
+      "paragraphs": [
+        "案件整理和第 680 號裁定索引將終局核准定位在 2026 年 7 月 20 日。法院較早區分為訓練所作使用與為中央藏書庫取得、保留盜版書的行為；出版商的 12 月 7 日實收公告也交代爭議涉及盜版下載建立收藏。終局和解解決的是特定集體訴訟，未為全美所有生成模型訂出按本收費標準。判決原站本次無法直接讀取。",
+        "美國作家工會 4 月說明認領截止後約 91.3% 的合資格書籍有聲請，這是書籍件數，不是作者付款比例。11 月 23 日更新指首期為每部無爭議作品約 70%、2,203.56 美元，剩餘部分後續支付；同一本書多人持權、絕版權利回復或作者與出版商分配爭議可使款項延後。來稿的「每作2,200–3,000美元」未區分首期與全部。",
+        "12 月 7 日英國上市出版商 Bloomsbury 確認首筆已收到 720 萬英鎊／930 萬美元，並將繼續參與後續分配；倫敦證交所同日有編號 0765G 公告。公告沒有揭露涵蓋多少本、是否及何時再分給台灣作者。也沒有完整基金到帳、淨額、支票兌現或所有權利人最終實領總額。"
+      ],
+      "sources": [
+        "case",
+        "order",
+        "apr",
+        "nov",
+        "money",
+        "rns"
+      ],
+      "takeaway": "至少有具名收款，能證明分配已開始，全部付清仍須管理人總表。"
+    },
+    {
+      "heading": "台灣單純事實新聞的例外不能涵蓋所有新聞作品",
+      "paragraphs": [
+        "台灣著作權法第 9 條排除「單純為傳達事實之新聞報導所作成之語文著作」等；有原創編排、採訪敘事或攝影者，仍須辨看具體表達與權利。第 65 條列利用目的與性質、著作性質、利用的質量與比例、對潛在市場及現在價值的影響等判斷事項。特定開放授權另依實際條件使用。",
+        "數發部跨部會會議原稿在 2026 年 10 月仍將智慧局「生成式人工智慧著作權指引」及數發部「促進資料創新利用發展條例」稱作草案；8 月媒體標示「1.0」不足以證明已生效。本次未取得 10 月以後正式發布文本或三讀公布，不能把指南新聞當成法律。數發部已發布的第 1 版「臺灣主權AI訓練語料授權條款」是另一份文件，作用是讓提供者與模型訓練者約定利用。"
+      ],
+      "sources": [
+        "twlaw",
+        "pol",
+        "guide",
+        "lic"
+      ],
+      "takeaway": "法定例外、個案合理使用與權利人同意的授權，適用依據各自不同。"
+    },
+    {
+      "heading": "主權語料庫由6億增至65億詞元，買進的新聞稿酬仍缺單據",
+      "paragraphs": [
+        "數發部的語料庫 2025 年 12 月 24 日上線，接入政府開放資料。2026 年 8 月數發部對中央社說，已有少量民間內容上架，當階段民間徵集以自願、無償為原則。10 月官方說明強調不強制民間無償，並鼓勵各部會編預算擴大徵集。免費提供、允許訓練、不放棄著作權可以同時成立。",
+        "12 月 4 日數發部原稿列上線初期 6 億、目前 65 億詞元，逾 200 個政府機關與逾 8,000 筆資料集；環境部約 35 億詞元。詞元是電腦切分文字用的單位，與書數、訓練頻率、單篇報酬或付款人數無固定換算。來稿引《報導者》稱 TAIDE 另有每家內容單位一年 100–200 萬元、內容費不到總預算一成。TAIDE 是另一模型計畫，這是採訪所指區間，缺具名契約、驗收及匯款紀錄，也無法認作數發部語料庫的採購總額。",
+        "若創作者授權給出版社，由誰有權再授權給模型商取決於契約，作者分到多少也取決於約定與結算。本次查得機關條款、公共資料來源與募集說明，未核實台灣單家媒體或出版商可公開對帳的實收金額。"
+      ],
+      "sources": [
+        "first",
+        "now",
+        "vol",
+        "pol",
+        "lic",
+        "rep"
+      ],
+      "takeaway": "平台大了多少可以算，加入資料的人實領多少仍要看契約及帳單。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "紐時12月未告Grok公司",
+      "verdict": "案號與訴狀索引支持確有提告",
+      "reason": "直接檔本次受限；提告不等於勝訴。",
+      "sources": [
+        "gref",
+        "gdoc"
+      ]
+    },
+    {
+      "claim": "Anthropic已把15億美元全付給作者",
+      "verdict": "實收個案支持部分分配",
+      "reason": "最低基金、每作首期及出版商實收是不同數目，仍有爭議與後期款。",
+      "sources": [
+        "apr",
+        "nov",
+        "money"
+      ]
+    },
+    {
+      "claim": "台灣全部新聞任人訓練",
+      "verdict": "過度概括",
+      "reason": "法律對單純傳達事實的新聞語文作品有限定。",
+      "sources": [
+        "twlaw"
+      ]
+    },
+    {
+      "claim": "國家語料庫取得65億詞元就付了等量版稅",
+      "verdict": "沒有對應關係",
+      "reason": "規模含政府資料、自願授權等來源，未提供契約價。",
+      "sources": [
+        "now",
+        "lic",
+        "vol"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "作品權利人能實際收款，已有出版商證明和解金到帳。",
+        "sources": [
+          "money"
+        ]
+      },
+      {
+        "text": "台灣官方明確研議報酬機制，且不強制民間無償。",
+        "sources": [
+          "pol"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "作品須先辨識權利及分配比例，和解不能移植到其他地區、模型或非名單書籍。",
+        "sources": [
+          "nov",
+          "apr",
+          "twlaw"
+        ]
+      },
+      {
+        "text": "政府資料及依條款自願釋出可以擴大可用資料，不一定有價金。",
+        "sources": [
+          "first",
+          "vol",
+          "lic"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "Grok案及Bartz案最新全部款項分別如何？",
+      "searched": "查兩聯邦案號、文件1與680、法院和管理人站點，直取被拒；另比對工會11月更新與出版商12月收款。",
+      "answer": "追Grok答辯、裁定與完整訴狀，另取管理人含日期、有效聲請、爭議與實付淨額的分配報告。單家公司收款不可推全體。",
+      "sources": [
+        "gdoc",
+        "order",
+        "money",
+        "nov"
+      ]
+    },
+    {
+      "question": "台灣哪位權利人收到多少，指引已公告嗎？",
+      "searched": "核著作權法、跨部會會議、數發部授權入口及12月成果；查TAIDE授權、內容夥伴及個別合約，未得可對帳原件。",
+      "answer": "待智慧局正式發布日與版本、資創條例送審文件；另查逐案授權範圍、再授權權限、價金、驗收、匯款及作者分帳。",
+      "sources": [
+        "pol",
+        "lic",
+        "rep",
+        "now",
+        "twlaw"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gref",
+      "title": "Grok案文件索引及訴狀段落引述",
+      "url": "https://github.com/agentspulse/agentspulse.github.io/blob/0309988c557f2fbe5bbb1f52bbaabc9a34e4b6fd/_tutorials/grok-copyright-lawsuit.md",
+      "period": "2026/12/7提出",
+      "kind": "二手索引；非判決"
+    },
+    {
+      "id": "gdoc",
+      "title": "紐時訴SpaceX Super Intelligence，北加州聯邦法院文件1",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf",
+      "period": "2026/12/7",
+      "kind": "訴狀原檔連結，本次無法直接取回"
+    },
+    {
+      "id": "wrap",
+      "title": "TheWrap報導紐時起訴Grok公司，來稿所引",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/",
+      "period": "2026/12/8",
+      "kind": "來稿轉述"
+    },
+    {
+      "id": "brave",
+      "title": "紐時訴 Brave Software，紐約南區法院文件1全文",
+      "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2611/1102/sources/c-brave-nyt-complaint.txt",
+      "period": "2026/11/2",
+      "kind": "原件文字存本"
+    },
+    {
+      "id": "amicus",
+      "title": "維基媒體基金會向紐約南區法院提交法庭之友意見，文件2361",
+      "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2610/1029/sources/d-d2-amicus-pdf.txt",
+      "period": "2026/10/29",
+      "kind": "原件文字存本"
+    },
+    {
+      "id": "case",
+      "title": "美國AI著作權案件索引，Bartz欄附終局裁定連結",
+      "url": "https://github.com/f0rzainter/ai-copyright-case-map/blob/b947689f71bc133faaab828abf5a3ea044e5c82e/public/src/app.js",
+      "period": "2026/7/20裁定",
+      "kind": "二手案件整理"
+    },
+    {
+      "id": "order",
+      "title": "Bartz訴Anthropic北加州聯邦法院裁定，文件680",
+      "url": "https://law.justia.com/cases/federal/district-courts/california/candce/4%3A2024cv05417/434709/680/",
+      "period": "2026/7/20",
+      "kind": "裁定原件索引，原站受限"
+    },
+    {
+      "id": "apr",
+      "title": "美國作家工會4月和解進度，認領率及基金繳款",
+      "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-guild-apr-update.txt",
+      "period": "2026/4",
+      "kind": "原件文字存本"
+    },
+    {
+      "id": "nov",
+      "title": "美國作家工會11月23日說明首期金額、爭議及分配方式",
+      "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-guild-nov-update.txt",
+      "period": "2026/11/23",
+      "kind": "原件文字存本"
+    },
+    {
+      "id": "money",
+      "title": "Bloomsbury投資人關係公告：首筆收到930萬美元",
+      "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-bloomsbury-ir.txt",
+      "period": "2026/12/7",
+      "kind": "原件文字存本"
+    },
+    {
+      "id": "rns",
+      "title": "倫敦證交所RNS 0765G披露索引",
+      "url": "https://github.com/Develata/AI-Barking/blob/0a3c155fbd6147e5103ada4f2c5cfa6864fdf32e/docs/2612/1208/sources/d-d1-rns-lse.txt",
+      "period": "2026/12/7",
+      "kind": "原件文字存本"
+    },
+    {
+      "id": "twlaw",
+      "title": "台灣著作權法第9、65條等條文",
+      "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/J0070017.json",
+      "period": "截至查核日取得版本",
+      "kind": "法規原文轉存"
+    },
+    {
+      "id": "first",
+      "title": "數發部：臺灣主權AI訓練語料庫上線",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/18314.html",
+      "period": "2025/12/24",
+      "kind": "主管機關原件"
+    },
+    {
+      "id": "now",
+      "title": "數發部：主權語料庫成果及應用交流會",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/21730.html",
+      "period": "2026/12/4",
+      "kind": "主管機關原件"
+    },
+    {
+      "id": "pol",
+      "title": "數發部：跨部會與權利人意見交流會",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/21142.html",
+      "period": "2026/10",
+      "kind": "主管機關原件"
+    },
+    {
+      "id": "lic",
+      "title": "數發部業務說明與第1版語料授權條款入口",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/digital-affairs/plural-innovation/operations/18874.html",
+      "period": "截至查核日取得版本",
+      "kind": "主管機關原件"
+    },
+    {
+      "id": "vol",
+      "title": "數發部解釋徵集採自願無償原則，中央社報導",
+      "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-08-30-CNA-資服等業者申請使用主權ai訓練語料庫-數發部擴增民間內容.html",
+      "period": "2026/8/30",
+      "kind": "主管機關說明轉述"
+    },
+    {
+      "id": "rep",
+      "title": "報導者專題：和解案後，未解的台灣主權AI語料困局",
+      "url": "https://www.twreporter.org/a/taiwan-sovereign-ai-zhtw-llm-copyright-conflict",
+      "period": "2026/3/22",
+      "kind": "來稿引述採訪；本次未取得簽約明細"
+    },
+    {
+      "id": "guide",
+      "title": "工商時報關於生成式AI著作權指引的版本",
+      "url": "https://www.ctee.com.tw/news/20260805701974-430503",
+      "period": "2026/8/5",
+      "kind": "來稿線索，須對照10月機關原件"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "紐時對Brave的訴狀寫明一名原告和一名被告",
+      "unit": "卷面角色",
+      "note": "另一份案件，不能用來補Grok案判決。",
+      "rows": [
+        {
+          "label": "原告",
+          "value": "紐約時報公司",
+          "period": "2026/11/2",
+          "source": "brave"
+        },
+        {
+          "label": "被告",
+          "value": "Brave Software",
+          "period": "2026/11/2",
+          "source": "brave"
+        },
+        {
+          "label": "文件1",
+          "value": "起訴狀",
+          "period": "2026/11/2",
+          "source": "brave"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "同為法院文件，機關或當事人所處的程序不同",
+      "unit": "程序",
+      "note": "文件來源和可證明的事項。",
+      "rows": [
+        {
+          "label": "Grok案文件1",
+          "value": "原告提出主張",
+          "period": "2026/12",
+          "source": "gref"
+        },
+        {
+          "label": "MDL文件2361",
+          "value": "第三方法庭意見",
+          "period": "2026/10",
+          "source": "amicus"
+        },
+        {
+          "label": "Bartz文件680",
+          "value": "終局核准索引",
+          "period": "2026/7",
+          "source": "order"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "作品的首期款仍須在權利人之間分配",
+      "unit": "分配條件",
+      "note": "工會更新；此圖不代表全體已兌現。",
+      "rows": [
+        {
+          "label": "無爭議作品",
+          "value": "首期約70%",
+          "period": "2026/11/23",
+          "source": "nov"
+        },
+        {
+          "label": "有分配爭議",
+          "value": "留待處理",
+          "period": "2026/11/23",
+          "source": "nov"
+        },
+        {
+          "label": "同作多權利人",
+          "value": "依持權分拆",
+          "period": "2026/11/23",
+          "source": "nov"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "和解基金與實收各有不同單據",
+      "unit": "證明範圍",
+      "note": "基金總額及單家公告均不能推作者均額。",
+      "rows": [
+        {
+          "label": "和解基金",
+          "value": "至少15億美元",
+          "period": "2026/4",
+          "source": "apr"
+        },
+        {
+          "label": "單一出版社",
+          "value": "首筆930萬美元",
+          "period": "2026/12/7",
+          "source": "money"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "合理使用須合併看四項因素",
+      "unit": "法定因素",
+      "note": "著作權法第65條摘要。",
+      "rows": [
+        {
+          "label": "利用目的",
+          "value": "性質與商業性",
+          "period": "取得法規版本",
+          "source": "twlaw"
+        },
+        {
+          "label": "原作",
+          "value": "著作性質",
+          "period": "取得法規版本",
+          "source": "twlaw"
+        },
+        {
+          "label": "取用",
+          "value": "質量及比例",
+          "period": "取得法規版本",
+          "source": "twlaw"
+        },
+        {
+          "label": "市場",
+          "value": "潛在市場或價值",
+          "period": "取得法規版本",
+          "source": "twlaw"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "台灣主權語料庫近一年從6億增至65億詞元",
+      "unit": "億詞元",
+      "note": "同一平台公布存量，與付費金額無換算率。",
+      "rows": [
+        {
+          "label": "上線初期",
+          "value": 6,
+          "period": "2025/12",
+          "source": "now"
+        },
+        {
+          "label": "10月中",
+          "value": 33,
+          "period": "2026/10",
+          "source": "pol"
+        },
+        {
+          "label": "12月4日",
+          "value": 65,
+          "period": "2026/12",
+          "source": "now"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "和解基金最低規模",
+      "value": 15,
+      "unit": "億美元",
+      "period": "2026/4",
+      "source": "apr",
+      "note": "多期匯入，不是全部已發"
+    },
+    {
+      "label": "合資格書籍已提出聲請",
+      "value": 91.3,
+      "unit": "%",
+      "period": "2026/4",
+      "source": "apr",
+      "note": "書籍合資格清單，不代表付款率"
+    },
+    {
+      "label": "首期收款英鎊折算",
+      "value": 720,
+      "unit": "萬英鎊",
+      "period": "2026/12/7",
+      "source": "money",
+      "note": "與930萬美元為同一筆"
+    },
+    {
+      "label": "台灣語料庫資料集逾",
+      "value": 8000,
+      "unit": "筆",
+      "period": "2026/12/4",
+      "source": "now",
+      "note": "存量，下界"
+    },
+    {
+      "label": "環境部提供約",
+      "value": 35,
+      "unit": "億詞元",
+      "period": "2026/12/4",
+      "source": "now",
+      "note": "含在總量中"
+    },
+    {
+      "label": "TAIDE內容單位採訪區間",
+      "value": "100–200",
+      "unit": "萬新台幣／年",
+      "period": "2026/3專題",
+      "source": "rep",
+      "note": "來稿轉述，不等於個人收款或數發部契約"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "12月Grok是否確有訴訟？是否與Brave同案？",
+      "finding": "找到Grok案號與文件1原連結，直取受限；另直接核Brave訴狀、MDL第三方文件，程序與訴方不同。",
+      "checked": [
+        "gref",
+        "gdoc",
+        "brave",
+        "amicus"
+      ],
+      "changed": true
+    },
+    {
+      "question": "15億美元與每部作品的金額指什麼？",
+      "finding": "核終局裁定索引及作家工會4月、11月公開說明；作品申領、分期及分帳有別。",
+      "checked": [
+        "case",
+        "order",
+        "apr",
+        "nov"
+      ],
+      "changed": true
+    },
+    {
+      "question": "分配究竟只是預計，或已有實際收款？",
+      "finding": "找到上市出版商12月7日公告及證交所披露索引，720萬英鎊已收，未揭最終作者分派。",
+      "checked": [
+        "money",
+        "rns"
+      ],
+      "changed": true
+    },
+    {
+      "question": "台灣指引、法條與授權範本是同一份嗎？",
+      "finding": "核著作權法與數發部法制會議原件，10月稱指引及條例為草案，平台第1版授權條款則已發。",
+      "checked": [
+        "twlaw",
+        "pol",
+        "lic",
+        "guide"
+      ],
+      "changed": true
+    },
+    {
+      "question": "政府語料庫的組成、取得方式、支付有可核單據嗎？",
+      "finding": "讀上線及12月官方成果、徵集說明；能量詞元與自願授權原則，缺台灣個案價金與作者實收，仍待補。",
+      "checked": [
+        "first",
+        "now",
+        "pol",
+        "vol",
+        "rep"
+      ],
+      "changed": false
+    }
+  ],
+  "as_of": "2026-12-11",
+  "status": "evidence_limited",
+  "elapsed_seconds": 504,
+  "timing_note": "本批從讀來稿、取得原件至成稿共 504 秒。"
+}

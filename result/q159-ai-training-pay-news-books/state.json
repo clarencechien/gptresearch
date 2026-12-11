@@ -1,0 +1,11 @@
+{
+  "input": "q159-ai-training-pay-news-books.md",
+  "input_sha256": "416f011882671944534056ae621f9d3c68b7549984879b43eb32d4dc702e6684",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-11T14:13:34+00:00",
+  "active_seconds": 504,
+  "batch": 1,
+  "next_review_at": "2026-12-18T14:13:34+00:00"
+}
