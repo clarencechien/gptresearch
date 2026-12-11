@@ -2,3 +2,6 @@
 {"question": "2GW如何換算電量，沙崙已啟用嗎？", "finding": "核兩座中心動土與啟用順序，依量測邊界及利用率建立試算。", "checked": ["use", "nst", "shal"], "changed": true}
 {"question": "目前可直接觀察到全國機房多少用電？", "finding": "取TOP500逐機功率欄，對照MIC預測與核供口徑，不能補成全國實測。", "checked": ["top", "mic", "report"], "changed": false}
 {"question": "有無付費用戶與收費資料？", "finding": "核商轉個案及國網既有牌價，未見十年方案逐案民間出資或容量銷售，待補。", "checked": ["fox", "fee", "use"], "changed": false}
+{"question": "能否找到具名採購或公私投資申請條件？", "finding": "搜尋沙崙專案工程與核供未取決標；另核數發部BOO公告和亞灣公聽，確認3億元是投資門檻、15 PFLOPS是效能，不能當已付或沙崙容量。", "checked": ["boo", "hear", "nst"], "changed": true}
+{"question": "是否已有人在既有國網機器執行研究？", "finding": "取得分子磁性模型研究預印本，作者說明採TWCC台灣杉二號V100；未揭用量對帳，並非新設施客戶。", "checked": ["job", "top"], "changed": false}
+{"question": "在台既有設施是否有可重覆核算的能源資料？", "finding": "對照Google Cloud兩年同區CSV及資料字典，有無碳能源比例與電網強度，沒有十年計畫的電源、電量與投資；關鍵缺口仍在。", "checked": ["g2024", "g2025", "gm"], "changed": false}

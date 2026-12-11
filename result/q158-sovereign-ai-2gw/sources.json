@@ -89,5 +89,47 @@
     "url": "https://www.twreporter.org/a/data-center-electricity-demand",
     "period": "來稿所引盤點，截至日未覆核",
     "kind": "來稿轉述，未取得逐案核供表"
+  },
+  {
+    "id": "boo",
+    "title": "數發部「AI算力中心BOO案」政策公告",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/press-releases/19508.html",
+    "period": "2026/4/15公告，4/16說明",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "hear",
+    "title": "數發部公告亞灣超算申請案公聽會",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/ce8b7936cfcdd93fb7330221d325a5fd5e95e0bc/press/bulletin/20070.html",
+    "period": "2026/7/3發文",
+    "kind": "主管機關原件"
+  },
+  {
+    "id": "job",
+    "title": "Sheng等人分子磁性模型論文，附錄列台灣杉二號計算環境",
+    "url": "https://github.com/ZhangCurosr/zhangcursor-papers-arxiv-lg-002/blob/859ef4eddf93071dd29e4221a65b0f73faf20a2e/2026-10-22/SU-2-Equivariant-Spinor-Message-Passing-for-Molecular-Magnet_fe9a3748/full.md",
+    "period": "2026/10預印本",
+    "kind": "作者研究稿全文轉存"
+  },
+  {
+    "id": "gm",
+    "title": "Google Cloud逐區域無碳能源與電網排放指標定義",
+    "url": "https://github.com/GoogleCloudPlatform/region-carbon-info/blob/74d9bf818f1c6ea5111e26f2d1d4d4c788169129/README.md",
+    "period": "作者年度資料說明",
+    "kind": "業者原始資料字典"
+  },
+  {
+    "id": "g2024",
+    "title": "Google Cloud地區能源年度CSV，asia-east1台灣列",
+    "url": "https://github.com/GoogleCloudPlatform/region-carbon-info/blob/74d9bf818f1c6ea5111e26f2d1d4d4c788169129/data/yearly/2024.csv",
+    "period": "2024",
+    "kind": "業者原始數據"
+  },
+  {
+    "id": "g2025",
+    "title": "Google Cloud地區能源年度CSV，asia-east1台灣列",
+    "url": "https://github.com/GoogleCloudPlatform/region-carbon-info/blob/74d9bf818f1c6ea5111e26f2d1d4d4c788169129/data/yearly/2025.csv",
+    "period": "2025",
+    "kind": "業者原始數據"
   }
 ]
