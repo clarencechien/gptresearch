@@ -145,5 +145,26 @@
     "url": "https://github.com/agora0/news/blob/fcac5a259c46813761db0301fef9884ec7983e92/_posts/_archive/2026-11-20-CNA-經部-將於12月電價審議會表達民生用電不漲價立場.html",
     "period": "2026-11-20",
     "kind": "中央社轉述經濟部；追加預算通過與實際入帳另核"
+  },
+  {
+    "id": "age",
+    "title": "轉存文章第45註，列中央社3月21日台電說明與設備老化評估",
+    "url": "https://github.com/frank890417/taiwan-md/blob/69f893e98da942ab032fd1b79c9bce740ce1fe22/knowledge/Society/台灣與核能的討論.md",
+    "period": "2026/3/21說明",
+    "kind": "二手整理，可循註回查"
+  },
+  {
+    "id": "agency",
+    "title": "FTNN陳思穎報導之同日新聞摘要，記台電與西屋簽約",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-05-03#yf.json",
+    "period": "2026/5/3",
+    "kind": "新聞摘要存檔"
+  },
+  {
+    "id": "reserve",
+    "title": "2020年3月電價審議會後經濟部說明之當時報導全文，見電價凍漲一則",
+    "url": "https://github.com/aRthur08701244/Intern-in-CTBC/blob/258f42aa4502b458b11fcb96f875cdd80266df3f/AI_Investment/OpenIEStanza_EventEmbedding/input/EB_EventExtraction2/20203_17.csv",
+    "period": "2020/3審議",
+    "kind": "具名官員對決議的說明，新聞存本"
   }
 ]

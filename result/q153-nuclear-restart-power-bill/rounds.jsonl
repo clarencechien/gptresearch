@@ -6,3 +6,5 @@
 {"question": "能否找到具名工程及法院實際核過的契約價？", "finding": "最高行政法院裁定引具名決標公告，核二乾貯約20億元、2010年簽；核三另有2026年採購流程，報導預算與實付分開。", "checked": ["judge", "proc"], "changed": true}
 {"question": "普通住宅300與500度依正式表算多少？", "finding": "回原PDF逐級乘算夏月及非夏月，用電相同也有季節差；每兩月抄表級距加倍。", "checked": ["sched"], "changed": true}
 {"question": "台電吸收燃料費會自動轉嫁嗎？", "finding": "核9月費率審議決議與11月經部說明，第四季凍漲、追加撥補及下次主張各是不同階段。", "checked": ["septbill", "novbill", "rate"], "changed": false}
+{"question": "本次核三安檢能否追到具名廠商、已付金額？", "finding": "兩個時點的報導均指台電與西屋已簽約，3月資料指出設備老化評估。未取得可核價的契約或付款單；中央社原站連線受限。", "checked": ["age", "agency"], "changed": true}
+{"question": "實際審議中，燃料行情下跌與調低零售費率是否一定同步？", "finding": "2020年3月會後說明可核維持平均費率、核定動用準備及餘額；該案提供機制反例，無法預測重啟後帳單，仍待補。", "checked": ["reserve", "rate"], "changed": false}
