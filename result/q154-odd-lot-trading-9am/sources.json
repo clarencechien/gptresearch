@@ -82,5 +82,54 @@
     "url": "https://twse-regulation.twse.com.tw/TW/law/DAT06.aspx?FLCODE=FL007115&FLDATE=20260820&LSER=001",
     "period": "2026-08-20公告",
     "kind": "原站連線受限，日期另核交易所新聞報導"
+  },
+  {
+    "id": "d7",
+    "title": "證交所上市個股日成交欄位 STOCK_DAY_ALL，12月7日市場原表轉存",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/d93777d699fe8dc3128353739c277f77feec8237/data/stock_day_all/2026/2026-12-07.csv",
+    "period": "2026-12-07",
+    "kind": "公表CSV，交易日1151207，可核股數、金額與收盤"
+  },
+  {
+    "id": "d4",
+    "title": "證交所上市個股日成交欄位，前一個交易日",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/d93777d699fe8dc3128353739c277f77feec8237/data/stock_day_all/2026/2026-12-04.csv",
+    "period": "2026-12-04",
+    "kind": "公表CSV轉存"
+  },
+  {
+    "id": "d8",
+    "title": "證交所上市個股日成交欄位，次一交易日",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/d93777d699fe8dc3128353739c277f77feec8237/data/stock_day_all/2026/2026-12-08.csv",
+    "period": "2026-12-08",
+    "kind": "公表CSV轉存"
+  },
+  {
+    "id": "sep",
+    "title": "0050等股票同日不同交易方式逐項對帳與資料口徑",
+    "url": "https://github.com/kaecer68/atlas-go/blob/b8097b6fae3431979ab06d3435be9c36b3d77630/docs/specs/fubon-vs-twse-volume-semantics-20260927.md",
+    "period": "2026-09-24實測，9月27日紀錄",
+    "kind": "第三方引用證交所逐項行情及券商資料的可重算測量，非12月逐筆資料"
+  },
+  {
+    "id": "endpoint",
+    "title": "證交所與櫃買各自盤中及盤後零股行情的擷取與欄位檢查",
+    "url": "https://github.com/lulu930128/open-market-intelligence/blob/b6cbe4519b2b4bb92114317d4bf1a988e207a49c/backend/app/market/providers/tw_official_daily.py",
+    "period": "截至2026-12-11查閱",
+    "kind": "公開擷取程式，四個市場與時段各有對應端點"
+  },
+  {
+    "id": "q7",
+    "title": "證交所12月7日上市盤中零股原表 TWTC7U",
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/TWTC7U?date=20261207&response=json",
+    "period": "2026-12-07",
+    "kind": "原站連線受限，分子採具名報導二次整理"
+  },
+  {
+    "id": "q7a",
+    "title": "證交所12月7日上市盤後零股原表 TWT53U",
+    "url": "https://www.twse.com.tw/rwd/zh/afterTrading/TWT53U?date=20261207&response=json",
+    "period": "2026-12-07",
+    "kind": "原站連線受限；不得充作當日盤中行情"
   }
 ]
