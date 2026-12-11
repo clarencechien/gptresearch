@@ -124,5 +124,33 @@
     "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/11/2026-11-11_8846474.json",
     "period": "2026/11/11",
     "kind": "地方主管機關原稿轉存"
+  },
+  {
+    "id": "egov",
+    "title": "我的E政府：健康幣累積、兌換及抽獎常見問題，主要資料來源衛福部",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/518e338513db1932a602558d4bb7cfb97fa26062/News_Content_37_915737.html",
+    "period": "頁面更新2026/10/31",
+    "kind": "政府入口網原件存本"
+  },
+  {
+    "id": "draw",
+    "title": "衛福部11月9日第五波開獎公告：累計送出360萬元獎項",
+    "url": "https://github.com/cyhodr02/hospital-ai-lab/blob/b2de817eac0ae2f0c0754b936f6a97d10609e3d6/src/data/tw/gov-notices.json",
+    "period": "2026/11/9",
+    "kind": "衛福部公告目錄轉存，含原站及發布時間"
+  },
+  {
+    "id": "tn23",
+    "title": "臺南市衛生局回應當季流感接種進度與設站日程",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2023/10/2023-10-27_8598868.json",
+    "period": "截至2023/10/25–26",
+    "kind": "地方主管機關原件轉存"
+  },
+  {
+    "id": "tn25",
+    "title": "臺南市衛生局：公費流感疫苗接種率及預約額滿",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2025/02/2025-02-05_8721023.json",
+    "period": "截至2025/2/3",
+    "kind": "地方主管機關原件轉存"
   }
 ]
