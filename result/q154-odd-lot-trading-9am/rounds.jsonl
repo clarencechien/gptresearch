@@ -1,0 +1,4 @@
+{"question": "新制與下一次改革各改什麼？", "finding": "核對交易所制度存本及8、11、12月公告報導；分辨收單、首次撮合、暫緩與預定次年事件。", "checked": ["tw", "aug", "dec", "next"], "changed": true}
+{"question": "能否直接量出整零股價差與低消？", "finding": "讀2020年當天券商資料與台積電未調整收盤，分市場計算0.44%及固定費用例。", "checked": ["oct", "daily"], "changed": true}
+{"question": "交易所的占比與首日排行在量誰？", "finding": "辨認全年平均、單月和首日單一商品排名，未取得交易所逐筆和盤中日占比原表。", "checked": ["dec", "cna", "opening", "yam"], "changed": false}
+{"question": "散戶平均少賺3.8個百分點可否直接套用？", "finding": "查作者全文與期刊摘要，確認加總持股分母、費用及年代。缺現代零股同戶反事實。", "checked": ["study", "rfs"], "changed": false}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "tw",
+    "title": "證交所集中市場交易制度介紹，含盤中零股及當沖範圍",
+    "url": "https://github.com/twallengren/calendar-project/blob/7be1154ea64787c3dacb69fd98787c3a81ffd14e/sources/TW-TWSE/twse-trading-system-zh.html",
+    "period": "2026年12月改革前版本",
+    "kind": "交易所網站HTML原文存本，用於舊規及市場結構"
+  },
+  {
+    "id": "aug",
+    "title": "證交所宣布調整委託與首次撮合時間，中央社報導",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/_archive/2026-08-20-CNA-盤中零股交易新制12-7上路-與整股交易同步開盤.html",
+    "period": "2026-08-20",
+    "kind": "具名報導全文，引述交易所"
+  },
+  {
+    "id": "dec",
+    "title": "中央社曾仁凱報導證交所近年統計與實施時間",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/2026-12-05-CNA-盤中零股新制7日上路-提前上午8時30分委託-9時開盤.html",
+    "period": "2026-12-05",
+    "kind": "具名全文；2025全年及2026年10月統計"
+  },
+  {
+    "id": "next",
+    "title": "中央社曾仁凱報導證交所公布2027年兩項調整",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/_archive/2026-11-18-CNA-證交所-明年7-5起千金股升降單位5元降為1元.html",
+    "period": "2026-11-18",
+    "kind": "具名全文，引述交易所"
+  },
+  {
+    "id": "oct",
+    "title": "中央社潘智義報導台積電盤中零股、券商低消實例",
+    "url": "https://github.com/Skya-neko/StockPrediction/blob/e910ca64382e7c9ce20bb7b517a91675a85a94fa/data/Step-3_2330HistoryNews/news_2330_202010.csv",
+    "period": "2020-10-26、10-27",
+    "kind": "當日具名報導全文轉存，包含兩家以上券商當時收費"
+  },
+  {
+    "id": "daily",
+    "title": "台積電日交易行情原欄位轉存",
+    "url": "https://github.com/Skya-neko/StockPrediction/blob/e910ca64382e7c9ce20bb7b517a91675a85a94fa/data/Step-2_StockPrice.csv",
+    "period": "2020-10-26",
+    "kind": "讀取股票代碼2330的close欄，未用調整收盤價"
+  },
+  {
+    "id": "study",
+    "title": "Barber、Lee、Liu、Odean，台灣投資人交易績效研究，作者稿全文",
+    "url": "https://github.com/bthaile/opteee/blob/5e806d88a43c4e3fc1b1fc5957e09328452a96a9/processed_pdfs/Just How Much Do Individual Investors Lose By Trading_processed.json",
+    "period": "2007-05作者稿，樣本1995–1999；2009年期刊出版",
+    "kind": "論文全文擷取轉存；另核期刊摘要"
+  },
+  {
+    "id": "rfs",
+    "title": "Review of Financial Studies 第22卷第2期論文摘要與書目",
+    "url": "https://github.com/danielyang1009/light-speed-engine/blob/6bd63c47eb1a3582377c52033966116c18575953/RFS/Volume 22/Volume 22 - Issue 2.md",
+    "period": "2009年，第609–632頁",
+    "kind": "期刊目錄與原摘要轉存"
+  },
+  {
+    "id": "opening",
+    "title": "12月7日新制首日公開彙整，文末附中央社及證交所原連結",
+    "url": "https://github.com/yinck0577/yes-today/blob/64c88d68d9bf2b8a0c17f378d7e8a0f60004771b/src/content/blog/odd-lot-trading-new-rules-20261207.md",
+    "period": "2026-12-07",
+    "kind": "轉述中央社及交易所，非逐筆交易表"
+  },
+  {
+    "id": "cna",
+    "title": "中央社首日成交報導（來稿及公開彙整所引）",
+    "url": "https://www.cna.com.tw/news/afe/202612070168.aspx",
+    "period": "2026-12-07",
+    "kind": "此次官網直連受限，數字另有彙整"
+  },
+  {
+    "id": "yam",
+    "title": "來稿所列首日大盤占比版本",
+    "url": "https://n.yam.com/Article/20261208790158",
+    "period": "2026-12-08",
+    "kind": "未取得原表，兩日市場合計範圍待核"
+  },
+  {
+    "id": "rule",
+    "title": "臺灣證券交易所上市股票零股交易辦法修正沿革原連結",
+    "url": "https://twse-regulation.twse.com.tw/TW/law/DAT06.aspx?FLCODE=FL007115&FLDATE=20260820&LSER=001",
+    "period": "2026-08-20公告",
+    "kind": "原站連線受限，日期另核交易所新聞報導"
+  }
+]

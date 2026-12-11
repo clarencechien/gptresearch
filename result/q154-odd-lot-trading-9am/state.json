@@ -1,0 +1,11 @@
+{
+  "input": "q154-odd-lot-trading-9am.md",
+  "input_sha256": "217777a43661c0eff18267342479c8edd6f6b6cfeb3fc62febb2af43fcf5595e",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-11T06:12:47+00:00",
+  "active_seconds": 327,
+  "batch": 1,
+  "next_review_at": "2026-12-18T06:12:47+00:00"
+}
