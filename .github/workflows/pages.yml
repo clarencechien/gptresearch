@@ -42,7 +42,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          rsync -a --delete --exclude=.git site/ public/
+          rsync -a --checksum --delete --exclude=.git site/ public/
           git -C public add -A
           if ! git -C public diff --cached --quiet; then
             git -C public -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Publish reports from ${GITHUB_SHA:0:12}"
