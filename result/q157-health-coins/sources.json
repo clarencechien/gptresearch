@@ -1,0 +1,93 @@
+[
+  {
+    "id": "tw",
+    "title": "臺南市政府衛生局健康幣實名兌換說明",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/10/2026-10-02_8839711.json",
+    "period": "2026/10/2",
+    "kind": "政府新聞稿存本"
+  },
+  {
+    "id": "la",
+    "title": "中央社陳婕翎在兌換啟動記者會報導",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-12-01-CNA-健康幣即日起可兌換商品-超商5元小額折抵為主-數量有限.html",
+    "period": "2026/12/1",
+    "kind": "國健署統計與通路實例轉述"
+  },
+  {
+    "id": "pay",
+    "title": "中央社沈佩瑤、陳婕翎訪衛福部長，說明折抵資源來源",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-12-03-CNA-健康幣小額折抵惹民怨-石崇良-目的非撒幣.html",
+    "period": "2026/12/3",
+    "kind": "具名採訪"
+  },
+  {
+    "id": "go",
+    "title": "國健署說明累點、綁定與合作方式，中央社記者會報導",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-09-22-CNA-健康幣10月開跑-超商-壽險及運動場館都可使用.html",
+    "period": "2026/9/22",
+    "kind": "具名轉述"
+  },
+  {
+    "id": "cdc",
+    "title": "疾管署11月24日例行疫報，中央社陳婕翎報導",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-11-24-CNA-左流右新破800萬劑-covid-19疫苗快用罄116年補貨.html",
+    "period": "截至2026/11/23",
+    "kind": "疾管署統計轉述"
+  },
+  {
+    "id": "next",
+    "title": "衛福部長於健康台灣推動委員會後談運動幣協商",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/2026-12-08-CNA-石崇良-2027年健康幣擴大兌換通路-研議結合運動幣.html",
+    "period": "2026/12/8",
+    "kind": "中央社具名採訪"
+  },
+  {
+    "id": "u2",
+    "title": "伊利諾職場健康隨機試驗，研究團隊公開重現表2",
+    "url": "https://github.com/reifjulian/illinois-wellness-data/blob/d94e43c3df1d1a40355a8c1834a6558e7829210f/replications/qje_2019/results/tables/table_2.tex",
+    "period": "伊利諾研究，2019論文",
+    "kind": "作者原始結果表"
+  },
+  {
+    "id": "u3",
+    "title": "伊利諾職場健康隨機試驗，研究團隊公開重現表3",
+    "url": "https://github.com/reifjulian/illinois-wellness-data/blob/d94e43c3df1d1a40355a8c1834a6558e7829210f/replications/qje_2019/results/tables/table_3.tex",
+    "period": "伊利諾研究，2019論文",
+    "kind": "作者原始結果表"
+  },
+  {
+    "id": "u4",
+    "title": "伊利諾職場健康隨機試驗，研究團隊公開重現表4",
+    "url": "https://github.com/reifjulian/illinois-wellness-data/blob/d94e43c3df1d1a40355a8c1834a6558e7829210f/replications/qje_2019/results/tables/table_4.tex",
+    "period": "伊利諾研究，2019論文",
+    "kind": "作者原始結果表"
+  },
+  {
+    "id": "info",
+    "title": "伊利諾職場健康計畫公開資料與研究設計",
+    "url": "https://github.com/reifjulian/illinois-wellness-data/blob/d94e43c3df1d1a40355a8c1834a6558e7829210f/README.md",
+    "period": "伊利諾研究，2019論文",
+    "kind": "作者資料庫"
+  },
+  {
+    "id": "mid",
+    "title": "經濟日報兌換首日人數及疫苗倍數，來稿所引",
+    "url": "https://money.udn.com/money/story/122328/9912651",
+    "period": "2026/12/1",
+    "kind": "來稿轉述，未獨立取得全文"
+  },
+  {
+    "id": "dec",
+    "title": "工商時報百萬參與與自費疫苗倍數，來稿所引",
+    "url": "https://www.ctee.com.tw/news/20261208701685-430104",
+    "period": "2026/12/8",
+    "kind": "來稿轉述，未獨立取得全文"
+  },
+  {
+    "id": "sep",
+    "title": "世界新聞網關於兌換出資及136億元，來稿所引",
+    "url": "https://www.worldjournal.com/wj/story/121221/9762726",
+    "period": "2026/9/18",
+    "kind": "來稿轉述，未取得原函及金額明細"
+  }
+]

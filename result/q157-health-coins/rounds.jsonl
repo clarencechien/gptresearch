@@ -1,0 +1,4 @@
+{"question": "如何得點、實際能折什麼？", "finding": "對讀地方衛生局原文及啟用記者會，確認每筆效期、門檻與品項限額。", "checked": ["tw", "la", "go"], "changed": true}
+{"question": "政府是否按點數向企業付費？", "finding": "核部長說明與達標統計，辨認業者自願投入；未得核銷明細。", "checked": ["pay", "la", "next"], "changed": true}
+{"question": "接種增加能否歸因？", "finding": "核疾管署兌換前公費人次，辨認不同接種對象及時點。", "checked": ["cdc", "mid", "dec"], "changed": false}
+{"question": "隨機試驗是否顯示任何新增行為？", "finding": "查作者原表，比對基期選擇、篩檢與支出，估計依 outcome 及設計不同；台灣仍待補。", "checked": ["u2", "u3", "u4"], "changed": true}
