@@ -5,3 +5,5 @@
 {"question": "能否找到具名採購或公私投資申請條件？", "finding": "搜尋沙崙專案工程與核供未取決標；另核數發部BOO公告和亞灣公聽，確認3億元是投資門檻、15 PFLOPS是效能，不能當已付或沙崙容量。", "checked": ["boo", "hear", "nst"], "changed": true}
 {"question": "是否已有人在既有國網機器執行研究？", "finding": "取得分子磁性模型研究預印本，作者說明採TWCC台灣杉二號V100；未揭用量對帳，並非新設施客戶。", "checked": ["job", "top"], "changed": false}
 {"question": "在台既有設施是否有可重覆核算的能源資料？", "finding": "對照Google Cloud兩年同區CSV及資料字典，有無碳能源比例與電網強度，沒有十年計畫的電源、電量與投資；關鍵缺口仍在。", "checked": ["g2024", "g2025", "gm"], "changed": false}
+{"question": "公告清單是否有可定位的沙崙工程案或已付設備款？", "finding": "逐案號讀到氣象署設備招標案114177GZ兩次刊載預算1,685.7萬元。同頁的沙崙字樣屬另一標案；未取得沙崙決標或付款。", "checked": ["weather1", "weather2"], "changed": true}
+{"question": "地方原始紀錄能否把已核供容量與實際算力使用配到沙崙？", "finding": "台電既有核供數屬南科及鄰近區，市府1999與AMD捐贈是沙崙動土前已發生的應用。兩者都未分配十年方案的用電、支出或客戶。", "checked": ["grid22", "localai"], "changed": false}

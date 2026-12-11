@@ -131,5 +131,33 @@
     "url": "https://github.com/GoogleCloudPlatform/region-carbon-info/blob/74d9bf818f1c6ea5111e26f2d1d4d4c788169129/data/yearly/2025.csv",
     "period": "2025",
     "kind": "業者原始數據"
+  },
+  {
+    "id": "weather1",
+    "title": "中央氣象署114177GZ設備採購第一次可見招標欄，附採購網連結",
+    "url": "https://github.com/chuanhwagis/project-notify/blob/17220091983db364bae657e77f66d9f314510f72/20251013070007_detail.html",
+    "period": "2025/10/13存檔",
+    "kind": "第三方招標欄位存檔，未取得採購網原頁"
+  },
+  {
+    "id": "weather2",
+    "title": "中央氣象署同案再次招標欄，列預算及11月截止日",
+    "url": "https://github.com/chuanhwagis/project-notify/blob/17220091983db364bae657e77f66d9f314510f72/20251113070005_detail.html",
+    "period": "2025/11/13存檔",
+    "kind": "第三方招標欄位存檔，未取得採購網原頁"
+  },
+  {
+    "id": "grid22",
+    "title": "臺南市府公布台電對南科供電範圍、核供量與新增計畫說明",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2022/01/2022-01-05_7865102.json",
+    "period": "2022/1/5",
+    "kind": "地方政府原文轉存，載台電及南科管理局說明"
+  },
+  {
+    "id": "localai",
+    "title": "臺南市智慧發展中心：AI 1999的用途、設置機房及AMD捐贈",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/11/2026-11-05_8845462.json",
+    "period": "2026/11/5",
+    "kind": "地方主管機關原文轉存"
   }
 ]
