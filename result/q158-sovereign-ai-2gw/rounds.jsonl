@@ -1,0 +1,4 @@
+{"question": "總統提出的是預算、已投，還是目標？", "finding": "找到總統府與國科會發布索引、南市府原稿及在場記者全文，確認十年公私帶動。", "checked": ["c", "pres", "index", "city"], "changed": true}
+{"question": "2GW如何換算電量，沙崙已啟用嗎？", "finding": "核兩座中心動土與啟用順序，依量測邊界及利用率建立試算。", "checked": ["use", "nst", "shal"], "changed": true}
+{"question": "目前可直接觀察到全國機房多少用電？", "finding": "取TOP500逐機功率欄，對照MIC預測與核供口徑，不能補成全國實測。", "checked": ["top", "mic", "report"], "changed": false}
+{"question": "有無付費用戶與收費資料？", "finding": "核商轉個案及國網既有牌價，未見十年方案逐案民間出資或容量銷售，待補。", "checked": ["fox", "fee", "use"], "changed": false}

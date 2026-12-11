@@ -1,0 +1,93 @@
+[
+  {
+    "id": "c",
+    "title": "總統沙崙動土致詞，中央社張榮祥現場報導",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/2026-12-11-CNA-總統宣布台灣智慧國家行動方案-延伸科技製造優勢.html",
+    "period": "2026/12/11",
+    "kind": "具名現場採訪"
+  },
+  {
+    "id": "city",
+    "title": "臺南市政府新聞及國際關係處：動土及國家方案",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/12/2026-12-11_8851186.json",
+    "period": "2026/12/11",
+    "kind": "地方政府原件轉存"
+  },
+  {
+    "id": "use",
+    "title": "臺南市政府智慧發展中心：南科與沙崙、臺南算力專案",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/12/2026-12-11_8851217.json",
+    "period": "2026/12/11",
+    "kind": "地方政府原件轉存"
+  },
+  {
+    "id": "index",
+    "title": "政府新聞目錄，載總統府40523及國科會當日公報網址",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/518e338513db1932a602558d4bb7cfb97fa26062/govnews.json",
+    "period": "2026/12/11",
+    "kind": "政府發布目錄轉存"
+  },
+  {
+    "id": "pres",
+    "title": "總統府公布臺灣智慧國家行動方案",
+    "url": "https://www.president.gov.tw/NEWS/40523",
+    "period": "2026/12/11",
+    "kind": "主管機關原網址；僅核目錄與現場報導"
+  },
+  {
+    "id": "nst",
+    "title": "國科會智慧創新算力中心動土新聞稿",
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/a27a3d63-e4c9-4436-9d86-ac1756226cd2?l=CH",
+    "period": "2026/12/11",
+    "kind": "主管機關原網址；原站連線受限"
+  },
+  {
+    "id": "audit",
+    "title": "台灣資料中心電力公開資料盤點，附國科會與業界出處",
+    "url": "https://github.com/wt-hsu/powering-ai-atlas/blob/8e8201474815d4f072b91f630e1f9e85b5976127/DATA_AUDIT.md",
+    "period": "資料列含2025–2026",
+    "kind": "二手資料盤點，不作電表"
+  },
+  {
+    "id": "shal",
+    "title": "經濟日報沙崙建設投資、容量與規劃效率，來稿所引",
+    "url": "https://money.udn.com/money/story/7307/9934488",
+    "period": "2026/12/11",
+    "kind": "來稿轉述，金額及PUE未讀到原預算書"
+  },
+  {
+    "id": "top",
+    "title": "TOP500 2026年6月逐機資料，NERSC訓練資料庫轉存",
+    "url": "https://github.com/NERSC/NERSC_DOE_HPCBootcamp2026/blob/3e24ebf65d8bd96837e1c0ec4bfde574a7af37ae/data/TOP500_202606.csv",
+    "period": "2026/6 TOP500",
+    "kind": "逐機通報資料轉存"
+  },
+  {
+    "id": "mic",
+    "title": "資策會MIC林博齊訪談之用電估計整理，附原採訪連結",
+    "url": "https://github.com/whitespace-dc/whitespace/blob/fa9298190a10d98e85dcb281bd828b07df6adb90/src/content/news/power/2026-08-24-taiwan-think-tank-mic-forecasts-ai-data-center-power-demand-to-reach-12-gw-by-20.md",
+    "period": "2026/8訪談估2025、2030、2035",
+    "kind": "二手轉述，未見逐場電表"
+  },
+  {
+    "id": "fox",
+    "title": "中央社鍾榮峰報導鴻海亞灣超算正式上線與租約",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-10-31-CNA-鴻海亞灣超算-營運aidc-電力和供應鏈管理成關鍵.html",
+    "period": "2026/7公布，10/31報導",
+    "kind": "業者發表轉述"
+  },
+  {
+    "id": "fee",
+    "title": "國網 iService 晶創25非保留佇列服務計價說明存本",
+    "url": "https://github.com/c00cjz00/llmservice_ip/blob/4bdfe4fd7417d47ce1a9fa48cdd91a5589eed248/dify_workflow0617/km/iService_各項服務計價說明.md",
+    "period": "2025/3/20起，取得版本",
+    "kind": "服務說明轉存，非新中心報價"
+  },
+  {
+    "id": "report",
+    "title": "報導者台灣資料中心用電調查，來稿所引",
+    "url": "https://www.twreporter.org/a/data-center-electricity-demand",
+    "period": "來稿所引盤點，截至日未覆核",
+    "kind": "來稿轉述，未取得逐案核供表"
+  }
+]

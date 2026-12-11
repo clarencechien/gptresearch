@@ -1,0 +1,552 @@
+{
+  "title": "台灣要蓋2GW主權AI，這些電和錢算在哪裡？",
+  "thesis": "十年目標有總統致詞可核；已上線主機、核供容量與全國年用電，要分開對帳。",
+  "lead": "賴清德在沙崙動土時提出十年內由公私協力帶動 1,000 億美元、建置至少 2 GW 先進算力基礎設施。2 GW 是功率，公告尚未說明要在伺服器端還是機房總電表驗收；兩種定義會算出不同電費。",
+  "lead_sources": [
+    "c",
+    "city",
+    "index"
+  ],
+  "answer": [
+    "2 GW 即 200 萬瓩。自己算的：若數字指全機房功率，非閏年全年滿載是 175.2 億度；平均負載五成則是 87.6 億度。這些是情境，實際用電取決於負載與上線時間。",
+    "南科國網雲端中心已於 2025 年 12 月啟用；沙崙是 2026 年 12 月 11 日動土。國網既有設備有逐機功率通報，另有商用集群已簽客戶。兩者均未證明未來 2 GW 已有訂單。",
+    "目前可查到的是公私合力目標，還缺投資人的逐年承諾、已付資本支出、專案核供及訂約客戶。無法從目標金額推出納稅人、用電戶各負擔多少。"
+  ],
+  "answer_sources": [
+    "c",
+    "city",
+    "top",
+    "fox",
+    "fee"
+  ],
+  "cards": [
+    {
+      "value": "至少2 GW",
+      "label": "十年設施目標",
+      "period": "2026/12/11",
+      "source": "c"
+    },
+    {
+      "value": "1,000億美元",
+      "label": "期望公私協力帶動的投資",
+      "period": "2026/12/11",
+      "source": "c"
+    },
+    {
+      "value": "5 MW",
+      "label": "亞灣超算首個已上線商用集群",
+      "period": "2026/7公布",
+      "source": "fox"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "總統提出十年公私投資目標，沙崙當日才動土",
+      "paragraphs": [
+        "政府新聞目錄可以核對總統府新聞編號 40523 與國科會同日公告。中央社的會場報導引述三大支柱之一為主權 AI 基礎建設，未來十年公私協力帶動 1,000 億美元、至少 2 GW，另含模型、應用、資料治理及能源。臺南市府同日新聞稿確認總統宣布方案及動土。此處的「主權」指自主掌握基礎設施、資料與服務能力。",
+        "臺南智慧發展中心說明，2025 年 12 月已啟用的是南科國網雲端中心，沙崙是另一座。公開場址盤點列南科 15 MW、沙崙計畫 120 MW、預計 2029 年啟用；經濟日報轉述政府投資逾新台幣 40 億元、設計 PUE 不高於 1.25。尚缺分期驗收、電表界線與款項支用，120 MW 既不能當現有功率，也不能把新台幣 40 億算成美元目標已實付的一筆。"
+      ],
+      "sources": [
+        "index",
+        "pres",
+        "nst",
+        "c",
+        "city",
+        "use",
+        "audit",
+        "shal"
+      ],
+      "takeaway": "核實到總統宣布方向與兩地進度，還沒有十年逐筆財務表。"
+    },
+    {
+      "heading": "2GW若指全機房滿載，全年才會用到175.2億度",
+      "paragraphs": [
+        "以非閏年 8,760 小時計，2 GW × 8,760 h = 17.52 TWh。1 TWh 是 10 億度，平均負載 50%、75%、100% 各為 87.6、131.4、175.2 億度。只要是分年投產，首年平均自然可能更低。",
+        "若 2 GW 指 IT 設備端，機房還有冷卻、配電等負載。PUE 是全機房用能除以 IT 用能；假設全年平均 PUE 為 1.25、IT 滿載，總功率為 2.5 GW，年用電 219 億度。這是拿沙崙傳出的設計目標作例，不能推定全國機房相同。電網核供、電廠裝置容量、含備轉的可供能力及全年電量又是不同欄位。"
+      ],
+      "sources": [
+        "c",
+        "shal"
+      ],
+      "takeaway": "2 GW 沒有地點、上線年月、實際平均負載及供電契約，無法換成家庭電價或缺電天數。"
+    },
+    {
+      "heading": "既有超級電腦可查到逐機數，仍缺全國機房電表",
+      "paragraphs": [
+        "NERSC 轉存的 2026 年 6 月 TOP500 裡，國網 Nano 4 通報功率 2,214.11 kW、Nano 5 為 424.60 kW。資料另列實測運算效能，例如 Nano 4 的 Rmax 為每秒 81,552 兆次浮點運算。功率來源欄均標示廠方或機構提交，不能把跑基準測試的功率當作該機房的年平均負載，也不能把整張榜單當全國設施名冊。",
+        "MIC 副所長訪談的二手整理給出 2025 年 AI 資料中心約 303 MW，2030 年估 0.8–0.9 GW，2035 年估 1.1–1.2 GW；不是供電業者逐時電表資料。來稿另引約 567 MW 已核供、興建中及 2024–2030 年新增 1.85 GW，這是另一群案場和時間範圍。來稿還有產發署約 1 GW 新增盤點；這次沒有取得三項逐案原表，不能相加或據以宣稱供電足夠。"
+      ],
+      "sources": [
+        "top",
+        "mic",
+        "report"
+      ],
+      "takeaway": "主機功率、需求預測、核供承諾各自有用途，數量無法互相替代。"
+    },
+    {
+      "heading": "有客戶承租既有集群，但沙崙客戶與電源仍待揭露",
+      "paragraphs": [
+        "中央社 2026 年 10 月引述鴻海 7 月公布，亞灣超算 5 MW 集群上線，已簽首批長期租賃合約，業者報稱以超過九成使用率投入商轉。此為特定集群的營運說法，客戶身分、年度計費 GPU 小時與電表平均功率無法由此還原。",
+        "國網既有晶創25的計價說明存本載明，自 2025 年 3 月 20 日起，非保留佇列按 GPU 小時收費：國科會計畫 25 元、學術及政府法人 50 元、企業個人 120 元。同一小時若用八片就是八個 GPU 小時。這是既有服務的牌價，無法當成沙崙已收營收；臺南市府、AMD 與工研院既有媒合亦未揭露未來用戶的採購承諾。",
+        "用電來源要看各場址併網日、台電契約容量、受電實績及是否另簽購電契約；購綠電或憑證還要知道交付期間。這次沒有取得特定電廠與新增 2 GW 間的配對或電價審議決議。"
+      ],
+      "sources": [
+        "fox",
+        "fee",
+        "use",
+        "c",
+        "report"
+      ],
+      "takeaway": "已上線個案證明有人買算力，仍不足以預測十年需求、稅金比重或家庭電費。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "台灣已投1,000億美元",
+      "verdict": "錯置階段",
+      "reason": "總統說公私協力帶動，是十年目標。",
+      "sources": [
+        "c",
+        "index"
+      ]
+    },
+    {
+      "claim": "2GW就是175.2億度",
+      "verdict": "有條件",
+      "reason": "須定義量測邊界及全年平均滿載。",
+      "sources": [
+        "c",
+        "shal"
+      ]
+    },
+    {
+      "claim": "2025年全台已裝303MW",
+      "verdict": "尚待同口徑清冊",
+      "reason": "可追到MIC估值，並非全國驗收裝置清冊。",
+      "sources": [
+        "mic",
+        "top"
+      ]
+    },
+    {
+      "claim": "動土已帶來企業付費",
+      "verdict": "無直接證據",
+      "reason": "既有集群有租約，沙崙尚未有這份帳。",
+      "sources": [
+        "use",
+        "fox"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "既有地區已有正式上線與商業租約；國網亦公布不同申請資格費率。",
+        "sources": [
+          "fox",
+          "fee"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "全國目標高於MIC所估既有需求，且沒有同一範圍的十年訂約或電力實績。",
+        "sources": [
+          "mic",
+          "c"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "誰承諾或付了哪些錢，2GW在哪個電表驗收？",
+      "searched": "核總統府及國科會公告目錄、地方原文、現場引語與機房資料；中央原站連線受限。",
+      "answer": "待核定方案與分年KPI、核定預算及已付工程款、民間承諾書和進度、IT或全場契約劃界。",
+      "sources": [
+        "index",
+        "pres",
+        "nst",
+        "city",
+        "c"
+      ]
+    },
+    {
+      "question": "哪座電廠供應，誰已付費使用？",
+      "searched": "查國網既有功率及價格、亞灣商轉及台電核供盤點；未取得沙崙分時電表、電源合約或算力銷售資料。",
+      "answer": "要逐案電力核供及受電量、同年度逐時電源建置、採購與已用GPU小時，才可估分攤。",
+      "sources": [
+        "top",
+        "fee",
+        "fox",
+        "report"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "c",
+      "title": "總統沙崙動土致詞，中央社張榮祥現場報導",
+      "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/2026-12-11-CNA-總統宣布台灣智慧國家行動方案-延伸科技製造優勢.html",
+      "period": "2026/12/11",
+      "kind": "具名現場採訪"
+    },
+    {
+      "id": "city",
+      "title": "臺南市政府新聞及國際關係處：動土及國家方案",
+      "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/12/2026-12-11_8851186.json",
+      "period": "2026/12/11",
+      "kind": "地方政府原件轉存"
+    },
+    {
+      "id": "use",
+      "title": "臺南市政府智慧發展中心：南科與沙崙、臺南算力專案",
+      "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/12/2026-12-11_8851217.json",
+      "period": "2026/12/11",
+      "kind": "地方政府原件轉存"
+    },
+    {
+      "id": "index",
+      "title": "政府新聞目錄，載總統府40523及國科會當日公報網址",
+      "url": "https://github.com/EGovGit/SiteHtml/blob/518e338513db1932a602558d4bb7cfb97fa26062/govnews.json",
+      "period": "2026/12/11",
+      "kind": "政府發布目錄轉存"
+    },
+    {
+      "id": "pres",
+      "title": "總統府公布臺灣智慧國家行動方案",
+      "url": "https://www.president.gov.tw/NEWS/40523",
+      "period": "2026/12/11",
+      "kind": "主管機關原網址；僅核目錄與現場報導"
+    },
+    {
+      "id": "nst",
+      "title": "國科會智慧創新算力中心動土新聞稿",
+      "url": "https://www.nstc.gov.tw/folksonomy/detail/a27a3d63-e4c9-4436-9d86-ac1756226cd2?l=CH",
+      "period": "2026/12/11",
+      "kind": "主管機關原網址；原站連線受限"
+    },
+    {
+      "id": "audit",
+      "title": "台灣資料中心電力公開資料盤點，附國科會與業界出處",
+      "url": "https://github.com/wt-hsu/powering-ai-atlas/blob/8e8201474815d4f072b91f630e1f9e85b5976127/DATA_AUDIT.md",
+      "period": "資料列含2025–2026",
+      "kind": "二手資料盤點，不作電表"
+    },
+    {
+      "id": "shal",
+      "title": "經濟日報沙崙建設投資、容量與規劃效率，來稿所引",
+      "url": "https://money.udn.com/money/story/7307/9934488",
+      "period": "2026/12/11",
+      "kind": "來稿轉述，金額及PUE未讀到原預算書"
+    },
+    {
+      "id": "top",
+      "title": "TOP500 2026年6月逐機資料，NERSC訓練資料庫轉存",
+      "url": "https://github.com/NERSC/NERSC_DOE_HPCBootcamp2026/blob/3e24ebf65d8bd96837e1c0ec4bfde574a7af37ae/data/TOP500_202606.csv",
+      "period": "2026/6 TOP500",
+      "kind": "逐機通報資料轉存"
+    },
+    {
+      "id": "mic",
+      "title": "資策會MIC林博齊訪談之用電估計整理，附原採訪連結",
+      "url": "https://github.com/whitespace-dc/whitespace/blob/fa9298190a10d98e85dcb281bd828b07df6adb90/src/content/news/power/2026-08-24-taiwan-think-tank-mic-forecasts-ai-data-center-power-demand-to-reach-12-gw-by-20.md",
+      "period": "2026/8訪談估2025、2030、2035",
+      "kind": "二手轉述，未見逐場電表"
+    },
+    {
+      "id": "fox",
+      "title": "中央社鍾榮峰報導鴻海亞灣超算正式上線與租約",
+      "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-10-31-CNA-鴻海亞灣超算-營運aidc-電力和供應鏈管理成關鍵.html",
+      "period": "2026/7公布，10/31報導",
+      "kind": "業者發表轉述"
+    },
+    {
+      "id": "fee",
+      "title": "國網 iService 晶創25非保留佇列服務計價說明存本",
+      "url": "https://github.com/c00cjz00/llmservice_ip/blob/4bdfe4fd7417d47ce1a9fa48cdd91a5589eed248/dify_workflow0617/km/iService_各項服務計價說明.md",
+      "period": "2025/3/20起，取得版本",
+      "kind": "服務說明轉存，非新中心報價"
+    },
+    {
+      "id": "report",
+      "title": "報導者台灣資料中心用電調查，來稿所引",
+      "url": "https://www.twreporter.org/a/data-center-electricity-demand",
+      "period": "來稿所引盤點，截至日未覆核",
+      "kind": "來稿轉述，未取得逐案核供表"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "南科已啟用，沙崙才動土",
+      "unit": "階段",
+      "note": "各場址不可直接相加成當年度實績。",
+      "rows": [
+        {
+          "label": "南科國網",
+          "value": "2025年12月已啟用",
+          "period": "2026/12/11",
+          "source": "city"
+        },
+        {
+          "label": "沙崙",
+          "value": "2026年12月動土",
+          "period": "2026/12/11",
+          "source": "city"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "平均負載由五成到滿載，電量相差一倍",
+      "unit": "億度／年",
+      "note": "假設2GW為全場功率、非閏年，均為試算。",
+      "rows": [
+        {
+          "label": "50%",
+          "value": 87.6,
+          "period": "2026/12/11",
+          "source": "c"
+        },
+        {
+          "label": "75%",
+          "value": 131.4,
+          "period": "2026/12/11",
+          "source": "c"
+        },
+        {
+          "label": "100%",
+          "value": 175.2,
+          "period": "2026/12/11",
+          "source": "c"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "同樣標2GW，IT端還要另計機房用電",
+      "unit": "億度／年",
+      "note": "兩情境均全年滿載；IT端假設PUE=1.25。",
+      "rows": [
+        {
+          "label": "2GW全場",
+          "value": 175.2,
+          "period": "2026/12/11",
+          "source": "shal"
+        },
+        {
+          "label": "2GW IT端",
+          "value": 219,
+          "period": "2026/12/11",
+          "source": "shal"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "國網數部主機有單獨通報的功率",
+      "unit": "kW",
+      "note": "TOP500 Power (kW) 與 Power Source=Submitted，不代表全場、年平均或新增量。",
+      "rows": [
+        {
+          "label": "Nano 4",
+          "value": 2214.11,
+          "period": "2026/6 TOP500",
+          "source": "top"
+        },
+        {
+          "label": "Nano 5",
+          "value": 424.6,
+          "period": "2026/6 TOP500",
+          "source": "top"
+        },
+        {
+          "label": "Taiwania 2",
+          "value": 797.54,
+          "period": "2026/6 TOP500",
+          "source": "top"
+        },
+        {
+          "label": "Nano4-b",
+          "value": 164.16,
+          "period": "2026/6 TOP500",
+          "source": "top"
+        },
+        {
+          "label": "Forerunner 1",
+          "value": 614.87,
+          "period": "2026/6 TOP500",
+          "source": "top"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "MIC的基期估算與未來需求預測有別",
+      "unit": "MW",
+      "note": "二手報導訪談，未讀原模型；區間拆上下界。",
+      "rows": [
+        {
+          "label": "2025估計",
+          "value": 303,
+          "period": "2026/8訪談",
+          "source": "mic"
+        },
+        {
+          "label": "2030低估",
+          "value": 800,
+          "period": "2026/8訪談",
+          "source": "mic"
+        },
+        {
+          "label": "2030高估",
+          "value": 900,
+          "period": "2026/8訪談",
+          "source": "mic"
+        },
+        {
+          "label": "2035低估",
+          "value": 1100,
+          "period": "2026/8訪談",
+          "source": "mic"
+        },
+        {
+          "label": "2035高估",
+          "value": 1200,
+          "period": "2026/8訪談",
+          "source": "mic"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "晶創25既有方案按GPU小時及資格收費",
+      "unit": "新台幣元／GPU小時",
+      "note": "非保留佇列牌價，非沙崙費率或已收金額。",
+      "rows": [
+        {
+          "label": "國科會",
+          "value": 25,
+          "period": "2025/3/20起，取得版本",
+          "source": "fee"
+        },
+        {
+          "label": "學術",
+          "value": 50,
+          "period": "2025/3/20起，取得版本",
+          "source": "fee"
+        },
+        {
+          "label": "政府法人",
+          "value": 50,
+          "period": "2025/3/20起，取得版本",
+          "source": "fee"
+        },
+        {
+          "label": "企業個人",
+          "value": 120,
+          "period": "2025/3/20起，取得版本",
+          "source": "fee"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "沙崙計畫容量",
+      "value": 120,
+      "unit": "MW",
+      "period": "2026/12/11",
+      "source": "audit",
+      "note": "規劃，不列商轉"
+    },
+    {
+      "label": "沙崙工程經費，逾",
+      "value": 40,
+      "unit": "億新台幣",
+      "period": "2026/12/11",
+      "source": "shal",
+      "note": "媒體轉述，未讀預算或付款表"
+    },
+    {
+      "label": "已核供或興建盤點，來稿引",
+      "value": 567,
+      "unit": "MW",
+      "period": "截至日未核",
+      "source": "report",
+      "note": "無逐案原表"
+    },
+    {
+      "label": "2024–2030新增版本",
+      "value": 1.85,
+      "unit": "GW",
+      "period": "2024–2030",
+      "source": "report",
+      "note": "來稿引台電，非已裝"
+    },
+    {
+      "label": "南科容量報導值",
+      "value": 15,
+      "unit": "MW",
+      "period": "2025啟用",
+      "source": "audit",
+      "note": "非平均用電"
+    },
+    {
+      "label": "國網2029容量版本",
+      "value": 23,
+      "unit": "MW",
+      "period": "2029規劃",
+      "source": "audit",
+      "note": "二手盤點，不與沙崙相加"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "總統提出的是預算、已投，還是目標？",
+      "finding": "找到總統府與國科會發布索引、南市府原稿及在場記者全文，確認十年公私帶動。",
+      "checked": [
+        "c",
+        "pres",
+        "index",
+        "city"
+      ],
+      "changed": true
+    },
+    {
+      "question": "2GW如何換算電量，沙崙已啟用嗎？",
+      "finding": "核兩座中心動土與啟用順序，依量測邊界及利用率建立試算。",
+      "checked": [
+        "use",
+        "nst",
+        "shal"
+      ],
+      "changed": true
+    },
+    {
+      "question": "目前可直接觀察到全國機房多少用電？",
+      "finding": "取TOP500逐機功率欄，對照MIC預測與核供口徑，不能補成全國實測。",
+      "checked": [
+        "top",
+        "mic",
+        "report"
+      ],
+      "changed": false
+    },
+    {
+      "question": "有無付費用戶與收費資料？",
+      "finding": "核商轉個案及國網既有牌價，未見十年方案逐案民間出資或容量銷售，待補。",
+      "checked": [
+        "fox",
+        "fee",
+        "use"
+      ],
+      "changed": false
+    }
+  ],
+  "as_of": "2026-12-11",
+  "status": "evidence_limited",
+  "elapsed_seconds": 237,
+  "timing_note": "本批從讀來稿、取得原件至成稿共 237 秒。"
+}
