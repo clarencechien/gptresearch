@@ -1,0 +1,114 @@
+[
+  {
+    "id": "cec",
+    "title": "中選會第22案公告逐字存本，附原站網址",
+    "url": "https://github.com/frank890417/taiwan-md/blob/c2eaeca0a8023169666d23e58e6c2e6a2f29424b/reports/research/2026-12/公投第22案-中選會結果公告.md",
+    "period": "2026-12-04",
+    "kind": "第三方逐字轉存；原站連線受限，與同日中央社核對"
+  },
+  {
+    "id": "vote",
+    "title": "中央社吳書緯報導中選會公告",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/2026-12-04-CNA-中選會公告-廢除非核家園-案公投通過.html",
+    "period": "2026-12-04",
+    "kind": "具名全文，引用同一公告"
+  },
+  {
+    "id": "old",
+    "title": "中央社歷次核能公投與第22案開票",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/_archive/2026-11-28-CNA-廢除非核家園公投通過-同意票743萬4677票.html",
+    "period": "2026-11-28 至 29",
+    "kind": "開票報導全文"
+  },
+  {
+    "id": "cab",
+    "title": "行政院會後記者會，中央社報導",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/2026-12-10-CNA-核安3原則將入法-行政院-根據科學數據做專業判斷.html",
+    "period": "2026-12-10",
+    "kind": "具名報導全文，含政院提供圖"
+  },
+  {
+    "id": "lic",
+    "title": "核子反應器設施運轉執照申請審核辦法，第16-1、16-2條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/J0160058.json",
+    "period": "2025-10-08 修正",
+    "kind": "法規資料庫原條文轉存"
+  },
+  {
+    "id": "fee",
+    "title": "核子反應器設施管制費用收費標準",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/J0160033.json",
+    "period": "20260811",
+    "kind": "法規資料庫原條文轉存"
+  },
+  {
+    "id": "sept",
+    "title": "核安會核定核三計畫當天的兩篇經濟日報新聞索引",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-udn/2026-09-24#udn.json",
+    "period": "2026-09-24",
+    "kind": "具名媒體標題及原文連結；非完整審查書"
+  },
+  {
+    "id": "dec",
+    "title": "經濟部長於立法院答詢，中央社曾筠庭報導",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/2026-12-09-CNA-經長-核二燃料棒移出中-預計年底前提出再運轉計畫.html",
+    "period": "2026-12-09",
+    "kind": "具名報導全文，記載兩廠進度"
+  },
+  {
+    "id": "civil",
+    "title": "34個民間團體就核三審查與地方參與提出四項訴求",
+    "url": "https://github.com/agora0/news/blob/d9f44652e171a5026556c55cefb8c1adc6c19d27/_posts/_archive/2026-09-29-CNA-34個民團聯合聲明-籲勿以公投作核三重啟政治授權.html",
+    "period": "2026-09-29",
+    "kind": "中央社報導聲明全文要點"
+  },
+  {
+    "id": "cost",
+    "title": "台電各種發電方式之發電成本 CSV 原欄位",
+    "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/data/official/taipower_generation_cost_by_source_20260926.csv",
+    "period": "2023、2024 審定決算；2025 自編決算",
+    "kind": "台電表公開轉存，含自發、購電及平均數"
+  },
+  {
+    "id": "est",
+    "title": "自由時報試算兩廠發電成本與台電回應",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-11-22#yf.json",
+    "period": "2026-11-22",
+    "kind": "媒體段落存本；無台電試算工作表"
+  },
+  {
+    "id": "rate",
+    "title": "電業法，公用售電業費率及審議規定",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/56435090c269071011c7ac5f4a5b1286d046f57e/FalVMingLing/J0030011.json",
+    "period": "20260105",
+    "kind": "法規資料庫原條文轉存"
+  },
+  {
+    "id": "freeze",
+    "title": "立法院會討論住宅500度以下及小商家凍漲的發言轉錄",
+    "url": "https://github.com/baize404/ly-analysis/blob/b3fe0f87bb8e938e063519b7fd6bc09f608b296e/docs/m/2026-11-20-plenary-11-6-8/transcript.txt",
+    "period": "2026-11-20",
+    "kind": "影音轉錄有同音錯字，非正式電價表"
+  },
+  {
+    "id": "case",
+    "title": "工商時報試算版本（來稿所引）",
+    "url": "https://www.ctee.com.tw/news/20261205700831-430503",
+    "period": "2026-12-05",
+    "kind": "來稿轉述，未獨立取得全文；只核算式"
+  },
+  {
+    "id": "alt",
+    "title": "經濟日報另一試算版本（來稿所引）",
+    "url": "https://money.udn.com/money/story/7307/9909395",
+    "period": "來稿所列2026年報導",
+    "kind": "原文及分母未取得"
+  },
+  {
+    "id": "pre",
+    "title": "經濟日報就核二、核三時程的報導（來稿所引）",
+    "url": "https://money.udn.com/money/story/7307/9930724",
+    "period": "2026-12-10",
+    "kind": "次年第二季的說法待核原註記"
+  }
+]
