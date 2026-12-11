@@ -89,5 +89,40 @@
     "url": "https://www.worldjournal.com/wj/story/121221/9762726",
     "period": "2026/9/18",
     "kind": "來稿轉述，未取得原函及金額明細"
+  },
+  {
+    "id": "ins",
+    "title": "富邦人壽鍾愛溢生終身健康保險契約，商品HJA4第7條（原文轉存）",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/91957c08c568665b149553dd981376ead2fc129d/clauses/3084.txt",
+    "period": "2026/10/1備查",
+    "kind": "業者保險條款原件轉存"
+  },
+  {
+    "id": "bud",
+    "title": "衛福部長於公費疫苗開打記者會說明年度健康幣預算",
+    "url": "https://github.com/agora0/news/blob/bd79269292c9438b67ff177db47474bb1e80b1e1/_posts/_archive/2026-10-01-CNA-健康幣上線-石崇良-開放1小時2.3萬人註冊-下週起週週摸彩.html",
+    "period": "2026/10/1",
+    "kind": "中央社沈佩瑤採訪"
+  },
+  {
+    "id": "swe",
+    "title": "Campos-Mercade等，瑞典接種誘因隨機試驗，Science作者摘要之RIS書目存檔",
+    "url": "https://github.com/squillwah/NRT/blob/4627262dbd1466d661e2212c04cb9206013b0298/src/data/source/references5/ris.json",
+    "period": "2021/10/7線上刊出",
+    "kind": "期刊作者摘要之書目轉存"
+  },
+  {
+    "id": "doi",
+    "title": "Science：小額現金獎勵與實際新冠疫苗接種",
+    "url": "https://www.science.org/doi/10.1126/science.abm0475",
+    "period": "2021",
+    "kind": "期刊原文入口，原站受限"
+  },
+  {
+    "id": "kids",
+    "title": "臺南市衛生局說明公費疫苗年齡資格與追加劑規則",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/b4934e63994f2d53d27a0bc1ce85dc53c466966b/docs/data/2026/11/2026-11-11_8846474.json",
+    "period": "2026/11/11",
+    "kind": "地方主管機關原稿轉存"
   }
 ]
