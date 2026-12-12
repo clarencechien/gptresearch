@@ -1,0 +1,65 @@
+[
+  {
+    "id": "case",
+    "title": "中央社洪學廣：高雄地院判賠、雙方過失與收支",
+    "url": "https://github.com/agora0/news/blob/47653fb24bca1de5274c6a8cd727626e3d4f32d3/_posts/2026-12-11-CNA-男攀奇萊東稜落隊失溫亡-領隊過失判賠家屬167萬多元.html",
+    "period": "2026/12/11",
+    "kind": "具名司法記者轉述，非裁判全文"
+  },
+  {
+    "id": "law",
+    "title": "民法第184、217、535條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/gh-pages/FalVMingLing/B0000001.json",
+    "period": "2026/8/17版",
+    "kind": "全國法規資料庫轉存；引用條文"
+  },
+  {
+    "id": "park",
+    "title": "國家公園署說明登山計畫及留守，中央社報導",
+    "url": "https://github.com/agora0/news/blob/47653fb24bca1de5274c6a8cd727626e3d4f32d3/_posts/_archive/2026-08-26-CNA-颱風沙德爾逼近-國家公園署籲山海遊憩提高警覺.html",
+    "period": "2026/8/26",
+    "kind": "具名記者引主管機關"
+  },
+  {
+    "id": "meet",
+    "title": "行政院開放政府議題協作會議，逐字記錄留守、通訊及報備建議",
+    "url": "https://github.com/PDIS/transcript/blob/51ac5f6be74b3861c086ae8183f6a3e2356f930b/2019-09-06-開放政府第54次議題協作會議.md",
+    "period": "2019/9/6",
+    "kind": "政策討論原件，非法律"
+  },
+  {
+    "id": "ins",
+    "title": "金管會保險局例行記者會，中央社高華謙轉述產險公會統計",
+    "url": "https://github.com/agora0/news/blob/47653fb24bca1de5274c6a8cd727626e3d4f32d3/_posts/_archive/2026-09-08-CNA-登山旺季留意風險-今年前7月登山險理賠逾千萬.html",
+    "period": "2026/9/8；統計2026年1–7月",
+    "kind": "主管機關口頭說明之報導"
+  },
+  {
+    "id": "contract",
+    "title": "國泰產物登山綜合保險第28–31條，國產字第1140100004號",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/a21f013a96ba0e59c44242a2c844fb90e085a8aa/clauses/7368.txt",
+    "period": "2025/1/21備查",
+    "kind": "保單條款全文轉存，代表該商品"
+  },
+  {
+    "id": "nfa",
+    "title": "消防署114年山域事故案件概況，來稿所列下載點",
+    "url": "https://www.nfa.gov.tw/cht/index.php?act=download&ids=26115",
+    "period": "2025全年",
+    "kind": "未取回原表；件數、人數另有保險局轉述"
+  },
+  {
+    "id": "tt",
+    "title": "來稿所引英文報導：奇萊東稜案",
+    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/11/2003869302",
+    "period": "2026/12/11",
+    "kind": "來稿線索，未取回全文"
+  },
+  {
+    "id": "jud",
+    "title": "司法院裁判書系統",
+    "url": "https://judgment.judicial.gov.tw/FJUD/default.aspx",
+    "period": "查核日",
+    "kind": "查詢原站本次回403"
+  }
+]

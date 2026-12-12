@@ -1,0 +1,4 @@
+{"question": "法院究竟判誰賠多少，判決有沒有確定？", "finding": "取得中央社司法記者全文，核到一審判賠、兩造比例及可上訴，仍缺法院與地檢案號。", "checked": ["case", "jud", "tt"], "changed": true}
+{"question": "沒收錢是否免除義務？", "finding": "逐條讀民法第184、217、535條，確認民法沒有團務結餘數額門檻。", "checked": ["law", "case"], "changed": true}
+{"question": "留守與隊員各有什麼工作，可否從名單推責任？", "finding": "查政策會議逐字稿與國家公園署颱風提醒。留守是通報及保留行程角色，沒有判賠自動公式。", "checked": ["meet", "park"], "changed": false}
+{"question": "救援是否一律獲賠，損失率指什麼？", "finding": "獨立讀國泰商品除外及所需單據，交叉核保險局記者會金額、人數與分母。本案實際給付、法院及地方原件仍待核。", "checked": ["contract", "ins", "nfa"], "changed": false}
