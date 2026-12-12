@@ -1,0 +1,11 @@
+{
+  "input": "q164-carbon-fee-who-pays.md",
+  "input_sha256": "e691fcc26648f57777cf025ec35d10020f6370d8e4e00523674fa98d7ad0f1be",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-12T13:57:05+00:00",
+  "active_seconds": 322,
+  "batch": 1,
+  "next_review_at": "2026-12-19T13:57:05+00:00"
+}

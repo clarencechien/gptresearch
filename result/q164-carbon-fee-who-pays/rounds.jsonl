@@ -1,0 +1,5 @@
+{"question": "首期是應收、實收，還是預估？", "finding": "兩個不同時點主管機關紀錄核到461廠240企業已繳約49.7億元。", "checked": ["fee", "col", "pay"], "changed": true}
+{"question": "高風險係數與優惠能否同時適用？", "finding": "讀第3–6條、氣候署4月例題，確認K值、係數及每噸優惠可同時影響付款。", "checked": ["rules", "apr"], "changed": true}
+{"question": "費率優惠後少排是否已可歸因？", "finding": "重算四期原表527個共同廠號，發電合約屆期可獨立解釋個案排放下降。", "checked": ["p22", "p23", "p24", "p25", "mp", "power25"], "changed": false}
+{"question": "歐洲低碳價是否一定沒效，國內企業如何用碳價？", "finding": "查原著摘要的反事實及中鋼內部碳價，識別激勵及轉嫁需不同證據。", "checked": ["eu", "steel"], "changed": false}
+{"question": "新碳費與ETS是否已產生交易和電價？", "finding": "查11月委員會無共識；12月公告原站受限，未得正式新費率、真實成交及電價分攤。", "checked": ["nov", "ets"], "changed": false}
