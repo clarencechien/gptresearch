@@ -1,0 +1,93 @@
+[
+  {
+    "id": "q",
+    "title": "NVIDIA 10-Q申報全文，附註10、地區營收表及管理階層討論",
+    "url": "https://github.com/WSDx07/Equity-Research-Report---AI-analyst-buddy/blob/bbdd0efafef3a111ad7e2bea81632202e0e8fa93/one_desk_runs/NVDA_2026-12-10_08-22-56_251234_-0500/team/NVDA_10-Q_0001045810-26-000101.txt",
+    "period": "截至2026/10/25；2026/12/9簽署",
+    "kind": "同一SEC申報序號的全文轉存，已核原句與欄位"
+  },
+  {
+    "id": "sec",
+    "title": "NVIDIA於SEC申報的季度財務報告，序號0001045810-26-000101",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "period": "2026/12/9",
+    "kind": "SEC原件入口，原站本次回403，由全文轉存核讀"
+  },
+  {
+    "id": "law",
+    "title": "貿易法第13、27、27之1、27之2條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/J0090004.json",
+    "period": "2019/12/25修正版",
+    "kind": "全國法規資料庫原文轉存"
+  },
+  {
+    "id": "reg",
+    "title": "戰略性高科技貨品輸出入管理辦法",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/J0090013.json",
+    "period": "2023/10/31修正版",
+    "kind": "主管機關法規原文轉存"
+  },
+  {
+    "id": "old",
+    "title": "臺中地院96年度易字第3655號宣示判決筆錄",
+    "url": "https://github.com/kiang/bribes_map/blob/754549bf4f65f8df19ec7062ba614249aa01916a/2016/raw/陳漢洲/TCD-M-96-易-3655-1.txt",
+    "period": "2007/8/15",
+    "kind": "具案號判決原文轉存"
+  },
+  {
+    "id": "dec6",
+    "title": "經濟部12月6日說明，中央社報導",
+    "url": "https://github.com/agora0/news/blob/47653fb24bca1de5274c6a8cd727626e3d4f32d3/_posts/2026-12-06-CNA-經濟部-研議擴大高階晶片等出口管制配套作法.html",
+    "period": "2026/12/6",
+    "kind": "主管機關發言之具名報導"
+  },
+  {
+    "id": "dec10",
+    "title": "經濟部12月10日說明，中央社報導",
+    "url": "https://github.com/agora0/news/blob/47653fb24bca1de5274c6a8cd727626e3d4f32d3/_posts/2026-12-10-CNA-輝達財報揭台灣客戶恐涉訴-經部-疑與違規轉運至中國有關.html",
+    "period": "2026/12/10",
+    "kind": "主管機關發言之具名報導"
+  },
+  {
+    "id": "doj",
+    "title": "美國司法部第26-1450號新聞稿原句，含來源及檔案雜湊",
+    "url": "https://github.com/EveMissLab/agiright-evidence/blob/c6e3efd4e07f5041c9fac1b62c3b09740f3a22e7/sources/2026-12-09/p382_justice_department_release_26_1450_three_defendants_charged_superseding_indictment_december_8_2026_quoted_passages.txt",
+    "period": "2026/12/8",
+    "kind": "司法部文件引文存本；未讀起訴書影像全文"
+  },
+  {
+    "id": "us",
+    "title": "美國司法部公布追加起訴消息",
+    "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "period": "2026/12/8",
+    "kind": "司法部原件入口，依公告引文核讀"
+  },
+  {
+    "id": "bis",
+    "title": "美國聯邦參院聽證紀錄：商務部人員向國會說明Seagate行政處罰",
+    "url": "https://github.com/lxguan1/KG_Hallucination_Categorization/blob/2aece13570cb0fc528e39bc716a3398fd0191bd6/hearings_2023/CHRG-118shrg57163.htm",
+    "period": "2023/5/31",
+    "kind": "美國政府出版局聽證逐字稿轉存"
+  },
+  {
+    "id": "odm",
+    "title": "中央社記廣達、緯創及仁寶11月營收公告及廣達說明",
+    "url": "https://github.com/agora0/news/blob/47653fb24bca1de5274c6a8cd727626e3d4f32d3/_posts/2026-12-08-CNA-緯創11月營收創新高-廣達寫同期最佳.html",
+    "period": "2026/12/8發布；11月營收",
+    "kind": "公司公告及發言之具名媒體轉述"
+  },
+  {
+    "id": "deny",
+    "title": "Taipei Times所引技嘉說法",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869241",
+    "period": "2026/12/11",
+    "kind": "來稿引述；本次未取得公司原聲明"
+  },
+  {
+    "id": "house",
+    "title": "台北時報所引國會發言與Reuters報導",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869311",
+    "period": "2026/12/12",
+    "kind": "來稿引述；未取得聽證正式逐字稿或客戶契約"
+  }
+]
