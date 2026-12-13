@@ -124,5 +124,75 @@
     "url": "https://github.com/dk-forge/ai-layoff-tracker/blob/e2d1c3d2af2f14cc3b6f39219c739b39040c90b1/data/archive/fred/JTSLDL.csv",
     "period": "此快照至2026/8",
     "kind": "官方事業單位調查序列CSV轉存，原單位千人"
+  },
+  {
+    "id": "blockcall",
+    "title": "Block公司2025年第四季法說會逐字稿：執行長談縮編與智慧工具",
+    "url": "https://github.com/Ngafney/garda-spring26/blob/c207d258165d9626cf027b34e41d6ebb62761430/amir/transcripts/block/2025/Q4/XYZ_2026-02-27_Q4.txt",
+    "period": "2026年2月公告，法說逐字稿檔名2/27",
+    "kind": "具名高層發言的逐字轉存，非審計證明"
+  },
+  {
+    "id": "az",
+    "title": "亞利桑那州就業通報原始紀錄逐欄轉存，Block第954、869及769號",
+    "url": "https://github.com/bilalahamad0/warn/blob/4f66a5466226693a9536300e28ce4a3b0283e05c/data/states/az/raw_download",
+    "period": "2024–26通知，存檔2026/12/13",
+    "kind": "州政府逐筆紀錄之公開存本，含案件網址、通報日、人數及區域"
+  },
+  {
+    "id": "azlink",
+    "title": "亞利桑那州就業服務網：Block第954號通報紀錄",
+    "url": "https://www.azjobconnection.gov/search/warn_lookups/954",
+    "period": "2026/2/26",
+    "kind": "政府詳情網址，直連受限，數字據上項逐欄存本"
+  },
+  {
+    "id": "fednote",
+    "title": "聯準會Liu與Webber研究：AI採用與企業刊登職缺的關係，內含表1與表2",
+    "url": "https://github.com/LorenzoAlessandro/BdF-Project/blob/1a5e1072dc1f21b2d0d5570748ec64c0d03ae9b1/Scraper/Fed_Suplementary_Scraper/raw/feds-notes/2026/2026-03-27-ai-adoption-and-firms-job-posting-behavior-fedsnote.txt",
+    "period": "2026/3/27，分析2023–25",
+    "kind": "研究作者原文的全文轉存，觀察性比較"
+  },
+  {
+    "id": "job33",
+    "title": "《就業服務法》第33條資遣通報全文",
+    "url": "https://github.com/victorhsieh/tw-law-corpus/blob/c6b4edd338a4d11785a00e2209b4fc35a7acb1f2/行政-勞工/就業服務法.md",
+    "period": "2026/12查核",
+    "kind": "法規逐條轉存"
+  },
+  {
+    "id": "tccat",
+    "title": "臺中市政府勞工局資料清單：167273廠商資遣通報概況及下載位址",
+    "url": "https://github.com/caasi/tw-odc/blob/b7ea6d81d57c1d80999a9e949d07689bfaeda585/newdatacenter_taichung_gov_tw_dfde9ed4/manifest.json",
+    "period": "2026/12查核",
+    "kind": "政府資料目錄轉存，資源清單不是數值表"
+  },
+  {
+    "id": "tccycle",
+    "title": "臺中市廠商資遣通報概況發布頻率及更新日",
+    "url": "https://github.com/ncchen99/Taipei-Open-Data/blob/2409f1e3939c320b8943c1de92af43a6a467d066/topics_gov_export/求職及就業.md",
+    "period": "目錄列2026/4/6更新",
+    "kind": "政府開放資料目錄轉載"
+  },
+  {
+    "id": "cathay",
+    "title": "國泰金控107年度年報：國泰世紀產險研發成果",
+    "url": "https://github.com/HsingKuangLai/PaperPilot/blob/3189cdc1df45fb39159a90bd65271f013e37feb7/draft/ARtext/All_EachPageTextwithFitz_2.csv",
+    "period": "2018會計年度，原印頁117，資料欄Page 122",
+    "kind": "公司年報逐頁擷取文字，樣本代號2882、FY 107"
+  },
+  {
+    "id": "oecdurl",
+    "title": "OECD：《生成式AI與中小企業員工》，出版者原報告",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf",
+    "period": "2025/11",
+    "kind": "報告定位；PDF本批無法直接讀取，未用網路摘要推得採用與非採用者差異"
+  },
+  {
+    "id": "fubon",
+    "title": "富邦金控111年度年報，富邦產險流程自動化與語音客服",
+    "url": "https://github.com/HsingKuangLai/PaperPilot/blob/3189cdc1df45fb39159a90bd65271f013e37feb7/draft/ARtext/All_EachPageTextwithFitz_2.csv#L61-L117",
+    "period": "2022年，資料欄 Page 10、198",
+    "kind": "公司年報逐頁文字轉存，代號2881、FY 111，與國泰金控資料同一彙編"
   }
 ]

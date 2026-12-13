@@ -5,3 +5,6 @@
 {"question": "能否用獨立的實際離職調查檢核11月AI公告？", "finding": "重試月報PDF、發布者入口及檔名檢索未得正文。BLS原始序列快照到8月、非農已發生的裁員與解僱無AI類，不能作11月分母。", "checked": ["pdf", "rep", "jolts"], "changed": false}
 {"question": "被點名公司有沒有公司財報的離職金額、能定位的職務與州通報？", "finding": "寶僑附註詳分6.08億發生、5億支付或結清，方案多為自願；查到Allstate照片理賠與訪視工作關聯的2017年報導及法說。伊州原表未得2026年11月對應初報。", "checked": ["pg", "call", "adjuster", "il", "ilmeta"], "changed": true}
 {"question": "台灣有無可辨的全國通報分母及勞檢確認離職案例？", "finding": "區分27505及27508，年度存本2025年337廠場、11,752人，沒有AI原因；另外新北勞檢確認森崴16人、當時地方未接公司通報。", "checked": ["catalog", "api", "m2025", "mcode", "inspection", "law"], "changed": true}
+{"question": "能否在不同雇主把具名AI說法與州通報交叉核對？", "finding": "Block管理層在2月法說連結智慧工具及縮編；州系統同月第954號通知83人。證實公告，不證逐人原因或11月分子。", "checked": ["blockcall", "az", "azlink"], "changed": true}
+{"question": "另一種外部資料顯示使用AI的企業普遍減少徵才嗎？", "finding": "聯準會研究2023–25年兩種採用指標與四種時距，較多採用沒有伴隨較少總職缺；無逐人離職對照。Challenger及OECD原PDF再查受限。", "checked": ["fednote", "pdf", "oecdurl"], "changed": true}
+{"question": "台灣大量解僱以外有沒有理由欄？公司直接揭露的35%是什麼？", "finding": "第33條規定列冊填事由，臺中有具名半年資料集；國泰世紀產險2018年智能理賠估計的是作業量降幅，沒有裁員人數。富邦產險的工時節省亦屬流程自動化，與AI客服分列。", "checked": ["job33", "tccat", "tccycle", "cathay", "fubon"], "changed": true}
