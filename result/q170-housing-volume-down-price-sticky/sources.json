@@ -96,5 +96,68 @@
     "url": "https://github.com/agora0/news/blob/150f66067c0f6465ca832a8d4b8eaa5a7ceae782/_posts/_archive/2026-12-01-CNA-11月六都買賣移轉月減8.8-房仲-央行年底決策牽動後市.html",
     "period": "2026/12/1",
     "kind": "記者具名彙整與房仲受訪全文；未取得六市原表"
+  },
+  {
+    "id": "auditQ",
+    "title": "內政部住宅價格季指數及聯徵中心契約價原表的逐欄轉存索引",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/output/audit/overlays.json",
+    "period": "2026/10/2版本，指數止於2026Q1、房貸契約表為2026Q2",
+    "kind": "官方資料轉存，記錄原PDF頁、ZIP檔雜湊、表格列號"
+  },
+  {
+    "id": "medrule",
+    "title": "實價登錄批次檔重算住宅成交單價的方法與選樣規則",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/METHODS.md",
+    "period": "2026/9–10公開版本",
+    "kind": "獨立作者方法及程式，取樣以交易日期為準"
+  },
+  {
+    "id": "namedq",
+    "title": "鄭宇芯：購屋壓力資料文章，逐字載明全國指數144.68",
+    "url": "https://github.com/tpemartin/115-1-GAI-data-vis/blob/bf73d2b4c5f48c8c476a61bd080e0c23f43ccf35/homework-ee-4-article-comment/311451026/original.html",
+    "period": "引用2026Q2、對照2025Q2",
+    "kind": "署名轉述，非內政部發布原表"
+  },
+  {
+    "id": "ma",
+    "title": "臺北市實價登錄逐季成屋單價與分型樣本",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/data/r/a.json",
+    "period": "2012Q3–2026Q2；2026/10/2版本",
+    "kind": "作者依內政部實價登錄批次檔計算的成果表，最新季初值"
+  },
+  {
+    "id": "mf",
+    "title": "新北市實價登錄逐季成屋單價與分型樣本",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/data/r/f.json",
+    "period": "2012Q3–2026Q2；2026/10/2版本",
+    "kind": "作者依內政部實價登錄批次檔計算的成果表，最新季初值"
+  },
+  {
+    "id": "mh",
+    "title": "桃園市實價登錄逐季成屋單價與分型樣本",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/data/r/h.json",
+    "period": "2012Q3–2026Q2；2026/10/2版本",
+    "kind": "作者依內政部實價登錄批次檔計算的成果表，最新季初值"
+  },
+  {
+    "id": "mb",
+    "title": "臺中市實價登錄逐季成屋單價與分型樣本",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/data/r/b.json",
+    "period": "2012Q3–2026Q2；2026/10/2版本",
+    "kind": "作者依內政部實價登錄批次檔計算的成果表，最新季初值"
+  },
+  {
+    "id": "md",
+    "title": "臺南市實價登錄逐季成屋單價與分型樣本",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/data/r/d.json",
+    "period": "2012Q3–2026Q2；2026/10/2版本",
+    "kind": "作者依內政部實價登錄批次檔計算的成果表，最新季初值"
+  },
+  {
+    "id": "me",
+    "title": "高雄市實價登錄逐季成屋單價與分型樣本",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/data/r/e.json",
+    "period": "2012Q3–2026Q2；2026/10/2版本",
+    "kind": "作者依內政部實價登錄批次檔計算的成果表，最新季初值"
   }
 ]

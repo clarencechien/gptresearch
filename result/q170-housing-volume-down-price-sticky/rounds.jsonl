@@ -5,3 +5,6 @@
 {"question": "全國近十年低與六都最新數字，各能核到什麼層級？", "finding": "土地表按季累加確認2017–26上半年排名；兩份2016數值均較低；六都總量16,027及各市變動有具名報導。", "checked": ["land", "pipqty", "six"], "changed": true}
 {"question": "量縮後隔季與隔四季、換城市和資料版本是否一樣？", "finding": "51季配對全國量縮組6/21及4/21、台北11/25及11/25；替換2022Q3版本使全國量縮組降為20，兩個跌的次數未變。", "checked": ["land", "pipqty", "hp", "tpidx"], "changed": true}
 {"question": "貸款違約與拍賣登記能辨識誰正在撐價嗎？", "finding": "兩項公開指標有數字，但期間及母體不同，沒有同一屋主或撤售紀錄。", "checked": ["default", "land"], "changed": false}
+{"question": "最新全國指數144.68是否有可驗算的年、季基期？", "finding": "具名轉述與歷史官方存表可重算年減2.67%、季增0.58%；尚缺最新季官方發布原件。", "checked": ["namedq", "auditQ", "tech"], "changed": true}
+{"question": "改用同一價格指數比較六都，量縮是否固定領先價跌？", "finding": "六都各51季的固定時距比較，量縮後四季下跌從臺中4/20到新北10/20。", "checked": ["land", "auditQ"], "changed": true}
+{"question": "改用同季度實價登錄的房型及聯徵申貸樣本，能否重現一律下跌？", "finding": "六都整體樣本中位數都上升，但公寓六都都跌；兩個資料集的同市單價及樣本數也不同。", "checked": ["auditQ", "medrule", "ma", "mf", "mh", "mb", "md", "me"], "changed": true}
