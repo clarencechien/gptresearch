@@ -1,0 +1,11 @@
+{
+  "input": "q171-ai-layoff-reason.md",
+  "input_sha256": "161e4abb921aa35ba5d16cf59e73b68c096085930173cee7bb47fc3071346dbe",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-13T14:06:07+00:00",
+  "active_seconds": 353,
+  "batch": 1,
+  "next_review_at": "2026-12-20T14:06:07+00:00"
+}

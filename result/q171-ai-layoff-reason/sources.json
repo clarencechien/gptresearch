@@ -1,0 +1,58 @@
+[
+  {
+    "id": "rep",
+    "title": "THE DECODER全文留存：美國雇主11月更常在裁員計畫中提到AI",
+    "url": "https://github.com/TedTschopp/rss.tedt.org/blob/4ae6ffa71e0a896ca519e89c4e6adf7c59901306/derived/article_archive/2026/12/the-decoder.com/part-0001.json",
+    "period": "2026/12/7取得的12月報導",
+    "kind": "媒體轉述Challenger及其研究主管的說明"
+  },
+  {
+    "id": "tb",
+    "title": "Challenger月報表4及11月雇主公告統計之逐項轉錄，見Outcome段",
+    "url": "https://github.com/ejclark/skynet-capital/blob/de9fb8cb895def64da5e5e159cd5d23613f249c1/docs/research/events/challenger-job-cuts-2026-12-03.md",
+    "period": "2026/12/4轉錄12/3月報",
+    "kind": "非出版方的核表紀錄，部分欄位可與具名媒體報導對照；非獨立採樣"
+  },
+  {
+    "id": "pdf",
+    "title": "Challenger, Gray & Christmas：2026年11月職位削減公告月報",
+    "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+    "period": "2026/12/3",
+    "kind": "出版方PDF入口，本次原站回403，本文數值另標轉錄層級"
+  },
+  {
+    "id": "pg",
+    "title": "寶僑2026會計年度10-K，計畫、人事項目與重整費用附註",
+    "url": "https://github.com/yashprogrammer/azure-databricks-agentic-qa/blob/471c4230bc0f3fbe70bb6c4fd72c098bd32778c6/data/raw/PG_0000080424-26-000103.txt",
+    "period": "2026/6/30止財年；SEC序號0000080424-26-000103",
+    "kind": "公司申報全文轉存"
+  },
+  {
+    "id": "dk",
+    "title": "Humlum及Vestergaard，Still Waters, Rapid Currents，NBER 33777作者摘要",
+    "url": "https://github.com/m-rui001/frontier-knowledge/blob/cef65c36a3a4fb917e2a4f1704843d7c6388c517/kb/w/W4411016119/source.txt",
+    "period": "ChatGPT推出後兩年；2025年發表",
+    "kind": "研究作者摘要轉存，附DOI"
+  },
+  {
+    "id": "yl",
+    "title": "耶魯大學預算實驗室AI-Effects，美國CPS分析原始程式",
+    "url": "https://github.com/Budget-Lab-Yale/AI-Effects/blob/34dd33eac4a0c98c7204c903c6a71db66166c44a/sdid.R",
+    "period": "本次查核版本",
+    "kind": "研究團隊原件；衡量職業就業分布、失業狀態及原因"
+  },
+  {
+    "id": "tn",
+    "title": "中央社記者張雄風訪勞動部王金蓉：12月1日減班休息人數",
+    "url": "https://github.com/agora0/news/blob/150f66067c0f6465ca832a8d4b8eaa5a7ceae782/_posts/_archive/2026-12-01-CNA-勞動部-減班休息2620人-單一金屬製品業者增100多人.html",
+    "period": "2026/12/1對11/16",
+    "kind": "受訪主管機關與公告統計之具名新聞全文"
+  },
+  {
+    "id": "law",
+    "title": "大量解僱勞工保護法第四條：計畫書法定記載事項",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/N0020012.json",
+    "period": "本次查核現行條文",
+    "kind": "台灣法規條文全文轉存"
+  }
+]
