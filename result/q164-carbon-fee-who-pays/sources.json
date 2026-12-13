@@ -159,5 +159,26 @@
     "url": "https://www.tcx.com.tw/learn/studio/articleContent/40289084a1347d2201a2645df6c2025b",
     "period": "2026/12/11",
     "kind": "主辦方公告入口，本次直接連線回403"
+  },
+  {
+    "id": "tpcsale",
+    "title": "台灣電力公司歷年電價及售電量原始欄位，政府開放統計 CSV 轉存",
+    "url": "https://github.com/overflowingshiawase/heatbill-energy-burden-forecast/blob/d7fb84ba3bf85b565775112faae4f54411814ee9/data/raw/taipower_price.csv",
+    "period": "2025 年度（民國114年）",
+    "kind": "事業統計轉存，重新下載末年資料核算"
+  },
+  {
+    "id": "food25",
+    "title": "德麥食品114年年報，第52頁盤查及氣候風險表",
+    "url": "https://github.com/a9303001/FinancialReport/blob/1e37155a69a5d874d5f73414bc1924b0b659543e/1264德麥/1264_AnnualReport_2025.md",
+    "period": "2025年度；並列2024年度",
+    "kind": "公司年報文字轉存，數據經內部查證"
+  },
+  {
+    "id": "launch",
+    "title": "鉅亨網12月11日19時56分報導試行平台啟動，含原刊連結之標題、摘要留存",
+    "url": "https://github.com/wwwchen/Morning-Finance-Brief/blob/97084e5694b0ac5d36d6e5668c77d62c420362bb/output/briefs/20261212.md",
+    "period": "2026/12/11",
+    "kind": "具名媒體發布的摘要轉存，非實際投標或清算資料"
   }
 ]
