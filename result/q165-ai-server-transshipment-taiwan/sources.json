@@ -127,7 +127,7 @@
   },
   {
     "id": "revg",
-    "title": "證交所上市公司11月營收逐欄轉存，技嘉2376列",
+    "title": "證交所上市公司11月營收逐欄轉存，技嘉（2376）與麗臺（2465）營收及申報備註",
     "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/monthly_revenue/2026/2026-11.csv",
     "period": "2026/11，12/11出表",
     "kind": "交易所公司月營收資料轉存"
@@ -152,5 +152,47 @@
     "url": "https://github.com/kiang/bribes_map/blob/754549bf4f65f8df19ec7062ba614249aa01916a/2016/raw/楊宗穎/TPH-M-97-上易-1699-1.txt",
     "period": "2008/11/5",
     "kind": "具名裁判全文轉存，署明不得上訴"
+  },
+  {
+    "id": "gigraw",
+    "title": "證交所上市公司每日重大訊息，技嘉12月10日18時02分27秒第51款原始欄位",
+    "url": "https://github.com/muyueh/TWSE/blob/0bd9e724042686756edef467dd818aadde3509be/data/t187ap04_L.json",
+    "period": "2026/12/10發言，12/11出表",
+    "kind": "證交所逐筆原資料歷史快照，該列公司代號2376"
+  },
+  {
+    "id": "gigcsv",
+    "title": "上市公司重大訊息逐日CSV，核對技嘉同日同時之公司說明",
+    "url": "https://github.com/show11805/tw-corp-radar/blob/a149c39005ff053d9a07e8fb4893d5bc17e453cf/data/news/news_20261210.csv",
+    "period": "2026/12/10",
+    "kind": "同筆交易所重訊的另一擷取，僅用公司原始欄位"
+  },
+  {
+    "id": "bisrule",
+    "title": "美國商務部《聯邦公報》暫行最終規則，FR Doc. 2026-23529，含文書負擔估算",
+    "url": "https://github.com/lexifina/united-states-federal-register-law/blob/849aa664b19815e3d7c23363cd3b3f8e39c3a93b/federal-register/2026/2026-23529.md",
+    "period": "2026/11/19生效",
+    "kind": "法規及說明全文轉存，RIN 0694-AK50"
+  },
+  {
+    "id": "bistext",
+    "title": "美國公報相同文件的第二份全文存檔，案號261116-0005",
+    "url": "https://github.com/lak2211-columbia/project-babel/blob/c1174a9b2b7e33efd7578412dd4781c48bff0eae/data/parsed/united_states/us_bis_remote_access_semiconductors_2026/normalized.txt",
+    "period": "2026/11/19",
+    "kind": "同一規則的文字轉存，供核原句"
+  },
+  {
+    "id": "leadcall",
+    "title": "鉅亨網12月11日19:31麗臺法說會報導之標題及摘要，含原刊連結",
+    "url": "https://github.com/wwwchen/Morning-Finance-Brief/blob/97084e5694b0ac5d36d6e5668c77d62c420362bb/output/briefs/20261212.md",
+    "period": "2026/12/11",
+    "kind": "記者引述公司經理人，非完整法說逐字稿"
+  },
+  {
+    "id": "leadpress",
+    "title": "麗臺12月11日法說，另一份具名發言全文報導轉存",
+    "url": "https://github.com/tunglich/tw-chips-daily/blob/be037a5abc9282d24f450f58ef1d9a92cc593e23/sdata/2465.json",
+    "period": "2026/12/11法說",
+    "kind": "法說發言轉述，與公開營收原表分列"
   }
 ]

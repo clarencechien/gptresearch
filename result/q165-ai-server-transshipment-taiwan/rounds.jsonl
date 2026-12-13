@@ -5,3 +5,6 @@
 {"question": "技嘉是否真的在交易所留下聲明，聲明指哪一次交付？", "finding": "取得技嘉11/29重訊完整欄位與API來源；12/10另有未接獲通知的公司說法，未見許可附件或主管機關對同客戶的認定。", "checked": ["gig", "gigmeta", "gigdec"], "changed": true}
 {"question": "台灣司法實例中，產品認定、文書不實與貿易法犯意是否分別審理？", "finding": "核板橋地院及高院判決，確認舊案文書罪成立而無證據證明貿易法第27條犯罪，高院駁回上訴。", "checked": ["trial", "appeal"], "changed": true}
 {"question": "有無同口徑分季數與台灣供應商正式月營收可對帳？", "finding": "三份季報相加對回前九月，技嘉11月公司申報備註需求暢旺，與10月、去年同月相比方向相反。都不提供因管制取消的訂單。", "checked": ["qone", "qtwo", "q", "revg", "revg2", "gig"], "changed": false}
+{"question": "技嘉12月10日對哪一件事正式澄清，有公司公告原句嗎？", "finding": "按證交所同日兩份快照核出18:02:27第51款原文。公司申明截至公告未接獲雙方交易疑義或為該案對象之通知，並未識別輝達未具名客戶。", "checked": ["gigraw", "gigcsv", "gig", "q"], "changed": true}
+{"question": "美國新規是否已生效？公報有估計哪種成本？", "finding": "兩份法規全文核到11/19生效及兩組OMB行政負擔估計，均無台灣訂單分表；與12月台灣的研議分開。", "checked": ["bisrule", "bistext", "dec10"], "changed": true}
+{"question": "第二家台灣公司可用月營收及新規後的法說證明取消多少訂單嗎？", "finding": "麗臺11月申報14.67914億元、營收跨越新規生效日；12/11法說談公司需求和市場不確定性，沒有逐筆停單規模。", "checked": ["revg", "leadcall", "leadpress", "bisrule"], "changed": false}
