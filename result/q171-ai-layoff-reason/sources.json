@@ -54,5 +54,75 @@
     "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/N0020012.json",
     "period": "本次查核現行條文",
     "kind": "台灣法規條文全文轉存"
+  },
+  {
+    "id": "catalog",
+    "title": "勞動部政府資料開放目錄，27505大量解僱通報與27508預警通報",
+    "url": "https://github.com/OpenData-TW/data.gov.tw/blob/d6610be2c2209a6c76d191efb2f30fd223323200/Stats/資料清單/2020-09-25_497_行政院+勞動部.csv",
+    "period": "2020/9目錄版本；查欄位與識別碼",
+    "kind": "政府目錄資料轉存"
+  },
+  {
+    "id": "api",
+    "title": "勞動部27505與27508之CSV、REST原始下載位址目錄",
+    "url": "https://github.com/caasi/tw-odc/blob/b7ea6d81d57c1d80999a9e949d07689bfaeda585/apiservice_mol_gov_tw_095d7756/manifest.json",
+    "period": "本次查核存檔",
+    "kind": "資料端點索引，無逐案內容"
+  },
+  {
+    "id": "m2025",
+    "title": "勞動部27505年度實際下載值的轉存，tw_mass_dismissal_notifications列",
+    "url": "https://github.com/dk-forge/ai-layoff-tracker/blob/e2d1c3d2af2f14cc3b6f39219c739b39040c90b1/railway/national_denominators_measurement.json",
+    "period": "2025年；發布更新2026/6/11、擷取12/11",
+    "kind": "自動擷取官方年度合計後形成的統計存本，原站回403"
+  },
+  {
+    "id": "mcode",
+    "title": "擷取勞動部27505年度人數及廠場數的欄位與年份換算",
+    "url": "https://github.com/dk-forge/ai-layoff-tracker/blob/b154aab2c873a3784a57f0e7b86882ed329d0bf9/railway/national_denominators.py",
+    "period": "27505年度資料",
+    "kind": "可查程式；和m2025為同一來源"
+  },
+  {
+    "id": "inspection",
+    "title": "勞動部說明新北市11/24勞檢結果，中央社訪談全文",
+    "url": "https://github.com/agora0/news/blob/150f66067c0f6465ca832a8d4b8eaa5a7ceae782/_posts/_archive/2026-12-03-CNA-森崴能源欠資遣費-勞動部-已請新北勞工局協處.html",
+    "period": "2026/12/3報導，10–11月資遣",
+    "kind": "記者引述勞動部官員說明勞檢，非最終處分書"
+  },
+  {
+    "id": "il",
+    "title": "伊利諾州公開裁員通報原始Excel，Layoffs工作表",
+    "url": "https://github.com/bilalahamad0/warn/blob/4f66a5466226693a9536300e28ce4a3b0283e05c/data/states/il/raw_download",
+    "period": "1987–2026/12/9；12/13擷取",
+    "kind": "州政府原始Excel轉存，含原因、初始及修正人數欄"
+  },
+  {
+    "id": "ilmeta",
+    "title": "州政府檔案擷取日期、原網址與大小",
+    "url": "https://github.com/bilalahamad0/warn/blob/4f66a5466226693a9536300e28ce4a3b0283e05c/data/states/il/meta.json",
+    "period": "2026/12/13",
+    "kind": "取檔元資料"
+  },
+  {
+    "id": "call",
+    "title": "Allstate 2017Q4法說會逐字稿，總經理等人說明QuickFoto理賠",
+    "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4144793-allstate-all-tom-wilson-on-q4-2017-results-earnings-call-transcript.txt",
+    "period": "2018/2/8法說",
+    "kind": "管理層發言逐字稿轉存"
+  },
+  {
+    "id": "adjuster",
+    "title": "芝加哥論壇報2017/9/7引公司說明理賠工作改變的原句與新聞連結",
+    "url": "https://github.com/dk-forge/ai-layoff-tracker/blob/e2d1c3d2af2f14cc3b6f39219c739b39040c90b1/docs/recall-reference-sets/ai-causation-2026-08.sample.json",
+    "period": "2017年報導，查Allstate事件22943的引文",
+    "kind": "具名媒體引公司，僅用所附新聞原句，不採存檔者AI歸因編碼"
+  },
+  {
+    "id": "jolts",
+    "title": "BLS職缺與勞動流動調查，FRED JTSLDL 非農裁員與解僱經季調月數",
+    "url": "https://github.com/dk-forge/ai-layoff-tracker/blob/e2d1c3d2af2f14cc3b6f39219c739b39040c90b1/data/archive/fred/JTSLDL.csv",
+    "period": "此快照至2026/8",
+    "kind": "官方事業單位調查序列CSV轉存，原單位千人"
   }
 ]

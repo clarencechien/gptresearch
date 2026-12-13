@@ -2,3 +2,6 @@
 {"question": "公司財報是否寫明這些人全因AI遭裁？", "finding": "寶僑10-K原文列2025年已宣布跨年重整，預計至多7,000個間接職位及2026年費用，沒有把所有職位連到AI。", "checked": ["pg", "rep"], "changed": true}
 {"question": "就業端研究能否檢驗雇主說法？", "finding": "讀丹麥連結調查與行政紀錄的作者摘要、耶魯研究原碼，工時與收入、職業曝險均不等同雇主宣告的逐人原因。", "checked": ["dk", "yl"], "changed": false}
 {"question": "台灣有沒有理由欄、減班能否算入被裁？", "finding": "核勞動部具名說明及法律第四條，個別訂單減少有說明，全部案件及AI占比沒有公開原表。", "checked": ["tn", "law"], "changed": false}
+{"question": "能否用獨立的實際離職調查檢核11月AI公告？", "finding": "重試月報PDF、發布者入口及檔名檢索未得正文。BLS原始序列快照到8月、非農已發生的裁員與解僱無AI類，不能作11月分母。", "checked": ["pdf", "rep", "jolts"], "changed": false}
+{"question": "被點名公司有沒有公司財報的離職金額、能定位的職務與州通報？", "finding": "寶僑附註詳分6.08億發生、5億支付或結清，方案多為自願；查到Allstate照片理賠與訪視工作關聯的2017年報導及法說。伊州原表未得2026年11月對應初報。", "checked": ["pg", "call", "adjuster", "il", "ilmeta"], "changed": true}
+{"question": "台灣有無可辨的全國通報分母及勞檢確認離職案例？", "finding": "區分27505及27508，年度存本2025年337廠場、11,752人，沒有AI原因；另外新北勞檢確認森崴16人、當時地方未接公司通報。", "checked": ["catalog", "api", "m2025", "mcode", "inspection", "law"], "changed": true}
