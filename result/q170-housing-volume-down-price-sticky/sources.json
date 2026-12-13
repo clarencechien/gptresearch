@@ -61,5 +61,40 @@
     "url": "https://www.chinatimes.com/realtimenews/20261212000012-260410",
     "period": "2026/11",
     "kind": "來稿線索，原頁拒連，無六市逐項原數"
+  },
+  {
+    "id": "land",
+    "title": "內政部土地統計 c0510302，各縣市買賣、拍賣、繼承等逐季棟數轉存",
+    "url": "https://github.com/wenchiehlee-investment/TaiwanHouse/blob/8311b0b06bb4a217e04f6b0eec8f2c2055213417/data/csv/building_ownership_trend.csv",
+    "period": "2009Q1–2026Q3",
+    "kind": "官方土地登記序列的CSV歷史轉存"
+  },
+  {
+    "id": "pipqty",
+    "title": "內政部不動產資訊平台，建物買賣移轉季表轉存",
+    "url": "https://github.com/wenchiehlee-investment/TaiwanHouse/blob/8311b0b06bb4a217e04f6b0eec8f2c2055213417/data/csv/taiwan_building_transfer_count.csv",
+    "period": "2011Q1–2025Q4有效全國數，末季空列排除",
+    "kind": "另一個官方發布表之CSV轉存，非不同家庭抽樣"
+  },
+  {
+    "id": "default",
+    "title": "內政部不動產資訊平台，購置住宅貸款違約率季資料",
+    "url": "https://github.com/wenchiehlee-investment/TaiwanHouse/blob/8311b0b06bb4a217e04f6b0eec8f2c2055213417/data/csv/housing_loan_default_rate.csv",
+    "period": "2009Q1–2025Q3有效全國數",
+    "kind": "官方按縣市、季公布的違約率CSV轉存"
+  },
+  {
+    "id": "tpidx",
+    "title": "臺北市住宅價格季指數，原始Big5市府表附於同資料夾",
+    "url": "https://github.com/henrychao521/taiwan-housing-dashboard/blob/467c64d551240dca9586d5dd7b7e3936ae797f18/reference/taipei_住宅價格季指數_原檔big5_20260930.csv",
+    "period": "2012Q3至2026Q1",
+    "kind": "地方政府全市與各區指數之原檔轉存"
+  },
+  {
+    "id": "six",
+    "title": "中央社記者潘姿羽依六都地政局，11月移轉與各市月增減率",
+    "url": "https://github.com/agora0/news/blob/150f66067c0f6465ca832a8d4b8eaa5a7ceae782/_posts/_archive/2026-12-01-CNA-11月六都買賣移轉月減8.8-房仲-央行年底決策牽動後市.html",
+    "period": "2026/12/1",
+    "kind": "記者具名彙整與房仲受訪全文；未取得六市原表"
   }
 ]

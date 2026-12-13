@@ -2,3 +2,6 @@
 {"question": "全國歷史是否支持固定隔年底下跌？", "finding": "13個量價配對，量縮組1/6、量增組1/7隔年底跌。", "checked": ["qty", "hp"], "changed": true}
 {"question": "另一個市場價格指標是否也跌兩三趴？", "finding": "新案可能成交價年增0.04%，不同於媒體引述的整體住宅，官方最新原表仍缺。", "checked": ["hp", "src", "tech"], "changed": false}
 {"question": "屋主惜售有直接證據嗎？", "finding": "國外逐屋研究有掛牌與成交證據；台灣法律與央行條件有差別、仍無同戶追蹤。", "checked": ["loss", "tax", "credit", "credrep"], "changed": false}
+{"question": "全國近十年低與六都最新數字，各能核到什麼層級？", "finding": "土地表按季累加確認2017–26上半年排名；兩份2016數值均較低；六都總量16,027及各市變動有具名報導。", "checked": ["land", "pipqty", "six"], "changed": true}
+{"question": "量縮後隔季與隔四季、換城市和資料版本是否一樣？", "finding": "51季配對全國量縮組6/21及4/21、台北11/25及11/25；替換2022Q3版本使全國量縮組降為20，兩個跌的次數未變。", "checked": ["land", "pipqty", "hp", "tpidx"], "changed": true}
+{"question": "貸款違約與拍賣登記能辨識誰正在撐價嗎？", "finding": "兩項公開指標有數字，但期間及母體不同，沒有同一屋主或撤售紀錄。", "checked": ["default", "land"], "changed": false}
