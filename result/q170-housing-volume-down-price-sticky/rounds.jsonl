@@ -1,0 +1,4 @@
+{"question": "上半年移轉能否分兩種頻率對帳？", "finding": "內政部季及財政部月統計的轉錄同為124,619，年減4.25%，未核34年低排名。", "checked": ["qty", "src"], "changed": true}
+{"question": "全國歷史是否支持固定隔年底下跌？", "finding": "13個量價配對，量縮組1/6、量增組1/7隔年底跌。", "checked": ["qty", "hp"], "changed": true}
+{"question": "另一個市場價格指標是否也跌兩三趴？", "finding": "新案可能成交價年增0.04%，不同於媒體引述的整體住宅，官方最新原表仍缺。", "checked": ["hp", "src", "tech"], "changed": false}
+{"question": "屋主惜售有直接證據嗎？", "finding": "國外逐屋研究有掛牌與成交證據；台灣法律與央行條件有差別、仍無同戶追蹤。", "checked": ["loss", "tax", "credit", "credrep"], "changed": false}

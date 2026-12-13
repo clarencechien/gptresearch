@@ -1,0 +1,65 @@
+[
+  {
+    "id": "qty",
+    "title": "全國建物買賣移轉年、季、月序列，附內政部與財政部來源",
+    "url": "https://github.com/frank890417/taiwan-md/blob/f8bdccb3df5dfd9e47ab6db453aa7bcdc09dfe8a/src/data/housing/transactions.json",
+    "period": "2011年至2026Q2，月數至2026/8",
+    "kind": "有官方來源、資料擷取日及欄位的民間逐期轉錄，非原表"
+  },
+  {
+    "id": "hp",
+    "title": "內政部住宅價格指數及國泰房地產指數，逐季轉錄",
+    "url": "https://github.com/frank890417/taiwan-md/blob/f8bdccb3df5dfd9e47ab6db453aa7bcdc09dfe8a/src/data/housing/price-index.json",
+    "period": "官方住宅至2026Q1，國泰至2026Q2",
+    "kind": "附內政部查詢端點的民間轉錄"
+  },
+  {
+    "id": "src",
+    "title": "轉錄資料各原表、兩部會端點與口徑說明",
+    "url": "https://github.com/frank890417/taiwan-md/blob/f8bdccb3df5dfd9e47ab6db453aa7bcdc09dfe8a/reports/research/2026-11/housing-statistics.md",
+    "period": "2026/11/10擷取",
+    "kind": "公開資料擷取與整理說明"
+  },
+  {
+    "id": "loss",
+    "title": "Genesove與Mayer：波士頓住宅賣方行為，NBER第8143號摘要轉存",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/8143.json",
+    "period": "1990年代波士頓；2001年發表",
+    "kind": "研究作者原摘要"
+  },
+  {
+    "id": "tax",
+    "title": "房屋稅條例第五條，持有住宅的稅基與稅率",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/G0340102.json",
+    "period": "2024/1/3修正公布",
+    "kind": "法律條文原文轉存"
+  },
+  {
+    "id": "credit",
+    "title": "央行選擇性信用管制修正規定之逐條時間表、有原附件連結",
+    "url": "https://github.com/frank890417/taiwan-md/blob/f8bdccb3df5dfd9e47ab6db453aa7bcdc09dfe8a/src/data/housing/credit-controls.json",
+    "period": "2026/9/18生效",
+    "kind": "引官方附件的轉錄，原站拒連"
+  },
+  {
+    "id": "credrep",
+    "title": "中央銀行9/17理監事會決議，記者林巧雁等報導",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-09-19%23yf.json",
+    "period": "2026/9/17–19",
+    "kind": "具名新聞報導存本"
+  },
+  {
+    "id": "tech",
+    "title": "科技新報12月9日房價報導，原刊標題留存連結",
+    "url": "https://finance.technews.tw/2026/12/09/taiwan-housing-prices-fall-taipei-rises-sinyi-realty/",
+    "period": "2026Q2",
+    "kind": "本次原站受限，僅以留存原刊標題確認全國與台北數字屬媒體轉述"
+  },
+  {
+    "id": "ct",
+    "title": "來稿所引中時／永慶六都買賣移轉彙整",
+    "url": "https://www.chinatimes.com/realtimenews/20261212000012-260410",
+    "period": "2026/11",
+    "kind": "來稿線索，原頁拒連，無六市逐項原數"
+  }
+]

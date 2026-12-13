@@ -1,0 +1,11 @@
+{
+  "input": "q170-housing-volume-down-price-sticky.md",
+  "input_sha256": "d34b356db7e3ea8fdc96ec058cdee2c48f29481f92964bb610b1e222053a995a",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-13T14:00:04+00:00",
+  "active_seconds": 243,
+  "batch": 1,
+  "next_review_at": "2026-12-20T14:00:04+00:00"
+}
