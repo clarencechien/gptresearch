@@ -61,5 +61,68 @@
     "url": "https://indexes.nasdaq.com/docs/methodology_NDX.pdf",
     "period": "2026/12/13查",
     "kind": "原站拒連，未用作已核條款"
+  },
+  {
+    "id": "rulex",
+    "title": "Nasdaq 2026年編製條文直接引文，留存來源、日期與原網址",
+    "url": "https://github.com/BichengWang/financial-agent/blob/f765d24f088586f19431121f213d922468905b6f/docs/research/tickers/QQQ/2026-10-11/data/evidence.json#L9-L14",
+    "period": "2026/10/11存本",
+    "kind": "方法文件原句節錄；非完整PDF"
+  },
+  {
+    "id": "inv",
+    "title": "景順QQQ截至3月31日半年度報告全文轉存及持股API摘錄，見semiannual與holdings-api",
+    "url": "https://github.com/BichengWang/financial-agent/blob/f765d24f088586f19431121f213d922468905b6f/docs/research/tickers/QQQ/2026-10-11/data/evidence.json#L41-L62",
+    "period": "報告截至2026/3/31；API有效交易日2026/10/9",
+    "kind": "基金發行人財報與持股欄位轉存，10/11擷取"
+  },
+  {
+    "id": "fopt",
+    "title": "MoneyDJ資料庫富邦NASDAQ投資策略欄，代號00662",
+    "url": "https://github.com/kimneh/stock_data/blob/62de8a7719cc3c2753db723a7c9e52bd7c52f1d0/etf/moneydj/download.json",
+    "period": "資料列含2024/1/31規模，不能代表當日持倉",
+    "kind": "具名資料商歷史基金資料，非當期公開說明書"
+  },
+  {
+    "id": "hon",
+    "title": "鴻勁7769公司基本資料，上市日期欄",
+    "url": "https://github.com/Egg-Village-Python-Workshop/website/blob/7a1c260821614d60f438a0da000a0f195a67c633/tw_stocks/7769.json",
+    "period": "截至2026/6/29",
+    "kind": "公司基本資料轉存"
+  },
+  {
+    "id": "h1127",
+    "title": "證交所全市場每日成交原欄，鴻勁上市日",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2025/2025-11-27.csv",
+    "period": "2025/11/27",
+    "kind": "交易所行情原欄轉存"
+  },
+  {
+    "id": "h320",
+    "title": "證交所每日行情，鴻勁換股前一交易日",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-03-20.csv",
+    "period": "2026/3/20",
+    "kind": "交易所行情原欄轉存"
+  },
+  {
+    "id": "h323",
+    "title": "證交所每日行情，鴻勁生效日",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-03-23.csv",
+    "period": "2026/3/23",
+    "kind": "交易所行情原欄轉存"
+  },
+  {
+    "id": "m320",
+    "title": "證交所加權股價指數收盤原欄",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-03-20.csv",
+    "period": "2026/3/20",
+    "kind": "交易所行情原欄轉存"
+  },
+  {
+    "id": "m323",
+    "title": "證交所加權股價指數收盤原欄",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-03-23.csv",
+    "period": "2026/3/23",
+    "kind": "交易所行情原欄轉存"
   }
 ]
