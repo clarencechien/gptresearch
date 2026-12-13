@@ -61,5 +61,33 @@
     "url": "https://judgment.judicial.gov.tw/FJUD/default.aspx",
     "period": "查核日",
     "kind": "查詢原站本次回403"
+  },
+  {
+    "id": "dis",
+    "title": "災害防救法第30條及修法沿革",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/D0120014.json",
+    "period": "所核2025/5/28版；該次僅改第3、22、48條",
+    "kind": "法規資料庫轉存，可覆核行為時第30條"
+  },
+  {
+    "id": "cost",
+    "title": "內政部災害搜救費用繳納辦法，第2至6條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/D0120022.json",
+    "period": "2022/10/3修正，先於本案事故",
+    "kind": "中央法規原文轉存"
+  },
+  {
+    "id": "compare",
+    "title": "臺中地院91年度訴字第2664號刑事判決：實際承擔的防止危害義務",
+    "url": "https://github.com/kiang/bribes_map/blob/754549bf4f65f8df19ec7062ba614249aa01916a/2016/raw/施義芳/TCD-M-91-訴-2664-1.txt",
+    "period": "2004/2/25",
+    "kind": "具名裁判原文轉存；工程事故，以登山嚮導作說理例示"
+  },
+  {
+    "id": "col18",
+    "title": "高慧然〈濫用消防服務應收費〉提及台灣兩縣追費案例",
+    "url": "https://github.com/alex-the-man/apple-daily-corpus/blob/e81a22a6919675cf01dcba84de304d537fec2848/corpus/20181015.csv",
+    "period": "2018/10/15",
+    "kind": "具名評論轉存，非個案行政處分或收款證明"
   }
 ]

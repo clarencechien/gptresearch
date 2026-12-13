@@ -2,3 +2,6 @@
 {"question": "沒收錢是否免除義務？", "finding": "逐條讀民法第184、217、535條，確認民法沒有團務結餘數額門檻。", "checked": ["law", "case"], "changed": true}
 {"question": "留守與隊員各有什麼工作，可否從名單推責任？", "finding": "查政策會議逐字稿與國家公園署颱風提醒。留守是通報及保留行程角色，沒有判賠自動公式。", "checked": ["meet", "park"], "changed": false}
 {"question": "救援是否一律獲賠，損失率指什麼？", "finding": "獨立讀國泰商品除外及所需單據，交叉核保險局記者會金額、人數與分母。本案實際給付、法院及地方原件仍待核。", "checked": ["contract", "ins", "nfa"], "changed": false}
+{"question": "有無可核對的裁判把「實際承擔」和名義角色分開？", "finding": "臺中地院91訴2664判決在工地事故說理舉登山嚮導為例；仍按實際職務認定。另查高雄原案及花蓮法規未取得全文。", "checked": ["compare", "jud"], "changed": true}
+{"question": "中央在什麼情況、期限、對誰追搜救費？", "finding": "核災害防救法第30條沿革及2022年辦法，確認特定應變管制、由應變中心搜救並獲救等前提，及三個月處分和分擔規則。", "checked": ["dis", "cost"], "changed": true}
+{"question": "花蓮開過的費用能否對到本案實收？", "finding": "2018年具名評論提供另一事故的費額線索，沒有處分字號及入帳憑證，不能當費率或本案帳單。", "checked": ["col18", "cost"], "changed": false}
