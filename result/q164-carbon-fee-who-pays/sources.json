@@ -110,5 +110,54 @@
     "url": "https://e-info.org.tw/node/243508",
     "period": "2026/6",
     "kind": "產業分表線索，本次未取得正文"
+  },
+  {
+    "id": "uni",
+    "title": "統一企業2023年永續報告書：新市與楊梅兩廠首期碳費草案估算，頁92–93",
+    "url": "https://github.com/WilliamCHIU-ETH/esg-rag-query-system/blob/95a7f6ca0b2306a2b7b2d66e781dca521f8ba732/results/gt_raw_text/16-統一企業.txt",
+    "period": "2023年報告、2025年預估",
+    "kind": "公司報告全文轉存"
+  },
+  {
+    "id": "ngo",
+    "title": "綠色公民行動聯盟「碳排大戶」碳費資料表，公司統編73251209等",
+    "url": "https://github.com/gcaa-org-tw/carbon-watch/blob/d9ddca249a7ad40fb9319c5f35383e754ed87fdf/raw-data/碳費.csv",
+    "period": "資料庫版本查核日，統一列可用2024排放重算",
+    "kind": "民間彙整估算，不是稅費憑單"
+  },
+  {
+    "id": "wb",
+    "title": "世界銀行《State and Trends of Carbon Pricing 2025》方法與比較基準",
+    "url": "https://github.com/lyw011798/CarbonRAG2026/blob/b5ed8a5cff44a55f5762d58919149e8eb955f93f/data/processed/State and Trends of Carbon Pricing 2025.txt",
+    "period": "資料日2025/4/1",
+    "kind": "機構出版品文字轉存"
+  },
+  {
+    "id": "prices",
+    "title": "世界銀行碳定價儀表板逐制度美元價格原表，歐盟及韓國列",
+    "url": "https://github.com/WillNoon/CarbonTaxModellingAndRecommendation/blob/a8a5f59ab4c4bf39db719c715dc614b48cc140fb/data/raw/carbon_tax_wb_prices.csv",
+    "period": "2025/4/1",
+    "kind": "世界銀行資料CSV轉存"
+  },
+  {
+    "id": "fx",
+    "title": "聯準會H.10經FRED發布，美元對新台幣DEXTAUS逐日序列",
+    "url": "https://github.com/ethanl814/CIB/blob/b5be60b84ab30b2e7df4beae294c87bde248b68d/forex-drift-idea/data/raw/fred/DEXTAUS.csv",
+    "period": "2025/4/1",
+    "kind": "央行統計CSV轉存"
+  },
+  {
+    "id": "sept",
+    "title": "環境部長與氣候署2026年9月對ETS的規劃，中央社轉述",
+    "url": "https://github.com/agora0/news/blob/45c6287c4048f2c6a69461acb34ac8c13f15e2d8/_posts/_archive/2026-09-15-CNA-彭啓明推台版ets助減碳-估2028年試行總量管制交易.html",
+    "period": "2026/9/15",
+    "kind": "主管機關受訪之具名報導"
+  },
+  {
+    "id": "tcx",
+    "title": "臺灣碳權交易所：臺灣碳排放交易試行平台啟動",
+    "url": "https://www.tcx.com.tw/learn/studio/articleContent/40289084a1347d2201a2645df6c2025b",
+    "period": "2026/12/11",
+    "kind": "主辦方公告入口，本次直接連線回403"
   }
 ]

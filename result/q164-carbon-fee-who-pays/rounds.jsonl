@@ -3,3 +3,6 @@
 {"question": "費率優惠後少排是否已可歸因？", "finding": "重算四期原表527個共同廠號，發電合約屆期可獨立解釋個案排放下降。", "checked": ["p22", "p23", "p24", "p25", "mp", "power25"], "changed": false}
 {"question": "歐洲低碳價是否一定沒效，國內企業如何用碳價？", "finding": "查原著摘要的反事實及中鋼內部碳價，識別激勵及轉嫁需不同證據。", "checked": ["eu", "steel"], "changed": false}
 {"question": "新碳費與ETS是否已產生交易和電價？", "finding": "查11月委員會無共識；12月公告原站受限，未得正式新費率、真實成交及電價分攤。", "checked": ["nov", "ets"], "changed": false}
+{"question": "有哪家公司提供可按廠重算的碳費成本？", "finding": "統一草案估新市及楊梅828萬元。逐廠核2024及2025官方盤查，同法分別831.13、784.35萬元；前者和民間資料表相符，均非實付。", "checked": ["uni", "p24", "p25", "ngo", "rules"], "changed": true}
+{"question": "用同一幣別和基準日，台灣一般碳費與歐韓相差多少？", "finding": "世界銀行2025/4/1資料與FRED新台幣匯率核出歐盟70.37、台灣9.03、韓國6.45美元/噸，無法推出公司有效負擔。", "checked": ["wb", "prices", "fx", "nov"], "changed": true}
+{"question": "12月試行安排與過去公告能否分辨？", "finding": "具名9月受訪確認規劃及不重複負擔。定位12/11交易所公告，原頁拒連，未證實實際申報與交易。", "checked": ["sept", "tcx", "ets"], "changed": false}
