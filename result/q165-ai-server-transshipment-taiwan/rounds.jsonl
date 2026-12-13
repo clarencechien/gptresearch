@@ -2,3 +2,6 @@
 {"question": "台灣法律是哪一條，過去是否有真的判決？", "finding": "逐條對貿易法與輸出入辦法，讀到中院96易3655舊案認罪協商判決；新一波僅查到數起進入調查。", "checked": ["law", "reg", "old", "dec6", "dec10"], "changed": true}
 {"question": "海外案件能當作這位客戶已違規嗎？", "finding": "核美司法部追加起訴公告原句及美國會聽證紀錄中的不同案處罰，沒有文件把三案連成同一案。", "checked": ["doj", "us", "bis", "q"], "changed": false}
 {"question": "營收的地理定義是否支援台灣訂單損失估算？", "finding": "10-Q註腳採總部、非交貨地；核產品費用、當季市場及台廠營收、廣達自述與換代，無逐筆訂單反事實。", "checked": ["q", "odm"], "changed": false}
+{"question": "技嘉是否真的在交易所留下聲明，聲明指哪一次交付？", "finding": "取得技嘉11/29重訊完整欄位與API來源；12/10另有未接獲通知的公司說法，未見許可附件或主管機關對同客戶的認定。", "checked": ["gig", "gigmeta", "gigdec"], "changed": true}
+{"question": "台灣司法實例中，產品認定、文書不實與貿易法犯意是否分別審理？", "finding": "核板橋地院及高院判決，確認舊案文書罪成立而無證據證明貿易法第27條犯罪，高院駁回上訴。", "checked": ["trial", "appeal"], "changed": true}
+{"question": "有無同口徑分季數與台灣供應商正式月營收可對帳？", "finding": "三份季報相加對回前九月，技嘉11月公司申報備註需求暢旺，與10月、去年同月相比方向相反。都不提供因管制取消的訂單。", "checked": ["qone", "qtwo", "q", "revg", "revg2", "gig"], "changed": false}

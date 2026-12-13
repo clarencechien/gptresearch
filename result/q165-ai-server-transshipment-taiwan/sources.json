@@ -89,5 +89,68 @@
     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869311",
     "period": "2026/12/12",
     "kind": "來稿引述；未取得聽證正式逐字稿或客戶契約"
+  },
+  {
+    "id": "qone",
+    "title": "NVIDIA 2027會計年度第一季10-Q全文，按客戶總部營收附註",
+    "url": "https://github.com/dscheid7717/AIFinance2026-capstone/blob/83ab4a3700eebf3302abf57ca78a1fac4a129f27/data/nvda_q1_fy2027_10q.txt",
+    "period": "截至2026/4/26，5/20簽署",
+    "kind": "公司申報全文轉存"
+  },
+  {
+    "id": "qtwo",
+    "title": "NVIDIA 2027會計年度第二季10-Q全文，按客戶總部營收附註",
+    "url": "https://github.com/dscheid7717/AIFinance2026-capstone/blob/83ab4a3700eebf3302abf57ca78a1fac4a129f27/data/nvda_latest_10q.txt",
+    "period": "截至2026/7/26，8/26簽署",
+    "kind": "公司申報全文轉存"
+  },
+  {
+    "id": "gig",
+    "title": "技嘉科技11月29日19:10:28重大訊息，澄清經濟日報A3版，事實發生日1151129",
+    "url": "https://github.com/tiyi8963/semiconductor-intelligence-system/blob/a78a547de2d88af0f35ebdeccbd5f705bd52d6c8/member_c/raw/announcements/20261130T090343220967+0800/TWSE.json",
+    "period": "2026/11/29發言，11/30出表",
+    "kind": "證交所重大訊息API逐欄轉存，股票代號2376"
+  },
+  {
+    "id": "gigmeta",
+    "title": "技嘉公告存本的來源及擷取時間，證交所t187ap04_L",
+    "url": "https://github.com/tiyi8963/semiconductor-intelligence-system/blob/a78a547de2d88af0f35ebdeccbd5f705bd52d6c8/member_c/raw/announcements/20261130T090343220967%2B0800/TWSE.json.json.meta",
+    "period": "2026/11/30 09:03",
+    "kind": "資料來源欄及擷取紀錄"
+  },
+  {
+    "id": "gigdec",
+    "title": "中央社引技嘉12月10日重訊，未接獲調查通知",
+    "url": "https://github.com/agora0/news/blob/45c6287c4048f2c6a69461acb34ac8c13f15e2d8/_posts/2026-12-10-CNA-輝達出口管制審查-技嘉-未獲通知為調查對象.html",
+    "period": "2026/12/10",
+    "kind": "具名記者逐段引述公司重訊；未取得當日API快照"
+  },
+  {
+    "id": "revg",
+    "title": "證交所上市公司11月營收逐欄轉存，技嘉2376列",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/monthly_revenue/2026/2026-11.csv",
+    "period": "2026/11，12/11出表",
+    "kind": "交易所公司月營收資料轉存"
+  },
+  {
+    "id": "revg2",
+    "title": "公開資訊觀測站技嘉單家公司月營收資料，附來源識別及備註",
+    "url": "https://github.com/techmuns/taiwan-semicon-revenue-tracker/blob/b0b8edd14d9a116e65c31abaab9268eaca2ce6c3/data/raw/raw_revenue.jsonl",
+    "period": "2026/11，12/11擷取",
+    "kind": "同一公司申報的第二種存檔，不是獨立統計"
+  },
+  {
+    "id": "trial",
+    "title": "板橋地院96年度易字第2737號判決全文",
+    "url": "https://github.com/kiang/bribes_map/blob/754549bf4f65f8df19ec7062ba614249aa01916a/2016/raw/楊宗穎/PCD-M-96-易-2737-1.txt",
+    "period": "2008/5/22",
+    "kind": "具名裁判轉存"
+  },
+  {
+    "id": "appeal",
+    "title": "高等法院97年度上易字第1699號，維持原判決",
+    "url": "https://github.com/kiang/bribes_map/blob/754549bf4f65f8df19ec7062ba614249aa01916a/2016/raw/楊宗穎/TPH-M-97-上易-1699-1.txt",
+    "period": "2008/11/5",
+    "kind": "具名裁判全文轉存，署明不得上訴"
   }
 ]
