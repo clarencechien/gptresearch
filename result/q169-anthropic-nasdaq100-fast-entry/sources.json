@@ -99,14 +99,14 @@
   },
   {
     "id": "h320",
-    "title": "證交所每日行情，鴻勁換股前一交易日",
+    "title": "證交所全市場行情，3月季審生效前一交易日",
     "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-03-20.csv",
     "period": "2026/3/20",
     "kind": "交易所行情原欄轉存"
   },
   {
     "id": "h323",
-    "title": "證交所每日行情，鴻勁生效日",
+    "title": "證交所全市場行情，3月季審生效日",
     "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-03-23.csv",
     "period": "2026/3/23",
     "kind": "交易所行情原欄轉存"
@@ -124,5 +124,131 @@
     "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-03-23.csv",
     "period": "2026/3/23",
     "kind": "交易所行情原欄轉存"
+  },
+  {
+    "id": "idxpage",
+    "title": "臺灣指數公司TW50英語頁面與編製規則原檔連結留存",
+    "url": "https://github.com/akx0801-hub/welt-swing-long-data/blob/2f56f352f481d119f17dfe45f8f17469f6d32e64/output_tw_tw50_gate_b_runtime_candidate_verification_v0_92/tw_taiwanindex_index_page_audit_v0.92.json",
+    "period": "2026/9/28擷取",
+    "kind": "指數公司頁面連結的存檔，僅確認文件身分"
+  },
+  {
+    "id": "ftground",
+    "title": "FTSE TWSE Taiwan Index Series 規則，臺灣指數公司連往的PDF",
+    "url": "https://research.ftserussell.com/products/downloads/FTSE_TWSE_Taiwan_Index_Series.pdf",
+    "period": "2026/12/13查核",
+    "kind": "實際嘗試官方端點回403，未取得內文"
+  },
+  {
+    "id": "june",
+    "title": "Nasdaq 2026年6月季度調整公告，發行人新聞稿原句存本",
+    "url": "https://github.com/heiditam/ai_sector_signal_research/blob/2faa951774a41ff9c56380250acbd3e5e34d2a14/data/news_cache_eodhd/VRSK_2026.csv",
+    "period": "2026/6/11公告",
+    "kind": "新聞稿開頭及五檔新增名單完整留存"
+  },
+  {
+    "id": "rem",
+    "title": "12月11日Nasdaq宣布年度換股，通訊社報導之刪除名單",
+    "url": "https://github.com/kevinfd/ai-news-discourse/blob/53fe95a6172895138641c4c3285139968de95fd6/articles/2026/12/12/Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 [f12d1b1f].md",
+    "period": "美國時間2026/12/11報導",
+    "kind": "通訊社報導轉存，有五檔刪除名稱，未列逐檔市值計算"
+  },
+  {
+    "id": "e0327",
+    "title": "證交所全市場個股每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-03-27.csv",
+    "period": "2026/03/27",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "i0327",
+    "title": "證交所加權指數每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-03-27.csv",
+    "period": "2026/03/27",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "e0618",
+    "title": "證交所全市場個股每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-06-18.csv",
+    "period": "2026/06/18",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "i0618",
+    "title": "證交所加權指數每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-06-18.csv",
+    "period": "2026/06/18",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "e0622",
+    "title": "證交所全市場個股每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-06-22.csv",
+    "period": "2026/06/22",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "i0622",
+    "title": "證交所加權指數每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-06-22.csv",
+    "period": "2026/06/22",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "e0626",
+    "title": "證交所全市場個股每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-06-26.csv",
+    "period": "2026/06/26",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "i0626",
+    "title": "證交所加權指數每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-06-26.csv",
+    "period": "2026/06/26",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "e0918",
+    "title": "證交所全市場個股每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-09-18.csv",
+    "period": "2026/09/18",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "i0918",
+    "title": "證交所加權指數每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-09-18.csv",
+    "period": "2026/09/18",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "e0921",
+    "title": "證交所全市場個股每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-09-21.csv",
+    "period": "2026/09/21",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "i0921",
+    "title": "證交所加權指數每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-09-21.csv",
+    "period": "2026/09/21",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "e0929",
+    "title": "證交所全市場個股每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/stock_day_all/2026/2026-09-29.csv",
+    "period": "2026/09/29",
+    "kind": "交易所CSV原欄歷史轉存"
+  },
+  {
+    "id": "i0929",
+    "title": "證交所加權指數每日收盤原表",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/taiex/2026/2026-09-29.csv",
+    "period": "2026/09/29",
+    "kind": "交易所CSV原欄歷史轉存"
   }
 ]
