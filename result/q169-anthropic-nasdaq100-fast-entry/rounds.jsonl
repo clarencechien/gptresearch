@@ -1,0 +1,4 @@
+{"question": "兩份Nasdaq公告是何時生效、因何納入？", "finding": "取得12/3、12/11編製方新聞稿節錄，確認12/21生效。", "checked": ["nas", "rule"], "changed": true}
+{"question": "州級訴求及SpaceX波動是真的嗎？", "finding": "核路透所見兩封信及兩個盤中極值。", "checked": ["r", "sp"], "changed": true}
+{"question": "價格反應或買盤是否固定？", "finding": "查作者摘要、兩種買盤估值及ANT收盤，分開估算與成交。", "checked": ["au", "ant", "br"], "changed": false}
+{"question": "台灣兩檔ETF是否受同一套規則影響？", "finding": "交易所ETF資料確認標的不同；台塑化季外納入來自民間重建，現行條款仍缺。", "checked": ["ef", "tw"], "changed": true}

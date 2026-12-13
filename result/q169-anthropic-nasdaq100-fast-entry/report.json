@@ -1,0 +1,463 @@
+{
+  "title": "Anthropic 將進 Nasdaq-100，哪一檔台灣 ETF 會跟著調整？",
+  "thesis": "納入公告告訴我們基金要跟著誰走，買得貴不貴還得看成交價與後續表現。",
+  "lead": "Nasdaq在12月3日確認Anthropic適用快速納入，12月11日再列入年度換股名單，預定12月21日美股開盤前生效。12月13日能確認的是指數將變動，還看不到基金執行價格。台灣的00662追蹤這個指數，0050追蹤臺灣50。",
+  "lead_sources": [
+    "nas",
+    "ef"
+  ],
+  "answer": [
+    "這是推論。指數調整後，追蹤這個指數的基金會隨之調整，持有人也會受到 Anthropic 股價漲跌的影響。實際現股、期貨、現金配置與交易時機，要看基金揭露。報導引用的127億美元是摩根大通的購買需求估算，同一篇報導另引未具名估計約60億美元，兩者都不是已成交金額。",
+    "州級財務官員和紐約市主計長擔心上市觀察期太短。SpaceX確有盤中大幅波動；學者另發現，2010年代美股另一個主要指數的平均納入效應不到1%。兩項證據回答的是不同問題，不能拿其中一項預測Anthropic一年的報酬。"
+  ],
+  "answer_sources": [
+    "nas",
+    "ef",
+    "br",
+    "r",
+    "sp",
+    "au"
+  ],
+  "cards": [
+    {
+      "value": "12月21日",
+      "label": "預定納入生效日",
+      "period": "2026年",
+      "source": "nas"
+    },
+    {
+      "value": "127億美元",
+      "label": "一家投行估計的被動需求",
+      "period": "2026/12/4報導",
+      "source": "br"
+    },
+    {
+      "value": "不到1%",
+      "label": "S&P 500新增成分的平均異常報酬",
+      "period": "2010年代，作者摘要",
+      "source": "au"
+    }
+  ],
+  "sources": [
+    {
+      "id": "nas",
+      "title": "Nasdaq 12/3及12/11新聞稿原文開頭，經GlobeNewswire發送及Yahoo轉存",
+      "url": "https://github.com/jake-g/market-pipeline/blob/46a13a11110a9cdd4a03c72faf69435896100eab/market_data/tickers/ANT/news.tsv",
+      "period": "2026/12/3、12/11",
+      "kind": "編製機構新聞稿原文節錄，未取得公告全文"
+    },
+    {
+      "id": "r",
+      "title": "路透查閱寄給兩家編製機構的兩封信，Channel NewsAsia全文存本",
+      "url": "https://github.com/kevinfd/ai-news-discourse/blob/53fe95a6172895138641c4c3285139968de95fd6/articles/2026/12/08/Exclusive-Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility [009cbca4].md",
+      "period": "2026/12/8",
+      "kind": "具名報導，非信件原件"
+    },
+    {
+      "id": "br",
+      "title": "Sarah Holzmann／Barchart：投行及市場對被動買盤的不同估計，同檔另含15交易日報導",
+      "url": "https://github.com/danielalejandrohc/stocks/blob/4bc0e50adc6f932708551e9d5ab5123fca59fab2/scrapper/news/2026-12-04/QQQ/detail/news.json",
+      "period": "2026/12/4",
+      "kind": "具名媒體全文存本；估值非成交"
+    },
+    {
+      "id": "ant",
+      "title": "ANT逐日開高低收與成交量，美元",
+      "url": "https://github.com/jake-g/market-pipeline/blob/46a13a11110a9cdd4a03c72faf69435896100eab/market_data/tickers/ANT/prices.tsv",
+      "period": "2026/11/19–12/10",
+      "kind": "市場行情轉存，非交易所成交回報"
+    },
+    {
+      "id": "sp",
+      "title": "SPCX逐日開高低收與成交量，美元",
+      "url": "https://github.com/jake-g/market-pipeline/blob/46a13a11110a9cdd4a03c72faf69435896100eab/market_data/tickers/SPCX/prices.tsv",
+      "period": "2026/6/12–12/7範圍",
+      "kind": "行情表轉存"
+    },
+    {
+      "id": "au",
+      "title": "共同作者Sammon研究頁，The Disappearing Index Effect 摘要及期刊連結",
+      "url": "https://github.com/mcsammon/mcsammon.github.io/blob/342eddc68a55edcd386eb2cbda5808e897a1cdf1/research.md",
+      "period": "1990年代；2010年代",
+      "kind": "作者原文"
+    },
+    {
+      "id": "tw",
+      "title": "臺灣50指數成分變動逐期回推表及其資料來源說明",
+      "url": "https://github.com/oid87/PersonalFiance/blob/22f61eef5364388ad802140b70b25c5a60bf8c09/scripts/_tw50_history.py",
+      "period": "2003–2026",
+      "kind": "民間歷史重建，早期單筆註記標中等可信；非編製規則"
+    },
+    {
+      "id": "ef",
+      "title": "交易所基金基本資料彙總表API留存，基金代號0050、00662",
+      "url": "https://github.com/jieyou-chyu/SwaggerAPISample/blob/3d9b9d8b94a9ed581a5b2b2dc1952bc8512669f4/docs/swagger/twse/GET__opendata_t187ap47_L.json",
+      "period": "2024/12/30出表",
+      "kind": "基金向交易所申報的資料轉存"
+    },
+    {
+      "id": "rule",
+      "title": "Nasdaq-100編製規則PDF入口",
+      "url": "https://indexes.nasdaq.com/docs/methodology_NDX.pdf",
+      "period": "2026/12/13查",
+      "kind": "原站拒連，未用作已核條款"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "快速通道決定能否提前納入，這次選在年度換股同日生效",
+      "paragraphs": [
+        "重讀Nasdaq兩次公告留存的原句，12月3日已點名ANT並寫明Fast Entry，12月11日列出新增Anthropic、通用汽車、希爾頓、金百利克拉克與Medline。加入年度換股名單與先前採快速資格並不矛盾。市場報導稱符合條件的新股通常在15個交易日後納入。這次無法開啟規則原文，具體資格排名、自由流通調整及例外仍待查原件。",
+        "定價83美元、11月19日掛牌，當日收97.17美元。12月3日收121.04，12月4日收126，12月10日收116.20美元。自己算的，12月3日收盤相對發行價已高45.83%（121.04÷83−1）。這些都是生效前行情，無從由此得知基金成交價或一年後報酬。"
+      ],
+      "sources": [
+        "nas",
+        "br",
+        "ant",
+        "rule"
+      ],
+      "takeaway": "公告是制度安排；進場價格與報酬各有自己的觀察日。"
+    },
+    {
+      "heading": "州官員要求暫停，股價大幅波動的先例確實存在",
+      "paragraphs": [
+        "路透看過12月7日寄出的兩封信，簽署者來自麻州、新墨西哥州、馬里蘭州、伊利諾州、華盛頓州以及紐約市；兩個收件方是Nasdaq、FTSE Russell。不同職銜含主計長，不能寫成六個州。這是政策訴求，尚無證據顯示公告因此撤回。",
+        "路透所舉SpaceX 135美元發行價，對照6月12日至12月7日行情，6月16日盤中高225.64、8月3日盤中低104.83。價格區間可核，但沒有另一個未快速納入的SpaceX可對照，無法歸因於規則。"
+      ],
+      "sources": [
+        "r",
+        "nas",
+        "sp"
+      ],
+      "takeaway": "短上市史增加定價不確定性；一個價格區間無法識別誰造成波動。"
+    },
+    {
+      "heading": "歷史納入效應變小，基金追蹤壓力仍然存在",
+      "paragraphs": [
+        "Greenwood與Sammon以S&P 500研究納入與刪除，作者頁列1990年代新增股票的平均異常報酬7.4%，到2010年代不到1%。異常報酬是相對基準的差額，不是股票本身漲跌。研究沒有估ANT及此次Nasdaq規則的效果。",
+        "12月4日具名報導引摩根大通估127億美元需求，另一估值約60億、初估權重約0.8%。初始權重與計入股數不同會放大分歧，券商自行預測與實際基金逐筆成交要分開檢查。"
+      ],
+      "sources": [
+        "au",
+        "br"
+      ],
+      "takeaway": "追蹤者有調整曝險的理由，短期超額報酬則並不固定。"
+    },
+    {
+      "heading": "00662跟隨美國指數，0050另有台灣季外納入紀錄",
+      "paragraphs": [
+        "交易所基金基本資料留存把0050的標的列為臺灣50，00662則追蹤NASDAQ-100。投資人無須另發個股委託。不能從此推定每個基金都在12月18日用同一筆收盤價買進。",
+        "臺灣50的民間歷史重建表記台塑化2003年12月26日上市、2004年1月5日列入，研究者將此列標為中等可信度。該表另列2026年3月23日新增5檔（含鴻勁）、6月22日4檔（含創意）、9月21日1檔（藥華藥）。前例提示台灣曾有季外納入；尚未找到編製方當年公告及2026年現行完整規則，無法確認今天是否仍適用相同條件。季審名單也無法單獨證明沒有快速條款。"
+      ],
+      "sources": [
+        "ef",
+        "tw"
+      ],
+      "takeaway": "兩檔基金要查不同的方法文件；季外先例不能替代現行條文。"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "資格公告與生效相隔18個日曆日",
+      "unit": "階段",
+      "note": "時點均按美國公告日。",
+      "rows": [
+        {
+          "label": "12月3日",
+          "value": "宣布適用快速納入",
+          "period": "2026/12/3及12/11公告",
+          "source": "nas"
+        },
+        {
+          "label": "12月11日",
+          "value": "列入年度名單",
+          "period": "2026/12/3及12/11公告",
+          "source": "nas"
+        },
+        {
+          "label": "12月21日開盤前",
+          "value": "預定生效",
+          "period": "2026/12/3及12/11公告",
+          "source": "nas"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "12月4日至10日股價已回落，尚未進入指數",
+      "unit": "美元／股",
+      "note": "逐日收盤，非發行價格或基金成交。",
+      "rows": [
+        {
+          "label": "11月19日",
+          "value": 97.17,
+          "period": "2026年",
+          "source": "ant"
+        },
+        {
+          "label": "12月3日",
+          "value": 121.04,
+          "period": "2026年",
+          "source": "ant"
+        },
+        {
+          "label": "12月4日",
+          "value": 126,
+          "period": "2026年",
+          "source": "ant"
+        },
+        {
+          "label": "12月10日",
+          "value": 116.2,
+          "period": "2026年",
+          "source": "ant"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "SpaceX股價區間跨過發行價",
+      "unit": "美元／股",
+      "note": "路透引發行價135；圖為同區間兩個盤中極值。",
+      "rows": [
+        {
+          "label": "6月16日最高",
+          "value": 225.64,
+          "period": "2026/6/12至12/7",
+          "source": "sp"
+        },
+        {
+          "label": "8月3日最低",
+          "value": 104.83,
+          "period": "2026/6/12至12/7",
+          "source": "sp"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "被動買盤估值相差逾一倍",
+      "unit": "億美元",
+      "note": "同一篇具名報導引用不同估值，第二組未具名。",
+      "rows": [
+        {
+          "label": "摩根大通",
+          "value": 127,
+          "period": "2026/12/4",
+          "source": "br"
+        },
+        {
+          "label": "另一估計",
+          "value": 60,
+          "period": "2026/12/4",
+          "source": "br"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "另一個指數的納入效應曾從7.4%降到不到1%",
+      "unit": "平均異常報酬",
+      "note": "作者摘要保留界限，不把「不到1%」當成精確值。",
+      "rows": [
+        {
+          "label": "1990年代",
+          "value": "7.4%",
+          "period": "S&P 500歷史樣本",
+          "source": "au"
+        },
+        {
+          "label": "2010年代",
+          "value": "不到1%",
+          "period": "S&P 500歷史樣本",
+          "source": "au"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "兩檔台灣ETF追蹤不同成分名單",
+      "unit": "指數",
+      "note": "交易所基金基本資料欄。",
+      "rows": [
+        {
+          "label": "0050",
+          "value": "臺灣50",
+          "period": "2024/12/30",
+          "source": "ef"
+        },
+        {
+          "label": "00662",
+          "value": "NASDAQ-100",
+          "period": "2024/12/30",
+          "source": "ef"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "臺灣50歷史表列三季增選數不同",
+      "unit": "檔",
+      "note": "民間重建表逐季數新增股票，不是全部換手量。",
+      "rows": [
+        {
+          "label": "3月",
+          "value": 5,
+          "period": "2026年",
+          "source": "tw"
+        },
+        {
+          "label": "6月",
+          "value": 4,
+          "period": "2026年",
+          "source": "tw"
+        },
+        {
+          "label": "9月",
+          "value": 1,
+          "period": "2026年",
+          "source": "tw"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim": "12月11日已經買進。",
+      "verdict": "混淆公告與生效",
+      "reason": "這次成分股調整訂於12月21日生效，無法由公告推知成交。",
+      "sources": [
+        "nas"
+      ]
+    },
+    {
+      "claim": "資金一定流入127億美元。",
+      "verdict": "券商估計",
+      "reason": "同篇報導另有60億美元估值。",
+      "sources": [
+        "br"
+      ]
+    },
+    {
+      "claim": "臺灣50一定沒有季外快速加入。",
+      "verdict": "歷史資料不支持此概括",
+      "reason": "台塑化有季外新增紀錄，現行門檻待原件。",
+      "sources": [
+        "tw"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "新股成交史短與盤中大幅波動是真實風險；州與市官員要求延後。",
+        "sources": [
+          "r",
+          "sp"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "歷史的指數納入平均超額報酬會變，不能把買入需求換算成必然損失。",
+        "sources": [
+          "au",
+          "br"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "哪些門檻直接適用，州官員要求是否獲接受？",
+      "searched": "打開Nasdaq規則PDF、新聞稿原站及FTSE台灣規則入口遭拒；取得Nasdaq兩則公告節錄、路透閱信報導與台灣歷史重建。",
+      "answer": "待編製方帶版本規則、兩封信及回覆、CoreWeave刪除理由、FTSE另行公告與台塑化原始公告。",
+      "sources": [
+        "nas",
+        "r",
+        "rule",
+        "tw"
+      ]
+    },
+    {
+      "question": "基金實際何時買、對投資人多花多少？",
+      "searched": "核行情和學術研究；12/18收盤、12/21生效與一年後的交易均晚於查核日。",
+      "answer": "待基金申贖及持股變動、12/18與後續逐日行情與費用，另須可比對照才能歸因。",
+      "sources": [
+        "ant",
+        "ef",
+        "au"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "Anthropic發行價",
+      "value": 83,
+      "unit": "美元／股",
+      "period": "2026/11",
+      "source": "br",
+      "note": "具名媒體所引發行價。"
+    },
+    {
+      "label": "SpaceX發行價",
+      "value": 135,
+      "unit": "美元／股",
+      "period": "2026/6/12",
+      "source": "r",
+      "note": "發行價與盤中高低分列。"
+    },
+    {
+      "label": "12月3日收盤相對發行價",
+      "value": 45.83,
+      "unit": "%",
+      "period": "2026/12/3",
+      "source": "ant",
+      "note": "121.04÷83−1；83來自br。"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "兩份Nasdaq公告是何時生效、因何納入？",
+      "finding": "取得12/3、12/11編製方新聞稿節錄，確認12/21生效。",
+      "checked": [
+        "nas",
+        "rule"
+      ],
+      "changed": true
+    },
+    {
+      "question": "州級訴求及SpaceX波動是真的嗎？",
+      "finding": "核路透所見兩封信及兩個盤中極值。",
+      "checked": [
+        "r",
+        "sp"
+      ],
+      "changed": true
+    },
+    {
+      "question": "價格反應或買盤是否固定？",
+      "finding": "查作者摘要、兩種買盤估值及ANT收盤，分開估算與成交。",
+      "checked": [
+        "au",
+        "ant",
+        "br"
+      ],
+      "changed": false
+    },
+    {
+      "question": "台灣兩檔ETF是否受同一套規則影響？",
+      "finding": "交易所ETF資料確認標的不同；台塑化季外納入來自民間重建，現行條款仍缺。",
+      "checked": [
+        "ef",
+        "tw"
+      ],
+      "changed": true
+    }
+  ],
+  "as_of": "2026-12-13",
+  "status": "evidence_limited",
+  "elapsed_seconds": 687,
+  "timing_note": "本批從讀來稿、取得原件至成稿共 687 秒。"
+}

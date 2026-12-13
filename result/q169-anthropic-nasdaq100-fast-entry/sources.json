@@ -1,0 +1,65 @@
+[
+  {
+    "id": "nas",
+    "title": "Nasdaq 12/3及12/11新聞稿原文開頭，經GlobeNewswire發送及Yahoo轉存",
+    "url": "https://github.com/jake-g/market-pipeline/blob/46a13a11110a9cdd4a03c72faf69435896100eab/market_data/tickers/ANT/news.tsv",
+    "period": "2026/12/3、12/11",
+    "kind": "編製機構新聞稿原文節錄，未取得公告全文"
+  },
+  {
+    "id": "r",
+    "title": "路透查閱寄給兩家編製機構的兩封信，Channel NewsAsia全文存本",
+    "url": "https://github.com/kevinfd/ai-news-discourse/blob/53fe95a6172895138641c4c3285139968de95fd6/articles/2026/12/08/Exclusive-Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility [009cbca4].md",
+    "period": "2026/12/8",
+    "kind": "具名報導，非信件原件"
+  },
+  {
+    "id": "br",
+    "title": "Sarah Holzmann／Barchart：投行及市場對被動買盤的不同估計，同檔另含15交易日報導",
+    "url": "https://github.com/danielalejandrohc/stocks/blob/4bc0e50adc6f932708551e9d5ab5123fca59fab2/scrapper/news/2026-12-04/QQQ/detail/news.json",
+    "period": "2026/12/4",
+    "kind": "具名媒體全文存本；估值非成交"
+  },
+  {
+    "id": "ant",
+    "title": "ANT逐日開高低收與成交量，美元",
+    "url": "https://github.com/jake-g/market-pipeline/blob/46a13a11110a9cdd4a03c72faf69435896100eab/market_data/tickers/ANT/prices.tsv",
+    "period": "2026/11/19–12/10",
+    "kind": "市場行情轉存，非交易所成交回報"
+  },
+  {
+    "id": "sp",
+    "title": "SPCX逐日開高低收與成交量，美元",
+    "url": "https://github.com/jake-g/market-pipeline/blob/46a13a11110a9cdd4a03c72faf69435896100eab/market_data/tickers/SPCX/prices.tsv",
+    "period": "2026/6/12–12/7範圍",
+    "kind": "行情表轉存"
+  },
+  {
+    "id": "au",
+    "title": "共同作者Sammon研究頁，The Disappearing Index Effect 摘要及期刊連結",
+    "url": "https://github.com/mcsammon/mcsammon.github.io/blob/342eddc68a55edcd386eb2cbda5808e897a1cdf1/research.md",
+    "period": "1990年代；2010年代",
+    "kind": "作者原文"
+  },
+  {
+    "id": "tw",
+    "title": "臺灣50指數成分變動逐期回推表及其資料來源說明",
+    "url": "https://github.com/oid87/PersonalFiance/blob/22f61eef5364388ad802140b70b25c5a60bf8c09/scripts/_tw50_history.py",
+    "period": "2003–2026",
+    "kind": "民間歷史重建，早期單筆註記標中等可信；非編製規則"
+  },
+  {
+    "id": "ef",
+    "title": "交易所基金基本資料彙總表API留存，基金代號0050、00662",
+    "url": "https://github.com/jieyou-chyu/SwaggerAPISample/blob/3d9b9d8b94a9ed581a5b2b2dc1952bc8512669f4/docs/swagger/twse/GET__opendata_t187ap47_L.json",
+    "period": "2024/12/30出表",
+    "kind": "基金向交易所申報的資料轉存"
+  },
+  {
+    "id": "rule",
+    "title": "Nasdaq-100編製規則PDF入口",
+    "url": "https://indexes.nasdaq.com/docs/methodology_NDX.pdf",
+    "period": "2026/12/13查",
+    "kind": "原站拒連，未用作已核條款"
+  }
+]
