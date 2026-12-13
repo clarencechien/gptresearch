@@ -89,5 +89,33 @@
     "url": "https://github.com/alex-the-man/apple-daily-corpus/blob/e81a22a6919675cf01dcba84de304d537fec2848/corpus/20181015.csv",
     "period": "2018/10/15",
     "kind": "具名評論轉存，非個案行政處分或收款證明"
+  },
+  {
+    "id": "n22",
+    "title": "山域意外事故救援案件清冊，民國111年CSV",
+    "url": "https://github.com/Yufang0/Data-Mining/blob/06496b42a66514155693e7e5321b72be81864366/final/111年山域意外事故救援案件清冊(CSV).csv",
+    "period": "2022全年",
+    "kind": "消防署歷年清冊之公開轉存，含雙語欄首，本文逐列重算"
+  },
+  {
+    "id": "n23",
+    "title": "山域意外事故救援案件清冊，民國112年CSV",
+    "url": "https://github.com/Yufang0/Data-Mining/blob/06496b42a66514155693e7e5321b72be81864366/final/112年山域意外事故救援案件清冊(CSV).csv",
+    "period": "2023全年",
+    "kind": "消防署歷年清冊之公開轉存，含雙語欄首，本文逐列重算"
+  },
+  {
+    "id": "n24",
+    "title": "山域意外事故救援案件清冊，民國113年CSV",
+    "url": "https://github.com/Yufang0/Data-Mining/blob/06496b42a66514155693e7e5321b72be81864366/final/113年山域意外事故救援案件清冊(CSV).csv",
+    "period": "2024全年",
+    "kind": "消防署歷年清冊之公開轉存，含雙語欄首，本文逐列重算"
+  },
+  {
+    "id": "route",
+    "title": "國家公園入園申請公開頁面存本，列出奇萊東稜及登山留守制度入口",
+    "url": "https://github.com/HuiChu/Hut-booking/blob/f57e48ea4570091f4ce5cf95746260fe8cefde70/tests/fixtures/apply_1_public.html",
+    "period": "頁面存本，非2025年3月有效公告",
+    "kind": "政府申辦頁面HTML轉存"
   }
 ]
