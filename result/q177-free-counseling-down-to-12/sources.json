@@ -1,0 +1,86 @@
+[
+  {
+    "id": "meet",
+    "title": "中央社陳婕翎採訪健康台灣推動委員會，次長說明擴齡與配套",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/2026-12-08-CNA-心理諮商補助下修至12歲-衛福部116年擬編4.3億元.html",
+    "period": "2026-12-08 公布的政策規劃",
+    "kind": "衛福部會後具名發言，新聞全文轉存"
+  },
+  {
+    "id": "gov",
+    "title": "我的E政府，115年15–45歲青壯世代心理健康支持方案",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/611a6663137707262dd87f193a2e936eb502f481/News_Content_26_826198.html",
+    "period": "2026 年度，彙整心理健康司115年2月問答與5月網站",
+    "kind": "政府服務頁全文轉存"
+  },
+  {
+    "id": "site",
+    "title": "衛福部心理健康支持方案合作機構預約查詢入口",
+    "url": "https://sps.mohw.gov.tw/mhs/",
+    "period": "115 年度政府服務頁所列",
+    "kind": "官方服務入口；未取得即時名額快照"
+  },
+  {
+    "id": "min",
+    "title": "中央社沈佩瑤採訪部長，說明未成年諮商與陪同",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-09-30-CNA-青少年看身心科免家長陪-石崇良-心理諮商無強制要求.html",
+    "period": "2026-09-30",
+    "kind": "衛福部長具名說明全文轉存"
+  },
+  {
+    "id": "aug",
+    "title": "中央社陳婕翎採訪衛福部長，使用者轉介及年度規劃",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-08-24-CNA-青壯心理支持方案-28-使用者後續轉介精神醫療.html",
+    "period": "2026-08-24",
+    "kind": "部長發言及行政院長說明之新聞全文轉存"
+  },
+  {
+    "id": "tn",
+    "title": "臺南市政府衛生局，青壯的心、有我傾聽",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/6e0d7b4a3cbff8c23d35effb0522f0062945c5c5/docs/data/2025/03/2025-03-25_8732281.json",
+    "period": "2025-03-25，統計截至2月底",
+    "kind": "衛生局新聞稿原文轉存"
+  },
+  {
+    "id": "tnc",
+    "title": "臺南市議會第四屆第七次定期會一般提案28，市政府答覆",
+    "url": "https://github.com/kiang/tncc/blob/7c94d0b9d0b33a46cc5e271c44e7f128d3e7eac3/motions/4/case_3e0e70f3-6ddb-48dd-8ae8-952f3182e23a.json",
+    "period": "2026-07-02 發文",
+    "kind": "市議會提案及政府回覆轉存"
+  },
+  {
+    "id": "rct",
+    "title": "Schleider 等，美國青少年網路單次介入隨機試驗完整論文",
+    "url": "https://github.com/choxos/funded-trials/blob/aecb8a91c023767486ffd11d0a599796f928bf0f/pmc_nih/PMC 8881339.xml",
+    "period": "2020年11–12月招募，2021年3月完成追蹤",
+    "kind": "作者論文全文，PubMed Central XML 轉存"
+  },
+  {
+    "id": "in",
+    "title": "來稿引自由時報之全國前八月服務數及成效說明",
+    "url": "https://health.ltn.com.tw/article/breakingnews/5571472",
+    "period": "2026-09-12",
+    "kind": "來稿引述，未取得統計底表"
+  },
+  {
+    "id": "aus",
+    "title": "澳洲衛生部 Better Access 全面評估報告入口",
+    "url": "https://www.health.gov.au/resources/collections/evaluation-of-the-better-access-initiative-final-report",
+    "period": "2022-12",
+    "kind": "來稿提供的官方入口，本次未取回報告全文"
+  },
+  {
+    "id": "south24",
+    "title": "臺南市政府衛生局｜15 至 30 歲方案截至 2024 年 2 月的服務與量表紀錄",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/6e0d7b4a3cbff8c23d35effb0522f0062945c5c5/docs/data/2024/03/2024-03-28_8627493.json",
+    "period": "2024-03-28",
+    "kind": "市衛生局新聞稿全文公開轉存，地方方案資料"
+  },
+  {
+    "id": "southnet",
+    "title": "臺南市政府衛生局｜2024 年 11 月青壯方案合作機構與市府服務駐點",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/6e0d7b4a3cbff8c23d35effb0522f0062945c5c5/docs/data/2024/11/2024-11-20_8706050.json",
+    "period": "2024-11-20",
+    "kind": "市衛生局新聞稿全文公開轉存，地方方案資料"
+  }
+]
