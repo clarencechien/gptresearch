@@ -1,7 +1,7 @@
 [
   {
     "id": "input",
-    "title": "來稿所指的原報告，逐頁數字未能重開",
+    "title": "原報告線上版（第一批未能開啟，第二批另取得作者存檔）",
     "period": "2026-12-04 查核來稿",
     "kind": "來稿線索，原站無法重取",
     "url": "https://imitator.ai-apps.work/r/power-makers-keep-the-money"
@@ -460,5 +460,96 @@
     "period": "2026-12-04 查",
     "kind": "官方召回入口",
     "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport"
+  },
+  {
+    "id": "nov26",
+    "title": "上市公司115年11月營收原欄位存本",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/monthly_revenue/2026/2026-11.csv",
+    "period": "2026年11月，出表日2026-12-11",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "nov25",
+    "title": "上市公司114年11月營收原欄位存本",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/monthly_revenue/2025/2025-11.csv",
+    "period": "2025年11月",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "novcheck",
+    "title": "上市公司2026年11月營收另一份公告表存本",
+    "url": "https://github.com/shohokuno10/Tasi/blob/d29bc152d1f15efe52eb876c6eb16a1b62b0e252/營收/202611.csv",
+    "period": "2026年11月",
+    "kind": "同一申報統計的第二個CSV存本，非另一次調查"
+  },
+  {
+    "id": "q26",
+    "title": "上市公司115年第3季綜合損益表彙總存本",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/income_statement/2026/2026-Q3.csv",
+    "period": "2026年1–9月",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "q25",
+    "title": "上市公司114年第3季綜合損益表彙總存本",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/income_statement/2025/2025-Q3.csv",
+    "period": "2025年1–9月",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "y25",
+    "title": "上市公司114年全年綜合損益表彙總存本",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/income_statement/2025/2025-Q4.csv",
+    "period": "2025年全年",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "otc26",
+    "title": "櫃買中心115年第3季損益表，4931新盛力",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/tpex_income_statement/2026/2026-Q3.csv",
+    "period": "2026年1–9月",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "otc25",
+    "title": "櫃買中心114年年度損益表，4931新盛力",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/tpex_income_statement/2025/2025-Q4.csv",
+    "period": "2025年全年",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "orig15",
+    "title": "原報告 v1.5 公開HTML存本，頁01、頁02與完整數據附錄",
+    "url": "https://github.com/clarencechien/imitator/blob/31901a38facc4a34f85144374e90d4ebec6c92af/archive/report/power-makers-keep-the-money.html",
+    "period": "頁首標示2026-12-05，2026-12-14讀取",
+    "kind": "作者留存原稿；只用於查當時報告寫了什麼，沒有獨立證實報表"
+  },
+  {
+    "id": "nvo",
+    "title": "NVIDIA 在開放運算計畫峰會公布Kyber 800 V直流電力元件供應商",
+    "url": "https://blogs.nvidia.com/blog/gigawatt-ai-factories-ocp-vera-rubin/",
+    "period": "2025-10-13",
+    "kind": "發布者網址，直連受限；讀取下項具名全文轉存"
+  },
+  {
+    "id": "nvcopy",
+    "title": "NVIDIA峰會文章全文存本，含發布日期、原網址及供應商分組",
+    "url": "https://github.com/nytseng/RAG-CompanyEcosystem/blob/d25cb66620d8af872bcc6a48c91031775342bb8f/data/nvidia_articles/NVIDIA_Partners_Drive_Next_Gen_Efficient_Gigawatt_AI_Factories_in_Buildup_for_Vera_Rubin.txt",
+    "period": "2025-10-13",
+    "kind": "NVIDIA原文之公開存本"
+  },
+  {
+    "id": "rclloc",
+    "title": "美國NHTSA歷史召回檔的Git LFS索引",
+    "url": "https://github.com/JessicaWoods03/data_analysis_work/blob/063a65b03b7d622ea64e114691db75992fa09701/FLAT_RCL.txt",
+    "period": "2026-12-14 查",
+    "kind": "第三方保存的檔案指標；未取得全檔，沒有據此推算件數"
+  },
+  {
+    "id": "oct26",
+    "title": "上市公司 10 月累計營收與去年同期數字",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/monthly_revenue/2026/2026-10.csv",
+    "period": "2026 年 10 月及去年同期",
+    "kind": "交易所申報資料的逐列CSV公開轉存"
   }
 ]

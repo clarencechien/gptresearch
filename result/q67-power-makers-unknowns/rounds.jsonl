@@ -4,3 +4,7 @@
 {"question": "有沒有台灣正式檢驗規定、可識別的得標者與海外外購模組？", "checked": ["law", "lawpdf", "bid", "bid2", "vpc", "zero", "you", "abb"], "finding": "11 月正式公告及大功率適用日可核，新北案件有得標廠商和金額，海外有 ABB 向優優綠能採購特定功率模組的原件；仍無同口徑單品毛利。", "changed": true}
 {"question": "查回公司原文後，哪些日期、專利數與市場聲明需要改判？", "checked": ["ip25", "ip26", "sst", "msi", "dealer", "amp", "diodes", "event", "notice"], "finding": "取得飛宏兩年公司智財原件、微星發布語境及康舒 12 月確定場次。公告獲證、展示產品、洽購頁與真正量產或交付須分別認定。", "changed": true}
 {"question": "是否已有足以補上召回、名冊、即時數據與低揭露項的獨立文件？", "checked": ["nht", "cpsc", "can", "eu", "phi", "month", "rule", "jdel", "jlit", "jac", "jphi", "acesg", "ipus"], "finding": "104 只見截斷與不同快取；召回查不到不能當作零，負債準備有直接餘額。11 月營收期限未至，未取得同一期間全部公司申報與多項產品損益，保留逐項缺口。", "changed": false}
+{"question": "申報期限後，四家11月營收及去年同期能否逐家重算？", "finding": "11511表四家去年同期欄與11411表相符，另用第二存本逐欄核對。三家年增、飛宏年減8.52%，L1已補上。兩年 11 月與 10 月累計數相減，八筆均與單月數一致。", "checked": ["month", "nov26", "nov25", "novcheck", "oct26"], "changed": true}
+{"question": "v1.5的頁01、02及附錄，哪些差異確有金額證據？", "finding": "附錄兩期48格中45格相符，飛宏2025前三季三費差0.01個百分點；頁01管理欄可按圖註勾稽，頁02年度三率12格符合季表。", "checked": ["orig15", "phi", "del", "lit", "ac", "q26", "q25", "y25"], "changed": true}
+{"question": "買方的不同供應商分組、品質召回和認證能查到何處？", "finding": "NVIDIA峰會具名列出電力系統元件七家，含台達與光寶，沒有個別訂單或評分。CPSC、NHTSA與80 PLUS官方直接下載受限；不據搜尋或LFS索引推定沒有召回或證書。", "checked": ["nvo", "nvcopy", "nht", "cpsc", "rclloc", "eall"], "changed": true}
+{"question": "國內用來對比四家的新盛力營益率能否自申報資料重算？", "finding": "上櫃兩期營收與營業利益能重算10.14%及14.46%；公司整體的結果仍不能拆成電池單品毛利或AI客戶貢獻。", "checked": ["otc25", "otc26", "bbu"], "changed": true}
