@@ -292,5 +292,82 @@
     "url": "https://tw.buy.yahoo.com/brands/41166657?cid=39920069&refine=ship_instk,is_eticket,ship_711&sort=-ptime",
     "period": "2026-12-02 查閱，不同時間快取",
     "kind": "通路品牌列表"
+  },
+  {
+    "id": "NB0405",
+    "title": "原價屋標價存本，含金士頓 KVR56S46BS8-16",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20260405_080145.csv",
+    "period": "2026-04-05 08:01:45",
+    "kind": "通路標價公開逐項快照；無購買或付款紀錄"
+  },
+  {
+    "id": "NB0430",
+    "title": "原價屋標價存本，含金士頓 KVR56S46BS8-16",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20260430_201946.csv",
+    "period": "2026-04-30 20:19:46",
+    "kind": "通路標價公開逐項快照；無購買或付款紀錄"
+  },
+  {
+    "id": "NB0630",
+    "title": "原價屋標價存本，含金士頓 KVR56S46BS8-16",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20260630_211127.csv",
+    "period": "2026-06-30 21:11:27",
+    "kind": "通路標價公開逐項快照；無購買或付款紀錄"
+  },
+  {
+    "id": "NB0930",
+    "title": "原價屋標價存本，含金士頓 KVR56S46BS8-16",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20260930_213650.csv",
+    "period": "2026-09-30 21:36:50",
+    "kind": "通路標價公開逐項快照；無購買或付款紀錄"
+  },
+  {
+    "id": "NB1108",
+    "title": "原價屋標價存本，含金士頓 KVR56S46BS8-16",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20261108_221508.csv",
+    "period": "2026-11-08 22:15:08",
+    "kind": "通路標價公開逐項快照；無購買或付款紀錄"
+  },
+  {
+    "id": "NB1130",
+    "title": "原價屋標價存本，含金士頓 KVR56S46BS8-16",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20261130_212303.csv",
+    "period": "2026-11-30 21:23:03",
+    "kind": "通路標價公開逐項快照；無購買或付款紀錄"
+  },
+  {
+    "id": "NB1214",
+    "title": "原價屋標價存本，含金士頓 KVR56S46BS8-16",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20261214_064535.csv",
+    "period": "2026-12-14 06:45:35",
+    "kind": "通路標價公開逐項快照；無購買或付款紀錄"
+  },
+  {
+    "id": "TYDEC",
+    "title": "12月4日美光桃園調解後，公司聲明與工會協議進度，中央社採訪全文",
+    "url": "https://github.com/agora0/news/blob/7049e3259fca8724beb14a9a93f1c61e9f71e1fc/_posts/_archive/2026-12-04-CNA-美光-盼桃園工會12-7前回覆獎酬方案-確認首季獎金.html",
+    "period": "2026-12-04",
+    "kind": "具名記者張建中報導與轉引公司當日聲明"
+  },
+  {
+    "id": "TWCN",
+    "title": "主計總處11月物價記者說明，中央社採訪全文",
+    "url": "https://github.com/agora0/news/blob/7049e3259fca8724beb14a9a93f1c61e9f71e1fc/_posts/2026-12-08-CNA-11月cpi年增2.53-機票漲勢5年最大-短線外食漲幅居高.html",
+    "period": "2026-12-08，統計2026年11月",
+    "kind": "具名記者潘姿羽報導及官員蔡秀慧受訪，非完整分項原表"
+  },
+  {
+    "id": "nb04",
+    "title": "原價屋筆電及記憶體標價存檔（2026-04-30）",
+    "period": "2026-04-30",
+    "kind": "第三方轉存通路標價",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20260430_172348.csv"
+  },
+  {
+    "id": "nb06",
+    "title": "原價屋筆電及記憶體標價存檔（2026-06-30）",
+    "period": "2026-06-30",
+    "kind": "第三方轉存通路標價",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d9b852650813a0ffae323be5ed19ab034c7d1e6b/output/coolpc_20260630_183504.csv"
   }
 ]
