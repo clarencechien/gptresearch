@@ -82,5 +82,33 @@
     "url": "https://github.com/kiang/www.tainan.gov.tw/blob/6e0d7b4a3cbff8c23d35effb0522f0062945c5c5/docs/data/2024/11/2024-11-20_8706050.json",
     "period": "2024-11-20",
     "kind": "市衛生局新聞稿全文公開轉存，地方方案資料"
+  },
+  {
+    "id": "po24",
+    "title": "總統府，健康台灣推動委員會第2次委員會議",
+    "url": "https://github.com/kiang/www.president.gov.tw/blob/7e5cb2fd3eedc86c6678c2996e0e23c808c3915c/news_json/2024/28902.json",
+    "period": "2024-11-28",
+    "kind": "總統府公開講話及會議新聞稿原文轉存"
+  },
+  {
+    "id": "po25",
+    "title": "總統府，心理健康支持體系及青壯方案服務進度",
+    "url": "https://github.com/kiang/www.president.gov.tw/blob/7e5cb2fd3eedc86c6678c2996e0e23c808c3915c/news_json/2025/39000.json",
+    "period": "2025-01-20",
+    "kind": "總統府公開講話原文轉存"
+  },
+  {
+    "id": "po26",
+    "title": "總統府，接見生命線工作者並說明截至2月底服務量",
+    "url": "https://github.com/kiang/www.president.gov.tw/blob/7e5cb2fd3eedc86c6678c2996e0e23c808c3915c/news_json/2026/39942.json",
+    "period": "2026-04-01，統計截至2026-02-28",
+    "kind": "總統府新聞稿原文轉存"
+  },
+  {
+    "id": "city25",
+    "title": "臺南市議會第4屆第5次定期會提案63：提高心理諮商補助，市政府答覆",
+    "url": "https://github.com/kiang/tncc/blob/7c94d0b9d0b33a46cc5e271c44e7f128d3e7eac3/motions/4/case_9c49b363-c9ea-418c-bbea-ed8792d9c4a7.json",
+    "period": "2025-07-10 發文",
+    "kind": "市政府對議會提案的回覆全文轉存"
   }
 ]
