@@ -1,0 +1,5 @@
+{"question": "單月、累計與全年預估是否同一個數？", "finding": "逐月新聞存本重算 41,383＋3,605 及 5,583＋511；分出 11 月相對去年和相對十月。", "checked": ["oct", "nov", "est"], "changed": true}
+{"question": "去年是否也多收，政府間如何分？", "finding": "查 114 年全年負差額及財劃法原文，修正六年都是已決算及4.5%法定比率的解讀。", "checked": ["last", "alloc"], "changed": true}
+{"question": "預估舉債能否當成實際舉債？", "finding": "以審計長完整公報對讀預算法、決算法，找到 113 年真實預算及實際未借反例。", "checked": ["aud", "bud", "final"], "changed": true}
+{"question": "每人一萬、兩萬、常設條款是否同一案？", "finding": "兩萬元特別條例已三讀，行政院長表示將不副署。另有 116 年一萬元總預算案及常設性提案，三者不能混用。", "checked": ["pay", "bill", "pass", "prem", "bud"], "changed": true}
+{"question": "12 月的股市波動與普發政策表態能否證明明年的舉債金額？", "finding": "兩黨對交易量影響的預測不同。證交稅若比預算低一成，單項差 641.5 億元，仍需把其他收支算進去。春節前發放是政策目標。", "checked": ["pay", "debate12", "wish12"], "changed": false}

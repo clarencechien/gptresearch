@@ -1,0 +1,11 @@
+{
+  "input": "q175-tax-overcollected-still-borrowing.md",
+  "input_sha256": "873bc17d3b59f2456a8afffe4485b2376e6bace2fb4c5f3259f46d36a3e91c5d",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-14T13:35:25+00:00",
+  "active_seconds": 273,
+  "batch": 1,
+  "next_review_at": "2026-12-21T13:35:25+00:00"
+}

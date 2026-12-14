@@ -1,0 +1,114 @@
+[
+  {
+    "id": "nov",
+    "title": "中央社呂晏慈引財政部十一月實徵淨額",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/2026-12-11-CNA-11月總稅收3605億年增23.1-證交稅511億連16紅.html",
+    "period": "2026-12-11",
+    "kind": "署名採訪全文轉存"
+  },
+  {
+    "id": "oct",
+    "title": "中央社呂晏慈引財政部十月實徵及預估",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-11-11-CNA-10月稅收創同期高-財部估全年實徵數高出預算數上看1600億.html",
+    "period": "2026-11-11",
+    "kind": "署名採訪全文轉存"
+  },
+  {
+    "id": "est",
+    "title": "中央社呂晏慈採訪全年預估，存本保留原始新聞導語",
+    "url": "https://github.com/wwwchen/Morning-Finance-Brief/blob/a3d6ddb757dd53ad05b71cf7068557aeee716eda/output/briefs/20261211.md",
+    "period": "2026 年 12 月 11 日全年預估",
+    "kind": "署名導語轉存，非官方附表"
+  },
+  {
+    "id": "last",
+    "title": "台視引財政部 114 年全年賦稅統計",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-04-19%23yf.json",
+    "period": "2026-04-19 報導 2025 全年",
+    "kind": "媒體轉述，新聞導語轉存"
+  },
+  {
+    "id": "aud",
+    "title": "立法院公報第115卷33期，審計長就113年度中央總決算報告",
+    "url": "https://github.com/worldwidelaw/legal-sources/blob/1a8e97ef724203c348f019443cd9f24a70a5bf3a/sources/TW/LYGazette/sample/LY-1153301-008.json",
+    "period": "2026-05-05 報告 2024 年度",
+    "kind": "立法院公報全文轉存"
+  },
+  {
+    "id": "bud",
+    "title": "預算法第5、6、25、81條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/預算法.json",
+    "period": "查核至 2026-12-14",
+    "kind": "法條全文轉存"
+  },
+  {
+    "id": "alloc",
+    "title": "財政收支劃分法第8條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/財政收支劃分法.json",
+    "period": "查核至 2026-12-14",
+    "kind": "法條全文轉存"
+  },
+  {
+    "id": "final",
+    "title": "決算法第2、4條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/決算法.json",
+    "period": "查核至 2026-12-14",
+    "kind": "法條全文轉存"
+  },
+  {
+    "id": "pay",
+    "title": "中央社引財政部說明116年普發預算及進度",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-08-20-CNA-普發現金1萬元何時領-財部-須視總預算審議進度.html",
+    "period": "2026-08-20",
+    "kind": "署名採訪全文轉存"
+  },
+  {
+    "id": "bill",
+    "title": "中央社王承中紀錄兩萬元特別條例協商",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-11-17-CNA-立院協商普發2萬特別條例-朝野無共識送院會協商.html",
+    "period": "2026-11-17",
+    "kind": "署名採訪全文轉存"
+  },
+  {
+    "id": "in",
+    "title": "來稿引用聯合報的年度稅收預估及分配數",
+    "url": "https://udn.com/news/story/7239/9935332",
+    "period": "2026 年 12 月 11 日全年預估",
+    "kind": "來稿引述，原附表待補"
+  },
+  {
+    "id": "tfc",
+    "title": "來稿引用事實查核中心的兩萬元財源試算",
+    "url": "https://tfc-taiwan.org.tw/election2026/reports/tax-surplus-over-1-trillion-calculation-error-20000-cash-debt",
+    "period": "2026-11-26",
+    "kind": "來稿引述，未取得工作表"
+  },
+  {
+    "id": "debate12",
+    "title": "中央社王承中、溫貴香報導朝野就證交稅的不同主張",
+    "kind": "媒體轉述，兩黨對預算風險的看法，全文轉存",
+    "period": "2026-12-12",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/2026-12-12-CNA-藍稱台股降溫應避免稅收短徵-綠批財政紀律雙標.html"
+  },
+  {
+    "id": "wish12",
+    "title": "中央社記錄總統就春節前普發的談話",
+    "kind": "中央社聯訪報導，僅核對公開意向，全文轉存",
+    "period": "2026-12-12",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/2026-12-12-CNA-賴總統盼立院盡快審竣總預算案-春節前普發1萬元.html"
+  },
+  {
+    "id": "pass",
+    "title": "中央社葉蓁芸報導兩萬元特別條例三讀",
+    "period": "2026-11-20",
+    "kind": "具名記者轉述，原文存本",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-11-20-CNA-立院三讀普發現金2萬元白營投反對-黃國昌-重點是建立制度.html"
+  },
+  {
+    "id": "prem",
+    "title": "中央社曾以寧、陳俊華報導行政院長表示將不副署",
+    "period": "2026-12-04",
+    "kind": "具名記者轉述，原文存本",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-12-04-CNA-白批政院不副署普發2萬破壞民主憲政-綠駁排擠社福支出國家建設.html"
+  }
+]
