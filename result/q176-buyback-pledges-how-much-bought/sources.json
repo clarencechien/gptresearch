@@ -85,100 +85,128 @@
   },
   {
     "id": "hist1101_107",
-    "title": "台泥（1101）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "台泥（1101）重大訊息，董事會買回決議或結案紀錄",
     "period": "2018 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/1101_107.csv"
   },
   {
     "id": "hist2303_107",
-    "title": "聯電（2303）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "聯電（2303）重大訊息，董事會買回決議或結案紀錄",
     "period": "2018 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2303_107.csv"
   },
   {
     "id": "hist2492_107",
-    "title": "華新科（2492）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "華新科（2492）重大訊息，董事會買回決議或結案紀錄",
     "period": "2018 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2492_107.csv"
   },
   {
     "id": "hist2408_107",
-    "title": "南亞科（2408）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "南亞科（2408）重大訊息，董事會買回決議或結案紀錄",
     "period": "2018 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2408_107.csv"
   },
   {
     "id": "hist2303_108",
-    "title": "聯電（2303）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "聯電（2303）重大訊息，董事會買回決議或結案紀錄",
     "period": "2019 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2303_108.csv"
   },
   {
     "id": "hist2408_108",
-    "title": "南亞科（2408）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "南亞科（2408）重大訊息，董事會買回決議或結案紀錄",
     "period": "2019 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2408_108.csv"
   },
   {
     "id": "hist1101_108",
-    "title": "台泥（1101）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "台泥（1101）重大訊息，董事會買回決議或結案紀錄",
     "period": "2019 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/1101_108.csv"
   },
   {
     "id": "hist3481_108",
-    "title": "群創（3481）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "群創（3481）重大訊息，董事會買回決議或結案紀錄",
     "period": "2019 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/3481_108.csv"
   },
   {
     "id": "hist2409_108",
-    "title": "友達（2409）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "友達（2409）重大訊息，董事會買回決議或結案紀錄",
     "period": "2019 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2409_108.csv"
   },
   {
     "id": "hist2474_109",
-    "title": "可成（2474）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "可成（2474）重大訊息，董事會買回決議或結案紀錄",
     "period": "2020 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2474_109.csv"
   },
   {
     "id": "hist2883_109",
-    "title": "開發金（2883）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "開發金（2883）重大訊息，董事會買回決議或結案紀錄",
     "period": "2020 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2883_109.csv"
   },
   {
     "id": "hist1101_109",
-    "title": "台泥（1101）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "台泥（1101）重大訊息，董事會買回決議或結案紀錄",
     "period": "2020 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/1101_109.csv"
   },
   {
     "id": "hist2454_109",
-    "title": "聯發科（2454）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "聯發科（2454）重大訊息，董事會買回決議或結案紀錄",
     "period": "2020 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2454_109.csv"
   },
   {
     "id": "hist2303_109",
-    "title": "聯電（2303）重大訊息，買回期間屆滿或執行完畢公告",
+    "title": "聯電（2303）重大訊息，董事會買回決議或結案紀錄",
     "period": "2020 年，公告日見附錄",
-    "kind": "公司重大訊息逐欄轉存，依日期及「原預定買回股份總金額」欄定位",
+    "kind": "公司重大訊息逐欄轉存，按董事會日或結案公告日查「買回股份目的」或「原預定買回股份總金額」",
     "url": "https://github.com/shinbutou/nccu_bigdata/blob/4c3a9cceee4709886a963cf0ae372d2506e29170/databases/detailed_info/2303_109.csv"
+  },
+  {
+    "id": "xinidx",
+    "title": "富邦券商個股新聞索引：欣興12/11達標申報與買回報導",
+    "url": "https://github.com/c-a-d-e-n-z-a/webpage/blob/eaa802eae5fadf790dcfcbc3876502b5e5eefa2a/3037.TW_RP.html",
+    "period": "2026-12-11",
+    "kind": "市場公告索引轉存，未取得公司申報逐欄全文"
+  },
+  {
+    "id": "xinnews",
+    "title": "鉅亨原始新聞導語：欣興買回三日進度及均價",
+    "url": "https://github.com/wwwchen/Morning-Finance-Brief/blob/a3d6ddb757dd53ad05b71cf7068557aeee716eda/output/briefs/20261211.md",
+    "period": "2026-12-11 16:10",
+    "kind": "財經新聞導語引公司公布數字，未採用彙整者摘要"
+  },
+  {
+    "id": "news25",
+    "title": "三立新聞網引證交所114年上市公司買回統計，標題及新聞導語存本",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-yf/2026-01-03#yf.json",
+    "period": "2026-01-03 回顧2025全年",
+    "kind": "新聞轉述，未取得逐案附件"
+  },
+  {
+    "id": "versions",
+    "title": "Yahoo股市新聞標題與原始開頭留存，同卡列兩個合計",
+    "url": "https://github.com/Jay-wu1019/finance-news-automation/blob/c6dfe812a0f241edc772c21b584b92a1f6144fee/docs/index.html",
+    "period": "2026-12-12 06:13",
+    "kind": "新聞索引轉存，內文摘錄截斷，未取得逐案名冊"
   }
 ]
