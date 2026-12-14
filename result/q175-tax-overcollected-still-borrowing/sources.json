@@ -110,5 +110,61 @@
     "period": "2026-12-04",
     "kind": "具名記者轉述，原文存本",
     "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-12-04-CNA-白批政院不副署普發2萬破壞民主憲政-綠駁排擠社福支出國家建設.html"
+  },
+  {
+    "id": "jan24",
+    "title": "財經新聞引財政部公布113年度初步稅收，〈證交稅20紅助攻〉",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-01-13.csv",
+    "period": "2025-01-13",
+    "kind": "財政部發布當日報導全文轉存"
+  },
+  {
+    "id": "feb24",
+    "title": "財經新聞引財政部113年度修正統計，含遞延入帳項目",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-02-10.csv",
+    "period": "2025-02-10",
+    "kind": "財政部發布當日報導全文轉存"
+  },
+  {
+    "id": "jan25",
+    "title": "經濟日報〈稅收初步出爐，2025全年短徵505億元〉標題存本",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-udn/2026-01-13#udn.json",
+    "period": "2026-01-13",
+    "kind": "媒體標題及原網址轉存，未取得原附表"
+  },
+  {
+    "id": "cab2",
+    "title": "中央社記錄行政院發言人對兩萬元特別條例的正式立場",
+    "url": "https://github.com/agora0/news/blob/85be1b28cfd73e9fe677dfcc2ce35aa42885db56/_posts/_archive/2026-12-04-CNA-政院-普發2萬特別條例須舉債且侵害預算權-不予副署.html",
+    "period": "2026-12-04",
+    "kind": "行政院對外說明的署名報導全文轉存"
+  },
+  {
+    "id": "cbom",
+    "title": "美國國會預算處｜聯邦預算預測評估方法",
+    "period": "取 1982–2025 會計年度",
+    "kind": "政府機關公開資料與程式",
+    "url": "https://github.com/US-CBO/eval-projections/blob/682559ca5800ee7be57a398085fd023a050c7cb9/README.md"
+  },
+  {
+    "id": "cbof",
+    "title": "美國國會預算處｜誤差計算程式",
+    "period": "取 1982–2025 會計年度",
+    "kind": "政府機關公開資料與程式",
+    "url": "https://github.com/US-CBO/eval-projections/blob/682559ca5800ee7be57a398085fd023a050c7cb9/src/errors.py"
+  },
+  {
+    "id": "cboa",
+    "title": "美國國會預算處｜各年收入預測與實收",
+    "period": "取 1982–2025 會計年度",
+    "kind": "政府機關公開資料與程式",
+    "url": "https://github.com/US-CBO/eval-projections/blob/682559ca5800ee7be57a398085fd023a050c7cb9/output_data/revenue_projection_errors.csv"
+  },
+  {
+    "id": "cbos",
+    "title": "美國國會預算處｜各稅目誤差彙總",
+    "period": "取 1982–2025 會計年度",
+    "kind": "政府機關公開資料與程式",
+    "url": "https://github.com/US-CBO/eval-projections/blob/682559ca5800ee7be57a398085fd023a050c7cb9/output_data/revenue_projection_errors_summary_stats.csv"
   }
 ]
