@@ -285,5 +285,68 @@
     "url": "https://scispace.com/pdf/can-maternity-benefits-have-long-term-effects-on-421ohuff52.pdf#page=3",
     "period": "1981 年改革前後十年；2018 年期刊版",
     "kind": "原始論文轉存"
+  },
+  {
+    "id": "SP23",
+    "title": "永豐金控2023永續報告書，第119頁育嬰留停情形",
+    "url": "https://github.com/WilliamCHIU-ETH/esg-rag-query-system/blob/95a7f6ca0b2306a2b7b2d66e781dca521f8ba732/results/gt_raw_text/23-永豐金控.txt",
+    "period": "2023年，表5",
+    "kind": "企業原報告的逐頁文字轉存；使用人資系統及表註"
+  },
+  {
+    "id": "SH23",
+    "title": "上海商銀2023年永續報告書，第66頁育嬰假表",
+    "url": "https://github.com/WilliamCHIU-ETH/esg-rag-query-system/blob/95a7f6ca0b2306a2b7b2d66e781dca521f8ba732/results/gt_raw_text/41-上海商銀.txt",
+    "period": "2023年申請、復職；2022年復職者後續留任",
+    "kind": "企業原報告的逐頁文字轉存"
+  },
+  {
+    "id": "CA25",
+    "title": "Bailey、Byker、Patel、Ramnath：加州有薪家事假、生育與職涯",
+    "url": "https://doi.org/10.1257/pol.20200277",
+    "period": "2004年改革；2025年刊於American Economic Journal: Economic Policy",
+    "kind": "學術期刊論文識別碼；出版者直連受限，核對下項作者摘要轉存"
+  },
+  {
+    "id": "CAABS",
+    "title": "期刊2025年目錄的加州稅務資料研究作者摘要全文",
+    "url": "https://github.com/cccc0423/find-economic-papers/blob/ae5f4c3af64f8ef08c1a104100945dd48bc9ee5a/data/AEJ_Economic_Policy_2025.csv",
+    "period": "2025年出版，2004年改革",
+    "kind": "期刊書目與作者原摘要轉存，不含估計表"
+  },
+  {
+    "id": "CN65",
+    "title": "內政部戶政司115年10月人口速報全國及地方欄位存本",
+    "url": "https://github.com/readyfly321go-boop/Taiwan-Preliminary-Population-Statistics/blob/213b8fb5443fc94ba929a1fa2186f196339aa59e/population-data.js",
+    "period": "2026年10月",
+    "kind": "戶籍統計轉存，檔內欄位明載統計期間"
+  },
+  {
+    "id": "GZ65",
+    "title": "行政院公報歷史開放資料存檔目錄",
+    "url": "https://github.com/GOV-TW/TW_GOV_EY_GAZZETTE",
+    "period": "舊版歷史資料，2026/12/14查",
+    "kind": "公報公開歷史存檔；其年份未涵蓋2026/12，不用來判斷是否已發布"
+  },
+  {
+    "id": "EQUAL3",
+    "title": "性別平等工作法修正條文及施行註記，第 16、16-1、23-1、40 條",
+    "period": "2026-12-02 修正公布版本",
+    "kind": "全國法規資料庫條文公開轉存，非另定施行日的行政院令",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/性別平等工作法.json"
+  },
+  {
+    "id": "INS3",
+    "title": "就業保險法修正條文及施行註記，第 11、19-2、19-3、44 條",
+    "period": "2026-12-02 修正公布版本",
+    "kind": "全國法規資料庫條文公開轉存，非另定施行日的行政院令",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/就業保險法.json"
+  },
+  {
+    "id": "TYCARE",
+    "title": "中央社葉臻報導桃園市準公共托育調整方案",
+    "url": "https://github.com/agora0/news/blob/7049e3259fca8724beb14a9a93f1c61e9f71e1fc/_posts/_archive/2026-12-02-CNA-桃園準公托116年元旦起調高1000元-市府全額補助.html",
+    "period": "2026-12-02 報導，市府宣布自 2027-01-01 起調整",
+    "kind": "媒體轉述市長宣布的方案，全文存本"
   }
 ]
