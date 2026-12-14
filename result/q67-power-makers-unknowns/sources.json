@@ -551,5 +551,68 @@
     "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/monthly_revenue/2026/2026-10.csv",
     "period": "2026 年 10 月及去年同期",
     "kind": "交易所申報資料的逐列CSV公開轉存"
+  },
+  {
+    "id": "EStar",
+    "title": "ENERGY STAR 交流充電設備逐型號資料表，合作廠商、品牌與型號分欄",
+    "url": "https://github.com/josgiv/home-appliance-dataset/blob/55806a05707d5b37c4e05c04e8699d11ee89a4d7/Electric_Vehicle_Supply_Equipment_-_AC-Output.csv",
+    "period": "五筆認證日介於2021-12-06至2023-11-07；2026-12-14查閱",
+    "kind": "ENERGY STAR設備資料逐欄第三方CSV存本；原站連線受限"
+  },
+  {
+    "id": "EStar2",
+    "title": "另一份美國ENERGY STAR AC充電設備表資料快照，用於核對五組ID",
+    "url": "https://github.com/PrimeIntellect-ai/prime-tasks/blob/0b21ce1c98409f7ffdcb5e711f12b18f1876fcad/datasets/jobbench/easy/easy--online_merchants--task1/environment/task_folder/energy_star_ev_chargers_ac.csv",
+    "period": "五筆共同紀錄及兩筆僅見於此檔的 2024、2025 年紀錄",
+    "kind": "第三方評測資料集所附 ENERGY STAR 表格，僅作交叉比對及型號線索，不能確認現行認證狀態"
+  },
+  {
+    "id": "ABB23Q",
+    "title": "ABB 2023年報全文存本，出售電源轉換部門已完成",
+    "url": "https://github.com/abdullahalkakandilli/msunique/blob/e7d68f1d8779d4ae9e41cf208561a0d95efee913/Data/ABB/ABB_2023_annual_report.txt",
+    "period": "2023年報，出售於2023年7月完成",
+    "kind": "賣方公司年報正文轉存"
+  },
+  {
+    "id": "ABB22Q",
+    "title": "ABB 2022年報全文存本，次年1月簽約時尚待許可",
+    "url": "https://github.com/horstmann-m/GreenCVC/blob/dc7b0430ba9ea03bd4dd528fe80009356d39aed8/txt_final/2022-Dec-31 - Abb Ltd (1).txt",
+    "period": "2022年報之期後事項",
+    "kind": "賣方公司年報正文轉存"
+  },
+  {
+    "id": "Rail",
+    "title": "Railway Age報導ABB出售電源轉換部門，逐字轉述ABB披露的2022年度營運數",
+    "url": "https://github.com/Razziat/ai-assistant-investissement-scraping/blob/4e5dc401dd148075b9437c6c967d2c67c74bb422/datas/articles/thales/articles_THALES_2023-02.csv",
+    "period": "2023-02-27，數據為2022年",
+    "kind": "產業媒體正文存本；標的營收、營業利益為記者引述賣方的概數"
+  },
+  {
+    "id": "y21",
+    "title": "上市公司 2021 年度綜合損益彙總表",
+    "period": "2021 全年累計",
+    "kind": "交易所申報彙總表的第三方 CSV 存本，未拆列三項費用",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/income_statement/2021/2021-Q4.csv"
+  },
+  {
+    "id": "y22",
+    "title": "上市公司 2022 年度綜合損益彙總表",
+    "period": "2022 全年累計",
+    "kind": "交易所申報彙總表的第三方 CSV 存本，未拆列三項費用",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/income_statement/2022/2022-Q4.csv"
+  },
+  {
+    "id": "y23",
+    "title": "上市公司 2023 年度綜合損益彙總表",
+    "period": "2023 全年累計",
+    "kind": "交易所申報彙總表的第三方 CSV 存本，未拆列三項費用",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/income_statement/2023/2023-Q4.csv"
+  },
+  {
+    "id": "y24",
+    "title": "上市公司 2024 年度綜合損益彙總表",
+    "period": "2024 全年累計",
+    "kind": "交易所申報彙總表的第三方 CSV 存本，未拆列三項費用",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/c7e2e8d3e5fbc768b45c6abc8513d1a2df335aec/data/income_statement/2024/2024-Q4.csv"
   }
 ]
