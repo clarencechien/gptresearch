@@ -1,0 +1,11 @@
+{
+  "input": "q176-buyback-pledges-how-much-bought.md",
+  "input_sha256": "2e89fc146a0f5feb1972645ccde4ac185dbe892b9d55b7ce07d54a5569cd26ec",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-14T13:37:43+00:00",
+  "active_seconds": 183,
+  "batch": 1,
+  "next_review_at": "2026-12-21T13:37:43+00:00"
+}
