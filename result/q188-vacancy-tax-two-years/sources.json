@@ -96,5 +96,103 @@
     "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_898704.html",
     "period": "2026-07-28",
     "kind": "政府新聞稿原文轉存"
+  },
+  {
+    "id": "rent2024",
+    "title": "內政部實價登錄｜臺北市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/lvr_landxml%20%281%29/a_lvr_land_c.xml",
+    "period": "2024 年 2 月 11 日至 5 月 10 日，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，以 manifest 核對 a_lvr_land_c.xml 對應臺北市"
+  },
+  {
+    "id": "rent2025",
+    "title": "內政部實價登錄｜臺北市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/114%E4%B8%8D%E5%8B%95%E7%94%A2%E6%88%90%E4%BA%A4%E6%A1%88%E4%BB%B6%E5%AF%A6%E9%9A%9B%E8%B3%87%E8%A8%8A%EF%BC%88%E5%90%AB%E8%B2%B7%E8%B3%A3%E3%80%81%E7%A7%9F%E8%B3%83%E5%8F%8A%E9%A0%90%E5%94%AE%E5%B1%8B%EF%BC%89/a_lvr_land_c.xml",
+    "period": "2025 年 2 月 11 日至 5 月 10 日，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，以 manifest 核對 a_lvr_land_c.xml 對應臺北市"
+  },
+  {
+    "id": "agentlaw",
+    "title": "不動產經紀業管理條例第 24-1 條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/%E4%B8%8D%E5%8B%95%E7%94%A2%E7%B6%93%E7%B4%80%E6%A5%AD%E7%AE%A1%E7%90%86%E6%A2%9D%E4%BE%8B.json",
+    "period": "2021-01-27 修正",
+    "kind": "全國法規資料庫法條轉存"
+  },
+  {
+    "id": "subletlaw",
+    "title": "租賃住宅市場發展及管理條例第 34 條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/%E7%A7%9F%E8%B3%83%E4%BD%8F%E5%AE%85%E5%B8%82%E5%A0%B4%E7%99%BC%E5%B1%95%E5%8F%8A%E7%AE%A1%E7%90%86%E6%A2%9D%E4%BE%8B.json",
+    "period": "2023-02-08 修正",
+    "kind": "全國法規資料庫法條轉存"
+  },
+  {
+    "id": "rentf2024",
+    "title": "內政部實價登錄｜新北市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/lvr_landxml%20%281%29/f_lvr_land_c.xml",
+    "period": "2024/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 f_lvr_land_c.xml 對應新北市"
+  },
+  {
+    "id": "rentf2025",
+    "title": "內政部實價登錄｜新北市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/114%E4%B8%8D%E5%8B%95%E7%94%A2%E6%88%90%E4%BA%A4%E6%A1%88%E4%BB%B6%E5%AF%A6%E9%9A%9B%E8%B3%87%E8%A8%8A%EF%BC%88%E5%90%AB%E8%B2%B7%E8%B3%A3%E3%80%81%E7%A7%9F%E8%B3%83%E5%8F%8A%E9%A0%90%E5%94%AE%E5%B1%8B%EF%BC%89/f_lvr_land_c.xml",
+    "period": "2025/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 f_lvr_land_c.xml 對應新北市"
+  },
+  {
+    "id": "renth2024",
+    "title": "內政部實價登錄｜桃園市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/lvr_landxml%20%281%29/h_lvr_land_c.xml",
+    "period": "2024/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 h_lvr_land_c.xml 對應桃園市"
+  },
+  {
+    "id": "renth2025",
+    "title": "內政部實價登錄｜桃園市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/114%E4%B8%8D%E5%8B%95%E7%94%A2%E6%88%90%E4%BA%A4%E6%A1%88%E4%BB%B6%E5%AF%A6%E9%9A%9B%E8%B3%87%E8%A8%8A%EF%BC%88%E5%90%AB%E8%B2%B7%E8%B3%A3%E3%80%81%E7%A7%9F%E8%B3%83%E5%8F%8A%E9%A0%90%E5%94%AE%E5%B1%8B%EF%BC%89/h_lvr_land_c.xml",
+    "period": "2025/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 h_lvr_land_c.xml 對應桃園市"
+  },
+  {
+    "id": "rentb2024",
+    "title": "內政部實價登錄｜臺中市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/lvr_landxml%20%281%29/b_lvr_land_c.xml",
+    "period": "2024/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 b_lvr_land_c.xml 對應臺中市"
+  },
+  {
+    "id": "rentb2025",
+    "title": "內政部實價登錄｜臺中市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/114%E4%B8%8D%E5%8B%95%E7%94%A2%E6%88%90%E4%BA%A4%E6%A1%88%E4%BB%B6%E5%AF%A6%E9%9A%9B%E8%B3%87%E8%A8%8A%EF%BC%88%E5%90%AB%E8%B2%B7%E8%B3%A3%E3%80%81%E7%A7%9F%E8%B3%83%E5%8F%8A%E9%A0%90%E5%94%AE%E5%B1%8B%EF%BC%89/b_lvr_land_c.xml",
+    "period": "2025/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 b_lvr_land_c.xml 對應臺中市"
+  },
+  {
+    "id": "rentd2024",
+    "title": "內政部實價登錄｜臺南市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/lvr_landxml%20%281%29/d_lvr_land_c.xml",
+    "period": "2024/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 d_lvr_land_c.xml 對應臺南市"
+  },
+  {
+    "id": "rentd2025",
+    "title": "內政部實價登錄｜臺南市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/114%E4%B8%8D%E5%8B%95%E7%94%A2%E6%88%90%E4%BA%A4%E6%A1%88%E4%BB%B6%E5%AF%A6%E9%9A%9B%E8%B3%87%E8%A8%8A%EF%BC%88%E5%90%AB%E8%B2%B7%E8%B3%A3%E3%80%81%E7%A7%9F%E8%B3%83%E5%8F%8A%E9%A0%90%E5%94%AE%E5%B1%8B%EF%BC%89/d_lvr_land_c.xml",
+    "period": "2025/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 d_lvr_land_c.xml 對應臺南市"
+  },
+  {
+    "id": "rente2024",
+    "title": "內政部實價登錄｜高雄市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/lvr_landxml%20%281%29/e_lvr_land_c.xml",
+    "period": "2024/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 e_lvr_land_c.xml 對應高雄市"
+  },
+  {
+    "id": "rente2025",
+    "title": "內政部實價登錄｜高雄市不動產租賃逐案 XML（公開下載檔轉存）",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/99-115%20%E4%B8%8D%E5%8B%95%E7%94%A2%E8%B2%B7%E8%B3%A3%E5%8F%8A%E7%A7%9F%E8%B3%83/114%E4%B8%8D%E5%8B%95%E7%94%A2%E6%88%90%E4%BA%A4%E6%A1%88%E4%BB%B6%E5%AF%A6%E9%9A%9B%E8%B3%87%E8%A8%8A%EF%BC%88%E5%90%AB%E8%B2%B7%E8%B3%A3%E3%80%81%E7%A7%9F%E8%B3%83%E5%8F%8A%E9%A0%90%E5%94%AE%E5%B1%8B%EF%BC%89/e_lvr_land_c.xml",
+    "period": "2025/2/11–5/10，按租賃年月日",
+    "kind": "政府公開登錄檔的民間轉存，檔案清單確認 e_lvr_land_c.xml 對應高雄市"
   }
 ]
