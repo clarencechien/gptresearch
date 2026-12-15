@@ -110,5 +110,47 @@
     "url": "https://github.com/kiang/tncc/blob/7c94d0b9d0b33a46cc5e271c44e7f128d3e7eac3/motions/4/case_9c49b363-c9ea-418c-bbea-ed8792d9c4a7.json",
     "period": "2025-07-10 發文",
     "kind": "市政府對議會提案的回覆全文轉存"
+  },
+  {
+    "id": "school",
+    "title": "學生輔導法第5條之1、第24條及施行註記",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/學生輔導法.json",
+    "period": "2024-12-18修正，查核至2026-12-15",
+    "kind": "全國法規資料庫法條全文轉存"
+  },
+  {
+    "id": "eng",
+    "title": "牛津 Bennett 研究團隊整理 NHS Talking Therapies 年表，v0.6.0 實際下載的 Parquet",
+    "url": "https://github.com/bennettoxford/nhstt/releases/tag/measures-annual-v0.6.0",
+    "period": "2025-04-01至2026-03-31，英格蘭",
+    "kind": "英格蘭醫療體系官方年報的研究團隊整理版"
+  },
+  {
+    "id": "schema",
+    "title": "NHS年度資料原始檔名及欄名索引",
+    "url": "https://github.com/bennettoxford/nhstt/blob/4ff895b9a5fab916f5dcda5cf784fb0f989f80de/inst/schemas/annual_main_schemas.csv",
+    "period": "2025-04-01至2026-03-31，英格蘭",
+    "kind": "研究團隊公布之來源表結構"
+  },
+  {
+    "id": "engsrc",
+    "title": "英格蘭 NHS Talking Therapies 年報官方目錄",
+    "url": "https://digital.nhs.uk/data-and-information/publications/statistical/nhs-talking-therapies-for-anxiety-and-depression-annual-reports",
+    "period": "2025-04-01至2026-03-31，英格蘭",
+    "kind": "原始發布機構；本次從牛津整理年表重算"
+  },
+  {
+    "id": "impact",
+    "title": "Goodyer 等，英格蘭青少年憂鬱症 IMPACT 隨機試驗，Lancet Psychiatry 4，109–119",
+    "url": "https://github.com/qpec/Altmetric_17K_Top_Articles/blob/4874da60b754fb69b621fdd52748fff05562b38d/txt_articles/Goodyer et al. - 2017 - Cognitive behavioural therapy and short-term psych.txt",
+    "period": "2010–2013 年收案，2017 年 7 月更正版",
+    "kind": "同行審查研究全文轉存，DOI 10.1016/S2215-0366(16)30378-9"
+  },
+  {
+    "id": "psych19",
+    "title": "心理師法第 19 條，取得同意與告知權益",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/心理師法.json",
+    "period": "2020-01-15 修正，2026-12-15 核對",
+    "kind": "法規全文轉存，附法務部來源"
   }
 ]
