@@ -1,0 +1,4 @@
+{"question": "80、300與百倍是何種證據？", "finding": "找到當日香港媒體全文所引路透的範圍及專利局答覆，原轉載站受限。分開可辨識對象、業者估計與被證實後果。", "checked": ["hk", "re"], "changed": true}
+{"question": "負七天、約29%與43天是不是同一時鐘？", "finding": "取回Mandiant、VulnCheck、Verizon三份原始PDF，比對分母、起點、平均與中位數，確認不能相減或用作AI因果效果。", "checked": ["mand", "vul", "db"], "changed": true}
+{"question": "美國已知利用目錄與台灣時限是實際修補績效嗎？", "finding": "閱讀美方目錄說明、台灣修正後辦法及官方月報，核實法定通報、損控與彙總件數的界線。", "checked": ["us", "rule", "tw"], "changed": false}
+{"question": "回到路透原稿與台灣官方用字，通報、潛在受害者和侵擾次數能否視為入侵實績？", "finding": "對讀路透 12 月 14、15 日兩份同稿轉載。約 80 與逾 300 的母體不同，專利局曾就個案回應，無法核定全部影響。台灣 2024 年日均 240 萬次為政府網際服務網侵擾統計。", "checked": ["rw14", "rw15", "twpres"], "changed": true}

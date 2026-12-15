@@ -1,0 +1,527 @@
+{
+  "title": "AI 讓入侵快了百倍？三份資安年報能證明的是修補有多趕",
+  "thesis": "有些事件在修補發布前已被觀察到，組織從偵測到完全修復也常需要數週。現有統計沒有隔離 AI 的加速效果。",
+  "lead": "12 月 14 日路透報導一起涉及美國公部門的資安事件。約 80 是記者能從資料辨認的受影響單位量級，300 以上則是業者對潛在範圍的估計。專利局對自身影響的說明，不能當成所有機關的損失清單。",
+  "lead_sources": [
+    "rw14",
+    "rw15"
+  ],
+  "answer": [
+    "有些入侵在廠商提供更新前就已發生。至於 AI 讓攻擊快了多少，三份年度報告都沒有做同條件對照。路透引述資安業者所說的「最多快 100 倍」，目前沒有可重算的比較資料。",
+    "Mandiant 估計，2025 年觀察到的漏洞利用時間平均比修補發布早 7 天。VulnCheck 統計的事件中，約 29% 在公開漏洞編號（CVE）當天或以前就有被利用的證據。Verizon 則從組織偵測到問題算起，完全修補的中位數是 43 天。三者分別用修補發布日、編號公布日和偵測日作基準，無法加減成同一家公司的風險天數。"
+  ],
+  "answer_sources": [
+    "mand",
+    "vul",
+    "db",
+    "hk",
+    "rule",
+    "rw14",
+    "rw15"
+  ],
+  "sources": [
+    {
+      "id": "hk",
+      "title": "香港01轉述路透社查閱資料及相關機關回應",
+      "url": "https://github.com/agora0/news/blob/4fb68a7a3c0374415312db040a41ba17ac98a90e/_posts/2026-12-15-HK01-路透社-美國近80個政府機構遭黑客入侵-nasa-能源部等皆中招.html",
+      "period": "2026-12-15",
+      "kind": "新聞全文轉存，與來稿所引路透同一採訪來源"
+    },
+    {
+      "id": "re",
+      "title": "來稿所引路透社，Yahoo轉載",
+      "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html",
+      "period": "2026-12-14",
+      "kind": "原始採訪網址，本站本次未能取回"
+    },
+    {
+      "id": "mand",
+      "title": "Mandiant《M-Trends 2026》：GTIG平均利用時間估計",
+      "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual Security Reports/2026/Mandiant-M-Trends-2026.pdf",
+      "period": "2018、2024、2025觀察值，2026年發表",
+      "kind": "研究團隊原報告PDF轉存"
+    },
+    {
+      "id": "vul",
+      "title": "VulnCheck《Exploit Intelligence Report 2026》：年度首次取得利用證據的統計",
+      "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual Security Reports/2026/VulnCheck-Exploit-Intelligence-Report-2026.pdf",
+      "period": "2024、2025 年觀察",
+      "kind": "原研究報告PDF轉存，查閱彙總分析"
+    },
+    {
+      "id": "db",
+      "title": "Verizon《2026 Data Breach Investigations Report》圖13及摘要",
+      "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual Security Reports/2026/Verizon-Data-Breach-Investigations-Report-2026.pdf",
+      "period": "2025年研究資料，2026年版",
+      "kind": "研究團隊原報告PDF轉存"
+    },
+    {
+      "id": "us",
+      "title": "美國CISA已知遭利用漏洞目錄資料說明",
+      "url": "https://github.com/cisagov/kev-data/blob/1f882a9b12d36d6d3d0d29e6b0a02ddba7b501cb/README.md",
+      "period": "截至2026-12-15",
+      "kind": "政府機關自己的目錄說明，未查個別弱點"
+    },
+    {
+      "id": "bod",
+      "title": "美國CISA聯邦民用機關修補指令 BOD 22-01",
+      "url": "https://www.cisa.gov/news-events/directives/bod-22-01-reducing-significant-risk-known-exploited-vulnerabilities",
+      "period": "2021年發布",
+      "kind": "官方指令位置，本次未能直接取回正文"
+    },
+    {
+      "id": "tw",
+      "title": "數位發展部資通安全署115年2月資通安全網路月報",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/d17420aff1f7f0b4ac6c1b933185cba09b5253bf/ACS/press/report/19196.html",
+      "period": "2026年2月",
+      "kind": "主管機關網站原文版本"
+    },
+    {
+      "id": "rule",
+      "title": "資通安全事件通報應變及演練辦法，第6及第8條",
+      "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/A0030305.json",
+      "period": "2026-01-05 修正",
+      "kind": "主管法規原文轉存"
+    },
+    {
+      "id": "rw14",
+      "title": "路透社｜美國多機關資安事件，新加坡亞洲新聞台 刊載",
+      "period": "2026-12-14",
+      "url": "https://github.com/kevinfd/ai-news-discourse/blob/d6eab74ee1779eb2a7d0d0cc2ab7894ca08ba0c8/articles/2026/12/14/Exclusive-US%20space%2C%20energy%20and%20patent%20agencies%20hit%20by%20new%20AI%20hacking%20wave%2C%20data%20shows%20%5B79abfefc%5D.md",
+      "kind": "路透社報導全文轉存，兩版同一採訪，機關答覆為記者轉述"
+    },
+    {
+      "id": "rw15",
+      "title": "路透社｜美國多機關資安事件，印度 The Hindu 刊載",
+      "period": "2026-12-15",
+      "url": "https://github.com/kevinfd/ai-news-discourse/blob/d6eab74ee1779eb2a7d0d0cc2ab7894ca08ba0c8/articles/2026/12/15/U.S.%20space%2C%20energy%20and%20patent%20agencies%20hit%20by%20new%20AI%20hacking%20wave%2C%20data%20shows%20%5B487692d1%5D.md",
+      "kind": "路透社報導全文轉存，兩版同一採訪，機關答覆為記者轉述"
+    },
+    {
+      "id": "twpres",
+      "title": "總統府｜2025 臺灣資安大會致詞及新聞稿",
+      "url": "https://github.com/kiang/www.president.gov.tw/blob/7e5cb2fd3eedc86c6678c2996e0e23c808c3915c/news_json/2025/39176.json",
+      "period": "2025-04-15 說明 2024 年情況",
+      "kind": "總統府公開原稿轉存"
+    }
+  ],
+  "cards": [
+    {
+      "value": "−7 天",
+      "label": "相對修補公開的平均利用時間估計",
+      "period": "2025年",
+      "source": "mand"
+    },
+    {
+      "value": "28.96%",
+      "label": "在CVE公布當天或之前已有利用",
+      "period": "2025年VulnCheck樣本",
+      "source": "vul"
+    },
+    {
+      "value": "43 天",
+      "label": "偵測到完全修補的中位時間",
+      "period": "2026年版DBIR",
+      "source": "db"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "約80個可辨認單位與逾300個潛在對象是不同主張",
+      "paragraphs": [
+        "路透社 12 月 14 日的報導，開頭提到美國太空總署（NASA）、能源部、專利局和近 80 個其他政府機關。內文則以「約 80 個」描述記者檢視資料、嘗試聯絡的範圍。這是約數，沒有完整去重名冊。兩家資安公司估計，兩名涉案者的潛在受害對象可能超過 300 個。兩個數字不可相加。",
+        "路透轉述，美國專利局說 12 月 10 日發現蓄意入侵，影響很有限，當時沒有證據顯示敏感資料遭到侵害。能源部表示正評估，NASA 未評論個別事件。路透說大多數受聯絡單位沒有回覆，當時無法確認各案嚴重程度。",
+        "新加坡亞洲新聞台及印度《印度報》刊載的是同一路透採訪。比對兩個版本能確認報導怎麼寫，無法當成兩次獨立鑑識。操作時使用的語言也不足以辨認國籍。"
+      ],
+      "sources": [
+        "hk",
+        "re",
+        "rw14",
+        "rw15"
+      ],
+      "takeaway": "目前能確認的是外部報導的觀察範圍和部分機關回應；最終受害、資料外洩與歸因仍待正式結案。"
+    },
+    {
+      "heading": "平均負七天代表曾早於修補發布，沒有量到誰快了一百倍",
+      "paragraphs": [
+        "《M-Trends 2026》記載 Google 威脅情報團隊（GTIG）統計的平均利用時間由 2018 年 63 天降至 2024 年 −1 天，2025 年估為 −7 天；報告明說負值代表平均先於修補發布。負的平均值不代表每個案都比修補早七天，也不能推出過半數在發布前。來稿另列 2021–22 年 32 天、2023 年 5 天，本次採用實際讀到的原報告段落，不將尚未核對分母的兩項補進同一數列。",
+        "VulnCheck 以「首次有在野利用證據」收錄案件，2025 年辨認 884 個，來源包含百種以上第一手紀錄。它以 CVE 公布日對照已知利用日，2024 年有 23.6% 在公布當天或之前，2025 年為 28.96%，增加 5.36 個百分點。作者也指出 2025 年增加資料來源，收錄範圍會隨偵測能力變動。該比例的起點是編號公布日，與修補發布日不同；分母不是全部公布的弱點。"
+      ],
+      "sources": [
+        "mand",
+        "vul"
+      ],
+      "takeaway": "時間縮短可由已觀察資料支持；有多少可歸因於AI，本報告沒有可辨識的對照組。"
+    },
+    {
+      "heading": "43天從偵測算到完全修補，與截止日是兩回事",
+      "paragraphs": [
+        "Verizon 的《2026 年資料外洩調查報告》分析超過 13,000 個組織的彙總資料。範圍包括組織偵測到、截至 2025 年底已列入美國網路安全暨基礎設施安全局（CISA）已知遭利用漏洞清單的問題，涵蓋過去年度已列入的項目。報告圖 13 顯示，從偵測到完全修補的中位數從上版的 32 天拉長至 43 天。完全修補比例從 38% 降至 26%。",
+        "另一個解釋是工作量也在變。Verizon 統計每個組織需要處理的清單內漏洞數，中位數從 2024 年 11 個升到 2025 年 16 個。自己算的，增加約 45%。同時發生的兩種變化無法證明誰造成誰，但比較修補速度時，至少還要考慮每個團隊負責多少工作。",
+        "CISA 的官方目錄說明顯示，這是已知曾遭在野利用的紀錄。聯邦民用機關的行政期限和機關實際完成部署是不同欄位；來稿引述本事件 12 月 12 日屆期，此處未獨立確認該個案。即使期限能證實，也不足以判斷個別機關何日實際修妥。若補丁未出，組織也可能先有暫時性風險緩解；這類動作不能自動填為完全修補。"
+      ],
+      "sources": [
+        "db",
+        "us",
+        "bod",
+        "re"
+      ],
+      "takeaway": "比較防禦能力要固定資產母體、起算事件、完成標準與未結案處理，不能把期限當成完成日。"
+    },
+    {
+      "heading": "台灣公務機關一小時內通報，另有36與72小時的損控規定",
+      "paragraphs": [
+        "2026 年 1 月修正的《資通安全事件通報應變及演練辦法》第 6 條，公務機關知悉事件後應於一小時內通報。第 8 條規定，第一或第二級事件應於知悉後 72 小時內完成損害控制或復原，重大事件則是 36 小時。起點都是知悉事件，對象與要求項目有別於所有軟體一律要在這段時間內更新；也不能直接套用到所有中小企業。",
+        "總統府 2025 年 4 月的資安大會致詞提到，2024 年政府網際服務網平均每天受到約 240 萬次侵擾。這裡算的是網路活動，同一事件可能涉及多次紀錄。把它說成每天成功入侵 240 萬次，或拿來當作全台中小企業的受害率，都超過原文能支持的範圍。",
+        "資安署 115 年 2 月網路月報記錄當月 54 件事件通報，非法入侵類占 72.22%，重算約 39 件。每月事件數、每日監控告警量、確認外洩數和完成修補的天數各有不同單位。沒有涵蓋未通報或未偵測事件，也沒有企業大小、使用AI與否或逐案修補時間分布。",
+        "對公司來說，晚一週安裝已經可用的更新，代表相關設備晚七天取得這次修正，沒有足夠資料換算成固定的受害機率。管理者可以分開記錄何時接到通知、何時有更新、何時已完成部署與驗證，並把仍在等待的設備列出來，以免只算完工案件。"
+      ],
+      "sources": [
+        "rule",
+        "tw",
+        "twpres"
+      ],
+      "takeaway": "要追蹤台灣修補速度，應取得去識別化的分組時距與未結案數；單月監控或通報數不能代替。"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "同一起事件的三種範圍不能相加",
+      "unit": "證據種類",
+      "note": "源自同一路透採訪，範圍有重疊，非獨立相加。",
+      "rows": [
+        {
+          "label": "記者審查",
+          "value": "約80個單位",
+          "period": "2026-12-14至15",
+          "source": "rw15"
+        },
+        {
+          "label": "業者外推",
+          "value": "逾300個潛在對象",
+          "period": "2026-12-14至15",
+          "source": "rw15"
+        },
+        {
+          "label": "專利局回應",
+          "value": "影響很有限",
+          "period": "2026-12-14至15",
+          "source": "rw15"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "平均利用時點在近年估計中跨過修補發布日",
+      "unit": "天",
+      "note": "以修補發布為零點，負值代表平均先於發布。2025為估計；非同一機關逐年追蹤。",
+      "rows": [
+        {
+          "label": "2018年",
+          "value": 63,
+          "period": "2018年",
+          "source": "mand"
+        },
+        {
+          "label": "2024年",
+          "value": -1,
+          "period": "2024年",
+          "source": "mand"
+        },
+        {
+          "label": "2025年",
+          "value": -7,
+          "period": "2025年",
+          "source": "mand"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "在編號公布當天或之前被利用的比例增加",
+      "unit": "%",
+      "note": "來源為VulnCheck已知利用樣本；兩組的收錄及偵測範圍會變動。",
+      "rows": [
+        {
+          "label": "2024年",
+          "value": 23.6,
+          "period": "2024年",
+          "source": "vul"
+        },
+        {
+          "label": "2025年",
+          "value": 28.96,
+          "period": "2025年",
+          "source": "vul"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "偵測到完全修補的中位時間增加11天",
+      "unit": "天",
+      "note": "DBIR兩版報告數值；統計量為中位數。",
+      "rows": [
+        {
+          "label": "前版",
+          "value": 32,
+          "period": "2025年版",
+          "source": "db"
+        },
+        {
+          "label": "本版",
+          "value": 43,
+          "period": "2026年版",
+          "source": "db"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "完全修復比例從38%降到26%",
+      "unit": "%",
+      "note": "DBIR對其資料內關鍵弱點的觀察，非全體機關的法遵率。",
+      "rows": [
+        {
+          "label": "前版",
+          "value": 38,
+          "period": "2025年版",
+          "source": "db"
+        },
+        {
+          "label": "本版",
+          "value": 26,
+          "period": "2026年版",
+          "source": "db"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "組織要處理的已知遭利用漏洞，中位數一年增加 5 個",
+      "unit": "個／組織",
+      "note": "Verizon 2026 年報圖 14。自己算的，16 除以 11 再減 1，約增 45%。這個統計衡量工作量，不是入侵次數。",
+      "rows": [
+        {
+          "label": "2024 年",
+          "period": "2024",
+          "value": 11,
+          "source": "db"
+        },
+        {
+          "label": "2025 年",
+          "period": "2025",
+          "value": 16,
+          "source": "db"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "公務機關通報與完成損控分別起算",
+      "unit": "小時",
+      "note": "均從知悉事件算起。三列適用事件與行政義務不同，不是三段相加的流程。",
+      "rows": [
+        {
+          "label": "知悉後通報",
+          "value": 1,
+          "period": "2026年1月修正版",
+          "source": "rule"
+        },
+        {
+          "label": "重大事件損控或復原",
+          "value": 36,
+          "period": "2026年1月修正版",
+          "source": "rule"
+        },
+        {
+          "label": "第一、二級損控或復原",
+          "value": 72,
+          "period": "2026年1月修正版",
+          "source": "rule"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "首次取得利用證據的CVE",
+      "value": 884,
+      "unit": "個",
+      "period": "2025年",
+      "source": "vul",
+      "note": "非全部新公布CVE，也非案件受害機關數。"
+    },
+    {
+      "label": "台灣機關事件通報",
+      "value": 54,
+      "unit": "件",
+      "period": "2026年2月",
+      "source": "tw",
+      "note": "月報範圍，非企業母體。"
+    },
+    {
+      "label": "非法入侵類占比",
+      "value": 72.22,
+      "unit": "%",
+      "period": "2026年2月",
+      "source": "tw",
+      "note": "以54件為分母。"
+    },
+    {
+      "label": "台灣政府網際服務網日均侵擾",
+      "value": 2400000,
+      "unit": "次／日",
+      "period": "2024 年",
+      "source": "twpres",
+      "note": "總統府公開談話約數，指網路侵擾，不能推算入侵成功率或中小企業受害率。"
+    },
+    {
+      "label": "Verizon 修補分析組織數下限",
+      "value": 13000,
+      "unit": "個組織",
+      "period": "2026 年版",
+      "source": "db",
+      "note": "報告稱超過此數，各圖符合條件的觀察筆數另計。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "已證實超過300個機關資料外洩。",
+      "verdict": "證據不足",
+      "reason": "業者對潛在對象的外推不能當作逐家確認外洩。",
+      "sources": [
+        "hk",
+        "re",
+        "rw14"
+      ]
+    },
+    {
+      "claim": "平均利用時間可早於修補發布。",
+      "verdict": "報告支持",
+      "reason": "GTIG的2025年估計為−7天；平均無法判定每案或中位數。",
+      "sources": [
+        "mand"
+      ]
+    },
+    {
+      "claim": "AI把同一工作的速度提高一百倍。",
+      "verdict": "業者說法，未經對照",
+      "reason": "未見相同任務、品質、工時與成功分母；三份全年觀察報告沒有控制AI使用。",
+      "sources": [
+        "hk",
+        "mand",
+        "db",
+        "vul",
+        "rw15"
+      ]
+    },
+    {
+      "claim": "一小時要修完所有問題。",
+      "verdict": "混淆義務",
+      "reason": "一小時指公務機關知悉後通報，第8條規範特定事件損控或復原。",
+      "sources": [
+        "rule"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "公開前已被利用、完全修補的中位數增加，都支持組織存在時間壓力。",
+        "sources": [
+          "vul",
+          "mand",
+          "db"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "收錄來源增多、偵測日不同與樣本選擇可能改變趨勢，不能全歸因於新模型。",
+        "sources": [
+          "vul",
+          "db"
+        ]
+      },
+      {
+        "text": "專利局說明影響有限；各機關的個案後果不可用業者估計批次代填。",
+        "sources": [
+          "hk"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "這次事件最終波及多少、造成哪些經確認的損害？",
+      "searched": "比對亞洲新聞台與印度《印度報》轉載的路透原稿、香港01轉述及報導所引機關回應。未取得政府結案總表。",
+      "answer": "待各機關公開鑑識結論、確定受影響及有資料外洩的單位數、可信的正式歸因；目前不估未證實受害者。",
+      "sources": [
+        "hk",
+        "re",
+        "rw14",
+        "rw15"
+      ]
+    },
+    {
+      "question": "有多少時間差由AI造成，台灣企業修得多快？",
+      "searched": "讀三份年度原報告的彙總時距、CISA目錄說明、台灣月報與事件辦法。",
+      "answer": "待使用/未使用AI的可比研究、同類組織具起點與完成標準的修補耗時分布、未結案數與中小企業代表性樣本。",
+      "sources": [
+        "mand",
+        "vul",
+        "db",
+        "rule",
+        "tw",
+        "twpres"
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "question": "80、300與百倍是何種證據？",
+      "finding": "找到當日香港媒體全文所引路透的範圍及專利局答覆，原轉載站受限。分開可辨識對象、業者估計與被證實後果。",
+      "checked": [
+        "hk",
+        "re"
+      ],
+      "changed": true
+    },
+    {
+      "question": "負七天、約29%與43天是不是同一時鐘？",
+      "finding": "取回Mandiant、VulnCheck、Verizon三份原始PDF，比對分母、起點、平均與中位數，確認不能相減或用作AI因果效果。",
+      "checked": [
+        "mand",
+        "vul",
+        "db"
+      ],
+      "changed": true
+    },
+    {
+      "question": "美國已知利用目錄與台灣時限是實際修補績效嗎？",
+      "finding": "閱讀美方目錄說明、台灣修正後辦法及官方月報，核實法定通報、損控與彙總件數的界線。",
+      "checked": [
+        "us",
+        "rule",
+        "tw"
+      ],
+      "changed": false
+    },
+    {
+      "question": "回到路透原稿與台灣官方用字，通報、潛在受害者和侵擾次數能否視為入侵實績？",
+      "finding": "對讀路透 12 月 14、15 日兩份同稿轉載。約 80 與逾 300 的母體不同，專利局曾就個案回應，無法核定全部影響。台灣 2024 年日均 240 萬次為政府網際服務網侵擾統計。",
+      "checked": [
+        "rw14",
+        "rw15",
+        "twpres"
+      ],
+      "changed": true
+    }
+  ],
+  "as_of": "2026-12-15",
+  "elapsed_seconds": 290,
+  "status": "evidence_limited",
+  "timing_note": "從核對來稿到查證、交叉比對與產生報告前，約 290 秒。"
+}

@@ -1,0 +1,11 @@
+{
+  "input": "q189-ai-hackers-80-agencies.md",
+  "input_sha256": "d49d3a44d874521553d198c624e5436380c1990300c8c05a96fb999ad0048475",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-15T13:54:51+00:00",
+  "active_seconds": 290,
+  "batch": 1,
+  "next_review_at": "2026-12-22T13:54:51+00:00"
+}
