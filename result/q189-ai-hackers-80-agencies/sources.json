@@ -131,5 +131,26 @@
     "period": "2025 年版",
     "kind": "年度報告完整 PDF 公開轉存，核對原圖及內文",
     "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual%20Security%20Reports/2025/Verizon-Data-Breach-Investigations-Report-2025.pdf"
+  },
+  {
+    "id": "usvdp",
+    "title": "美國 CISA｜聯邦弱點通報政策平台 2022 年報，第 4–5 頁",
+    "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual%20Security%20Reports/2022/CISA-Vulnerability-Disclosure-Policy-Platform-Annual-Report-2022.pdf",
+    "period": "2021 年 7 月啟用至 2022 年 12 月",
+    "kind": "主管機關年報 PDF 完整轉存，核對平台整體統計及註腳"
+  },
+  {
+    "id": "twcliniclaunch",
+    "title": "資安署｜中小企業資安服務上路",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/d17420aff1f7f0b4ac6c1b933185cba09b5253bf/ACS/press/news/press/19324.html",
+    "period": "2026-03-31",
+    "kind": "主管機關網站原始碼存本"
+  },
+  {
+    "id": "twclinic",
+    "title": "資安署｜數發部推動資安健檢團輔導機制，產學攜手厚植中小企業防護韌性",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/d17420aff1f7f0b4ac6c1b933185cba09b5253bf/ACS/press/news/press/21464.html",
+    "period": "2026-11-20",
+    "kind": "主管機關網站原始碼存本"
   }
 ]
