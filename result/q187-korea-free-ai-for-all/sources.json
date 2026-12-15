@@ -103,5 +103,54 @@
     "period": "2026-11-26",
     "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_926108.html",
     "kind": "我的 E 政府官方發布全文轉存"
+  },
+  {
+    "id": "ax",
+    "title": "SK Telecom 研究團隊 A.X K2 模型文件與推理模式成績表",
+    "url": "https://github.com/SKT-AI/A.X-K2/blob/3e012e831fb4447e8ee179cd0b9ca596b4c6575e/README.md",
+    "period": "2026-10-20 固定版本",
+    "kind": "模型發布者原表，非三個上線產品獨立評測"
+  },
+  {
+    "id": "railapp",
+    "title": "韓國民間旅程規劃器的列車時刻功能與資料限制",
+    "url": "https://github.com/beplain/ai-trip-planner-kakao/blob/e195f14ff72c0c714670b8fd09725ddeb641be63/backend/deploy/README-train-timetable.md",
+    "period": "開發者記載2026-10-29核對公開規格",
+    "kind": "開發者自己實作與測試範圍的原始文件"
+  },
+  {
+    "id": "tago",
+    "title": "韓國公共資料入口：國土交通部 TAGO 列車資訊",
+    "url": "https://www.data.go.kr/data/15098552/openapi.do",
+    "period": "開發者2026-10-29所引版本",
+    "kind": "政府資料目錄位置，本文操作範圍依開發者文件"
+  },
+  {
+    "id": "ukapp",
+    "title": "英國政府 GOV.UK Chat｜政府應用程式與內容來源",
+    "url": "https://github.com/alphagov/govuk-developer-docs/blob/68c26d311e1834f8e5dc26092538ea7fcd707ee2/source/manual/govuk-chat.html.md",
+    "period": "2026-12-15 核對固定版本",
+    "kind": "英國政府數位服務團隊官方文件或原始程式"
+  },
+  {
+    "id": "ukdaily",
+    "title": "英國政府 GOV.UK Chat｜每日活動報表及人數計算方式",
+    "url": "https://github.com/alphagov/govuk-chat/blob/930297e20341a0f668ced96fc99b4c1cdfebd3ec/app/models/daily_api_activity_message.rb",
+    "period": "2026-12-15 核對固定版本",
+    "kind": "英國政府數位服務團隊官方文件或原始程式"
+  },
+  {
+    "id": "uklabels",
+    "title": "英國政府 GOV.UK Chat｜回覆狀態定義",
+    "url": "https://github.com/alphagov/govuk-chat/blob/930297e20341a0f668ced96fc99b4c1cdfebd3ec/config/answer_statuses.yml",
+    "period": "2026-12-15 核對固定版本",
+    "kind": "英國政府數位服務團隊官方文件或原始程式"
+  },
+  {
+    "id": "ukdelete",
+    "title": "英國政府 GOV.UK Chat｜問題及空白對話的清除作業",
+    "url": "https://github.com/alphagov/govuk-chat/blob/930297e20341a0f668ced96fc99b4c1cdfebd3ec/lib/tasks/date_retention.rake",
+    "period": "2026-12-15 核對固定版本",
+    "kind": "英國政府數位服務團隊官方文件或原始程式"
   }
 ]

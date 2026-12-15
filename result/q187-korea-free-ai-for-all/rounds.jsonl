@@ -2,3 +2,6 @@
 {"question": "九成有沒有可比的公開分母？", "finding": "開啟KMMLU作者摘要與評測實作，舊韓語考題可驗證，但非本次三服務的比較。", "checked": ["km", "her"], "changed": false}
 {"question": "台灣公共服務與爭議的民間介面可否對照？", "finding": "取得臺南市議會業務報告，分清垂直客服與平台；韓國訂票差別待遇、預算與免費條款未取得可定論文件。", "checked": ["tw", "times", "gov", "her"], "changed": true}
 {"question": "數位落差主要卡在連網還是操作，台灣已有什麼可比的公共服務？", "finding": "核對韓國 NIA 調查轉錄表及台中兩次公告，55 歲以上操作指數 56.2，設備連網指數 95.4。地稅舊版詢答逾 75 萬筆，不能算新版辦結量。", "checked": ["nia", "niac", "niam", "tc2", "tc3"], "changed": false}
+{"question": "K2有沒有具名的韓語實測與對手能核數？", "finding": "讀SKT固定版本模型原表，查韓語兩題組與獨立評測轉列欄，全表未含上線當日ChatGPT免費服務。", "checked": ["ax", "km"], "changed": true}
+{"question": "已有民間業者可做的列車查詢涵蓋訂票嗎？", "finding": "查看民間開發者依政府TAGO列車資料文件實作的功能及明示限制；能查車次、不證明有出票權。未查得預算科目、三營運商有效條款或KORAIL拒絕函原件。", "checked": ["railapp", "tago", "gov", "times"], "changed": true}
+{"question": "公共助理的實際報表能區分提問人次與完成交易嗎？", "finding": "英國官方程式分開統計問題、當日去重使用者、回覆狀態與回饋，這份報表沒有辦結資料。另有超過一年問題的清除作業，無法據此認定韓國的保存期限。", "checked": ["ukapp", "ukdaily", "uklabels", "ukdelete"], "changed": false}
