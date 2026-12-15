@@ -1,0 +1,107 @@
+[
+  {
+    "id": "client",
+    "title": "韓國開發者公布三服務比較介面，同日13:06 UTC版",
+    "url": "https://github.com/gracefullight/modu-da-ai/blob/eb9fffb9ce7ed9662bd822df887221adf116c9b2/README.md",
+    "period": "2026-12-15 公測首日",
+    "kind": "第三方開發者自己的程式及使用說明，非官方評測"
+  },
+  {
+    "id": "her",
+    "title": "來稿引 Korea Herald 開放及故障報導",
+    "url": "https://www.koreaherald.com/article/10969618",
+    "period": "2026-12-14／15",
+    "kind": "來稿所引新聞，原站未取回"
+  },
+  {
+    "id": "times",
+    "title": "來稿引 Korea Times 三聯盟、公測與訂票爭議",
+    "url": "https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use",
+    "period": "2026-12-14",
+    "kind": "來稿所引新聞，原站未取得"
+  },
+  {
+    "id": "gov",
+    "title": "韓國政府政策簡報，三方服務公告原件位置",
+    "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156791892",
+    "period": "2026-12 公測",
+    "kind": "自韓文索引回溯到的原件位置，本次連線受限"
+  },
+  {
+    "id": "skt",
+    "title": "SK Telecom公測新聞室原件位置",
+    "url": "https://news.sktelecom.com/233980",
+    "period": "2026-12",
+    "kind": "營運商原件位置，本次連線受限"
+  },
+  {
+    "id": "ka",
+    "title": "Kakao公司消息原件位置",
+    "url": "https://www.kakaocorp.com/page/detail/12228?lang=KOR",
+    "period": "2026-12",
+    "kind": "營運商原件位置，本次連線受限"
+  },
+  {
+    "id": "km",
+    "title": "KMMLU 韓語能力研究原作者摘要及評測實作",
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/kmmlu/README.md",
+    "period": "2024年研究",
+    "kind": "開源評測專案所載作者摘要及研究連結"
+  },
+  {
+    "id": "tw",
+    "title": "臺南市政府財政稅務局向市議會業務報告",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/e0ba6d8cecd4f2a0a5c174f07e90579a06a264c5/docs/data/2022/08/2022-08-16_7914038.json",
+    "period": "2022-08-16",
+    "kind": "市政府新聞稿原文轉存"
+  },
+  {
+    "id": "twplan",
+    "title": "來稿引數發部五年計畫",
+    "url": "https://www.cna.com.tw/news/afe/202410130110.aspx",
+    "period": "2024-10",
+    "kind": "來稿引述，未得逐年執行數"
+  },
+  {
+    "id": "compute",
+    "title": "來稿引台灣開放業界算力報導",
+    "url": "https://www.cna.com.tw/news/afe/202606170269.aspx",
+    "period": "2026-06",
+    "kind": "來稿引述，未得補助明細"
+  },
+  {
+    "id": "nia",
+    "title": "韓國科學技術情報通信部與 NIA，2025 數位資訊落差調查",
+    "period": "2026-03-26 發布",
+    "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=81623&bcIdx=29168&parentSeq=29168",
+    "kind": "原報告入口，本站連線受限，本次按附表轉錄核對"
+  },
+  {
+    "id": "niac",
+    "title": "韓國數位落差調查，2021 至 2025 指標逐年轉錄",
+    "period": "2026-10-02 整理",
+    "url": "https://github.com/gonasooc/a11y/blob/59078700a90150c8c2046cf859a0538734f7db49/analyses/digital-inclusion/data/baseline_indicators.csv",
+    "kind": "公開轉錄資料，原調查第 21、23、25、27 頁，非個人原始資料"
+  },
+  {
+    "id": "niam",
+    "title": "韓國數位落差調查指標定義、樣本及表號對照",
+    "period": "2025 年調查",
+    "url": "https://github.com/gonasooc/a11y/blob/59078700a90150c8c2046cf859a0538734f7db49/analyses/digital-inclusion/data/source_manifest_baseline.json",
+    "kind": "轉錄者的來源及方法紀錄"
+  },
+  {
+    "id": "tc2",
+    "title": "台中市政府地方稅務局，地稅小幫手服務量及非上班時段使用情形",
+    "period": "2026-11-09",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_922729.html",
+    "kind": "我的 E 政府官方發布全文轉存"
+  },
+  {
+    "id": "tc3",
+    "title": "台中市政府地方稅務局，生成式 AI 客服 e可比開放及服務範圍",
+    "period": "2026-11-26",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_926108.html",
+    "kind": "我的 E 政府官方發布全文轉存"
+  }
+]

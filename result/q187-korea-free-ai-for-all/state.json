@@ -1,0 +1,11 @@
+{
+  "input": "q187-korea-free-ai-for-all.md",
+  "input_sha256": "2b2766d3f3fb3be3c74552652c48307e21294ad18b18e66b80835b5c63978feb",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-15T13:48:33+00:00",
+  "active_seconds": 258,
+  "batch": 1,
+  "next_review_at": "2026-12-22T13:48:33+00:00"
+}

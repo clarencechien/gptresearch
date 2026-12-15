@@ -1,0 +1,4 @@
+{"question": "三入口是否有當日獨立跡證？", "finding": "追韓國公部門及營運商連結，原站受限；取開發者截至查核時間的版本，確認三品牌與網頁整合。", "checked": ["client", "gov", "skt", "ka"], "changed": true}
+{"question": "九成有沒有可比的公開分母？", "finding": "開啟KMMLU作者摘要與評測實作，舊韓語考題可驗證，但非本次三服務的比較。", "checked": ["km", "her"], "changed": false}
+{"question": "台灣公共服務與爭議的民間介面可否對照？", "finding": "取得臺南市議會業務報告，分清垂直客服與平台；韓國訂票差別待遇、預算與免費條款未取得可定論文件。", "checked": ["tw", "times", "gov", "her"], "changed": true}
+{"question": "數位落差主要卡在連網還是操作，台灣已有什麼可比的公共服務？", "finding": "核對韓國 NIA 調查轉錄表及台中兩次公告，55 歲以上操作指數 56.2，設備連網指數 95.4。地稅舊版詢答逾 75 萬筆，不能算新版辦結量。", "checked": ["nia", "niac", "niam", "tc2", "tc3"], "changed": false}
