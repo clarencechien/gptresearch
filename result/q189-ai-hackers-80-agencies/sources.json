@@ -82,5 +82,54 @@
     "url": "https://github.com/kiang/www.president.gov.tw/blob/7e5cb2fd3eedc86c6678c2996e0e23c808c3915c/news_json/2025/39176.json",
     "period": "2025-04-15 說明 2024 年情況",
     "kind": "總統府公開原稿轉存"
+  },
+  {
+    "id": "g25",
+    "title": "Google Cloud《Cybersecurity Forecast 2025》歷史統計段落",
+    "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual Security Reports/2025/Google-Cybersecurity-Forecast-2025.pdf",
+    "period": "2024年分析2023年披露樣本，收於2025年版",
+    "kind": "研究團隊出版PDF轉存"
+  },
+  {
+    "id": "pz",
+    "title": "Google Project Zero〈A walk through Project Zero metrics〉廠商修正時距年度表",
+    "url": "https://github.com/omarnazeer12345/cybersec-writeups/blob/2d8c08baebe32625540ecee6a429abd85655336b/blogs/project_zero/2022-02-10_A_walk_through_Project_Zero_metrics.md",
+    "period": "2022-02-10 發表，2019–2021年通報",
+    "kind": "原研究文章及表格轉存，附原站及日期"
+  },
+  {
+    "id": "apr",
+    "title": "數位發展部資通安全署115年4月資通安全網路月報",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/d17420aff1f7f0b4ac6c1b933185cba09b5253bf/ACS/press/report/19704.html",
+    "period": "2026年4月",
+    "kind": "政府原始網站版本"
+  },
+  {
+    "id": "jun",
+    "title": "數位發展部資通安全署115年6月資通安全網路月報",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/d17420aff1f7f0b4ac6c1b933185cba09b5253bf/ACS/press/report/20178.html",
+    "period": "2026年6月",
+    "kind": "政府原始網站版本"
+  },
+  {
+    "id": "oct26",
+    "title": "數位發展部資通安全署115年10月資通安全網路月報",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/d17420aff1f7f0b4ac6c1b933185cba09b5253bf/ACS/press/report/21458.html",
+    "period": "2026年10月",
+    "kind": "政府原始網站版本"
+  },
+  {
+    "id": "db2024",
+    "title": "Verizon｜2024 年資料外洩調查報告（DBIR）圖 19 與相鄰說明",
+    "period": "2024 年版",
+    "kind": "年度報告完整 PDF 公開轉存，核對原圖及內文",
+    "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual%20Security%20Reports/2024/Verizon-Data-Breach-Investigations-Report-2024.pdf"
+  },
+  {
+    "id": "db2025",
+    "title": "Verizon｜2025 年資料外洩調查報告（DBIR）圖 29、30 與第 31 頁",
+    "period": "2025 年版",
+    "kind": "年度報告完整 PDF 公開轉存，核對原圖及內文",
+    "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/1619ab10685efa7457b67006107ce67ba3cfc36e/Annual%20Security%20Reports/2025/Verizon-Data-Breach-Investigations-Report-2025.pdf"
   }
 ]
