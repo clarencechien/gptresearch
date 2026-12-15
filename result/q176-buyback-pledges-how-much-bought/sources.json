@@ -208,5 +208,131 @@
     "url": "https://github.com/Jay-wu1019/finance-news-automation/blob/c6dfe812a0f241edc772c21b584b92a1f6144fee/docs/index.html",
     "period": "2026-12-12 06:13",
     "kind": "新聞索引轉存，內文摘錄截斷，未取得逐案名冊"
+  },
+  {
+    "id": "twstock08",
+    "title": "交易所日資料：上市個股成交，欣興3037",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/stock_day_all/2026/2026-12-08.csv",
+    "period": "2026-12-08",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twtaiex08",
+    "title": "交易所日資料：發行量加權股價指數",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/taiex/2026/2026-12-08.csv",
+    "period": "2026-12-08",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twstock09",
+    "title": "交易所日資料：上市個股成交，欣興3037",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/stock_day_all/2026/2026-12-09.csv",
+    "period": "2026-12-09",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twtaiex09",
+    "title": "交易所日資料：發行量加權股價指數",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/taiex/2026/2026-12-09.csv",
+    "period": "2026-12-09",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twstock10",
+    "title": "交易所日資料：上市個股成交，欣興3037",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/stock_day_all/2026/2026-12-10.csv",
+    "period": "2026-12-10",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twtaiex10",
+    "title": "交易所日資料：發行量加權股價指數",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/taiex/2026/2026-12-10.csv",
+    "period": "2026-12-10",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twstock11",
+    "title": "交易所日資料：上市個股成交，欣興3037",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/stock_day_all/2026/2026-12-11.csv",
+    "period": "2026-12-11",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twtaiex11",
+    "title": "交易所日資料：發行量加權股價指數",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/taiex/2026/2026-12-11.csv",
+    "period": "2026-12-11",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twstock14",
+    "title": "交易所日資料：上市個股成交，欣興3037",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/stock_day_all/2026/2026-12-14.csv",
+    "period": "2026-12-14",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "twtaiex14",
+    "title": "交易所日資料：發行量加權股價指數",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1e0bf34eb5770ab04570b053a092787b9ab25628/data/taiex/2026/2026-12-14.csv",
+    "period": "2026-12-14",
+    "kind": "證交所公開日行情CSV第三方逐日轉存"
+  },
+  {
+    "id": "day1101",
+    "title": "1101｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/1101.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
+  },
+  {
+    "id": "day2303",
+    "title": "2303｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/2303.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
+  },
+  {
+    "id": "day2408",
+    "title": "2408｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/2408.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
+  },
+  {
+    "id": "day2409",
+    "title": "2409｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/2409.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
+  },
+  {
+    "id": "day2454",
+    "title": "2454｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/2454.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
+  },
+  {
+    "id": "day2474",
+    "title": "2474｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/2474.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
+  },
+  {
+    "id": "day2492",
+    "title": "2492｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/2492.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
+  },
+  {
+    "id": "day3481",
+    "title": "3481｜台股日成交股數及金額，逐日檔",
+    "url": "https://github.com/k66inthesky/TW-stock/blob/52b8f467b4b4e298f8009161dbc7e7acff6cfa41/stocks_full/3481.csv",
+    "period": "取 2018 至 2020 年實際買回期間",
+    "kind": "TW-stock 公開行情轉存，非公司逐筆委託"
   }
 ]
