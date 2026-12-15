@@ -1,0 +1,79 @@
+[
+  {
+    "id": "law",
+    "title": "房屋稅條例，尤其第5條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/房屋稅條例.json",
+    "period": "依2024修正之房屋稅條例",
+    "kind": "法規原文轉存"
+  },
+  {
+    "id": "moi",
+    "title": "內政部《低度使用（用電）住宅、待售新成屋統計資訊簡冊》表2、表16及附錄",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data/sources/114年低度使用住宅統計資訊簡冊.pdf",
+    "period": "2026年7月出版，至2025年下半年與第四季",
+    "kind": "內政部整冊PDF轉存"
+  },
+  {
+    "id": "tn",
+    "title": "臺南市政府財政稅務局：自住屋設籍輔導通知",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/e0ba6d8cecd4f2a0a5c174f07e90579a06a264c5/docs/data/2024/08/2024-08-31_8689709.json",
+    "period": "2024-08-31",
+    "kind": "地方稅務機關原稿轉存"
+  },
+  {
+    "id": "notice",
+    "title": "臺南市116年期全國單一自住房屋現值一定金額基準公告",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/e0ba6d8cecd4f2a0a5c174f07e90579a06a264c5/docs/data/2026/07/2026-07-07_8823402.json",
+    "period": "2026-07-07",
+    "kind": "地方公告標題與原網址轉存，未含金額附件"
+  },
+  {
+    "id": "jul",
+    "title": "來稿引中央社轉述財政部房屋稅歸戶與查定統計",
+    "url": "https://www.cna.com.tw/news/afe/202607080323.aspx",
+    "period": "2026-07-08",
+    "kind": "來稿引述，原站受限、未取得財政部附表"
+  },
+  {
+    "id": "dec",
+    "title": "來稿引經濟日報報導116年期各地現值線",
+    "url": "https://udn.com/news/story/7243/9937943",
+    "period": "2026-12-14",
+    "kind": "來稿引述，未逐縣取回公告附件"
+  },
+  {
+    "id": "trental",
+    "title": "台中市地方稅務局｜原租客續約也須重新申報",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_927622.html",
+    "period": "2026-12-03",
+    "kind": "我的 E 政府地方機關公告全文轉存"
+  },
+  {
+    "id": "told",
+    "title": "台中市地方稅務局｜114、115 年期單一自住房屋現值",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_890769.html",
+    "period": "2026-06-22",
+    "kind": "我的 E 政府地方機關公告全文轉存"
+  },
+  {
+    "id": "tnew",
+    "title": "台中市地方稅務局｜116 年期單一自住房屋現值",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_913774.html",
+    "period": "2026-10-02",
+    "kind": "我的 E 政府地方機關公告全文轉存"
+  },
+  {
+    "id": "khnew",
+    "title": "高雄市稅捐稽徵處｜新購自住房屋適用條件",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_906726.html",
+    "period": "2026-09-03",
+    "kind": "我的 E 政府地方機關公告全文轉存"
+  },
+  {
+    "id": "hsnew",
+    "title": "新竹市政府｜116 年期單一自住房屋門檻",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_921877.html",
+    "period": "2026-11-05",
+    "kind": "我的 E 政府地方機關公告全文轉存"
+  }
+]

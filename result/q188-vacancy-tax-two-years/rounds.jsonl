@@ -1,0 +1,5 @@
+{"question": "法定稅率究竟乘市價還是房屋現值？", "finding": "核第5條、地方設籍說明與116年期公告索引，再以假定現值重算不同級距。", "checked": ["law", "tn", "notice"], "changed": true}
+{"question": "獨立的使用指標支持空置減少嗎？", "finding": "取得內政部整冊原始PDF，核表2同季宅數與附錄用電期間、勾稽成功率。", "checked": ["moi"], "changed": true}
+{"question": "待售新屋及稅籍件數能否推估有多少舊屋轉售或轉租？", "finding": "核表16與來稿所引稅籍增減，用兩年倒算測試；缺逐宅流向與反事實，不能辨識。", "checked": ["moi", "jul", "law"], "changed": false}
+{"question": "能否用地方公告確認租住不變也會換類，並核對單一自住門檻？", "finding": "台中續約案確認原房客未換也須重報。台中 115 到 116 年期門檻由 153.54 萬降至 152.64 萬元，另核新竹市與高雄市新門檻；尚無 17 縣市逐一前後比較。", "checked": ["trental", "told", "tnew", "khnew", "hsnew"], "changed": true}
+{"question": "全國低用電減量是否遍及各縣市？", "finding": "逐縣加總 22 縣市的前後期數值與全國數完全相符。六都減 24,109 宅，其他縣市增 4,495 宅。", "checked": ["moi"], "changed": false}
