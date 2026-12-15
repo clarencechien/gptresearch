@@ -166,5 +166,33 @@
     "period": "取 1982–2025 會計年度",
     "kind": "政府機關公開資料與程式",
     "url": "https://github.com/US-CBO/eval-projections/blob/682559ca5800ee7be57a398085fd023a050c7cb9/output_data/revenue_projection_errors_summary_stats.csv"
+  },
+  {
+    "id": "d22",
+    "title": "財政部統計處副處長陳玉豐說明前十一月與全年預估，財經新聞全文存本",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2022-12-09.csv",
+    "period": "2022-12-09",
+    "kind": "公布當日採訪轉述"
+  },
+  {
+    "id": "j22",
+    "title": "財經新聞引財政部111年度全年稅收初步統計",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2023-01-10.csv",
+    "period": "2023-01-10",
+    "kind": "發布當日報導全文轉存"
+  },
+  {
+    "id": "f22",
+    "title": "財經新聞引財政部修正111年度全國稅收統計",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2023-02-09.csv",
+    "period": "2023-02-09",
+    "kind": "發布當日報導全文轉存"
+  },
+  {
+    "id": "debtact",
+    "title": "公共債務法第 4、5、10 至 12 條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/公共債務法.json",
+    "period": "2021-06-09 修正，2026-12-15 核對",
+    "kind": "法規全文轉存，含法務部原始條文網址"
   }
 ]
