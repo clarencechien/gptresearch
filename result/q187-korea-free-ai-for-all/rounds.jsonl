@@ -5,3 +5,5 @@
 {"question": "K2有沒有具名的韓語實測與對手能核數？", "finding": "讀SKT固定版本模型原表，查韓語兩題組與獨立評測轉列欄，全表未含上線當日ChatGPT免費服務。", "checked": ["ax", "km"], "changed": true}
 {"question": "已有民間業者可做的列車查詢涵蓋訂票嗎？", "finding": "查看民間開發者依政府TAGO列車資料文件實作的功能及明示限制；能查車次、不證明有出票權。未查得預算科目、三營運商有效條款或KORAIL拒絕函原件。", "checked": ["railapp", "tago", "gov", "times"], "changed": true}
 {"question": "公共助理的實際報表能區分提問人次與完成交易嗎？", "finding": "英國官方程式分開統計問題、當日去重使用者、回覆狀態與回饋，這份報表沒有辦結資料。另有超過一年問題的清除作業，無法據此認定韓國的保存期限。", "checked": ["ukapp", "ukdaily", "uklabels", "ukdelete"], "changed": false}
+{"question": "媒體列的 2,500 億韓元，能否對到部會的預算科目？", "finding": "轉存載明 2027 年為政府案，250,000 百萬韓元可重算為 2,500 億韓元，細項、會計別及前四年金額可辨。原站未取得決議或支付明細，無法拆分三家。", "checked": ["krbudget", "krfiscal", "her"], "changed": true}
+{"question": "免收費是否直接處理了高齡非使用者最常提到的困難？", "finding": "2025 年 NIA 附錄公開轉錄顯示 55 歲以上 AI 使用經驗為 30.2%。從未使用者有 60.9% 提到不熟悉，22.7% 提到價格，可複選。不同於基本操作能力指數，仍缺官方原圖與公測後成效。", "checked": ["nia", "niaraw", "niacheck", "niam"], "changed": true}
