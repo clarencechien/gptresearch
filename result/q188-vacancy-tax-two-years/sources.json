@@ -8,7 +8,7 @@
   },
   {
     "id": "moi",
-    "title": "內政部《低度使用（用電）住宅、待售新成屋統計資訊簡冊》表2、表16及附錄",
+    "title": "內政部《低度使用（用電）住宅、待售新成屋統計資訊簡冊》表 2、6、7、16 及附錄",
     "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data/sources/114年低度使用住宅統計資訊簡冊.pdf",
     "period": "2026年7月出版，至2025年下半年與第四季",
     "kind": "內政部整冊PDF轉存"
@@ -75,5 +75,26 @@
     "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_921877.html",
     "period": "2026-11-05",
     "kind": "我的 E 政府地方機關公告全文轉存"
+  },
+  {
+    "id": "lease",
+    "title": "《社會住宅包租代管計畫執行情形》全國及縣市分期原表",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data/sources/社會住宅包租代管計畫執行情形_1150731.pdf",
+    "period": "2026-07-31",
+    "kind": "政府執行統計單頁PDF轉存，含有效契約定義"
+  },
+  {
+    "id": "tnoct",
+    "title": "臺南市都市發展局：前四期與第五期媒合、115年度租金補貼進度",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/e0ba6d8cecd4f2a0a5c174f07e90579a06a264c5/docs/data/2026/10/2026-10-15_8841991.json",
+    "period": "2026-10-15發布，媒合統計至9月",
+    "kind": "地方政府原文轉存"
+  },
+  {
+    "id": "taxclass",
+    "title": "臺中市政府地方稅務局：多屋族出租的三種租稅處理",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/f001ac0d06210604ab7497e5053d31d5397040d7/News_Content_11_898704.html",
+    "period": "2026-07-28",
+    "kind": "政府新聞稿原文轉存"
   }
 ]
