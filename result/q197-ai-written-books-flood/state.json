@@ -1,0 +1,11 @@
+{
+  "input": "q197-ai-written-books-flood.md",
+  "input_sha256": "e33649ef84c7b72a226f91e2ac280b25cef1c9ef7ae7ae056e4dc6d7394be08f",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-16T14:36:36+00:00",
+  "active_seconds": 340,
+  "batch": 1,
+  "next_review_at": "2026-12-23T14:36:36+00:00"
+}

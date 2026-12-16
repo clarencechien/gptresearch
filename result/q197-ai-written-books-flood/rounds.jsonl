@@ -1,0 +1,4 @@
+{"question": "上架數、標示使用與銷售是否同一分母？", "finding": "讀具名年度報告報導，確認一家出版社與自助出版的數字不能相加；以全站增長重算商管銷售約持平。", "checked": ["moo", "ncl"], "changed": true}
+{"question": "平台申報、讀者可見及每日三本能否核實？", "finding": "取回 8 月 KDP 政策逐字摘錄，確認生成與輔助區別；額度摘錄為每格式每週十個，12 月原站連線受限。", "checked": ["kdp", "cap", "tech"], "changed": true}
+{"question": "能否不靠自評檢查讀者辨識？", "finding": "英語詩歌盲測用逐詩回答與真實來源比較，論文結果引文載 46.6%；審閱再分析程式並核分母，未重算 OSF 原表，無法外推繁中書或購買。", "checked": ["study", "quote", "osf", "moo"], "changed": true}
+{"question": "讀者抓出機器續寫的同時，會錯怪多少人寫的文字？", "finding": "重算研究團隊的英文短篇作答，排除 6 筆欄位不一致紀錄。純人工題有 746／1,061 筆判為機器續寫，三組都超過半數。此為早期英文測驗，未檢驗平台標示與成交。", "checked": ["roft", "roftdefs", "roftdata"], "changed": true}

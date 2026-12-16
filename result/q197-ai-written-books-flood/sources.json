@@ -1,0 +1,79 @@
+[
+  {
+    "id": "moo",
+    "title": "中央社邱祖胤｜讀墨電子書年度報告，受 AI 影響新書增四成，全站銷售成長 34%",
+    "url": "https://github.com/agora0/news/blob/f7d2fd5971b794e9f03c5fe1009568c2f1017341/_posts/2026-12-16-CNA-讀墨電子書年度報告-受ai影響新書增4成-全站銷售成長34.html",
+    "period": "2026-12-16 報導，年度報告與上年同期比較",
+    "kind": "具名報導全文轉存，報導所引統計屬平台自報；未取得報告原表"
+  },
+  {
+    "id": "study",
+    "title": "Porter、Machery 英語詩歌盲測｜開放研究資料再分析程式與原始檔索引",
+    "url": "https://github.com/brian-w-zhang/askjev/blob/8d77924900444034dbba17c2813bb5da7e1eb7e0/sources/ai_poetry/adapter.py",
+    "period": "2024 年研究，研究一",
+    "kind": "公開再分析程式，記錄原始資料欄位、題目及 7 位詩人子樣本"
+  },
+  {
+    "id": "quote",
+    "title": "Porter、Machery 論文結果原句的公開引文",
+    "url": "https://github.com/Lens-Academy/lens-edu-production/blob/febbb8cea8d64ddec1b65e4837554c626d490806/articles/todd-the-case-for-agi-by-2030.md",
+    "period": "2024 年研究一，2026 年查引文",
+    "kind": "第三方逐字引述論文數字；出版者與 OSF 原檔本次連線受限"
+  },
+  {
+    "id": "osf",
+    "title": "Porter、Machery｜詩歌研究開放資料庫",
+    "url": "https://osf.io/by4cg",
+    "period": "2024 年",
+    "kind": "研究者資料入口，連線受限，未重算全樣本"
+  },
+  {
+    "id": "kdp",
+    "title": "Amazon KDP｜內容政策的逐字摘錄",
+    "url": "https://github.com/kdpsuite/kdpsuite.com/blob/bd1dde8e763798b61e81cab2a4e6c931bbd068c1/research/2026-08-kdp-blog-content-gaps/sources/03_kdp_content_guidelines.md",
+    "period": "2026-08-18 存本",
+    "kind": "民間逐字摘錄並附 Amazon 說明頁；即時原站受限"
+  },
+  {
+    "id": "cap",
+    "title": "Amazon KDP｜書目建立上限的逐字摘錄",
+    "url": "https://github.com/kdpsuite/kdpsuite.com/blob/bd1dde8e763798b61e81cab2a4e6c931bbd068c1/research/2026-08-kdp-blog-content-gaps/sources/30_kdp_title_cap_10_per_week.md",
+    "period": "2026-08-21 存本",
+    "kind": "民間轉錄官方平裝書提交說明，附原站與擷取日"
+  },
+  {
+    "id": "tech",
+    "title": "來稿引用 TechNews 報導",
+    "url": "https://technews.tw/2026/09/20/ai-disrupts-publishing-industry/",
+    "period": "2026-09-20",
+    "kind": "來稿引述，非限額政策正本"
+  },
+  {
+    "id": "ncl",
+    "title": "國家圖書館全國新書資訊網",
+    "url": "https://isbn.ncl.edu.tw/",
+    "period": "查核日 2026-12-16",
+    "kind": "官方書目統計入口，本次連線受限"
+  },
+  {
+    "id": "roft",
+    "title": "Dugan 等人｜人類能否找出機器從何處開始續寫？",
+    "kind": "AAAI 2023 論文作者的研究說明與書目",
+    "url": "https://github.com/liamdugan/human-detection/blob/d5123a72beb9020957c3319a0da46e4eb43014e4/README.md",
+    "period": "2023 年 6 月"
+  },
+  {
+    "id": "roftdefs",
+    "title": "RoFT｜最後一句人寫的句子、選項和實驗分組",
+    "kind": "研究團隊公開的資料字典",
+    "url": "https://github.com/liamdugan/human-detection/blob/d5123a72beb9020957c3319a0da46e4eb43014e4/data/README.md",
+    "period": "2023 年論文附檔"
+  },
+  {
+    "id": "roftdata",
+    "title": "RoFT｜短篇故事逐筆作答（下載原始 CSV）",
+    "kind": "研究團隊原始資料，本文自行篩選重算",
+    "url": "https://github.com/liamdugan/human-detection/blob/d5123a72beb9020957c3319a0da46e4eb43014e4/data/roft.csv",
+    "period": "2021/9/2–2022/6/20"
+  }
+]
