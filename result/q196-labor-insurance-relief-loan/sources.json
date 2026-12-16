@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cna",
+    "title": "中央社張雄風｜勞工紓困貸款 12/18 起開辦，每人最高可貸 10 萬元",
+    "url": "https://github.com/agora0/news/blob/f7d2fd5971b794e9f03c5fe1009568c2f1017341/_posts/_archive/2026-12-07-CNA-勞工紓困貸款12-18起開辦-每人最高可貸10萬元.html",
+    "period": "2026-12-07",
+    "kind": "記者引勞動部公告及勞保局說明；核對具名全文轉存"
+  },
+  {
+    "id": "law",
+    "title": "勞工保險條例第 29、67 條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/%E5%8B%9E%E5%B7%A5%E4%BF%9D%E9%9A%AA%E6%A2%9D%E4%BE%8B.json",
+    "period": "2026-01-21 修正版本",
+    "kind": "法規資料庫全文轉存"
+  },
+  {
+    "id": "ded",
+    "title": "勞工保險未繳還之保險給付及貸款本息扣減辦法第 3、5–9 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/N0050020.json",
+    "period": "2015-03-01 施行版本",
+    "kind": "法規資料庫全文轉存"
+  },
+  {
+    "id": "hist",
+    "title": "立法院公報｜委員發言與第六次續辦紓困貸款提案",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/raw/3680.md",
+    "period": "2008 年，回述 2003–2007 年",
+    "kind": "議事原文轉存；區分提案與執行"
+  },
+  {
+    "id": "audit",
+    "title": "自由時報引述審計部資料｜來稿所附連結",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/4812498",
+    "period": "截至 2023 年底，2024-09-27 報導",
+    "kind": "來稿轉述，審計原表及媒體原頁本次連線受限，未獨立核實"
+  },
+  {
+    "id": "bankbase",
+    "title": "中央社高華謙〈國銀8月放款增額3627億元 創史上同期第2高〉",
+    "kind": "轉述金管會統計，核對署名報導全文轉存",
+    "url": "https://github.com/agora0/news/blob/f7d2fd5971b794e9f03c5fe1009568c2f1017341/_posts/_archive/2026-10-08-CNA-國銀8月放款增額3627億元-創史上同期第2高.html",
+    "period": "2026-10-08 刊出，2026 年 8 月底餘額"
+  }
+]
