@@ -75,5 +75,47 @@
     "kind": "研究團隊原始資料，本文自行篩選重算",
     "url": "https://github.com/liamdugan/human-detection/blob/d5123a72beb9020957c3319a0da46e4eb43014e4/data/roft.csv",
     "period": "2021/9/2–2022/6/20"
+  },
+  {
+    "id": "stories",
+    "title": "Doshi 與 Hauser｜生成式 AI 與短篇故事創作、所有權評價（Science Advances）",
+    "url": "https://github.com/tegorman13/lit_git/blob/125512801f58f0288423c67632fe9cdb2c2003b9/llm_md/Doshi and Hauser - 2024 - Generative AI enhances individual creativity but reduces the collective diversity of novel content.md",
+    "period": "2024 年，研究方法、圖 1 與探索性結果",
+    "kind": "同儕審查論文全文轉存，核對研究順序、分母與分潤題目"
+  },
+  {
+    "id": "games",
+    "title": "Conlon 與 Schwardmann｜人與 AI 設計遊戲的實驗市場，圖 5 與方法附錄",
+    "url": "https://github.com/tobias-weiss-ai-xr/marketing-research/blob/1f7eeba9434253a6b27f20730e2010224f4e623b/knowledgebase/full_texts/consumer-behavior/creative-destruction-human-ai-competition-in-an-experimental-market.md",
+    "period": "2026 年 10 月預印本，2026-11-08 全文存本",
+    "kind": "研究人員預印本全文轉存，未確認經同儕審查；對象為美國線上樣本"
+  },
+  {
+    "id": "d2d",
+    "title": "Draft2Digital 幫助中心｜稿件內容、標價及電子書分潤",
+    "url": "https://github.com/jamalmazrui/AppHelpGuides/blob/e7f149e4f583603aa62fc8b9b377bdb1a6c3982e/Draft2Digital.htm",
+    "period": "2026-10-09 彙整",
+    "kind": "平台問答全文轉存；各店家、書種及實際合約可有差異"
+  },
+  {
+    "id": "vim",
+    "url": "https://github.com/ruslanosipov/ruslanosipov.github.io/blob/e6b0f061e3a66e3ad72891b390eef25b73c2b519/_posts/2021-04-07-how-much-does-writing-a-book-earn.markdown",
+    "title": "Ruslan Osipov｜《Mastering Vim》季度銷量、版稅與預付金",
+    "kind": "作者本人公布的表格及敘述，未取得出版社結算單",
+    "period": "2021-04-07 公開，2018 年第四季至 2020 年底"
+  },
+  {
+    "id": "vimarchive",
+    "url": "https://github.com/ruslanosipov/ruslanosipov.github.io/blob/85e120d9c78a0312db7282aa7786035cfc431dd3/_posts/2021-04-07-how-much-does-writing-a-book-earn.markdown",
+    "title": "《Mastering Vim》同篇文章早期存本",
+    "kind": "核對原作者版本紀錄，並非另一筆樣本",
+    "period": "同一份 2021 年文章的歷史版本"
+  },
+  {
+    "id": "ddia",
+    "url": "https://github.com/ept/blog/blob/9156f50b24aea85558d41f09e8eaf91071898010/src/_posts/2020-09-29-is-book-writing-worth-it.md",
+    "title": "Martin Kleppmann｜《Designing Data-Intensive Applications》銷量與作者收入",
+    "kind": "作者本人公開的合約比例及稅前收入分類，未經獨立審計",
+    "period": "2020-09-29 刊出，圖表截至 2020 年 7 月"
   }
 ]

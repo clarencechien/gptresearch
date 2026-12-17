@@ -8,7 +8,7 @@
   "answer": [
     "中央社轉述讀墨 2026 年度報告，當期新上架約 7.1 萬種，全站銷售額年增 34%。其中一家透過 AI 協助的出版社上架近 6,000 種，只能量到該社的上架量，無法當成全站主要由 AI 生成的書數。",
     "從用過標示到認得出機器寫的內容，還差一次測驗。我們重算一份英文短篇實驗，純人工段落有約七成作答被誤判為有機器續寫。這個數字不能直接套用在台灣讀者或整本電子書上。",
-    "誰賺得更多仍待對帳。全站銷售額上升可以和某一書類持平同時發生，也可能集中在舊書或少數暢銷書；目前缺按標示和作者分組的銷量、售價、促銷及分潤。"
+    "公開數字還無法判斷誠實標示會不會少賣，也無法確認作者分到更多錢。曾有作者公開季度明細，電子書少賣 14 本，版稅反而增加。短篇故事實驗則只問評閱者會怎麼分配假想利潤。讀墨仍缺同書、同價、不同標示下的實付交易與作者結算資料。"
   ],
   "answer_sources": [
     "moo",
@@ -16,7 +16,11 @@
     "quote",
     "roft",
     "roftdefs",
-    "roftdata"
+    "roftdata",
+    "stories",
+    "games",
+    "d2d",
+    "vim"
   ],
   "sources": [
     {
@@ -95,6 +99,48 @@
       "kind": "研究團隊原始資料，本文自行篩選重算",
       "url": "https://github.com/liamdugan/human-detection/blob/d5123a72beb9020957c3319a0da46e4eb43014e4/data/roft.csv",
       "period": "2021/9/2–2022/6/20"
+    },
+    {
+      "id": "stories",
+      "title": "Doshi 與 Hauser｜生成式 AI 與短篇故事創作、所有權評價（Science Advances）",
+      "url": "https://github.com/tegorman13/lit_git/blob/125512801f58f0288423c67632fe9cdb2c2003b9/llm_md/Doshi and Hauser - 2024 - Generative AI enhances individual creativity but reduces the collective diversity of novel content.md",
+      "period": "2024 年，研究方法、圖 1 與探索性結果",
+      "kind": "同儕審查論文全文轉存，核對研究順序、分母與分潤題目"
+    },
+    {
+      "id": "games",
+      "title": "Conlon 與 Schwardmann｜人與 AI 設計遊戲的實驗市場，圖 5 與方法附錄",
+      "url": "https://github.com/tobias-weiss-ai-xr/marketing-research/blob/1f7eeba9434253a6b27f20730e2010224f4e623b/knowledgebase/full_texts/consumer-behavior/creative-destruction-human-ai-competition-in-an-experimental-market.md",
+      "period": "2026 年 10 月預印本，2026-11-08 全文存本",
+      "kind": "研究人員預印本全文轉存，未確認經同儕審查；對象為美國線上樣本"
+    },
+    {
+      "id": "d2d",
+      "title": "Draft2Digital 幫助中心｜稿件內容、標價及電子書分潤",
+      "url": "https://github.com/jamalmazrui/AppHelpGuides/blob/e7f149e4f583603aa62fc8b9b377bdb1a6c3982e/Draft2Digital.htm",
+      "period": "2026-10-09 彙整",
+      "kind": "平台問答全文轉存；各店家、書種及實際合約可有差異"
+    },
+    {
+      "id": "vim",
+      "url": "https://github.com/ruslanosipov/ruslanosipov.github.io/blob/e6b0f061e3a66e3ad72891b390eef25b73c2b519/_posts/2021-04-07-how-much-does-writing-a-book-earn.markdown",
+      "title": "Ruslan Osipov｜《Mastering Vim》季度銷量、版稅與預付金",
+      "kind": "作者本人公布的表格及敘述，未取得出版社結算單",
+      "period": "2021-04-07 公開，2018 年第四季至 2020 年底"
+    },
+    {
+      "id": "vimarchive",
+      "url": "https://github.com/ruslanosipov/ruslanosipov.github.io/blob/85e120d9c78a0312db7282aa7786035cfc431dd3/_posts/2021-04-07-how-much-does-writing-a-book-earn.markdown",
+      "title": "《Mastering Vim》同篇文章早期存本",
+      "kind": "核對原作者版本紀錄，並非另一筆樣本",
+      "period": "同一份 2021 年文章的歷史版本"
+    },
+    {
+      "id": "ddia",
+      "url": "https://github.com/ept/blog/blob/9156f50b24aea85558d41f09e8eaf91071898010/src/_posts/2020-09-29-is-book-writing-worth-it.md",
+      "title": "Martin Kleppmann｜《Designing Data-Intensive Applications》銷量與作者收入",
+      "kind": "作者本人公開的合約比例及稅前收入分類，未經獨立審計",
+      "period": "2020-09-29 刊出，圖表截至 2020 年 7 月"
     }
   ],
   "cards": [
@@ -183,6 +229,59 @@
         "moo"
       ],
       "takeaway": "全站流水與出版社或作者結算之間，缺的是同書、同一期間的交易與分配。"
+    },
+    {
+      "heading": "讀者對短篇作者的評價會變，願意出多少錢要另外測",
+      "paragraphs": [
+        "Doshi 與 Hauser 在 2024 年讓寫作者隨機取得零、一或最多五個 AI 故事構想。600 名評閱者讀的是 293 篇故事，分析保留 3,519 次評閱。每人先評創意與情緒，再猜 AI 使用情形，最後才知道作者有沒有用 AI 構想，以及構想內容。",
+        "揭露後，評閱者分別評作者對作品的所有權主張及作品反映作者本人想法的程度。論文報告，獲得 AI 構想的作者，其綜合評價相對純人工組低至少 25%。這部分是探索性結果；沒有對同一作品隨機展示或隱藏標籤。評閱者只在作者使用了 AI 時才分配假想利潤，沒有付款買書，也沒有衡量版稅減少多少。",
+        "另一種設計有金錢後果。Conlon 與 Schwardmann 的 2026 年預印本研究遊戲，三個實驗有 296、180、549 名美國受試者，各研究的角色不同。人類設計者也使用 AI 程式工具，與由 AI 自行設計同一類遊戲比較。消費者試玩後，為至少一分鐘的進階版本開出最高價；若高於隨機抽出的價格，就從實驗獎金扣除該價格。",
+        "作者合併研究及設計者類型後，AI 設計相對人類設計的平均願付差，盲組為 6.8 美分，揭露組為 6.0 美分；兩組差異的統計檢定結果為 p＝0.79，證據不足以認定揭露改變了價差。這沒有證明標示效果恰為零；但在這個試玩後出價的環境，沒有看到揭露明顯消除 AI 設計的價格優勢。買繁中電子書前通常無法體驗全書，不能用這個結果填入讀墨銷量或作者收入。"
+      ],
+      "sources": [
+        "stories",
+        "games"
+      ],
+      "takeaway": "要核對誠實標示會不會少賣，需要同一作品、可比較的曝光及真正的交易；這兩篇研究只分別回答了其中一部分。"
+    },
+    {
+      "heading": "能不能上架與作者拿多少，是分開的規則",
+      "paragraphs": [
+        "2026 年 10 月 9 日彙整的 Draft2Digital 幫助中心說明，接受 AI 輔助稿件；完全由 AI 生成、又沒有經過人工大幅編輯的內容不予接受。AI 製作且作者缺乏專業資格的非虛構作品另受限制，平台可能要求專業證明。這是發行端的收件條件；這份說明沒有公布依 AI 類別拒稿的件數。",
+        "幫助中心也解釋典型電子書分潤。多數通路保留標價的 30%，Draft2Digital 再取通路匯回金額的 15%。自己算的。假設商品標價 100 個貨幣單位、無其他調整，通路留 30，發行服務取 70 × 15% ＝ 10.5，留下 59.5 給出版帳戶。平台概稱「約六成」，若出版帳戶屬出版社，作者個人的實收還要看出版契約。",
+        "上述模式說明同一筆銷售如何拆帳；對讀墨讀者而言，它無法直接回答台灣出版社分得多少，也沒有證據顯示符合 AI 標示的書適用不同分潤率。"
+      ],
+      "sources": [
+        "d2d",
+        "moo"
+      ],
+      "takeaway": "要從平台銷售成長推到作者收入，除了售價和銷量，還要知道通路、出版帳戶與作者各自的分配。"
+    },
+    {
+      "heading": "同一本電子書，賣得少的那季，作者反而分得多",
+      "paragraphs": [
+        "讀墨公布全站銷售額，作者要看的是自己的結算單。以軟體教學書《Mastering Vim》為例，作者 Ruslan Osipov 公開的合約按出版社淨收款分 16%。2019 年第二季，電子版賣了 71 本，作者分到 194.26 美元。第三季只賣 57 本，版稅卻增加到 207.68 美元。",
+        "自己算的。把每季電子版版稅除以冊數，每冊從約 2.74 美元變成 3.64 美元，足以抵銷少賣的 14 本。作者沒有逐筆公開折扣與通路，無法把差額歸給特定促銷。紙本與電子版的 2019 年四季金額加總為 1,432.66 美元，和作者寫的年額相符。",
+        "有版稅也不一定當季就收到現金。作者先領了 2,000 美元預付金，2018 年第四季紙本與電子書合計累積的 363.20 美元版稅先用來抵預付金，當季沒有另一張同額支票。",
+        "到了 2020 年，作者寫全年 1,533.38 美元，自己算的季度加總卻是 2,193.91 美元，差 660.53 美元。早期存本也有這個差距，沒有原始對帳單可以裁定哪個對。這裡只用能對上的 2019 年回答銷量和版稅能否反向。"
+      ],
+      "sources": [
+        "vim",
+        "vimarchive"
+      ],
+      "takeaway": "這是同一本書的歷史個案。冊數和版稅可以反向變動，不能據此估算 AI 標示對收入的影響。"
+    },
+    {
+      "heading": "另一位作者的電子版只賣紙本約一半，版稅卻略高",
+      "paragraphs": [
+        "《Designing Data-Intensive Applications》是一本介紹資料系統設計的書。作者 Martin Kleppmann 在 2020 年公布，紙本售出 68,763 本，版稅 161,549 美元，電子版售出 33,420 本，版稅 169,350 美元。這是零售商和出版社分帳後、作者繳稅前的金額。",
+        "他的合約按出版社收入計算，紙本分 10%，電子版分 25%。自己算的，每冊電子版平均約 5.07 美元，紙本約 2.35 美元。電子版還曾比紙本提早兩年半推出。這些差異都會影響收入，不能把差距全算在格式上。",
+        "逐項對帳也有缺口。紙本、電子版、線上取閱、翻譯及其他授權五項自己加總是 483,846 美元，文末列 477,916 美元。兩者差 5,930 美元，作者沒有調節表可供核對。所以下圖只比較能用冊數核算的兩個版本。"
+      ],
+      "sources": [
+        "ddia"
+      ],
+      "takeaway": "要判斷台灣作者有沒有因 AI 標示少賺，還得有同書、同通路、同價格的曝光與成交，並對上合約和實付版稅。"
     }
   ],
   "figures": [
@@ -369,6 +468,162 @@
           "source": "moo"
         }
       ]
+    },
+    {
+      "section": 5,
+      "title": "試玩後的願付差在盲組與揭露組都偏向 AI 設計",
+      "unit": "美分",
+      "note": "圖 5 彙總；各值為 AI 設計減人類設計的平均願付差，非全價。兩組差異檢定 p＝0.79。",
+      "rows": [
+        {
+          "label": "未揭露",
+          "value": 6.8,
+          "period": "2026 年遊戲預印本",
+          "source": "games"
+        },
+        {
+          "label": "已揭露",
+          "value": 6.0,
+          "period": "2026 年遊戲預印本",
+          "source": "games"
+        }
+      ]
+    },
+    {
+      "section": 5,
+      "title": "同一份短篇研究先評故事，揭露之後才問分配",
+      "unit": "實驗順序",
+      "note": "獲 AI 構想者的短篇才問假想利潤分配。",
+      "rows": [
+        {
+          "label": "第一步",
+          "value": "盲評創意與感受",
+          "period": "2024 年短篇研究",
+          "source": "stories"
+        },
+        {
+          "label": "第二步",
+          "value": "猜 AI 參與程度",
+          "period": "2024 年短篇研究",
+          "source": "stories"
+        },
+        {
+          "label": "第三步",
+          "value": "揭露後評所有權與假想利潤",
+          "period": "2024 年短篇研究",
+          "source": "stories"
+        }
+      ]
+    },
+    {
+      "section": 6,
+      "title": "以標價 100 試算，典型通路下出版帳戶約可分 59.5",
+      "unit": "每 100 個標價單位",
+      "note": "假設通路留標價 30%，發行服務取餘額 15%；只示意單一電子書通路，未代入讀墨或實際帳單。",
+      "rows": [
+        {
+          "label": "零售通路",
+          "value": 30,
+          "period": "2026-10 幫助中心存本",
+          "source": "d2d"
+        },
+        {
+          "label": "發行服務",
+          "value": 10.5,
+          "period": "2026-10 幫助中心存本",
+          "source": "d2d"
+        },
+        {
+          "label": "出版帳戶",
+          "value": 59.5,
+          "period": "2026-10 幫助中心存本",
+          "source": "d2d"
+        }
+      ]
+    },
+    {
+      "section": 7,
+      "title": "2019 年第三季電子書少賣 14 本",
+      "unit": "本",
+      "note": "同一英文書、同一作者。原作者的季度表，不含紙本和翻譯授權。",
+      "rows": [
+        {
+          "label": "第 1 季",
+          "value": 202,
+          "period": "2019 Q1",
+          "source": "vim"
+        },
+        {
+          "label": "第 2 季",
+          "value": 71,
+          "period": "2019 Q2",
+          "source": "vim"
+        },
+        {
+          "label": "第 3 季",
+          "value": 57,
+          "period": "2019 Q3",
+          "source": "vim"
+        },
+        {
+          "label": "第 4 季",
+          "value": 117,
+          "period": "2019 Q4",
+          "source": "vim"
+        }
+      ]
+    },
+    {
+      "section": 7,
+      "title": "同一季作者的電子版版稅反而增加 13.42 美元",
+      "unit": "美元",
+      "note": "同一英文書、同一作者。原作者的季度表，不含紙本和翻譯授權。",
+      "rows": [
+        {
+          "label": "第 1 季",
+          "value": 337.49,
+          "period": "2019 Q1",
+          "source": "vim"
+        },
+        {
+          "label": "第 2 季",
+          "value": 194.26,
+          "period": "2019 Q2",
+          "source": "vim"
+        },
+        {
+          "label": "第 3 季",
+          "value": 207.68,
+          "period": "2019 Q3",
+          "source": "vim"
+        },
+        {
+          "label": "第 4 季",
+          "value": 255.17,
+          "period": "2019 Q4",
+          "source": "vim"
+        }
+      ]
+    },
+    {
+      "section": 8,
+      "title": "這份合約下，電子書每冊平均版稅超過紙本兩倍",
+      "unit": "美元／冊",
+      "note": "自己算的。各版本稅前版稅除以該版本冊數，排除線上取閱、翻譯及其他授權。",
+      "rows": [
+        {
+          "label": "紙本",
+          "value": 2.35,
+          "period": "2020-09-29 作者累計披露",
+          "source": "ddia"
+        },
+        {
+          "label": "電子版",
+          "value": 5.07,
+          "period": "2020-09-29 作者累計披露",
+          "source": "ddia"
+        }
+      ]
     }
   ],
   "claims": [
@@ -397,6 +652,15 @@
         "cap",
         "tech"
       ]
+    },
+    {
+      "claim": "知道作品使用 AI，就一定會少付錢。",
+      "verdict": "無法一概而論",
+      "reason": "短篇評閱的所有權意見與假想分配沒有實際交易；試玩遊戲的願付差則未因揭露出現顯著變動。",
+      "sources": [
+        "stories",
+        "games"
+      ]
     }
   ],
   "sides": {
@@ -415,14 +679,20 @@
           "moo",
           "kdp"
         ]
+      },
+      {
+        "text": "有金錢後果的遊戲實驗並未發現揭露後的相對願付價差顯著改變，標籤本身不必然壓低成交。",
+        "sources": [
+          "games"
+        ]
       }
     ]
   },
   "gaps": [
     {
       "question": "台灣讀者能否辨識，誠實標示會不會少賣？",
-      "searched": "核報導全文、外國盲測資料欄位、Amazon 兩份政策摘錄；讀墨原站與 OSF 直接下載受限。另重算英文短篇續寫測驗，未涉及實際付費。",
-      "answer": "待平台分標籤數、漏報抽查、同書標示曝光及實付轉換、作者實收；海外詩歌盲測無法代替。",
+      "searched": "核報導全文、外國盲測資料欄位、Amazon 兩份政策摘錄；讀墨原站與 OSF 直接下載受限。另重算英文短篇續寫測驗，未涉及實際付費。 另查短篇假想利潤、遊戲實驗扣款與 Draft2Digital 上架／分潤原文存本。另查兩位作者公開帳目，只有歷史分潤，缺 AI 標示對照。",
+      "answer": "待取得按書與標示分組的曝光、購買、退款、實收版稅及漏報抽查資料。從現有結果無法判斷標示造成的銷售差額。",
       "sources": [
         "moo",
         "study",
@@ -430,7 +700,12 @@
         "kdp",
         "roft",
         "roftdefs",
-        "roftdata"
+        "roftdata",
+        "stories",
+        "games",
+        "d2d",
+        "vim",
+        "ddia"
       ]
     },
     {
@@ -651,6 +926,518 @@
       "period": "2021/9/2–2022/6/20",
       "source": "roftdata",
       "note": "自己算的。納入 6 筆相互矛盾的紀錄，依生成內文欄位是否空白重新分類。"
+    },
+    {
+      "label": "保留評閱",
+      "value": 3519,
+      "unit": "次",
+      "period": "2024 年短篇研究",
+      "source": "stories",
+      "note": "600 位評閱者對 293 篇故事；每人可能有多筆回答。"
+    },
+    {
+      "label": "評閱者",
+      "value": 600,
+      "unit": "人",
+      "period": "2024 年短篇研究",
+      "source": "stories",
+      "note": "每人隨機分派六篇，分析排除部分評閱。"
+    },
+    {
+      "label": "研究故事",
+      "value": 293,
+      "unit": "篇",
+      "period": "2024 年短篇研究",
+      "source": "stories",
+      "note": "由不同隨機條件下的寫作者完成。"
+    },
+    {
+      "label": "作者所有權評價相對降幅",
+      "value": "至少 25",
+      "unit": "%",
+      "period": "2024 年短篇研究",
+      "source": "stories",
+      "note": "探索性綜合指標，不代表實際銷售或收入。"
+    },
+    {
+      "label": "盲組與揭露組願付差是否相異",
+      "value": 0.79,
+      "unit": "p 值",
+      "period": "2026 年遊戲預印本",
+      "source": "games",
+      "note": "合併各研究與設計者類型。"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 10,
+      "unit": "本",
+      "period": "2018 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 55.5,
+      "unit": "美元",
+      "period": "2018 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 274,
+      "unit": "本",
+      "period": "2018 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 307.7,
+      "unit": "美元",
+      "period": "2018 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 29,
+      "unit": "本",
+      "period": "2019 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 141.89,
+      "unit": "美元",
+      "period": "2019 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 202,
+      "unit": "本",
+      "period": "2019 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 337.49,
+      "unit": "美元",
+      "period": "2019 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 15,
+      "unit": "本",
+      "period": "2019 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 77.53,
+      "unit": "美元",
+      "period": "2019 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 71,
+      "unit": "本",
+      "period": "2019 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 194.26,
+      "unit": "美元",
+      "period": "2019 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 19,
+      "unit": "本",
+      "period": "2019 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 100.09,
+      "unit": "美元",
+      "period": "2019 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 57,
+      "unit": "本",
+      "period": "2019 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 207.68,
+      "unit": "美元",
+      "period": "2019 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 23,
+      "unit": "本",
+      "period": "2019 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 118.55,
+      "unit": "美元",
+      "period": "2019 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 117,
+      "unit": "本",
+      "period": "2019 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 255.17,
+      "unit": "美元",
+      "period": "2019 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 26,
+      "unit": "本",
+      "period": "2020 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 131.61,
+      "unit": "美元",
+      "period": "2020 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 112,
+      "unit": "本",
+      "period": "2020 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 414.12,
+      "unit": "美元",
+      "period": "2020 Q1",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 22,
+      "unit": "本",
+      "period": "2020 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 106.67,
+      "unit": "美元",
+      "period": "2020 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 77,
+      "unit": "本",
+      "period": "2020 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 379.61,
+      "unit": "美元",
+      "period": "2020 Q2",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 26,
+      "unit": "本",
+      "period": "2020 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 141.17,
+      "unit": "美元",
+      "period": "2020 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 74,
+      "unit": "本",
+      "period": "2020 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 325.97,
+      "unit": "美元",
+      "period": "2020 Q3",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本銷量",
+      "value": 45,
+      "unit": "本",
+      "period": "2020 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜紙本版稅",
+      "value": 236.69,
+      "unit": "美元",
+      "period": "2020 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版銷量",
+      "value": 166,
+      "unit": "本",
+      "period": "2020 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜電子版版稅",
+      "value": 458.07,
+      "unit": "美元",
+      "period": "2020 Q4",
+      "note": "原作者逐季表列。2020 年合計與作者正文不符。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜預付金",
+      "value": 2000,
+      "unit": "美元",
+      "period": "出版前",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜首季版稅抵預付",
+      "value": 363.2,
+      "unit": "美元",
+      "period": "2018 Q4",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜作者年額與重算一致",
+      "value": 1432.66,
+      "unit": "美元",
+      "period": "2019",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜作者年額",
+      "value": 1533.38,
+      "unit": "美元",
+      "period": "2020",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜自己算的季表加總",
+      "value": 2193.91,
+      "unit": "美元",
+      "period": "2020",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜自己算的差額",
+      "value": 660.53,
+      "unit": "美元",
+      "period": "2020",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜作者正文售書合計",
+      "value": 3329.24,
+      "unit": "美元",
+      "period": "2018 Q4 至 2020 Q4",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Mastering Vim｜自己算的九季售書合計",
+      "value": 3989.77,
+      "unit": "美元",
+      "period": "2018 Q4 至 2020 Q4",
+      "note": "紙本和電子版，未把翻譯與訂閱收入併入。",
+      "source": "vim"
+    },
+    {
+      "label": "Kleppmann｜紙本冊數",
+      "value": 68763,
+      "unit": "本",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜電子版冊數",
+      "value": 33420,
+      "unit": "本",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜翻譯版冊數",
+      "value": 5896,
+      "unit": "本",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜作者列總冊數",
+      "value": 108079,
+      "unit": "本",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜紙本分成",
+      "value": 10,
+      "unit": "%",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜電子版分成",
+      "value": 25,
+      "unit": "%",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜翻譯分成",
+      "value": 5,
+      "unit": "%",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜紙本版稅",
+      "value": 161549,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜電子版版稅",
+      "value": 169350,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜線上取閱版稅",
+      "value": 110069,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜翻譯版稅",
+      "value": 8278,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜其他授權與贊助",
+      "value": 34600,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜作者列合計",
+      "value": 477916,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜自己算的五項加總",
+      "value": 483846,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
+    },
+    {
+      "label": "Kleppmann｜自己算的差額",
+      "value": 5930,
+      "unit": "美元",
+      "period": "2020-09-29 作者累計披露",
+      "note": "作者稅前資料。分成的分母為出版社收入。合計有待核對。",
+      "source": "ddia"
     }
   ],
   "rounds": [
@@ -693,10 +1480,52 @@
         "roftdata"
       ],
       "changed": true
+    },
+    {
+      "question": "看過 AI 揭露之後，短篇讀者評的究竟是作品、作者或金錢？",
+      "finding": "600 人對 293 篇的 3,519 次評閱，先評作品再揭露。所有權與分配屬探索性評價，無購買，亦未隨機展示同書標籤。",
+      "checked": [
+        "stories"
+      ],
+      "changed": true
+    },
+    {
+      "question": "願付價如會從獎金扣款，揭露還會壓低價格嗎？",
+      "finding": "另一個遊戲實驗中，AI 設計相對人類設計的願付差在盲、揭露組分別為 6.8、6.0 美分，差異檢定 p＝0.79。不可直接套用電子書。",
+      "checked": [
+        "games"
+      ],
+      "changed": true
+    },
+    {
+      "question": "另一個發行平台如何區分收稿流程與實收？",
+      "finding": "Draft2Digital 幫助中心分別說明內容資格及以通路淨額作分母的服務費，典型示例每 100 標價單位到出版帳戶約 59.5，缺按標示的實際銷量。",
+      "checked": [
+        "d2d",
+        "moo"
+      ],
+      "changed": true
+    },
+    {
+      "question": "拿作者自己的結算數字對帳，銷量與版稅一定同方向嗎？",
+      "finding": "2019 年第二季至第三季，Mastering Vim 電子版由 71 降至 57 本，版稅由 194.26 升到 207.68 美元。2019 全年核算吻合，2020 季表和年度敘述相差 660.53 美元，兩版均保留。",
+      "checked": [
+        "vim",
+        "vimarchive"
+      ],
+      "changed": true
+    },
+    {
+      "question": "換一份出版合約，賣得多的版本會帶來更多版稅嗎？",
+      "finding": "Kleppmann 公開的紙本分成 10%、電子版 25%。電子書冊數較少，版稅反而多 7,801 美元。作者總額與各項相差 5,930 美元，無法調節。兩例都不能估出揭露效果。",
+      "checked": [
+        "ddia"
+      ],
+      "changed": false
     }
   ],
-  "elapsed_seconds": 340,
-  "as_of": "2026-12-16",
-  "timing_note": "本次從讀稿、查證到發布前複核共 340 秒。",
+  "elapsed_seconds": 677,
+  "as_of": "2026-12-17",
+  "timing_note": "首批 340 秒。本批含交叉比對 337 秒，累計 677 秒。",
   "status": "evidence_limited"
 }
