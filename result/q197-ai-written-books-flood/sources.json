@@ -117,5 +117,47 @@
     "title": "Martin Kleppmann｜《Designing Data-Intensive Applications》銷量與作者收入",
     "kind": "作者本人公開的合約比例及稅前收入分類，未經獨立審計",
     "period": "2020-09-29 刊出，圖表截至 2020 年 7 月"
+  },
+  {
+    "id": "timebook",
+    "title": "《時代》Nik Popli 訪問《Alice and Sparkle》作者｜含原文網址的逐段存本",
+    "url": "https://github.com/abhinawtiwari/dissertation-public-resources/blob/98d62c97da292cb59ad37372a714af5a4d09a4cd/scraped-incidents/midjourney-image-generator.txt",
+    "period": "2022 年 12 月，從 12 月 4 日上架至採訪時",
+    "kind": "具名當事人採訪報導，存本以 TIME 原網址分段；未附通路結算單"
+  },
+  {
+    "id": "buzzbook",
+    "title": "BuzzFeed News 訪問 Ammaar Reshi｜付費與贈送本數",
+    "url": "https://www.buzzfeednews.com/article/chrisstokelwalker/tech-worker-ai-childrens-book-angers-illustrators",
+    "period": "2022 年 12 月採訪",
+    "kind": "原文網址；核對上列同一公開存檔內第二家媒體的具名訪談，仍為同一作者自述"
+  },
+  {
+    "id": "rebook",
+    "title": "路透社｜ChatGPT launches boom in AI-written e-books on Amazon，具名作者訪談",
+    "url": "https://github.com/ell0ry/ai_ethics/blob/4df8a58ad93eb2bcf0988d837d4df110f85adc82/new_data/AI Ethics News Articles (ChatGPT-related) - Reuters.csv_targets.yml",
+    "period": "2023 年 2 月採訪，兩書分別在 2023 年 1 月、2022 年 12 月上架",
+    "kind": "路透原報導全文的公開轉存，含受訪者原話、書名與售價，未附帳戶匯款或單品結算明細"
+  },
+  {
+    "id": "bkstudy",
+    "url": "https://github.com/tobias-weiss-ai-xr/marketing-research/blob/1f7eeba9434253a6b27f20730e2010224f4e623b/knowledgebase/full_texts/digital-marketing/generative-ai-floods-and-dilutes-the-market-for-books.md",
+    "title": "Chakrabarty 等人｜生成式 AI 與 Amazon 類型小說市場",
+    "period": "2026 年 7 月預印本，11 月全文轉存",
+    "kind": "研究論文全文轉存，核對摘要與第 4 節方法。未確認同儕審查。"
+  },
+  {
+    "id": "bksup",
+    "url": "https://github.com/tuhinjubcse/tuhinjubcse.github.io/blob/52629c110c1dfec849758ac08e58b71131278fc3/Supplementary.pdf",
+    "title": "研究團隊公開附錄｜表 1、8、10、13 與第 S3.5 節",
+    "period": "2023/1/1 至 2026/3/31 發行，觀察至 2026/6/29",
+    "kind": "作者原始附錄，固定版本。銷售額為估計值，無法區分訂閱及單次購買。"
+  },
+  {
+    "id": "bkraw",
+    "url": "https://github.com/tuhinjubcse/BookSlop/blob/4c21b518b6755e73855a47143621a719c5556b23/all_books_14419_anonymized_clean.json",
+    "title": "BookSlop｜研究團隊匿名逐書資料，14,419 筆",
+    "period": "2023/1/1 至 2026/3/31 發行，觀察至 2026/6/29",
+    "kind": "作者公開的 JSON。本文按偵測分數重新分組，未取得逐日銷售表。"
   }
 ]
