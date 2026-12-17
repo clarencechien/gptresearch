@@ -89,5 +89,47 @@
     "period": "2012-12-17",
     "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/2/SWE/32.txt#L1931",
     "kind": "立法院公報轉存，以主管同一段答詢的三個金額重算"
+  },
+  {
+    "id": "jan1",
+    "title": "經濟日報｜115 年度勞保紓困貸款截止前的申請進度",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-udn/2026-01-01%23udn.json",
+    "period": "2026-01-01",
+    "kind": "新聞標題、時間及原報導網址的公開存本，未讀到內文"
+  },
+  {
+    "id": "jan5",
+    "title": "經濟日報｜年關救星勞保紓困貸款申請金額達 128 億元，已核准 97 億元",
+    "url": "https://github.com/CountChu/InvDatabase-0-raw-news/blob/ad33129b3ea0f2f50f6e7d71d56a9819cbeac7f7/news-udn/2026-01-05%23udn.json",
+    "period": "2026-01-05",
+    "kind": "具名媒體標題與原文網址存本；原站連線受限，缺統計表及確切結算時點"
+  },
+  {
+    "id": "audarc",
+    "title": "審計部中央政府決算審核報告歷史檔案目錄",
+    "url": "https://github.com/kiang/www.audit.gov.tw/blob/202df82b3c5fcefacbb616a548d8a543d6c32059/budget_audit_reports.csv",
+    "period": "收錄部分早期年度，含 102 年度",
+    "kind": "按官方 PDF 檔名及原站網址對應的民間存庫"
+  },
+  {
+    "id": "aud102",
+    "title": "審計部｜102 年度中央政府總決算審核報告附冊（非營業部分）",
+    "url": "https://github.com/kiang/www.audit.gov.tw/blob/202df82b3c5fcefacbb616a548d8a543d6c32059/budget_audit_reports/2e6d3ce8bfc3908d17b74ab5aa8b11dd.pdf",
+    "period": "2013 年度",
+    "kind": "官方原報告 PDF 公開轉存，僅用於核對基金與統計項目"
+  },
+  {
+    "id": "offset",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高行政法院/2009/98年度判字第228號判決.md",
+    "title": "最高行政法院 98 年度判字第 228 號判決｜事實概要與原審認定",
+    "period": "2005-02-04 給付核定，2009-03-12 判決",
+    "kind": "司法院裁判全文轉存，核對案號與事實欄。司法院原站本次連線受限。"
+  },
+  {
+    "id": "notice",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高行政法院/2021/110年度抗字第152號裁定.md",
+    "title": "最高行政法院 110 年度抗字第 152 號裁定｜訴訟救助檢附文件",
+    "period": "2021-07-22 裁定",
+    "kind": "司法院裁判全文轉存，核對案號與事實欄。司法院原站本次連線受限。"
   }
 ]
