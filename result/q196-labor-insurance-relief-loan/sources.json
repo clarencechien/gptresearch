@@ -40,5 +40,54 @@
     "kind": "轉述金管會統計，核對署名報導全文轉存",
     "url": "https://github.com/agora0/news/blob/f7d2fd5971b794e9f03c5fe1009568c2f1017341/_posts/_archive/2026-10-08-CNA-國銀8月放款增額3627億元-創史上同期第2高.html",
     "period": "2026-10-08 刊出，2026 年 8 月底餘額"
+  },
+  {
+    "id": "oral",
+    "title": "立法院社會福利及衛生環境委員會第 36 次全體委員會議｜勞保局羅五湖答詢",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/2/SWE/36.md",
+    "period": "2013-01-02",
+    "kind": "立法院公報原文轉存，勞保局總經理當場口頭說明"
+  },
+  {
+    "id": "paid",
+    "title": "114 年度勞保紓困貸款撥付進度｜引土地銀行統計之報導全文",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-01-24.csv",
+    "period": "2025-01-24",
+    "kind": "財經新聞全文轉存，土銀公告原站本次連線受限"
+  },
+  {
+    "id": "index",
+    "title": "政府開放資料歷史目錄｜勞保局貸款年資、年齡、撥款與重複核貸五張表",
+    "url": "https://github.com/OpenData-TW/data.gov.tw/blob/d6610be2c2209a6c76d191efb2f30fd223323200/Stats/資料清單/2020-09-25_497_行政院+勞動部.csv",
+    "period": "2020-09-25 目錄",
+    "kind": "政府資料集清單及欄位轉存，未取得資料列"
+  },
+  {
+    "id": "later",
+    "title": "勞保局資料集清單｜核貸次數、年齡、年資、撥款人次與金額",
+    "url": "https://github.com/ncchen99/Taipei-Open-Data/blob/2409f1e3939c320b8943c1de92af43a6a467d066/topics_gov_export/求職及就業.md",
+    "period": "2026-05-02 目錄，詮釋資料更新於 2025-06-17",
+    "kind": "開放資料目錄轉存，供核對提供機關與資料集名稱"
+  },
+  {
+    "id": "debate15",
+    "title": "立法院第 8 屆第 7 會期第 5 次會議議事錄｜葉津鈴等提議調降逾期利率",
+    "period": "2015 年 3 月 20、24 日",
+    "url": "https://github.com/thewayiam/twly_fileHandler/blob/b5757657621710cc7293f3825202e4c0a0f3051d/vote/meeting_minutes/第08屆第07會期第05次會議.txt",
+    "kind": "立法院議事錄轉存，核對臨時提案及決議"
+  },
+  {
+    "id": "art9",
+    "title": "勞工保險未繳還之保險給付及貸款本息扣減辦法第 9 條",
+    "url": "https://github.com/lexifina/taiwan-law/blob/f1531b7b141bc705707d91db0887ee18920391ab/regulation/2003/N0050020/article/9.md",
+    "period": "2014 年 3 月 12 日修正第 9 條，2026 年 12 月 17 日查核",
+    "kind": "法條逐條轉存，與全篇及沿革交叉核對"
+  },
+  {
+    "id": "oral32",
+    "title": "立法院社會福利及衛生環境委員會第 32 次全體委員會議｜勞保局羅五湖回覆陳歐珀",
+    "period": "2012-12-17",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/2/SWE/32.txt#L1931",
+    "kind": "立法院公報轉存，以主管同一段答詢的三個金額重算"
   }
 ]
