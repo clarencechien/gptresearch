@@ -89,5 +89,19 @@
     "title": "經濟部｜113 年度全國電力資源供需報告，第 2、15 頁",
     "period": "2024 年實績及後續規劃",
     "kind": "經濟部原始 PDF 轉存，圖 2-1 與「供氣安全」段落"
+  },
+  {
+    "id": "stock25",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-06-23.csv",
+    "title": "2025年6月23日新聞存檔｜中油回應油氣供應",
+    "kind": "媒體轉述中油說法",
+    "period": "2025-06-23"
+  },
+  {
+    "id": "stock26",
+    "url": "https://github.com/agora0/2604/blob/79c036a4ff477d5db3acec2f59385a676ea3c826/_posts/2026-04-04-CNA-中東戰爭衝擊供應-經長-天然氣源分散至美澳強化韌性.html",
+    "title": "中央社呂晏慈｜經濟部記者會及中油供應說明",
+    "kind": "署名記者現場轉述",
+    "period": "2026-04-04"
   }
 ]
