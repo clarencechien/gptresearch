@@ -1,0 +1,885 @@
+{
+  "title": "台灣天然氣能撐 8 天還是 81 天？先看哪些用電得停下來",
+  "thesis": "天然氣庫存不能直接換算成住家停電日。要撐到 81 天，來稿所引的模型先假設用電砍半，還換了發電組合。",
+  "lead": "2025 年台灣每發 100 度電，約有 48 度靠燃氣。假設明天起沒有新船送氣，光知道儲槽能裝幾天的量，仍不知道晚餐時家裡能不能開電鍋。",
+  "lead_sources": [
+    "gen",
+    "ng"
+  ],
+  "answer": [
+    "目前查不到一個可信的全台停電倒數。中油預算的 8 天說法缺原表，無從核實是哪一天、哪一種庫存。民間整理的 11 天與 14 天分別對應不同年份的安全存量門檻。",
+    "來稿所引的 81 天是 2035 年夏季發電用氣模擬，前提包括用電減半。按同一份轉述，拿掉緊急節電，該方案只剩 20 天。兩者都沒有保證住家能照常用電。",
+    "在一般缺電程序中，先採契約減量等措施，仍不足才逐步限制工業用電。一般用戶也可能輪流停電。突發事故則可能來不及預告。"
+  ],
+  "answer_sources": [
+    "in",
+    "rule",
+    "elec",
+    "focus",
+    "ng",
+    "en",
+    "gen"
+  ],
+  "sections": [
+    {
+      "heading": "容量、存量與供電天數各回答不同問題",
+      "paragraphs": [
+        "民間能源模型整理的2025至2026年安全存量要求為11天，儲槽容積要求則是20天；同一座儲槽有空位時，可儲容量就會高於實際庫存。這兩個門檻都不能直接換算為住家可正常用電的日數。",
+        "《天然氣事業法》第 31 條要求生產或進口事業儲存用戶所需供應量，另自備一定天數的儲槽容量，由中央主管機關定之。《能源管理法》第 7 條則把設置儲存設備與儲存安全存量分列。兩條母法都沒有直接寫出上述天數。",
+        "民間整理將 2027 年起的安全存量列為 14 天，容積列為 24 天。這是兩個要求，不能相加。來稿另列審計估計的 2025 至 2027 年約 10.6、9.8、11.4 天，尚待核對原始報告的計算日期與需求假設，不能據此判定違規。"
+      ],
+      "sources": [
+        "rule",
+        "ng",
+        "en",
+        "in"
+      ],
+      "takeaway": "比較天數，先問分子是可用存量還是容積，以及分母用了哪一段期間的需求。"
+    },
+    {
+      "heading": "81天有兩個會改變結果的前提",
+      "paragraphs": [
+        "來稿轉述的2035年夏季情境，以再生能源占59%、緊急用電減半為前提，只計算發電用氣。若其他部門持續用氣，需另列其用量；若要判斷家中有電，還須檢查電力供需是否逐時相符。未取得研究者原表，不能當作實績。",
+        "直覺上，用電砍半，氣就能撐兩倍久。那要假設每天燒掉的氣也等比例減半。若部分用電先由其他能源供應，留給燃氣補足的缺口可能縮得更多。這是推論，還要看逐時發電與用電曲線。",
+        "來稿轉述研究員呂采穎的質疑，核能情境的設定可能較不利。缺少各方案裝置容量、可用率及調度假設，不能靠 29 天和 31 天的差距判斷重啟核電會縮短供電時間。模型也沒有驗證電網穩定性。"
+      ],
+      "sources": [
+        "in",
+        "rule",
+        "focus"
+      ],
+      "takeaway": "8天的預算說法及81天的模型估計均待原件；時間、涵蓋用途和用量假設必須逐一核對。"
+    },
+    {
+      "heading": "台灣既有限電辦法先採契約減量，再依缺口累進",
+      "paragraphs": [
+        "依2006年公布版本第5條，契約臨時減量及其他緊急措施仍不足才限電。先由大型工業用戶降低用電，缺電擴大才進入一般用戶分區輪停；第8條另列突發事故無法通知的例外。",
+        "第 5 條第一階段列契約容量五千瓩以上的工業用戶限電 5%，後續依缺口擴大。一般用戶進入分區輪停時，每輪五十分鐘，重要用戶有例外。這是每輪的長度，無法推算一天會輪到幾次。"
+      ],
+      "sources": [
+        "elec"
+      ],
+      "takeaway": "法規說明規劃性限電如何分擔；突發事故的停電時間仍取決於當時狀況。"
+    },
+    {
+      "heading": "台灣燃氣發電占比十年間從約三成升到接近一半",
+      "paragraphs": [
+        "自己算的，能源署全國發電量表列 2025 年燃氣發電約 1,382 億度，除以全國約 2,897 億度，占 47.7%。國際資料庫 Our World in Data 同年列 48.774%，兩套資料的發電量與總量都有差異。以下採國內全國口徑，確切版本差異仍待對照。",
+        "中央社轉述經濟部指出，燃氣機組調度有彈性，有助配合再生能源。這回答了平時為何用氣。若沒有進口燃料，能否維持一樣的發電量，還取決於庫存和其他電源。"
+      ],
+      "sources": [
+        "gen",
+        "min",
+        "global"
+      ],
+      "takeaway": "接近一半是全年電量占比，無法據此斷定缺氣就會減掉一半供電。"
+    },
+    {
+      "heading": "工廠和住家也直接用氣，不能把整座儲槽都算給發電廠",
+      "paragraphs": [
+        "按能源平衡表的熱值換算，2025 年天然氣進口量占進口加自產約 99.8%（自己算的，未調整存貨變動）。同一張表的工業及住宅部門都有直接用氣。這些用量與電廠發電投入分開列。",
+        "若要估算全體用戶可用多久，得先取得同一時點能動用的天然氣總量，再除以各部門每天合計耗氣量。若只談發電，要先說清楚實際分給電廠的量。"
+      ],
+      "sources": [
+        "balance"
+      ],
+      "takeaway": "先確認哪些用戶還在用氣，才知道一整天要從庫存扣掉多少。"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "兩階段安全存量門檻",
+      "unit": "天",
+      "note": "民間整理之規定值，尚待公告原件。",
+      "rows": [
+        {
+          "label": "2025起",
+          "value": 11,
+          "period": "分階段",
+          "source": "rule"
+        },
+        {
+          "label": "2027起",
+          "value": 14,
+          "period": "分階段",
+          "source": "rule"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "儲槽可容納的規定天數",
+      "unit": "天",
+      "note": "容積門檻；不代表槽內存量。",
+      "rows": [
+        {
+          "label": "2022–24",
+          "value": 16,
+          "period": "分階段",
+          "source": "rule"
+        },
+        {
+          "label": "2025–26",
+          "value": 20,
+          "period": "分階段",
+          "source": "rule"
+        },
+        {
+          "label": "2027起",
+          "value": 24,
+          "period": "分階段",
+          "source": "rule"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "81天所依據的計算範圍",
+      "unit": "假設",
+      "note": "依來稿列出待核條件。",
+      "rows": [
+        {
+          "label": "需求",
+          "value": "緊急用電減半",
+          "period": "2035情境",
+          "source": "in"
+        },
+        {
+          "label": "用途",
+          "value": "僅發電用氣",
+          "period": "2035情境",
+          "source": "in"
+        },
+        {
+          "label": "供給",
+          "value": "再生能源占59%",
+          "period": "2035情境",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "三種數字應回查哪份文件？",
+      "unit": "文件",
+      "note": "三者口徑各異。",
+      "rows": [
+        {
+          "label": "8天",
+          "value": "中油預算報告",
+          "period": "來稿",
+          "source": "in"
+        },
+        {
+          "label": "81天",
+          "value": "TCAN方法附錄",
+          "period": "來稿",
+          "source": "in"
+        },
+        {
+          "label": "達標預估",
+          "value": "審計部報告",
+          "period": "來稿",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "用電不足的處置順序",
+      "unit": "程序",
+      "note": "依第5條整理。",
+      "rows": [
+        {
+          "label": "先行措施",
+          "value": "契約減量",
+          "period": "2006版本",
+          "source": "elec"
+        },
+        {
+          "label": "累進限制",
+          "value": "工業用戶降載",
+          "period": "2006版本",
+          "source": "elec"
+        },
+        {
+          "label": "一般用戶",
+          "value": "分區輪停",
+          "period": "2006版本",
+          "source": "elec"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "預告停電如何通知？",
+      "unit": "方式",
+      "note": "第8條；突發事故可能無法預告。",
+      "rows": [
+        {
+          "label": "千瓩以上工業戶",
+          "value": "前一日個別通知",
+          "period": "2006版本",
+          "source": "elec"
+        },
+        {
+          "label": "一般用戶",
+          "value": "前一日媒體發布",
+          "period": "2006版本",
+          "source": "elec"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "不採緊急節電，三種方案都不超過二十天",
+      "unit": "發電用氣可用天數",
+      "note": "來稿轉述，待 TCAN 原表。依序比較政府規劃、再生能源占 59% 與核三重啟。",
+      "rows": [
+        {
+          "label": "政府規劃",
+          "value": 13,
+          "period": "2035 夏季情境",
+          "source": "in"
+        },
+        {
+          "label": "高再生能源",
+          "value": 20,
+          "period": "2035 夏季情境",
+          "source": "in"
+        },
+        {
+          "label": "核三重啟",
+          "value": 13,
+          "period": "2035 夏季情境",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "用電減半後，高再生能源情境才出現八十一天",
+      "unit": "發電用氣可用天數",
+      "note": "來稿轉述，待 TCAN 原表。依序比較政府規劃、再生能源占 59% 與核三重啟。",
+      "rows": [
+        {
+          "label": "政府規劃",
+          "value": 31,
+          "period": "2035 夏季情境",
+          "source": "in"
+        },
+        {
+          "label": "高再生能源",
+          "value": 81,
+          "period": "2035 夏季情境",
+          "source": "in"
+        },
+        {
+          "label": "核三重啟",
+          "value": 29,
+          "period": "2035 夏季情境",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "2025 年燃氣發電占比升到 47.69%",
+      "unit": "%",
+      "note": "自己算的，全國燃氣發電量除以同年全國總發電量。",
+      "rows": [
+        {
+          "label": "2016",
+          "value": 31.54,
+          "period": "2016",
+          "source": "gen"
+        },
+        {
+          "label": "2017",
+          "value": 33.84,
+          "period": "2017",
+          "source": "gen"
+        },
+        {
+          "label": "2018",
+          "value": 33.54,
+          "period": "2018",
+          "source": "gen"
+        },
+        {
+          "label": "2019",
+          "value": 33.25,
+          "period": "2019",
+          "source": "gen"
+        },
+        {
+          "label": "2020",
+          "value": 35.65,
+          "period": "2020",
+          "source": "gen"
+        },
+        {
+          "label": "2021",
+          "value": 37.18,
+          "period": "2021",
+          "source": "gen"
+        },
+        {
+          "label": "2022",
+          "value": 38.84,
+          "period": "2022",
+          "source": "gen"
+        },
+        {
+          "label": "2023",
+          "value": 39.46,
+          "period": "2023",
+          "source": "gen"
+        },
+        {
+          "label": "2024",
+          "value": 42.33,
+          "period": "2024",
+          "source": "gen"
+        },
+        {
+          "label": "2025",
+          "value": 47.69,
+          "period": "2025",
+          "source": "gen"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "公用發電廠用氣最多，工業與住家也有需求",
+      "unit": "萬公噸油當量",
+      "note": "用相同熱值單位比較。僅列三類，未涵蓋所有用途。",
+      "rows": [
+        {
+          "label": "公用發電廠",
+          "value": 2132.18,
+          "period": "2025",
+          "source": "balance"
+        },
+        {
+          "label": "工業直接用氣",
+          "value": 358.1,
+          "period": "2025",
+          "source": "balance"
+        },
+        {
+          "label": "住宅直接用氣",
+          "value": 70.86,
+          "period": "2025",
+          "source": "balance"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "value": "47.7%",
+      "label": "全國燃氣發電占比，自己算的",
+      "period": "2025 年",
+      "source": "gen"
+    },
+    {
+      "value": "24天",
+      "label": "儲槽容積門檻（轉述）",
+      "period": "2027起",
+      "source": "rule"
+    },
+    {
+      "value": "50分鐘",
+      "label": "一般用戶每輪限電",
+      "period": "2006版本第5條",
+      "source": "elec"
+    }
+  ],
+  "sources": [
+    {
+      "id": "in",
+      "title": "原始來稿：待核主張",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q209-taiwan-blockade-gas-days.md",
+      "kind": "來稿",
+      "period": "2026-12-18"
+    },
+    {
+      "id": "rule",
+      "title": "能源模型規範時程整理",
+      "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/viewer/export_grid_data.py",
+      "kind": "民間模型作者轉述",
+      "period": "2026-12-18查閱"
+    },
+    {
+      "id": "elec",
+      "title": "電源不足時期限制用電辦法",
+      "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0130017.json",
+      "kind": "法規全文公開轉存",
+      "period": "2006-12-29版本"
+    },
+    {
+      "id": "ng",
+      "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0130045.json",
+      "title": "天然氣事業法第 31 條",
+      "period": "2026-01-05 版本",
+      "kind": "全國法規資料庫文字轉存"
+    },
+    {
+      "id": "en",
+      "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0130002.json",
+      "title": "能源管理法第 7、19 條",
+      "period": "2026-09-23 版本",
+      "kind": "全國法規資料庫文字轉存"
+    },
+    {
+      "id": "gen",
+      "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/data/official/moeaea_generation_by_source_annual.csv",
+      "title": "能源署｜全國歷年發電量按能源別",
+      "period": "2016–2025",
+      "kind": "政府統計 CSV 轉存，採全國總發電量及燃氣欄"
+    },
+    {
+      "id": "balance",
+      "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/data/official/moeaea_energy_balance_toe_1982_2025.xlsx",
+      "title": "能源署｜能源平衡表，公噸油當量單位",
+      "period": "2025 年，第 114 工作表",
+      "kind": "政府統計原始試算表轉存"
+    },
+    {
+      "id": "global",
+      "url": "https://github.com/owid/energy-data/blob/9fb7950cb2a07a07ae5576f19ff075e48471dd69/owid-energy-data.csv",
+      "title": "Our World in Data｜Energy Data，台灣列",
+      "period": "2025",
+      "kind": "國際資料庫下載檔，交叉比對"
+    },
+    {
+      "id": "min",
+      "url": "https://github.com/agora0/news/blob/71172dda92275381506739e9371852855c137d9e/_posts/2026-12-15-CNA-%E7%B6%93%E9%83%A8-%E6%8C%81%E7%BA%8C%E5%A2%9E%E6%B0%A3%E6%B8%9B%E7%85%A4-%E5%85%BC%E9%A1%A7%E7%A9%A9%E5%AE%9A%E4%BE%9B%E9%9B%BB%E8%88%87%E6%B8%9B%E6%B1%A1.html",
+      "title": "中央社梁家柔｜經濟部說明增氣減煤",
+      "period": "2026-12-15",
+      "kind": "具名記者轉述經濟部，全文存本"
+    },
+    {
+      "id": "focus",
+      "url": "https://focustaiwan.tw/sci-tech/202612140023",
+      "title": "Focus Taiwan｜來稿所引 TCAN 發電用氣情境報導",
+      "period": "2026-12-14",
+      "kind": "來稿轉述，尚未取得報導及模型原表"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "有儲槽就有足額天然氣？",
+      "verdict": "口徑有別",
+      "reason": "模型文件分列容積與存量；建成後還要看實際存量。",
+      "sources": [
+        "rule"
+      ]
+    },
+    {
+      "claim": "限電就先停住家？",
+      "verdict": "一般程序另有順序",
+      "reason": "辦法第5條先執行契約減量，再依缺口逐步擴大。",
+      "sources": [
+        "elec"
+      ]
+    },
+    {
+      "claim": "81天是現況？",
+      "verdict": "來稿的未來情境",
+      "reason": "未取得2035情境原表，不能判定今日可維持供電日數。",
+      "sources": [
+        "in"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "比較天數，先問分子是可用存量還是容積，以及分母用了哪一段期間的需求。",
+        "sources": [
+          "rule"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "法規說明規劃性限電如何分擔；突發事故的停電時間仍取決於當時狀況。",
+        "sources": [
+          "elec"
+        ]
+      },
+      {
+        "text": "經濟部看重燃氣調度彈性，研究員另質疑模擬對核能的假設。要比較方案應先統一電力需求與各電源的可用條件。",
+        "sources": [
+          "min",
+          "in"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "8天與81天各用了哪些原始數據？",
+      "searched": "比對能源模型與來稿所列預算、研究線索。",
+      "answer": "待預算原頁、TCAN模型與需求假設、政府分期公告及工程驗收紀錄。",
+      "sources": [
+        "rule",
+        "in"
+      ]
+    },
+    {
+      "question": "新儲槽能趕上需求嗎？",
+      "searched": "核對法條、能源模型時程及歷年發電量，未取得最新驗收文件與同日庫存表。",
+      "answer": "現有資料只能說明需求規模和規定方向。工程排程、已投用容量和實際存量應分別核對。",
+      "sources": [
+        "rule",
+        "ng",
+        "gen"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "2025起",
+      "value": 11,
+      "unit": "天",
+      "period": "分階段",
+      "source": "rule",
+      "note": "民間整理之規定值，尚待公告原件。"
+    },
+    {
+      "label": "2027起",
+      "value": 14,
+      "unit": "天",
+      "period": "分階段",
+      "source": "rule",
+      "note": "民間整理之規定值，尚待公告原件。"
+    },
+    {
+      "label": "2022–24",
+      "value": 16,
+      "unit": "天",
+      "period": "分階段",
+      "source": "rule",
+      "note": "容積門檻；不代表槽內存量。"
+    },
+    {
+      "label": "2025–26",
+      "value": 20,
+      "unit": "天",
+      "period": "分階段",
+      "source": "rule",
+      "note": "容積門檻；不代表槽內存量。"
+    },
+    {
+      "label": "2027起",
+      "value": 24,
+      "unit": "天",
+      "period": "分階段",
+      "source": "rule",
+      "note": "容積門檻；不代表槽內存量。"
+    },
+    {
+      "label": "來稿所列預估存量",
+      "value": 10.6,
+      "unit": "天",
+      "period": "2025",
+      "source": "in",
+      "note": "審計報告原件待查。"
+    },
+    {
+      "label": "來稿所列預估存量",
+      "value": 9.8,
+      "unit": "天",
+      "period": "2026",
+      "source": "in",
+      "note": "審計報告原件待查。"
+    },
+    {
+      "label": "來稿所列預估存量",
+      "value": 11.4,
+      "unit": "天",
+      "period": "2027",
+      "source": "in",
+      "note": "審計報告原件待查。"
+    },
+    {
+      "label": "總發電量",
+      "value": 264107.656990959,
+      "unit": "百萬度",
+      "period": "2016",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 83303.610751566,
+      "unit": "百萬度",
+      "period": "2016",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 270256.406646949,
+      "unit": "百萬度",
+      "period": "2017",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 91441.694280915,
+      "unit": "百萬度",
+      "period": "2017",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 275497.102025252,
+      "unit": "百萬度",
+      "period": "2018",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 92408.983526821,
+      "unit": "百萬度",
+      "period": "2018",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 274141.191364737,
+      "unit": "百萬度",
+      "period": "2019",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 91145.472423117,
+      "unit": "百萬度",
+      "period": "2019",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 280172.269321828,
+      "unit": "百萬度",
+      "period": "2020",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 99887.263091486,
+      "unit": "百萬度",
+      "period": "2020",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 291413.99686453,
+      "unit": "百萬度",
+      "period": "2021",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 108358.80044304,
+      "unit": "百萬度",
+      "period": "2021",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 288408.302067869,
+      "unit": "百萬度",
+      "period": "2022",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 112005.935724481,
+      "unit": "百萬度",
+      "period": "2022",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 282859.165983325,
+      "unit": "百萬度",
+      "period": "2023",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 111629.598910763,
+      "unit": "百萬度",
+      "period": "2023",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 289385.9423072,
+      "unit": "百萬度",
+      "period": "2024",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 122503.395396724,
+      "unit": "百萬度",
+      "period": "2024",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "總發電量",
+      "value": 289705.181730714,
+      "unit": "百萬度",
+      "period": "2025",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "燃氣發電量",
+      "value": 138159.081936233,
+      "unit": "百萬度",
+      "period": "2025",
+      "source": "gen",
+      "note": "全國口徑。"
+    },
+    {
+      "label": "國際版總發電",
+      "value": 288.39,
+      "unit": "十億度",
+      "period": "2025",
+      "source": "global",
+      "note": "同年台灣列。"
+    },
+    {
+      "label": "國際版燃氣",
+      "value": 140.66,
+      "unit": "十億度",
+      "period": "2025",
+      "source": "global",
+      "note": "同年台灣列。"
+    },
+    {
+      "label": "國際版燃氣占比",
+      "value": 48.774,
+      "unit": "%",
+      "period": "2025",
+      "source": "global",
+      "note": "同年台灣列。"
+    },
+    {
+      "label": "自產",
+      "value": 49614.035,
+      "unit": "公噸油當量",
+      "period": "2025",
+      "source": "balance",
+      "note": "天然氣合計欄，依熱值換算。"
+    },
+    {
+      "label": "進口",
+      "value": 26862113.9297,
+      "unit": "公噸油當量",
+      "period": "2025",
+      "source": "balance",
+      "note": "天然氣合計欄，依熱值換算。"
+    },
+    {
+      "label": "公用發電廠",
+      "value": 21321752.6967,
+      "unit": "公噸油當量",
+      "period": "2025",
+      "source": "balance",
+      "note": "天然氣合計欄，依熱值換算。"
+    },
+    {
+      "label": "工業直接用氣",
+      "value": 3580965.2828,
+      "unit": "公噸油當量",
+      "period": "2025",
+      "source": "balance",
+      "note": "天然氣合計欄，依熱值換算。"
+    },
+    {
+      "label": "住宅直接用氣",
+      "value": 708558.876,
+      "unit": "公噸油當量",
+      "period": "2025",
+      "source": "balance",
+      "note": "天然氣合計欄，依熱值換算。"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "有儲槽就有足額天然氣？",
+      "finding": "模型文件分列容積與存量；建成後還要看實際存量。",
+      "checked": [
+        "rule"
+      ],
+      "changed": true
+    },
+    {
+      "question": "限電就先停住家？",
+      "finding": "辦法第5條先執行契約減量，再依缺口逐步擴大。",
+      "checked": [
+        "elec"
+      ],
+      "changed": true
+    },
+    {
+      "question": "81天是現況？",
+      "finding": "未取得2035情境原表，不能判定今日可維持供電日數。",
+      "checked": [
+        "in"
+      ],
+      "changed": true
+    },
+    {
+      "question": "母法本身有寫天數嗎？",
+      "finding": "核天然氣事業法第 31 條與能源管理法第 7 條，查得義務，尚缺分期公告。",
+      "checked": [
+        "ng",
+        "en"
+      ],
+      "changed": true
+    },
+    {
+      "question": "發電用氣是否能代表全台用氣？",
+      "finding": "能源平衡表列出其他部門用氣。能源署與國際資料庫燃氣發電占比分別約 47.7% 與 48.8%。",
+      "checked": [
+        "balance",
+        "gen",
+        "global",
+        "min"
+      ],
+      "changed": true
+    }
+  ],
+  "elapsed_seconds": 212,
+  "as_of": "2026-12-18",
+  "status": "evidence_limited",
+  "timing_note": "第 1 批從讀稿、查證到發布前複核共 212 秒。"
+}

@@ -1,0 +1,5 @@
+{"question": "有儲槽就有足額天然氣？", "finding": "模型文件分列容積與存量；建成後還要看實際存量。", "checked": ["rule"], "changed": true}
+{"question": "限電就先停住家？", "finding": "辦法第5條先執行契約減量，再依缺口逐步擴大。", "checked": ["elec"], "changed": true}
+{"question": "81天是現況？", "finding": "未取得2035情境原表，不能判定今日可維持供電日數。", "checked": ["in"], "changed": true}
+{"question": "母法本身有寫天數嗎？", "finding": "核天然氣事業法第 31 條與能源管理法第 7 條，查得義務，尚缺分期公告。", "checked": ["ng", "en"], "changed": true}
+{"question": "發電用氣是否能代表全台用氣？", "finding": "能源平衡表列出其他部門用氣。能源署與國際資料庫燃氣發電占比分別約 47.7% 與 48.8%。", "checked": ["balance", "gen", "global", "min"], "changed": true}

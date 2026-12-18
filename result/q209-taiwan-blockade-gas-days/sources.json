@@ -1,0 +1,72 @@
+[
+  {
+    "id": "in",
+    "title": "原始來稿：待核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q209-taiwan-blockade-gas-days.md",
+    "kind": "來稿",
+    "period": "2026-12-18"
+  },
+  {
+    "id": "rule",
+    "title": "能源模型規範時程整理",
+    "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/viewer/export_grid_data.py",
+    "kind": "民間模型作者轉述",
+    "period": "2026-12-18查閱"
+  },
+  {
+    "id": "elec",
+    "title": "電源不足時期限制用電辦法",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0130017.json",
+    "kind": "法規全文公開轉存",
+    "period": "2006-12-29版本"
+  },
+  {
+    "id": "ng",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0130045.json",
+    "title": "天然氣事業法第 31 條",
+    "period": "2026-01-05 版本",
+    "kind": "全國法規資料庫文字轉存"
+  },
+  {
+    "id": "en",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0130002.json",
+    "title": "能源管理法第 7、19 條",
+    "period": "2026-09-23 版本",
+    "kind": "全國法規資料庫文字轉存"
+  },
+  {
+    "id": "gen",
+    "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/data/official/moeaea_generation_by_source_annual.csv",
+    "title": "能源署｜全國歷年發電量按能源別",
+    "period": "2016–2025",
+    "kind": "政府統計 CSV 轉存，採全國總發電量及燃氣欄"
+  },
+  {
+    "id": "balance",
+    "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/data/official/moeaea_energy_balance_toe_1982_2025.xlsx",
+    "title": "能源署｜能源平衡表，公噸油當量單位",
+    "period": "2025 年，第 114 工作表",
+    "kind": "政府統計原始試算表轉存"
+  },
+  {
+    "id": "global",
+    "url": "https://github.com/owid/energy-data/blob/9fb7950cb2a07a07ae5576f19ff075e48471dd69/owid-energy-data.csv",
+    "title": "Our World in Data｜Energy Data，台灣列",
+    "period": "2025",
+    "kind": "國際資料庫下載檔，交叉比對"
+  },
+  {
+    "id": "min",
+    "url": "https://github.com/agora0/news/blob/71172dda92275381506739e9371852855c137d9e/_posts/2026-12-15-CNA-%E7%B6%93%E9%83%A8-%E6%8C%81%E7%BA%8C%E5%A2%9E%E6%B0%A3%E6%B8%9B%E7%85%A4-%E5%85%BC%E9%A1%A7%E7%A9%A9%E5%AE%9A%E4%BE%9B%E9%9B%BB%E8%88%87%E6%B8%9B%E6%B1%A1.html",
+    "title": "中央社梁家柔｜經濟部說明增氣減煤",
+    "period": "2026-12-15",
+    "kind": "具名記者轉述經濟部，全文存本"
+  },
+  {
+    "id": "focus",
+    "url": "https://focustaiwan.tw/sci-tech/202612140023",
+    "title": "Focus Taiwan｜來稿所引 TCAN 發電用氣情境報導",
+    "period": "2026-12-14",
+    "kind": "來稿轉述，尚未取得報導及模型原表"
+  }
+]

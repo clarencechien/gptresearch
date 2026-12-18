@@ -1,0 +1,11 @@
+{
+  "input": "q209-taiwan-blockade-gas-days.md",
+  "input_sha256": "c921f7e2bddc672491d7554fc100bdcc9edac7cdcbc151abd8668949069faee2",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-18T13:24:30+00:00",
+  "active_seconds": 212,
+  "batch": 1,
+  "next_review_at": "2026-12-25T13:24:30+00:00"
+}
