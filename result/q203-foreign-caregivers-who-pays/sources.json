@@ -54,5 +54,33 @@
     "title": "私立就業服務機構收費項目及金額標準｜第 3、6 條",
     "period": "2017-04-06 修正版本，與政府指南對讀",
     "kind": "全國法規資料庫文字轉存"
+  },
+  {
+    "id": "jobtype",
+    "url": "https://github.com/lexifina/taiwan-law/blob/f1531b7b141bc705707d91db0887ee18920391ab/regulation/2004/N0090029/article/4.md",
+    "title": "外國人工作資格及審查標準第4條",
+    "kind": "法規條文公開轉存",
+    "period": "2026-12-18 查閱"
+  },
+  {
+    "id": "agencyfee",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/90c823b6af0c67f270e0e9b314e55a668b233cd7/News_Content_26_402189.html",
+    "title": "我的E政府｜外籍看護工聘僱指南（政府網站轉存）",
+    "kind": "政府服務指南公開轉存",
+    "period": "2026-12-18 查閱"
+  },
+  {
+    "id": "march",
+    "url": "https://github.com/agora0/news/blob/9f59bf56802e1c3f2cca715a58fdb0a6b5e850b3/_posts/2026-12-16-CNA-%E5%A4%96%E7%B1%8D%E7%9C%8B%E8%AD%B7%E5%B7%A520%E6%97%A5%E9%81%8A%E8%A1%8C%E7%88%AD%E8%96%AA%E8%B3%87-%E9%9B%87%E4%B8%BB%E5%9C%98%E9%AB%94%E5%90%8C%E6%AD%A5%E4%B8%8A%E8%A1%97%E6%8D%8D%E8%A1%9B%E6%AC%8A%E7%9B%8A.html",
+    "title": "中央社吳欣紜｜外籍看護工與雇主團體的集會訴求",
+    "period": "2026-12-16",
+    "kind": "具名新聞轉述勞雇團體說法，全文存本"
+  },
+  {
+    "id": "ly2012",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/1/SWE/18.txt",
+    "title": "立法院第 8 屆第 1 會期社會福利及衛生環境委員會第 18 次全體委員會議紀錄",
+    "period": "2012-05-10",
+    "kind": "立法院議事錄轉存，楊玉欣與王如玄質詢答覆，歷史資料"
   }
 ]
