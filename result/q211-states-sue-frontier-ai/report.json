@@ -7,7 +7,7 @@
   ],
   "answer": [
     "法院有權審理暫時救濟的請求。依目前核到的訴狀首頁與兩篇報導，州方要限制的是部分高風險系統。未取得法官核准的命令，無法說一般人使用的聊天服務會因此停擺。",
-    "把特定開發活動視為「異常危險活動」有法律依據。羅德島州的既有判例會問，即使做好合理防護，是否仍有重大風險。這套判準如何適用於本案、各項請求適用哪一州法律，仍待法院處理。",
+    "把特定開發活動視為「異常危險活動」有侵權法上的依據。關鍵是即使做好合理防護，是否仍有重大風險。新墨西哥州法院曾讓爆破受害人免於證明施工疏失，卻拒絕把這條規則擴及所有蓄水活動。哪一州的法律適用、AI 開發能否比照爆破，都還得由法院判斷。",
     "台灣的風險分類框架已在 2026 年 7 月 7 日生效。實際哪些應用要標示、限制或禁止，要查各主管機關的認定和適用法令。"
   ],
   "answer_sources": [
@@ -19,7 +19,9 @@
     "ri96",
     "ri05",
     "tw1",
-    "tw2"
+    "tw2",
+    "blast",
+    "water"
   ],
   "sections": [
     {
@@ -131,6 +133,33 @@
         "tw"
       ],
       "takeaway": "同一項技術做成醫療產品，可能要先拿到產品許可。這張證照無法推出通用模型在訓練前也得申請許可。"
+    },
+    {
+      "heading": "新罕布夏州法院拒絕嚴格責任後，仍讓受害人追究違規造成的損害",
+      "paragraphs": [
+        "Moulton水壩案的原告主張失修水壩屬高度危險活動。新罕布夏州最高法院認定第3項嚴格責任主張應予駁回；第2項所述違反水壩法令且與損害有因果關係的主張則可繼續。法院准許一項主張繼續，不表示原告已證明事實並取得賠償。",
+        "Bagley案討論侵權法重述第519、520節後指出，原告未證明要求舉證法律上過錯，會實質阻礙本有理由的請求，因此拒絕課以嚴格責任。法院仍允許以違反有害廢棄物法規、造成土地或人身損害為基礎繼續主張。這是裁判理由的反例，尚未證明本件AI訴訟適用該州法律或援引此案。"
+      ],
+      "sources": [
+        "nhdam",
+        "nhwaste"
+      ],
+      "takeaway": "兩案拒絕各自的嚴格責任主張，仍容許符合要件的法規違反主張；均未裁判AI開發。"
+    },
+    {
+      "heading": "同一州的法院讓爆破受害人免證疏失，蓄水案卻得重審",
+      "paragraphs": [
+        "1958 年，新墨西哥州一名屋主主張，公路工程爆破飛來的碎石和震動損壞房屋。州最高法院在 Thigpen 案維持賠償判決。屋主不必證明承包商疏忽，但仍要證明爆破造成損害。法院也檢查了震動損害的因果關係和賠償金額有沒有證據支持。",
+        "1980 年的 Gutierrez 案裡，開發商的蓄水和排水設施造成鄰地淹水、淤積。州最高法院拒絕把嚴格責任擴及所有人工蓄水，認為原審教陪審團如何判斷責任時用錯標準，撤銷判決並發回重審。",
+        "1992 年 Saiz 案進一步說明兩者的差異。有些工作若疏於防護就很危險，有些風險即使盡了合理注意仍無法排除。法院當時回顧該州既有判決，指出異常危險活動這套法理只用在爆破。這段話描述的是當時的判例範圍。"
+      ],
+      "sources": [
+        "blast",
+        "water",
+        "saiz",
+        "court"
+      ],
+      "takeaway": "這是推論。若要把 AI 開發比照爆破，得指明哪項活動留下何種防護仍排除不了的風險。即使類比成功，聲請先停訓還要另外證明急迫性。"
     }
   ],
   "figures": [
@@ -417,6 +446,52 @@
           "source": "ex14"
         }
       ]
+    },
+    {
+      "section": 8,
+      "title": "水壩失修和廢棄物污染兩案都保留了違規求償的機會",
+      "unit": "法院容許繼續主張的理由",
+      "note": "兩案拒絕各自的嚴格責任主張，仍容許符合要件的法規違反主張；均未裁判AI開發。",
+      "rows": [
+        {
+          "label": "Moulton水壩案",
+          "value": "違反法令且造成損害",
+          "period": "1972判決",
+          "source": "nhdam"
+        },
+        {
+          "label": "Bagley廢棄物案",
+          "value": "違規處置且傷害土地或人身",
+          "period": "1986判決",
+          "source": "nhwaste"
+        }
+      ]
+    },
+    {
+      "section": 9,
+      "title": "新墨西哥州法院曾把爆破和一般蓄水分開處理",
+      "unit": "法院判斷",
+      "note": "三案僅用於比較州法的判準。尚未核實四州在 AI 案中是否援引這些判決。",
+      "rows": [
+        {
+          "label": "爆破損屋",
+          "value": "維持賠償",
+          "period": "1958",
+          "source": "blast"
+        },
+        {
+          "label": "蓄水淹地",
+          "value": "發回重審",
+          "period": "1980",
+          "source": "water"
+        },
+        {
+          "label": "校園電力工程",
+          "value": "區分兩種風險",
+          "period": "1992",
+          "source": "saiz"
+        }
+      ]
     }
   ],
   "cards": [
@@ -565,6 +640,41 @@
       "title": "同案附件 14 另一份存檔｜頁碼 511 至 534",
       "period": "2026-12-16 收件",
       "kind": "同一文件的另一公開副本，僅供核對檔案"
+    },
+    {
+      "id": "nhdam",
+      "url": "https://github.com/lexifina/united-states-new-hampshire-caselaw/blob/95e7166fc4539bd17cb35853d5d8199d92f114ed/decisions/new-hampshire-supreme-court/1972/112-N-H-50.md",
+      "title": "新罕布夏州最高法院｜Moulton v. Groveton Papers Co., 112 N.H. 50",
+      "kind": "州最高法院判決全文轉存",
+      "period": "1972-03-07"
+    },
+    {
+      "id": "nhwaste",
+      "url": "https://github.com/lexifina/united-states-new-hampshire-caselaw/blob/95e7166fc4539bd17cb35853d5d8199d92f114ed/decisions/new-hampshire-supreme-court/1986/127-N-H-556.md",
+      "title": "新罕布夏州最高法院｜Bagley v. Controlled Environment Corp., 127 N.H. 556",
+      "kind": "州最高法院判決全文轉存",
+      "period": "1986-01-06"
+    },
+    {
+      "id": "blast",
+      "url": "https://github.com/lexifina/united-states-new-mexico-caselaw/blob/1638878f639cdefe3629e89f42cd260e725b0521/decisions/supreme-court-of-new-mexico/1958/64-N-M-290.md",
+      "title": "新墨西哥州最高法院｜Thigpen v. Skousen & Hise, 64 N.M. 290",
+      "kind": "哈佛法學院判例資料庫全文轉存",
+      "period": "1958-07-09"
+    },
+    {
+      "id": "water",
+      "url": "https://github.com/lexifina/united-states-new-mexico-caselaw/blob/1638878f639cdefe3629e89f42cd260e725b0521/decisions/supreme-court-of-new-mexico/1980/93-N-M-755.md",
+      "title": "新墨西哥州最高法院｜Gutierrez v. Rio Rancho Estates, Inc., 93 N.M. 755",
+      "kind": "哈佛法學院判例資料庫全文轉存",
+      "period": "1980-01-28"
+    },
+    {
+      "id": "saiz",
+      "url": "https://github.com/lexifina/united-states-new-mexico-caselaw/blob/1638878f639cdefe3629e89f42cd260e725b0521/decisions/supreme-court-of-new-mexico/1992/113-N-M-387.md",
+      "title": "新墨西哥州最高法院｜Saiz v. Belen School District, 113 N.M. 387",
+      "kind": "哈佛法學院判例資料庫全文轉存",
+      "period": "1992-02-21"
     }
   ],
   "claims": [
@@ -621,7 +731,7 @@
   "gaps": [
     {
       "question": "州方援引哪些判例？法院是否核發命令？",
-      "searched": "查到訴狀首頁、附件 14 與聯邦程序規則。州檢察長網站及 CourtListener 第 1、2 號文件下載回覆 403。",
+      "searched": "查到訴狀首頁、附件 14 與聯邦程序規則。州檢察長網站及 CourtListener 第 1、2 號文件下載回覆 403。另核新罕布夏州水壩及有害廢棄物判例，並檢索本案聲請檔名，未新增可確認本案裁定的文件。以案號、卷宗編號及禁制令關鍵字重查公開存檔，另核對新墨西哥州三件歷史判決。",
       "answer": "能確認起訴。尚缺訴狀及聲請全文、逐被告範圍、答辯和最新裁定。未把先前模型事件當作法院已查明的事實。",
       "sources": [
         "first",
@@ -630,7 +740,12 @@
         "bbc",
         "second",
         "rule65",
-        "ex14"
+        "ex14",
+        "nhdam",
+        "nhwaste",
+        "blast",
+        "water",
+        "saiz"
       ]
     },
     {
@@ -771,10 +886,45 @@
         "tw1"
       ],
       "changed": true
+    },
+    {
+      "question": "一項活動有高度風險，法院就會讓嚴格責任主張進入下一階段嗎？",
+      "finding": "Moulton水壩案的原告主張失修水壩屬高度危險活動。新罕布夏州最高法院認定第3項嚴格責任主張應予駁回；第2項所述違反水壩法令且與損害有因果關係的主張則可繼續。法院准許一項主張繼續，不表示原告已證明事實並取得賠償。",
+      "checked": [
+        "nhdam"
+      ],
+      "changed": true
+    },
+    {
+      "question": "有害廢棄物污染案對AI訴訟的類比有何限制？",
+      "finding": "Bagley案討論侵權法重述第519、520節後指出，原告未證明要求舉證法律上過錯，會實質阻礙本有理由的請求，因此拒絕課以嚴格責任。法院仍允許以違反有害廢棄物法規、造成土地或人身損害為基礎繼續主張。這是裁判理由的反例，尚未證明本件AI訴訟適用該州法律或援引此案。",
+      "checked": [
+        "nhwaste"
+      ],
+      "changed": true
+    },
+    {
+      "question": "把 AI 開發比照爆破，類比的法律效果是什麼？",
+      "finding": "Thigpen 案維持飛石及震動損害賠償，無須證明疏失，因果關係和損害仍需證據。",
+      "checked": [
+        "blast"
+      ],
+      "changed": true
+    },
+    {
+      "question": "同一州法院是否一概擴張到其他危險活動？",
+      "finding": "Gutierrez 案拒絕擴至所有蓄水，Saiz 案指出風險能否經防護排除是關鍵差異。尚無法確認 AI 案適用法或聲請全文，本輪兩份 CourtListener PDF 仍遭拒絕存取。",
+      "checked": [
+        "water",
+        "saiz",
+        "full",
+        "motion"
+      ],
+      "changed": false
     }
   ],
-  "elapsed_seconds": 327,
+  "elapsed_seconds": 194,
   "as_of": "2026-12-18",
   "status": "evidence_limited",
-  "timing_note": "第 2 批從讀稿、查證到發布前複核共 327 秒。第 1 批記錄為 385 秒。"
+  "timing_note": "第 3 批從讀稿、查證到發布前複核共 194 秒。第 2 批記錄為 327 秒。"
 }

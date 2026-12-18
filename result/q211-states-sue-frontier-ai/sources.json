@@ -124,5 +124,40 @@
     "title": "同案附件 14 另一份存檔｜頁碼 511 至 534",
     "period": "2026-12-16 收件",
     "kind": "同一文件的另一公開副本，僅供核對檔案"
+  },
+  {
+    "id": "nhdam",
+    "url": "https://github.com/lexifina/united-states-new-hampshire-caselaw/blob/95e7166fc4539bd17cb35853d5d8199d92f114ed/decisions/new-hampshire-supreme-court/1972/112-N-H-50.md",
+    "title": "新罕布夏州最高法院｜Moulton v. Groveton Papers Co., 112 N.H. 50",
+    "kind": "州最高法院判決全文轉存",
+    "period": "1972-03-07"
+  },
+  {
+    "id": "nhwaste",
+    "url": "https://github.com/lexifina/united-states-new-hampshire-caselaw/blob/95e7166fc4539bd17cb35853d5d8199d92f114ed/decisions/new-hampshire-supreme-court/1986/127-N-H-556.md",
+    "title": "新罕布夏州最高法院｜Bagley v. Controlled Environment Corp., 127 N.H. 556",
+    "kind": "州最高法院判決全文轉存",
+    "period": "1986-01-06"
+  },
+  {
+    "id": "blast",
+    "url": "https://github.com/lexifina/united-states-new-mexico-caselaw/blob/1638878f639cdefe3629e89f42cd260e725b0521/decisions/supreme-court-of-new-mexico/1958/64-N-M-290.md",
+    "title": "新墨西哥州最高法院｜Thigpen v. Skousen & Hise, 64 N.M. 290",
+    "kind": "哈佛法學院判例資料庫全文轉存",
+    "period": "1958-07-09"
+  },
+  {
+    "id": "water",
+    "url": "https://github.com/lexifina/united-states-new-mexico-caselaw/blob/1638878f639cdefe3629e89f42cd260e725b0521/decisions/supreme-court-of-new-mexico/1980/93-N-M-755.md",
+    "title": "新墨西哥州最高法院｜Gutierrez v. Rio Rancho Estates, Inc., 93 N.M. 755",
+    "kind": "哈佛法學院判例資料庫全文轉存",
+    "period": "1980-01-28"
+  },
+  {
+    "id": "saiz",
+    "url": "https://github.com/lexifina/united-states-new-mexico-caselaw/blob/1638878f639cdefe3629e89f42cd260e725b0521/decisions/supreme-court-of-new-mexico/1992/113-N-M-387.md",
+    "title": "新墨西哥州最高法院｜Saiz v. Belen School District, 113 N.M. 387",
+    "kind": "哈佛法學院判例資料庫全文轉存",
+    "period": "1992-02-21"
   }
 ]
