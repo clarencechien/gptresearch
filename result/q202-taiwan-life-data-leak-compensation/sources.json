@@ -47,5 +47,26 @@
     "period": "2026-08-05，原審 2025-12-30",
     "title": "最高法院 115 年度台上字第 928 號民事裁定｜旅宿個資外洩案",
     "kind": "司法院裁判書全文轉存，理由二引述原審認定"
+  },
+  {
+    "id": "claimsclock",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/個人資料保護法.md",
+    "title": "個人資料保護法第 30、34 至 36 及 39 條",
+    "kind": "法條公開鏡像",
+    "period": "2026-12-18 查閱"
+  },
+  {
+    "id": "fsc",
+    "title": "金管會｜金管銀控字第 11402712992 號裁處書",
+    "url": "https://github.com/cancleeric/trustforge/blob/206eef6272e695a4f3a35d7bb6c9ffa45cd420ef/tests/fixtures/taiwan/fsc_penalty.xml",
+    "period": "2025-05-08",
+    "kind": "金管會裁罰 RSS 全文存本，含原處分連結。官網本次未能直連"
+  },
+  {
+    "id": "notice",
+    "title": "中央社高華謙、蘇思云｜金融三業資安通報 61 件",
+    "url": "https://github.com/agora0/news/blob/647c820dc13217eabda5dd7a635c831c632a7ea1/_posts/_archive/2026-12-08-CNA-金融三業資安通報61件-金管會明年擬推資安專案金檢.html",
+    "period": "2026 年 10 月至 12 月 8 日記者會",
+    "kind": "記者轉述金管會及各局說明，報導全文存本"
   }
 ]

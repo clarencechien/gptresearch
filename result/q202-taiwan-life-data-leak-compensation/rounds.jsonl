@@ -2,3 +2,7 @@
 {"question": "2 億均分是否真為判賠額？", "finding": "核第 28、29 條及例外，重算上限與門檻。", "checked": ["law"], "changed": true}
 {"question": "重大罰鍰上限何時已有，民眾能否收到？", "finding": "核舊制第 48、56 條及日東商事實際處分。", "checked": ["old", "law", "fine", "registry"], "changed": false}
 {"question": "有無外洩後遭詐騙的實際判賠對照？團體如何分配？", "finding": "旅宿案原審判非財產損害十萬元，未准受騙損失。最高法院程序駁回。個資法第 34、39 條另定授權及扣除費用後交付。", "checked": ["court", "law"], "changed": true}
+{"question": "可以從新聞日算出一律適用的請求期限嗎？", "finding": "第 30 條分兩種起算點。第 36 條另明定團體求償也要分別算每個人的時效。", "checked": ["claimsclock"], "changed": false}
+{"question": "團體起訴後少於20人或取得賠償，款項如何處理？", "finding": "第35條允許繼續訴訟，第39條規定扣除必要費用後分別交付授權當事人。", "checked": ["claimsclock"], "changed": true}
+{"question": "同屬金融業，裁罰依據一定是個資法嗎？", "finding": "台新銀行 2025 年裁處書以銀行法內控制度為由裁罰六百萬元，未列受影響客戶的賠償金。", "checked": ["fsc"], "changed": true}
+{"question": "金融三業的資安通報件數是否都涉及個資外洩？", "finding": "中央社轉述證期局說明，四十三件均未涉及個資外洩，且專案檢查規劃不能證明兩家壽險公司改善完畢。", "checked": ["notice"], "changed": false}
