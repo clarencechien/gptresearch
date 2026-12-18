@@ -2,3 +2,7 @@
 {"question": "看護休假時，家屬負擔與可用床位能否核對？", "finding": "政府指南列部分負擔，臺南市原件列具體夜間住宿和預約條件，均有範圍。", "checked": ["service", "local", "survey"], "changed": true}
 {"question": "每次轉換雇主都要等滿 30 天嗎？", "finding": "核就業服務法第 58 條，已有新雇主與逾月未接續分列，提案尚不能視為施行。", "checked": ["law", "cna"], "changed": true}
 {"question": "臺南的短期住宿與居家喘息各能補上多少時數？", "finding": "臺南市 2023 年夜間服務清單載居家喘息單次上限及住宿預約期，顯示服務條件需另外核對，未據此推估當前缺額。", "checked": ["local"], "changed": true}
+{"question": "誰負擔家庭看護的就業安定費？", "finding": "第55條規定雇主繳給基金；受照顧者或雇主符合列舉身分可免繳。", "checked": ["feestat"], "changed": true}
+{"question": "免繳後，年度家庭帳單減到多少？", "finding": "以每月薪資加加班費2.4萬元試算，12個月小計28.8萬元；保費、膳宿與接班未計。一般費率仍待原表。", "checked": ["survey", "feestat"], "changed": true}
+{"question": "政府指南寫的兩千元是每月都要繳的費用嗎？", "finding": "對讀法規與指南，兩千元是雇主端仲介服務費年上限。移工委任的月費另計，兩者都不能代替就業安定費率。", "checked": ["agency", "service", "feestat"], "changed": true}
+{"question": "若無法持續聘用外看，家人有什麼替代選項？", "finding": "家庭雇主調查列出家人、住宿機構及本國看護，過半優先考慮家人。問卷未涵蓋一開始就無力聘僱的家庭。", "checked": ["survey"], "changed": false}

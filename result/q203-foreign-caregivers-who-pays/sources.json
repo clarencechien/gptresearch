@@ -40,5 +40,19 @@
     "url": "https://www.cna.com.tw/news/ahel/202612170235.aspx",
     "period": "2026-12-17",
     "kind": "來稿轉述，未取得當日報導全文、草案或通過紀錄"
+  },
+  {
+    "id": "feestat",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/就業服務法.md",
+    "title": "就業服務法第55條｜就業安定費及家庭看護免繳資格",
+    "kind": "法律條文公開鏡像",
+    "period": "2026-12-18 查閱"
+  },
+  {
+    "id": "agency",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/N0090028.json",
+    "title": "私立就業服務機構收費項目及金額標準｜第 3、6 條",
+    "period": "2017-04-06 修正版本，與政府指南對讀",
+    "kind": "全國法規資料庫文字轉存"
   }
 ]
