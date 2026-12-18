@@ -1,0 +1,79 @@
+[
+  {
+    "id": "au",
+    "title": "澳洲 Online Safety Act 2021 第 63D 條",
+    "url": "https://github.com/lexifina/australia-law/blob/3e984d417a1f2be8bd567fe6265fb5908763cd4c/acts/2021/online-safety-act-2021/s-063D.md",
+    "period": "2026 年查得條文",
+    "kind": "法條文本轉存"
+  },
+  {
+    "id": "methods",
+    "title": "澳洲半年評估逐頁轉述及技術報告索引",
+    "url": "https://github.com/bluetouff/l0g/blob/fe8158d149fed18f5ddc1d06a42d56d39aa8f785/src/content/posts-en/australia-social-media-age-restrictions-evaluation.md",
+    "period": "2026-12-10 發布，6–8 月回訪",
+    "kind": "第三方整理，附原始文件及頁碼；未獨立讀到官方 PDF"
+  },
+  {
+    "id": "ozpdf",
+    "title": "澳洲 eSafety《Six months on》",
+    "url": "https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf",
+    "period": "2026 年半年追蹤",
+    "kind": "官方原件入口，本次連線受限"
+  },
+  {
+    "id": "news",
+    "title": "中央社編譯｜義大利加入各國行列禁兒少使用社媒",
+    "url": "https://github.com/agora0/news/blob/647c820dc13217eabda5dd7a635c831c632a7ea1/_posts/2026-12-16-CNA-義大利加入各國行列禁兒少使用社媒-全球狀況一覽.html",
+    "period": "台灣時間 2026-12-17",
+    "kind": "具名通訊社編譯全文轉存"
+  },
+  {
+    "id": "tw",
+    "title": "兒童及少年福利與權益保障法第 46 條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/%E5%85%92%E7%AB%A5%E5%8F%8A%E5%B0%91%E5%B9%B4%E7%A6%8F%E5%88%A9%E8%88%87%E6%AC%8A%E7%9B%8A%E4%BF%9D%E9%9A%9C%E6%B3%95.json",
+    "period": "2026-12 查核",
+    "kind": "法規資料庫轉存"
+  },
+  {
+    "id": "mod",
+    "title": "數發部｜Meta 年齡驗證異常致帳號誤封",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/c41a730dcafd7adf878fec50ed33293bb5f990e2/ADI/news/latest-news/19942.html",
+    "period": "2026-06-17",
+    "kind": "主管機關發布內容轉存"
+  },
+  {
+    "id": "input",
+    "title": "來稿所引 PPC Land 對半年調查的報導",
+    "url": "https://ppc.land/australian-children-lose-accounts-not-social-media-esafety-finds/",
+    "period": "2026-12-13",
+    "kind": "四週使用率小數採來稿轉述，未取得原表"
+  },
+  {
+    "id": "av",
+    "url": "https://github.com/eu-digital-identity-wallet/av-doc-technical-specification/blob/8b9728752bd8d8eede6077ade4be8900949de2d9/docs/architecture-and-technical-specifications.md",
+    "title": "歐盟年齡驗證技術規格｜第 2.3 節使用流程",
+    "kind": "歐盟數位身分皮夾計畫公開規格",
+    "period": "2026-12-18 查閱公開版本"
+  },
+  {
+    "id": "avfields",
+    "url": "https://github.com/eu-digital-identity-wallet/av-doc-technical-specification/blob/8b9728752bd8d8eede6077ade4be8900949de2d9/docs/annexes/annex-A/annex-A-av-profile.md",
+    "title": "歐盟年齡證明規格｜附錄 A 第 4.2 節欄位",
+    "kind": "歐盟計畫原始技術文件",
+    "period": "2026-12-18 查閱公開版本"
+  },
+  {
+    "id": "twapp",
+    "url": "https://github.com/moda-gov-tw/TWDIW-official-app/blob/ec02482739ce7bbecc5044a857c7b841e8876ca9/APP/moda-digitalwallet-holder-androidapp/app/src/main/assets/use_agreement_contract.html",
+    "title": "數發部數位憑證皮夾｜Android 版使用同意書",
+    "kind": "數發部公開專案隨附文件",
+    "period": "2026-12-18 查閱公開版本"
+  },
+  {
+    "id": "twterms",
+    "url": "https://github.com/moda-gov-tw/TWDIW-official-app/blob/ec02482739ce7bbecc5044a857c7b841e8876ca9/core-system/twdiw-verifier-web/src/assets/termsTemplate.txt",
+    "title": "數發部數位憑證皮夾｜個人資料傳送同意書範例",
+    "kind": "數發部提供給介接單位的範本，未必適用每一項服務",
+    "period": "2026-12-18 查閱公開版本"
+  }
+]

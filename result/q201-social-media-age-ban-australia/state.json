@@ -1,0 +1,11 @@
+{
+  "input": "q201-social-media-age-ban-australia.md",
+  "input_sha256": "ab6791151b8d7c89bf5e9c308224163181f30d1ced081e52feb9daff611d27ef",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-18T01:14:42+00:00",
+  "active_seconds": 221,
+  "batch": 1,
+  "next_review_at": "2026-12-25T01:14:42+00:00"
+}

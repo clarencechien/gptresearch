@@ -1,0 +1,514 @@
+{
+  "title": "澳洲限制未滿 16 歲持有社群帳號，半年後有多少孩子還在用？",
+  "thesis": "帳號持有率下降，許多孩子仍能看公開內容。關掉帳號的數量無法換算成退出社群的人數，也無法單獨解釋心理健康的變化。",
+  "lead": "一個孩子在兩個平台的帳號都被關掉，仍可能看見別人傳來的公開影片。澳洲把責任放在平台要合理防止未足齡者持有帳號，評估成效時就需要把「有帳號」與「有使用」分開。",
+  "lead_sources": [
+    "au",
+    "methods"
+  ],
+  "answer": [
+    "澳洲首周年公布的是約半年追蹤。依可核對頁碼的外部轉述，追蹤時仍在 10 至 15 歲的 1,427 名兒少中，受限平台帳號持有率從 49.3% 降到 42.3%，少了 7 個百分點。約八成仍在前四週用過至少一個受限平台。",
+    "部分負面經驗減少，睡眠等結果大致穩定。沒有同時期可比的未受政策組，加上回訪流失，目前無法把變化全歸給法律。",
+    "台灣已經有兒少網路內容防護的法律，也遇過查齡誤封帳號。是否另訂通用帳號門檻，還需本地的分齡使用、誤封恢復及傷害結果。"
+  ],
+  "answer_sources": [
+    "methods",
+    "au",
+    "tw",
+    "mod"
+  ],
+  "sources": [
+    {
+      "id": "au",
+      "title": "澳洲 Online Safety Act 2021 第 63D 條",
+      "url": "https://github.com/lexifina/australia-law/blob/3e984d417a1f2be8bd567fe6265fb5908763cd4c/acts/2021/online-safety-act-2021/s-063D.md",
+      "period": "2026 年查得條文",
+      "kind": "法條文本轉存"
+    },
+    {
+      "id": "methods",
+      "title": "澳洲半年評估逐頁轉述及技術報告索引",
+      "url": "https://github.com/bluetouff/l0g/blob/fe8158d149fed18f5ddc1d06a42d56d39aa8f785/src/content/posts-en/australia-social-media-age-restrictions-evaluation.md",
+      "period": "2026-12-10 發布，6–8 月回訪",
+      "kind": "第三方整理，附原始文件及頁碼；未獨立讀到官方 PDF"
+    },
+    {
+      "id": "ozpdf",
+      "title": "澳洲 eSafety《Six months on》",
+      "url": "https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf",
+      "period": "2026 年半年追蹤",
+      "kind": "官方原件入口，本次連線受限"
+    },
+    {
+      "id": "news",
+      "title": "中央社編譯｜義大利加入各國行列禁兒少使用社媒",
+      "url": "https://github.com/agora0/news/blob/647c820dc13217eabda5dd7a635c831c632a7ea1/_posts/2026-12-16-CNA-義大利加入各國行列禁兒少使用社媒-全球狀況一覽.html",
+      "period": "台灣時間 2026-12-17",
+      "kind": "具名通訊社編譯全文轉存"
+    },
+    {
+      "id": "tw",
+      "title": "兒童及少年福利與權益保障法第 46 條",
+      "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/%E5%85%92%E7%AB%A5%E5%8F%8A%E5%B0%91%E5%B9%B4%E7%A6%8F%E5%88%A9%E8%88%87%E6%AC%8A%E7%9B%8A%E4%BF%9D%E9%9A%9C%E6%B3%95.json",
+      "period": "2026-12 查核",
+      "kind": "法規資料庫轉存"
+    },
+    {
+      "id": "mod",
+      "title": "數發部｜Meta 年齡驗證異常致帳號誤封",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/c41a730dcafd7adf878fec50ed33293bb5f990e2/ADI/news/latest-news/19942.html",
+      "period": "2026-06-17",
+      "kind": "主管機關發布內容轉存"
+    },
+    {
+      "id": "input",
+      "title": "來稿所引 PPC Land 對半年調查的報導",
+      "url": "https://ppc.land/australian-children-lose-accounts-not-social-media-esafety-finds/",
+      "period": "2026-12-13",
+      "kind": "四週使用率小數採來稿轉述，未取得原表"
+    },
+    {
+      "id": "av",
+      "url": "https://github.com/eu-digital-identity-wallet/av-doc-technical-specification/blob/8b9728752bd8d8eede6077ade4be8900949de2d9/docs/architecture-and-technical-specifications.md",
+      "title": "歐盟年齡驗證技術規格｜第 2.3 節使用流程",
+      "kind": "歐盟數位身分皮夾計畫公開規格",
+      "period": "2026-12-18 查閱公開版本"
+    },
+    {
+      "id": "avfields",
+      "url": "https://github.com/eu-digital-identity-wallet/av-doc-technical-specification/blob/8b9728752bd8d8eede6077ade4be8900949de2d9/docs/annexes/annex-A/annex-A-av-profile.md",
+      "title": "歐盟年齡證明規格｜附錄 A 第 4.2 節欄位",
+      "kind": "歐盟計畫原始技術文件",
+      "period": "2026-12-18 查閱公開版本"
+    },
+    {
+      "id": "twapp",
+      "url": "https://github.com/moda-gov-tw/TWDIW-official-app/blob/ec02482739ce7bbecc5044a857c7b841e8876ca9/APP/moda-digitalwallet-holder-androidapp/app/src/main/assets/use_agreement_contract.html",
+      "title": "數發部數位憑證皮夾｜Android 版使用同意書",
+      "kind": "數發部公開專案隨附文件",
+      "period": "2026-12-18 查閱公開版本"
+    },
+    {
+      "id": "twterms",
+      "url": "https://github.com/moda-gov-tw/TWDIW-official-app/blob/ec02482739ce7bbecc5044a857c7b841e8876ca9/core-system/twdiw-verifier-web/src/assets/termsTemplate.txt",
+      "title": "數發部數位憑證皮夾｜個人資料傳送同意書範例",
+      "kind": "數發部提供給介接單位的範本，未必適用每一項服務",
+      "period": "2026-12-18 查閱公開版本"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "法律限制持有帳號，國會通過與開始執行也有時間差",
+      "paragraphs": [
+        "澳洲第 63D 條要求受規範平台採合理措施，防止受年齡限制者持有帳號，條文列民事處罰單位上限 60,000。條文沒有把未登入觀看公開影片都算成違法。2025 年 12 月 10 日制度開始，2026 年 1 月媒體轉述平台移除約 470 萬個帳號的使用權；同一人可有多個帳號，沒有去重人數。",
+        "中央社編譯 12 月 16 日義國國會通過法案，未滿 13 歲受限制，13、14 歲要與家長帳號綁定，滿 15 歲可獨立開戶，教育服務除外，驗齡細則待主管機關訂定。本次未讀到義國公布施行日。報導另稱英國擬於 2027 年 5 月實施、歐盟層級提案仍待審議，與澳洲已進入追蹤期的進度不同。"
+      ],
+      "sources": [
+        "au",
+        "news",
+        "methods"
+      ],
+      "takeaway": "先看管到哪些服務、哪些帳號，以及落實責任屬於誰，再比較各國。"
+    },
+    {
+      "heading": "持有帳號下降七個百分點，但沒有帳號仍能使用",
+      "paragraphs": [
+        "第三方逐頁整理引 eSafety 報告第 7–11 頁。基線 4,121 對親子，1,860 對回訪，433 名兒少回訪時已滿 16 或 17 歲，剩 1,427 名在分析年齡。基線有三個調查管道持續至 2025 年 12 月 19 日，與上路重疊；回訪為 2026 年 6 月 29 日至 8 月 10 日。結果經加權；回訪流失仍可能改變估計。",
+        "29.6% 表示至少一個帳號被關，49.3% 至 42.3% 的持有率差異達報告門檻。約 34% 回訪時用過受限平台但沒有自己的帳號。來稿列近四週有用的比率 83.9% 至 81.0%，差 2.9 個百分點且未達顯著；獨立查得轉述支持約八成，兩個小數與檢定仍待原表。一次瀏覽與天天用都符合問題。仍有帳號者中 44.8% 自述平台未要求確認年齡；不能據此算平台所有判斷錯誤的比例。",
+        "還有一種看法更貼近「孩子去哪了」。按半年調查的外部轉述，整個分析樣本約 9% 在第一波有帳號，第二波仍使用受限平台卻沒有自己的帳號。這包括不同使用方式，無法算出其中多少人借用家長帳號。"
+      ],
+      "sources": [
+        "methods",
+        "ozpdf",
+        "input"
+      ],
+      "takeaway": "沒有足夠證據說多數孩子離開社群，也無法由帳號減少數推算借用家人帳號的比例。"
+    },
+    {
+      "heading": "霸凌自述減少，尚無法判定法律造成多少",
+      "paragraphs": [
+        "第三方對第 20–24 頁的整理列出，前四週曾遭網路霸凌的比例從 17.0% 降到 13.4%，接觸特定有害內容從 37.9% 降到 29.9%；範圍涵蓋整個網路。睡眠與整體福祉大致穩定。家庭成長、季節和其他平台變化都可能影響回答。",
+        "2026 年 12 月另有對 TikTok 的 36.4 萬澳元違規通知，據帶來源的外部整理，事由是未依要求提供文件。案件是否證實平台違反未成年持有帳號規定、是否實際繳款應分別追查。"
+      ],
+      "sources": [
+        "methods",
+        "ozpdf"
+      ],
+      "takeaway": "半年內可觀察到部分風險下降；因果與長期結果仍待下一波及可比組。"
+    },
+    {
+      "heading": "台灣已有內容防護法源，也有查齡誤封的實例",
+      "paragraphs": [
+        "兒少權法第 46 條要求成立內容防護機構、推動申訴及平台自律；主管機關通知有害內容或平台未採明確可行措施時，應限制接取、瀏覽或先行移除。這條處理內容與防護義務，沒有訂澳洲式社群帳號統一年齡門檻。",
+        "數發部 2026 年 6 月 17 日表示 Meta 查齡技術問題造成全球帳號誤封，已要求業者恢復與提供申訴協助。這是本地政府實際介入的平台治理事件，沒有公告台灣未成年母體與誤判率。4 月兒少權法預告的後續，仍待正式修法文本。"
+      ],
+      "sources": [
+        "tw",
+        "mod"
+      ],
+      "takeaway": "台灣若要評估適用性，需要同時量未足齡帳號、遭誤封的合格使用者、申訴及恢復時間。"
+    },
+    {
+      "heading": "想知道有沒有滿十六歲，平台不一定要拿到生日",
+      "paragraphs": [
+        "假設孩子剛滿 16 歲，平台只需要知道是否達到門檻。歐盟年齡驗證技術規格把這件事拆成兩步。先由發證端確認資格，使用者再向服務出示「符合」或「不符合」的證明。驗證端不必因此收到姓名、生日或確切年齡。",
+        "歐盟附錄 A 目前以 18 歲門檻為主，容許另設年齡欄位。若要改成 16 歲，仍須確認這個年齡的孩子能用哪些方法取得證明，並核對當地法規。這份技術規格沒有替各國決定社群帳號門檻。",
+        "台灣數發部公布的 Android 版數位憑證皮夾使用同意書寫明，應用程式沒有設定使用年齡下限，未成年人要在法定代理人或監護人陪同下閱讀。另有資料傳送同意書範例，涉及向第三方傳送資料時的同意。這些文件都無法證明社群平台已接受台灣發行的年齡證明。",
+        "這是推論。台灣若試辦，最能回答家長疑問的數字包括未滿門檻卻通過的比例、已達門檻卻被擋的比例，以及誤判者申訴後要等多久。還要另問孩子實際用多久、遇到哪些風險。"
+      ],
+      "sources": [
+        "av",
+        "avfields",
+        "twapp",
+        "twterms",
+        "mod"
+      ],
+      "takeaway": "年齡證明可以少交個資。要判斷政策是否有效，仍須分開量誤判、使用及傷害。"
+    }
+  ],
+  "cards": [
+    {
+      "value": "−7 個百分點",
+      "label": "澳洲樣本持有受限平台帳號的變化",
+      "period": "約半年追蹤",
+      "source": "methods"
+    },
+    {
+      "value": "1,427 人",
+      "label": "回訪時仍在分析年齡的兒少",
+      "period": "2026 年回訪",
+      "source": "methods"
+    },
+    {
+      "value": "44.8%",
+      "label": "仍有帳號者自述未被要求驗齡",
+      "period": "2026 年回訪",
+      "source": "methods"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "澳洲、義大利與歐盟處於不同政策階段",
+      "unit": "制度",
+      "note": "各地對象及例外不同。",
+      "rows": [
+        {
+          "label": "澳洲",
+          "value": "執行約一年",
+          "period": "2026-12",
+          "source": "news"
+        },
+        {
+          "label": "義大利",
+          "value": "國會通過",
+          "period": "2026-12",
+          "source": "news"
+        },
+        {
+          "label": "歐盟",
+          "value": "提案審議",
+          "period": "2026-12",
+          "source": "news"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "超過一半基線親子未參加回訪",
+      "unit": "對親子",
+      "note": "回訪減去年齡不符 433，為可分析兒少數。",
+      "rows": [
+        {
+          "label": "基線",
+          "value": 4121,
+          "period": "2025–26",
+          "source": "methods"
+        },
+        {
+          "label": "回訪",
+          "value": 1860,
+          "period": "2025–26",
+          "source": "methods"
+        },
+        {
+          "label": "年齡仍符合",
+          "value": 1427,
+          "period": "2025–26",
+          "source": "methods"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "受限平台帳號持有率由 49.3% 降至 42.3%",
+      "unit": "%",
+      "note": "兩波加權同樣本比例。",
+      "rows": [
+        {
+          "label": "基線",
+          "value": 49.3,
+          "period": "約半年追蹤",
+          "source": "methods"
+        },
+        {
+          "label": "回訪",
+          "value": 42.3,
+          "period": "約半年追蹤",
+          "source": "methods"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "沒有自己的帳號仍用過平台的約占三分之一",
+      "unit": "%",
+      "note": "全體分析樣本；非全部未持有帳號者。",
+      "rows": [
+        {
+          "label": "基線約",
+          "value": 31,
+          "period": "約半年追蹤",
+          "source": "methods"
+        },
+        {
+          "label": "回訪約",
+          "value": 34,
+          "period": "約半年追蹤",
+          "source": "methods"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "過去四週自述遭網路霸凌從 17% 降到 13.4%",
+      "unit": "%",
+      "note": "全網範圍；觀察變化。",
+      "rows": [
+        {
+          "label": "霸凌基線",
+          "value": 17,
+          "period": "約半年追蹤",
+          "source": "methods"
+        },
+        {
+          "label": "霸凌回訪",
+          "value": 13.4,
+          "period": "約半年追蹤",
+          "source": "methods"
+        },
+        {
+          "label": "有害內容基線",
+          "value": 37.9,
+          "period": "約半年追蹤",
+          "source": "methods"
+        },
+        {
+          "label": "有害內容回訪",
+          "value": 29.9,
+          "period": "約半年追蹤",
+          "source": "methods"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "台灣依法有申訴與限制接取等措施",
+      "unit": "規範環節",
+      "note": "第 46 條適用網路內容防護。",
+      "rows": [
+        {
+          "label": "內容防護機構",
+          "value": "建立申訴機制",
+          "period": "2026-12",
+          "source": "tw"
+        },
+        {
+          "label": "平台",
+          "value": "依規範採防護措施",
+          "period": "2026-12",
+          "source": "tw"
+        },
+        {
+          "label": "接獲通知",
+          "value": "限制接取或先移除",
+          "period": "2026-12",
+          "source": "tw"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "平台只取得門檻結果，發證端仍要確認資格",
+      "unit": "歐盟公開規格示意",
+      "note": "依技術規格及附錄 A 整理。年齡證明可傳門檻結果，並非台灣社群服務已實施的流程。",
+      "rows": [
+        {
+          "label": "發證端",
+          "value": "確認年齡資格",
+          "period": "2026-12 查閱版本",
+          "source": "av"
+        },
+        {
+          "label": "使用者",
+          "value": "出示門檻證明",
+          "period": "2026-12 查閱版本",
+          "source": "av"
+        },
+        {
+          "label": "平台",
+          "value": "收到是或否",
+          "period": "2026-12 查閱版本",
+          "source": "avfields"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim": "470 萬名兒童退出社群。",
+      "verdict": "單位不符",
+      "reason": "媒體轉述的是帳號使用權。",
+      "sources": [
+        "news"
+      ]
+    },
+    {
+      "claim": "周年發布的就是一年後使用率。",
+      "verdict": "期間不符",
+      "reason": "追蹤訪問在年中。",
+      "sources": [
+        "methods"
+      ]
+    },
+    {
+      "claim": "台灣全靠平台自願。",
+      "verdict": "說法過廣",
+      "reason": "現行兒少法有明文防護義務。",
+      "sources": [
+        "tw"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "帳號持有與部分負面經驗下降，提供政策可能產生作用的線索。",
+        "sources": [
+          "methods"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "未登入仍能瀏覽，流失與基線時點也影響推論。",
+        "sources": [
+          "methods",
+          "au"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "孩子是否真正減少使用並因而改善健康？",
+      "searched": "追半年原件、期間及樣本技術報告，官方下載受限；查得具頁碼外部整理。",
+      "answer": "待可複核的原表、十二個月調查、使用時長與同時期對照組。",
+      "sources": [
+        "methods",
+        "ozpdf",
+        "input"
+      ]
+    },
+    {
+      "question": "義國細則與台灣是否正式新增開戶限制？",
+      "searched": "查國會及政府入口、法規轉存及主管機關新聞。",
+      "answer": "待正式公布施行日、範圍及台灣分齡政策實績。",
+      "sources": [
+        "news",
+        "tw",
+        "mod"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "近四週使用受限平台",
+      "value": 83.9,
+      "unit": "%",
+      "period": "基線",
+      "source": "input",
+      "note": "來稿轉述，未獨立核小數。"
+    },
+    {
+      "label": "近四週使用受限平台",
+      "value": 81.0,
+      "unit": "%",
+      "period": "回訪",
+      "source": "input",
+      "note": "來稿轉述，未獨立核小數。"
+    },
+    {
+      "label": "至少一個帳號遭關閉",
+      "value": 29.6,
+      "unit": "%",
+      "period": "回訪",
+      "source": "methods",
+      "note": "兒少自報。"
+    },
+    {
+      "label": "首波有帳號、回訪無本人帳號仍使用",
+      "value": 9,
+      "unit": "%",
+      "period": "2025 年底至 2026 年中",
+      "source": "methods",
+      "note": "轉述圖表概數，分母為整體分析樣本。"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "各國限制的是什麼？",
+      "finding": "讀澳洲條文及中央社具名編譯，區分平台責任與通過、施行。",
+      "checked": [
+        "au",
+        "news"
+      ],
+      "changed": true
+    },
+    {
+      "question": "周年報告的調查到底何時及含誰？",
+      "finding": "比對報告索引及逐頁轉述，重算有效樣本與持有率差。",
+      "checked": [
+        "methods",
+        "ozpdf",
+        "input"
+      ],
+      "changed": true
+    },
+    {
+      "question": "家長最在意的傷害是否可歸因，台灣有無例子？",
+      "finding": "核對傷害口徑與缺比較組，並讀台灣條文與誤封公告。",
+      "checked": [
+        "methods",
+        "tw",
+        "mod"
+      ],
+      "changed": false
+    },
+    {
+      "question": "平台查齡一定得收完整身分資料嗎？台灣已有的皮夾能否直接等同帳號管制？",
+      "finding": "歐盟規格可以只驗門檻。數發部的皮夾使用條款與資料傳送範本分開處理，未證明平台已接入或已有統一門檻。",
+      "checked": [
+        "av",
+        "avfields",
+        "twapp",
+        "twterms"
+      ],
+      "changed": false
+    }
+  ],
+  "elapsed_seconds": 221,
+  "as_of": "2026-12-18",
+  "timing_note": "本次從讀稿、查證到發布前複核共 221 秒。",
+  "status": "evidence_limited"
+}
