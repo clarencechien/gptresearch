@@ -89,5 +89,40 @@
     "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/cefbcf98b97dbfddf1eec2ec667834418205b696/major-policies/ai/governance/19244.html",
     "period": "2026-12-18 查閱",
     "kind": "數發部網站公開存本"
+  },
+  {
+    "id": "rule65",
+    "url": "https://github.com/lexifina/united-states-federal-rules-law/blob/bcb231239764f81e9868cc245192fdd692a88c7e/court-rules/civil-procedure/rule-65.md",
+    "title": "美國聯邦民事訴訟規則第65條",
+    "kind": "美國聯邦法院規則全文轉存",
+    "period": "2026-12-18查閱"
+  },
+  {
+    "id": "medical",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/醫療器材管理法.md",
+    "title": "台灣醫療器材管理法第3、25條",
+    "kind": "法規全文公開轉存",
+    "period": "2026-12-18查閱"
+  },
+  {
+    "id": "lic",
+    "url": "https://github.com/kiang/tfda_license/blob/3ca58327f25c4abc0371bbc2bcd91d1a25a5b4b8/licenses/55/55006649.json",
+    "title": "衛部醫器製字第 006649 號｜DeepCT 腦部電腦斷層影像輔助判讀系統",
+    "period": "2020-02-03 發證，2022-07-29 存檔",
+    "kind": "食藥署許可證資料的民間歷史存檔"
+  },
+  {
+    "id": "ex14",
+    "url": "https://github.com/devinendorphin/veriticide-general-ledger/blob/f999820a994c46d8b43c33610f343c05674a07e5/docs/evidence/sharma-declaration-ri-26-cv-00944-doc-4-14/original/rid-1-26-cv-00944-doc-4-14.pdf",
+    "title": "羅德島聯邦地院案卷文件 4-14｜Sharma 聲明，第 1、2、10、40 段及簽署頁",
+    "period": "2026-11-12 簽署，12-16 收件",
+    "kind": "附電子收件標記的書面聲明影本"
+  },
+  {
+    "id": "copy14",
+    "url": "https://github.com/life-itself/wayintoai/blob/843a4dfc5f96605c89c5ba6fc62fec052d2b99a1/assets/mrinank-sharma-declaration-2026-12-16.pdf",
+    "title": "同案附件 14 另一份存檔｜頁碼 511 至 534",
+    "period": "2026-12-16 收件",
+    "kind": "同一文件的另一公開副本，僅供核對檔案"
   }
 ]
