@@ -68,5 +68,26 @@
     "title": "Focus Taiwan｜來稿所引 TCAN 發電用氣情境報導",
     "period": "2026-12-14",
     "kind": "來稿轉述，尚未取得報導及模型原表"
+  },
+  {
+    "id": "tn18",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/da77b43d3ce052c0dae88832acb1ec467f1a95eb/docs/data/2019/03/2019-03-13_3745581.json",
+    "title": "臺南市政府｜住商節電行動計畫",
+    "kind": "市府發布原文轉存",
+    "period": "2019-03-13"
+  },
+  {
+    "id": "tn21",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/da77b43d3ce052c0dae88832acb1ec467f1a95eb/docs/data/2022/07/2022-07-12_7905975.json",
+    "title": "臺南市政府｜夏日節電專案報告",
+    "kind": "市府發布原文轉存",
+    "period": "2022-07-12"
+  },
+  {
+    "id": "plan",
+    "url": "https://github.com/BartonChenTW/taiwan-energy-model/blob/19e8195f69d7408024d6c7da37d37da14db3ec0a/data/official/moea_power_supply_demand_report_20260609.pdf",
+    "title": "經濟部｜113 年度全國電力資源供需報告，第 2、15 頁",
+    "period": "2024 年實績及後續規劃",
+    "kind": "經濟部原始 PDF 轉存，圖 2-1 與「供氣安全」段落"
   }
 ]
