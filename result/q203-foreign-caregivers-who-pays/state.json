@@ -1,0 +1,11 @@
+{
+  "input": "q203-foreign-caregivers-who-pays.md",
+  "input_sha256": "e516033109a3a49ea1cae5197886405361ed7095053593ea7e50957b80218a92",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-18T01:20:08+00:00",
+  "active_seconds": 226,
+  "batch": 1,
+  "next_review_at": "2026-12-25T01:20:08+00:00"
+}

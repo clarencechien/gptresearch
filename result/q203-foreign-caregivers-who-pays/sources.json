@@ -1,0 +1,44 @@
+[
+  {
+    "id": "survey",
+    "title": "勞動部統計處｜114 年移工管理及運用調查統計結果",
+    "url": "https://github.com/frank890417/taiwan-md/blob/25bb1fb919d4f0d9bb394549d9e5abeeb718a52c/reports/research/2026-09/誰算低薪-raw/mol-114年移工管理及運用調查統計結果.txt",
+    "period": "2025 年 6 月實況，7–8 月問卷；2026-01-12 發布",
+    "kind": "部會新聞稿文字轉存，含樣本、註腳及調查口徑"
+  },
+  {
+    "id": "service",
+    "title": "我的 E 政府｜找外籍看護很緊張？重要資訊政府幫你整理好",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/b213a3be5a2fd15834331be22d3069efc8c9958a/News_Content_26_402189.html",
+    "period": "政府指南列資料來源至 2026 年 10 月",
+    "kind": "政府服務說明與部分負擔表 HTML 轉存"
+  },
+  {
+    "id": "law",
+    "title": "就業服務法第 58 條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/%E5%B0%B1%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%B3%95.json",
+    "period": "2025-01-20 修正版",
+    "kind": "全國法規資料庫全文轉存"
+  },
+  {
+    "id": "local",
+    "title": "臺南市政府｜夜間照護與短期替代照顧說明",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/a75428f76a3aee4b0d3a49e7b0795f8a15401cc3/docs/data/2023/06/2023-06-04_8551773.json",
+    "period": "2023-06-04",
+    "kind": "市府公告轉存，屬當時當地床位及服務安排"
+  },
+  {
+    "id": "stats",
+    "title": "勞動部表 12-1｜引進移工在臺人數按開放項目分",
+    "url": "https://statdb.mol.gov.tw/html/mon/212010.htm",
+    "period": "2026 年 10 月底、2016 年底",
+    "kind": "來稿引官方月表；本次原頁連線受限，數字另標明為待覆核"
+  },
+  {
+    "id": "cna",
+    "title": "中央社｜來稿引述勞動部回應與雙方集會訴求",
+    "url": "https://www.cna.com.tw/news/ahel/202612170235.aspx",
+    "period": "2026-12-17",
+    "kind": "來稿轉述，未取得當日報導全文、草案或通過紀錄"
+  }
+]

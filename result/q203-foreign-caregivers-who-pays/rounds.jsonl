@@ -1,0 +1,4 @@
+{"question": "家庭薪資與休假的調查對象是誰？", "finding": "讀勞動部調查原稿轉存與註腳，區分家庭雇主、全體移工統計、實際與意願。", "checked": ["survey", "stats"], "changed": true}
+{"question": "看護休假時，家屬負擔與可用床位能否核對？", "finding": "政府指南列部分負擔，臺南市原件列具體夜間住宿和預約條件，均有範圍。", "checked": ["service", "local", "survey"], "changed": true}
+{"question": "每次轉換雇主都要等滿 30 天嗎？", "finding": "核就業服務法第 58 條，已有新雇主與逾月未接續分列，提案尚不能視為施行。", "checked": ["law", "cna"], "changed": true}
+{"question": "臺南的短期住宿與居家喘息各能補上多少時數？", "finding": "臺南市 2023 年夜間服務清單載居家喘息單次上限及住宿預約期，顯示服務條件需另外核對，未據此推估當前缺額。", "checked": ["local"], "changed": true}
