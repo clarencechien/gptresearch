@@ -1,0 +1,93 @@
+[
+  {
+    "id": "in",
+    "title": "原始來稿：待核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q211-states-sue-frontier-ai.md",
+    "kind": "來稿",
+    "period": "2026-12-18"
+  },
+  {
+    "id": "bbc",
+    "title": "BBC｜四州要求限制高風險AI（署名報導全文轉存）",
+    "url": "https://github.com/kevinfd/ai-news-discourse/blob/64a30cba71a4f21abaa58d29e08ace7f64c3463b/articles/2026/12/17/US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI [d0101a5d].md",
+    "kind": "記者轉述與採訪",
+    "period": "2026-12-17"
+  },
+  {
+    "id": "court",
+    "title": "美國最高法院 Lackey v. Stinnie，援引 Winter 案",
+    "url": "https://github.com/halfprice06/rlm_dspy/blob/4530bc7af6ebcc888fefdfde0eaccb44b36feb9f/examples/headnotes/opinions copy/604us1r12_8njq.md",
+    "kind": "判決全文轉存，非本案裁定",
+    "period": "2025"
+  },
+  {
+    "id": "tw",
+    "title": "台灣人工智慧基本法全文",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/人工智慧基本法.md",
+    "kind": "法條轉存",
+    "period": "2026-12-18查閱"
+  },
+  {
+    "id": "first",
+    "title": "羅德島聯邦地方法院｜訴狀第 1 頁，含電子收件標記",
+    "url": "https://github.com/life-itself/wayintoai/blob/843a4dfc5f96605c89c5ba6fc62fec052d2b99a1/assets/states-v-openai-complaint-page-1-2026-12-16.png",
+    "period": "2026-12-16",
+    "kind": "第 1 號文件首頁影像存本，只核對首頁"
+  },
+  {
+    "id": "full",
+    "title": "State of Rhode Island v. OpenAI Foundation｜訴狀",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+    "period": "2026-12-16",
+    "kind": "CourtListener 原件入口，下載受限"
+  },
+  {
+    "id": "motion",
+    "title": "同案第 2 號文件｜初步禁制令聲請",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf",
+    "period": "2026-12-16",
+    "kind": "公開索引連結，未核全文"
+  },
+  {
+    "id": "second",
+    "title": "TechCrunch｜Rebecca Bellan 報導四州依既有法律起訴",
+    "url": "https://github.com/kevinfd/ai-news-discourse/blob/64a30cba71a4f21abaa58d29e08ace7f64c3463b/articles/2026/12/16/State AGs say they don’t need new laws to rein in frontier AI [57e55e4f].md",
+    "period": "2026-12-16",
+    "kind": "具名報導全文存本，轉述訴狀與被告回應"
+  },
+  {
+    "id": "ri96",
+    "title": "羅德島州最高法院｜Splendorio v. Bilray Demolition Co., 682 A.2d 461",
+    "url": "https://github.com/lexifina/united-states-rhode-island-caselaw/blob/cffdd1f04cf250c9f7e0c51b362cba02f7a5f869/decisions/supreme-court-of-rhode-island/1996/682-A-2d-461.md",
+    "period": "1996-09-12",
+    "kind": "哈佛法學院 Caselaw Access Project 裁判全文存本"
+  },
+  {
+    "id": "ri05",
+    "title": "羅德島州最高法院｜Selwyn v. Ward, 879 A.2d 882",
+    "url": "https://github.com/lexifina/united-states-rhode-island-caselaw/blob/cffdd1f04cf250c9f7e0c51b362cba02f7a5f869/decisions/supreme-court-of-rhode-island/2005/879-A-2d-882.md",
+    "period": "2005-07-07",
+    "kind": "哈佛法學院 Caselaw Access Project 裁判全文存本"
+  },
+  {
+    "id": "eo",
+    "title": "白宮｜全國 AI 政策框架行政命令，第 3、8 節",
+    "url": "https://github.com/lexifina/united-states-federal-register-law/blob/849aa664b19815e3d7c23363cd3b3f8e39c3a93b/presidential-documents/2025/2025-23092.md",
+    "period": "2025-12-11",
+    "kind": "聯邦公報文件 2025-23092 全文轉存"
+  },
+  {
+    "id": "tw1",
+    "title": "數發部｜數位策略字第 1150015933 號公告",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/cefbcf98b97dbfddf1eec2ec667834418205b696/press/bulletin/20086.html",
+    "period": "2026-07-07",
+    "kind": "數發部網站公開存本"
+  },
+  {
+    "id": "tw2",
+    "title": "數發部｜AI 風險分類框架的定位與四項流程",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/cefbcf98b97dbfddf1eec2ec667834418205b696/major-policies/ai/governance/19244.html",
+    "period": "2026-12-18 查閱",
+    "kind": "數發部網站公開存本"
+  }
+]

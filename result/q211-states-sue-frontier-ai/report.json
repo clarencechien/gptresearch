@@ -1,0 +1,607 @@
+{
+  "title": "四州告上法院，法官能叫最先進的 AI 暫停訓練嗎？",
+  "thesis": "法院能審查是否先下禁令。要讓開發者即使已盡合理注意仍須賠償，還得另證明危險來自哪種活動，以及它怎麼造成損害。",
+  "lead": "四個州、十六個列名被告、長達一百一十一頁的訴狀。羅德島聯邦地方法院的收件標記能證明案件已經提出，仍無法證明哪個模型已被命令停訓。",
+  "lead_sources": [
+    "first"
+  ],
+  "answer": [
+    "法院有權審理暫時救濟的請求。依目前核到的訴狀首頁與兩篇報導，州方要限制的是部分高風險系統。未取得法官核准的命令，無法說一般人使用的聊天服務會因此停擺。",
+    "把特定開發活動視為「異常危險活動」有法律依據。羅德島州的既有判例會問，即使做好合理防護，是否仍有重大風險。這套判準如何適用於本案、各項請求適用哪一州法律，仍待法院處理。",
+    "台灣的風險分類框架已在 2026 年 7 月 7 日生效。實際哪些應用要標示、限制或禁止，要查各主管機關的認定和適用法令。"
+  ],
+  "answer_sources": [
+    "court",
+    "bbc",
+    "tw",
+    "first",
+    "second",
+    "ri96",
+    "ri05",
+    "tw1",
+    "tw2"
+  ],
+  "sections": [
+    {
+      "heading": "四州向法院提出請求，尚須法官下令才有禁令效力",
+      "paragraphs": [
+        "羅德島、肯塔基、新墨西哥、新罕布夏四州列為原告。訴狀首頁案號為 1:26-cv-00944-MSM-AEM，2026 年 12 月 16 日收件，請求法院確認法律關係並核發禁制令。禁制令就是法官要求當事人做某些事，或停止某些行為的命令。",
+        "BBC報導，四州要求法院在高風險模型經獨立驗證為合理安全前，暫停相關訓練與發表。報導列出的其他請求包括將至少10%算力用於安全研究，以及就高風險AI開發造成的損害負嚴格責任。未取得本案裁定，無法說被告已有停訓義務。",
+        "依首頁逐一計數，OpenAI 名下列四個被告，SpaceX 相關三個，Google 與 Alphabet 兩個，阿里巴巴相關兩個，另有 Meta、Anthropic、DeepSeek、月之暗面與 Z.AI 各一。合計十六個列名被告，與媒體用品牌計數的方式不同。",
+        "TechCrunch 記者 Rebecca Bellan 另轉述，州方要求揭露安全事件與險些釀成事故的情況，並希望投入提升模型能力的研發算力不超過一成。這是訴求。未能逐條核對第 2 號文件，不能把訴狀所有要求都列為這次聲請立即生效的事項。"
+      ],
+      "sources": [
+        "bbc",
+        "first",
+        "second",
+        "motion"
+      ],
+      "takeaway": "州方要求的措施包括事前預防與事後責任，兩者要分別看法院怎麼裁。"
+    },
+    {
+      "heading": "臨時禁制令的審查與最終嚴格責任各有問題要回答",
+      "paragraphs": [
+        "最高法院在Lackey案引用Winter案，說明初步禁制令要看本案勝訴可能性、難以回復的損害、雙方利益衡量與公共利益。就算准許，仍是審理期間的暫時救濟。BBC也轉述州方提出過失、公害等其他主張；引用「異常危險活動」不等於法院已採嚴格責任，更不等於所有模型一律適用。",
+        "例如法院審查是否要先擋下發表，會衡量等到終局判決是否已來不及補救。假使另有人因損害求償，即使採嚴格責任而不必證明疏忽，仍要說清楚哪個行為造成哪項損害。這兩種問題需要的證據不同。"
+      ],
+      "sources": [
+        "court",
+        "bbc",
+        "ri05"
+      ],
+      "takeaway": "四項審查因素須放回具體事實；其他案件的最高法院判決能說明程序，不能替本案決定結果。"
+    },
+    {
+      "heading": "台灣基本法區別研發、實境測試及對外服務",
+      "paragraphs": [
+        "第2條由國科會任中央主管機關，目的事業主管機關辦理各自業務。第16條要求數發部推動風險分類、各主管機關按需要訂規範；有第5條第1項情形時依法令限制或禁止。第17條要求建立高風險應用的責任及救濟機制，原則排除應用前研發，但實際環境測試、提供產品或服務為例外。",
+        "數發部 7 月 7 日公告框架生效。官方說明把它定位為跨部會共通的評估標準。各主管機關仍要把框架轉成有拘束力、可執行的領域規範。",
+        "以兒少使用的 AI 服務為例，第 5 條第 2 項要求，經中央目的事業主管機關會商數發部認定為高風險應用者，應明確標示注意事項或警語。這裡要查的是應用有沒有經過認定，以及業者如何標示。不能從有風險框架就推導出所有模型都要先停止研發。"
+      ],
+      "sources": [
+        "tw",
+        "tw1",
+        "tw2"
+      ],
+      "takeaway": "若台灣業者把模型放入實際環境測試，不能只以「還在研發」排除第17條第1項；實際限制仍須回到適用法令。"
+    },
+    {
+      "heading": "羅德島法院曾把危險物質和危險活動分開判斷",
+      "paragraphs": [
+        "1996 年 Splendorio 案涉及石綿。羅德島州最高法院承認石綿可能造成嚴重傷害，卻仍檢查個別被告實際做了什麼，以及採取合理注意能不能降低危險。法院沒有只因現場有石綿，就讓該被告負嚴格責任。",
+        "州最高法院引用《侵權法第二次重述》第 520 節，綜合評估六項因素，各因素的分量隨個案事實而變。2005 年 Selwyn 案同樣區分活動與材料，並舉出儲存爆炸物的風險會隨場所和規模改變。",
+        "這是推論。若只說「AI 很危險」，還沒有指明爭議來自訓練、測試或公開提供服務。對不同活動，當事人得分別說明防護措施能把風險降到什麼程度，以及受害與活動的關係。這兩件舊案都沒有判定 AI 屬於異常危險活動。"
+      ],
+      "sources": [
+        "ri96",
+        "ri05"
+      ],
+      "takeaway": "這個主張有判例可供檢驗。是否適用仍要確認準據法和每一被告的具體行為。"
+    },
+    {
+      "heading": "白宮要求司法部挑戰衝突的州法，尚不能據此認定本案失效",
+      "paragraphs": [
+        "2025 年 12 月 11 日行政命令第 3 節要求司法部長在三十天內成立 AI 訴訟工作小組，挑戰與聯邦政策衝突的州法。第 8 節要求準備統一聯邦框架的立法建議。立法建議還需要經過立法程序。",
+        "本案據報涉及既有侵權法和兒少隱私規範。要談聯邦法優先，得指出哪項有效聯邦規則與哪個請求發生衝突。現有行政命令無從證明司法部已介入這件訴訟。",
+        "Anthropic 向 TechCrunch 表示不同意指控，並稱已有發表前評估和外部檢驗。這是被告說法。即使做過測試，測試範圍與結果仍須接受查證。"
+      ],
+      "sources": [
+        "eo",
+        "second",
+        "bbc"
+      ],
+      "takeaway": "州方可以要求法院介入，企業也能主張已做防護。裁定之前，雙方說法都不能當成法院認定。"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "州方要求法院處理的三類救濟",
+      "unit": "請求",
+      "note": "BBC轉述，尚未核對卷宗。",
+      "rows": [
+        {
+          "label": "高風險開發",
+          "value": "獨立驗證前暫停",
+          "period": "2026-12-17",
+          "source": "bbc"
+        },
+        {
+          "label": "安全投入",
+          "value": "至少一成算力",
+          "period": "2026-12-17",
+          "source": "bbc"
+        },
+        {
+          "label": "事後損害",
+          "value": "主張嚴格責任",
+          "period": "2026-12-17",
+          "source": "bbc"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "哪些事項不在報導所述請求內？",
+      "unit": "範圍",
+      "note": "以具名報導所述請求為限。",
+      "rows": [
+        {
+          "label": "金錢罰則",
+          "value": "未求處罰款",
+          "period": "2026-12-17",
+          "source": "bbc"
+        },
+        {
+          "label": "通用商業AI",
+          "value": "未求普遍限制",
+          "period": "2026-12-17",
+          "source": "bbc"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "初步禁制令衡量哪些問題？",
+      "unit": "因素",
+      "note": "Lackey案引用Winter案的程序標準。",
+      "rows": [
+        {
+          "label": "實體主張",
+          "value": "勝訴可能性",
+          "period": "2025",
+          "source": "court"
+        },
+        {
+          "label": "等待結果",
+          "value": "難回復的損害",
+          "period": "2025",
+          "source": "court"
+        },
+        {
+          "label": "當事人",
+          "value": "雙方利益衡量",
+          "period": "2025",
+          "source": "court"
+        },
+        {
+          "label": "社會",
+          "value": "公共利益",
+          "period": "2025",
+          "source": "court"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "審理中與結案的效力",
+      "unit": "程序",
+      "note": "此為程序示意，非本案進度。",
+      "rows": [
+        {
+          "label": "暫時救濟",
+          "value": "審理中保全",
+          "period": "2025",
+          "source": "court"
+        },
+        {
+          "label": "本案裁判",
+          "value": "實體權利認定",
+          "period": "2025",
+          "source": "court"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "台灣的風險分工",
+      "unit": "機關",
+      "note": "第2、16條。",
+      "rows": [
+        {
+          "label": "國科會",
+          "value": "中央主管機關",
+          "period": "2026-12-18",
+          "source": "tw"
+        },
+        {
+          "label": "數發部",
+          "value": "推動分類框架",
+          "period": "2026-12-18",
+          "source": "tw"
+        },
+        {
+          "label": "各目的事業主管機關",
+          "value": "按風險訂管理規範",
+          "period": "2026-12-18",
+          "source": "tw"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "第17條在何種研發階段適用？",
+      "unit": "階段",
+      "note": "僅針對第17條第1項機制。",
+      "rows": [
+        {
+          "label": "實際應用前",
+          "value": "原則排除研發",
+          "period": "2026-12-18",
+          "source": "tw"
+        },
+        {
+          "label": "實境測試",
+          "value": "排除的例外",
+          "period": "2026-12-18",
+          "source": "tw"
+        },
+        {
+          "label": "提供產品或服務",
+          "value": "排除的例外",
+          "period": "2026-12-18",
+          "source": "tw"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "數發部提供評估流程，分業措施由主管機關決定",
+      "unit": "程序與判準",
+      "note": "數發部列的四步驟，不能當成四級風險。",
+      "rows": [
+        {
+          "label": "先盤點",
+          "value": "使用場景",
+          "period": "2026-12-18 查閱",
+          "source": "tw2"
+        },
+        {
+          "label": "再識別",
+          "value": "有哪些風險",
+          "period": "2026-12-18 查閱",
+          "source": "tw2"
+        },
+        {
+          "label": "評估",
+          "value": "影響程度",
+          "period": "2026-12-18 查閱",
+          "source": "tw2"
+        },
+        {
+          "label": "應對",
+          "value": "採取管理措施",
+          "period": "2026-12-18 查閱",
+          "source": "tw2"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "可能造成重大傷害只是六項考量之一",
+      "unit": "程序與判準",
+      "note": "依判決引述的第 520 節整理，須整體衡量，沒有加總分數。",
+      "rows": [
+        {
+          "label": "發生風險",
+          "value": "可能性高不高",
+          "period": "1996-09-12",
+          "source": "ri96"
+        },
+        {
+          "label": "損害程度",
+          "value": "後果有多大",
+          "period": "1996-09-12",
+          "source": "ri96"
+        },
+        {
+          "label": "合理注意",
+          "value": "能否排除風險",
+          "period": "1996-09-12",
+          "source": "ri96"
+        },
+        {
+          "label": "普遍程度",
+          "value": "是否常見",
+          "period": "1996-09-12",
+          "source": "ri96"
+        },
+        {
+          "label": "場所條件",
+          "value": "地點是否適當",
+          "period": "1996-09-12",
+          "source": "ri96"
+        },
+        {
+          "label": "社會效益",
+          "value": "危險是否超過價值",
+          "period": "1996-09-12",
+          "source": "ri96"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "value": "4州",
+      "label": "起訴州數（BBC轉述）",
+      "period": "2026-12",
+      "source": "bbc"
+    },
+    {
+      "value": "至少10%",
+      "label": "安全研究算力請求",
+      "period": "2026-12",
+      "source": "bbc"
+    },
+    {
+      "value": "4項",
+      "label": "美國初步禁制令衡量因素",
+      "period": "Winter案標準",
+      "source": "court"
+    }
+  ],
+  "sources": [
+    {
+      "id": "in",
+      "title": "原始來稿：待核主張",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q211-states-sue-frontier-ai.md",
+      "kind": "來稿",
+      "period": "2026-12-18"
+    },
+    {
+      "id": "bbc",
+      "title": "BBC｜四州要求限制高風險AI（署名報導全文轉存）",
+      "url": "https://github.com/kevinfd/ai-news-discourse/blob/64a30cba71a4f21abaa58d29e08ace7f64c3463b/articles/2026/12/17/US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI [d0101a5d].md",
+      "kind": "記者轉述與採訪",
+      "period": "2026-12-17"
+    },
+    {
+      "id": "court",
+      "title": "美國最高法院 Lackey v. Stinnie，援引 Winter 案",
+      "url": "https://github.com/halfprice06/rlm_dspy/blob/4530bc7af6ebcc888fefdfde0eaccb44b36feb9f/examples/headnotes/opinions copy/604us1r12_8njq.md",
+      "kind": "判決全文轉存，非本案裁定",
+      "period": "2025"
+    },
+    {
+      "id": "tw",
+      "title": "台灣人工智慧基本法全文",
+      "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/人工智慧基本法.md",
+      "kind": "法條轉存",
+      "period": "2026-12-18查閱"
+    },
+    {
+      "id": "first",
+      "title": "羅德島聯邦地方法院｜訴狀第 1 頁，含電子收件標記",
+      "url": "https://github.com/life-itself/wayintoai/blob/843a4dfc5f96605c89c5ba6fc62fec052d2b99a1/assets/states-v-openai-complaint-page-1-2026-12-16.png",
+      "period": "2026-12-16",
+      "kind": "第 1 號文件首頁影像存本，只核對首頁"
+    },
+    {
+      "id": "full",
+      "title": "State of Rhode Island v. OpenAI Foundation｜訴狀",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+      "period": "2026-12-16",
+      "kind": "CourtListener 原件入口，下載受限"
+    },
+    {
+      "id": "motion",
+      "title": "同案第 2 號文件｜初步禁制令聲請",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.2.0.pdf",
+      "period": "2026-12-16",
+      "kind": "公開索引連結，未核全文"
+    },
+    {
+      "id": "second",
+      "title": "TechCrunch｜Rebecca Bellan 報導四州依既有法律起訴",
+      "url": "https://github.com/kevinfd/ai-news-discourse/blob/64a30cba71a4f21abaa58d29e08ace7f64c3463b/articles/2026/12/16/State AGs say they don’t need new laws to rein in frontier AI [57e55e4f].md",
+      "period": "2026-12-16",
+      "kind": "具名報導全文存本，轉述訴狀與被告回應"
+    },
+    {
+      "id": "ri96",
+      "title": "羅德島州最高法院｜Splendorio v. Bilray Demolition Co., 682 A.2d 461",
+      "url": "https://github.com/lexifina/united-states-rhode-island-caselaw/blob/cffdd1f04cf250c9f7e0c51b362cba02f7a5f869/decisions/supreme-court-of-rhode-island/1996/682-A-2d-461.md",
+      "period": "1996-09-12",
+      "kind": "哈佛法學院 Caselaw Access Project 裁判全文存本"
+    },
+    {
+      "id": "ri05",
+      "title": "羅德島州最高法院｜Selwyn v. Ward, 879 A.2d 882",
+      "url": "https://github.com/lexifina/united-states-rhode-island-caselaw/blob/cffdd1f04cf250c9f7e0c51b362cba02f7a5f869/decisions/supreme-court-of-rhode-island/2005/879-A-2d-882.md",
+      "period": "2005-07-07",
+      "kind": "哈佛法學院 Caselaw Access Project 裁判全文存本"
+    },
+    {
+      "id": "eo",
+      "title": "白宮｜全國 AI 政策框架行政命令，第 3、8 節",
+      "url": "https://github.com/lexifina/united-states-federal-register-law/blob/849aa664b19815e3d7c23363cd3b3f8e39c3a93b/presidential-documents/2025/2025-23092.md",
+      "period": "2025-12-11",
+      "kind": "聯邦公報文件 2025-23092 全文轉存"
+    },
+    {
+      "id": "tw1",
+      "title": "數發部｜數位策略字第 1150015933 號公告",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/cefbcf98b97dbfddf1eec2ec667834418205b696/press/bulletin/20086.html",
+      "period": "2026-07-07",
+      "kind": "數發部網站公開存本"
+    },
+    {
+      "id": "tw2",
+      "title": "數發部｜AI 風險分類框架的定位與四項流程",
+      "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/cefbcf98b97dbfddf1eec2ec667834418205b696/major-policies/ai/governance/19244.html",
+      "period": "2026-12-18 查閱",
+      "kind": "數發部網站公開存本"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "四州已經讓前沿AI停訓？",
+      "verdict": "僅核到請求",
+      "reason": "BBC報導州方訴求，卷宗內有無裁定仍待查。",
+      "sources": [
+        "bbc"
+      ]
+    },
+    {
+      "claim": "准許初步禁制令即確認嚴格責任？",
+      "verdict": "程序不同",
+      "reason": "最高法院說明臨時救濟不構成實體終局判決。",
+      "sources": [
+        "court"
+      ]
+    },
+    {
+      "claim": "台灣基本法把所有研發都排除？",
+      "verdict": "有例外",
+      "reason": "第17條明列實境測試及以研發成果提供產品或服務兩種例外。",
+      "sources": [
+        "tw"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "州方要求的措施包括事前預防與事後責任，兩者要分別看法院怎麼裁。",
+        "sources": [
+          "bbc"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "若合理注意足以控制風險，羅德島判例顯示，單靠後果嚴重仍不足以成立異常危險活動。",
+        "sources": [
+          "ri96",
+          "ri05"
+        ]
+      },
+      {
+        "text": "聯邦行政命令要求挑戰部分州法，是否涵蓋本案須看主張與適用法律。",
+        "sources": [
+          "eo"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "州方援引哪些判例？法院是否核發命令？",
+      "searched": "核到標示案號與收件日的首頁。州檢察長網站和 CourtListener 第 1、2 號文件下載回覆 403。",
+      "answer": "能確認起訴。尚缺訴狀及聲請全文、逐被告範圍、答辯和最新裁定。未把先前模型事件當作法院已查明的事實。",
+      "sources": [
+        "first",
+        "full",
+        "motion",
+        "bbc",
+        "second"
+      ]
+    },
+    {
+      "question": "台灣分類框架如何落地？",
+      "searched": "查基本法與數發部正式公告、治理說明。公告附件 PDF 未能直接下載。",
+      "answer": "已核對生效日、風險管理流程與分工。仍缺各產業實際限制、裁處及對台灣伺服器訂單的可歸因影響。",
+      "sources": [
+        "tw",
+        "tw1",
+        "tw2"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "列名被告",
+      "value": 16,
+      "unit": "個",
+      "period": "2026-12-16",
+      "source": "first",
+      "note": "自己算的，依文件首頁逐名計數。"
+    },
+    {
+      "label": "訴狀標示頁數",
+      "value": 111,
+      "unit": "頁",
+      "period": "2026-12-16",
+      "source": "first",
+      "note": "本次取得第 1 頁。"
+    },
+    {
+      "label": "能力研發算力上限主張",
+      "value": 10,
+      "unit": "%",
+      "period": "2026-12-16",
+      "source": "second",
+      "note": "報導轉述，尚非裁定。"
+    },
+    {
+      "label": "成立工作小組期限",
+      "value": 30,
+      "unit": "天",
+      "period": "2025-12-11",
+      "source": "eo",
+      "note": "行政命令第 3 節。"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "四州已經讓前沿AI停訓？",
+      "finding": "BBC報導州方訴求，卷宗內有無裁定仍待查。",
+      "checked": [
+        "bbc"
+      ],
+      "changed": true
+    },
+    {
+      "question": "准許初步禁制令即確認嚴格責任？",
+      "finding": "最高法院說明臨時救濟不構成實體終局判決。",
+      "checked": [
+        "court"
+      ],
+      "changed": true
+    },
+    {
+      "question": "台灣基本法把所有研發都排除？",
+      "finding": "第17條明列實境測試及以研發成果提供產品或服務兩種例外。",
+      "checked": [
+        "tw"
+      ],
+      "changed": true
+    },
+    {
+      "question": "公開文件能確認到哪一步？",
+      "finding": "核到 12 月 16 日訴狀首頁、案號和十六個被告。訴狀與聲請全文下載受限，無法確認裁定。",
+      "checked": [
+        "first",
+        "full",
+        "motion",
+        "second"
+      ],
+      "changed": true
+    },
+    {
+      "question": "異常危險活動有無既有法理，聯邦是否已排除本案？",
+      "finding": "兩件州最高法院判決區分活動及材料並採六因素。行政命令指示挑戰部分州法，未裁判此案。",
+      "checked": [
+        "ri96",
+        "ri05",
+        "eo"
+      ],
+      "changed": true
+    },
+    {
+      "question": "台灣的分類框架何時生效、誰負責執行？",
+      "finding": "數發部公告 7 月 7 日生效，官方列四項操作流程，執行仍由目的事業主管機關負責。",
+      "checked": [
+        "tw",
+        "tw1",
+        "tw2"
+      ],
+      "changed": true
+    }
+  ],
+  "elapsed_seconds": 385,
+  "as_of": "2026-12-18",
+  "status": "evidence_limited",
+  "timing_note": "第 1 批從讀稿、查證到發布前複核共 385 秒。"
+}

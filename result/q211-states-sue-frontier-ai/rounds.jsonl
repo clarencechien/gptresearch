@@ -1,0 +1,6 @@
+{"question": "四州已經讓前沿AI停訓？", "finding": "BBC報導州方訴求，卷宗內有無裁定仍待查。", "checked": ["bbc"], "changed": true}
+{"question": "准許初步禁制令即確認嚴格責任？", "finding": "最高法院說明臨時救濟不構成實體終局判決。", "checked": ["court"], "changed": true}
+{"question": "台灣基本法把所有研發都排除？", "finding": "第17條明列實境測試及以研發成果提供產品或服務兩種例外。", "checked": ["tw"], "changed": true}
+{"question": "公開文件能確認到哪一步？", "finding": "核到 12 月 16 日訴狀首頁、案號和十六個被告。訴狀與聲請全文下載受限，無法確認裁定。", "checked": ["first", "full", "motion", "second"], "changed": true}
+{"question": "異常危險活動有無既有法理，聯邦是否已排除本案？", "finding": "兩件州最高法院判決區分活動及材料並採六因素。行政命令指示挑戰部分州法，未裁判此案。", "checked": ["ri96", "ri05", "eo"], "changed": true}
+{"question": "台灣的分類框架何時生效、誰負責執行？", "finding": "數發部公告 7 月 7 日生效，官方列四項操作流程，執行仍由目的事業主管機關負責。", "checked": ["tw", "tw1", "tw2"], "changed": true}
