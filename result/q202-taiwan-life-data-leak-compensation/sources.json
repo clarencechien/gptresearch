@@ -68,5 +68,19 @@
     "url": "https://github.com/agora0/news/blob/647c820dc13217eabda5dd7a635c831c632a7ea1/_posts/_archive/2026-12-08-CNA-金融三業資安通報61件-金管會明年擬推資安專案金檢.html",
     "period": "2026 年 10 月至 12 月 8 日記者會",
     "kind": "記者轉述金管會及各局說明，報導全文存本"
+  },
+  {
+    "id": "fsc6",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/G0380233.json",
+    "title": "金管會指定非公務機關個人資料檔案安全維護辦法｜第 2、6、8、13 至 15 條",
+    "kind": "法規條文公開轉存",
+    "period": "2021-12-14 修正版本"
+  },
+  {
+    "id": "lookup",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/a3461a94345a60d9c9ddb4f6fb263933dd0620ce/FalVMingLing/I0050021.json",
+    "title": "個人資料保護法｜第 10、13、14 條查詢、閱覽與複製",
+    "period": "2025-11-11 公布版本",
+    "kind": "全國法規資料庫公開轉存，並與既有法條存本對讀"
   }
 ]
