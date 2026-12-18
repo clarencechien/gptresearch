@@ -89,5 +89,19 @@
     "title": "主計總處｜114 年家庭收支調查第 6 表，依可支配所得按戶數分五組",
     "period": "2025 年",
     "kind": "家庭收支調查分組表 CSV 轉存"
+  },
+  {
+    "id": "tax112",
+    "url": "https://github.com/frank890417/taiwan-md/blob/2099fc4e89539e568a7da767304db1eac6683f1a/src/data/income/tax-filers.json",
+    "title": "財政資訊中心112年度核定統計表16-2、17-2數據整理",
+    "kind": "民間轉錄統計，官方壓縮檔未能下載",
+    "period": "2023課稅年度"
+  },
+  {
+    "id": "taxlaw15",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/所得稅法.md",
+    "title": "所得稅法第15條｜股利併計、分開計算選擇",
+    "kind": "法規原文轉存",
+    "period": "2026-12-18查閱"
   }
 ]
