@@ -1,0 +1,51 @@
+[
+  {
+    "id": "law",
+    "title": "個人資料保護法｜第 28 至 30、32、34、39 條與施行註記",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/depot/個人資料保護法.json",
+    "period": "2025-11-11 公布修正版本",
+    "kind": "全國法規資料庫全文轉存，含尚待定施行日條文"
+  },
+  {
+    "id": "old",
+    "title": "個人資料保護法｜2023 年修正後第 12、27、48、56 條",
+    "url": "https://github.com/York314040/lab/blob/a285dd889e8dbaaef2e4f412dd15492d611428f0/01_Projects/york/KnowledgeFiles/文件範例/股票法規知識庫/個人資料保護法.txt",
+    "period": "2025 年改制前版本",
+    "kind": "法律全文轉存，核對舊制主管機關與金額"
+  },
+  {
+    "id": "early",
+    "title": "中央社｜金管會 12 月 8 日說明兩家保險公司事件",
+    "url": "https://github.com/agora0/news/blob/647c820dc13217eabda5dd7a635c831c632a7ea1/_posts/_archive/2026-12-08-CNA-金管會-台灣人壽遭駭客植入後門程式-初估影響54萬筆個資.html",
+    "period": "2026-12-08",
+    "kind": "具名媒體記者會報導全文轉存，數字為初步調查"
+  },
+  {
+    "id": "latest",
+    "title": "中央社｜來稿所引 12 月 17 日後續報導",
+    "url": "https://www.cna.com.tw/news/afe/202612170337.aspx",
+    "period": "2026-12-17",
+    "kind": "來稿轉述；未取得當日報導全文或主管機關結案書"
+  },
+  {
+    "id": "fine",
+    "title": "數位產業署｜日東商事及代表人裁罰",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/c41a730dcafd7adf878fec50ed33293bb5f990e2/ADI/news/bulletin-board/17220.html",
+    "period": "2025-08-28 公布，11-06 更新",
+    "kind": "主管機關公告存本，另案"
+  },
+  {
+    "id": "registry",
+    "title": "數位產業署｜資服業個資裁罰清單",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/c41a730dcafd7adf878fec50ed33293bb5f990e2/ADI/news/personal-data-and-other-sanctions/service/20120.html",
+    "period": "2026 年 7、9 月",
+    "kind": "主管機關公告存本，另案"
+  },
+  {
+    "id": "court",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2026/115年度台上字第928號民事裁定.md",
+    "period": "2026-08-05，原審 2025-12-30",
+    "title": "最高法院 115 年度台上字第 928 號民事裁定｜旅宿個資外洩案",
+    "kind": "司法院裁判書全文轉存，理由二引述原審認定"
+  }
+]

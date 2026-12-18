@@ -1,0 +1,4 @@
+{"question": "兩案早期資料以人或筆為單位？", "finding": "12/8 具名報導列台壽筆數、新壽歸戶數，晚期快照未取得原件。", "checked": ["early", "latest"], "changed": true}
+{"question": "2 億均分是否真為判賠額？", "finding": "核第 28、29 條及例外，重算上限與門檻。", "checked": ["law"], "changed": true}
+{"question": "重大罰鍰上限何時已有，民眾能否收到？", "finding": "核舊制第 48、56 條及日東商事實際處分。", "checked": ["old", "law", "fine", "registry"], "changed": false}
+{"question": "有無外洩後遭詐騙的實際判賠對照？團體如何分配？", "finding": "旅宿案原審判非財產損害十萬元，未准受騙損失。最高法院程序駁回。個資法第 34、39 條另定授權及扣除費用後交付。", "checked": ["court", "law"], "changed": true}

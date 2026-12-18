@@ -1,0 +1,11 @@
+{
+  "input": "q202-taiwan-life-data-leak-compensation.md",
+  "input_sha256": "95af14ec70436c208767c7e14dda05bf3a1cd1eb7fc05bc7aef4d34c11bcf70d",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-18T01:18:11+00:00",
+  "active_seconds": 269,
+  "batch": 1,
+  "next_review_at": "2026-12-25T01:18:11+00:00"
+}
