@@ -5,3 +5,7 @@
 {"question": "孩子使用電子產品，台灣法要求家長何時介入？", "finding": "第43條將超過合理時間持續使用並致身心健康受害列為照顧者應制止的行為。", "checked": ["duties"], "changed": true}
 {"question": "開社群帳號會直接使照顧者受罰嗎？", "finding": "依第91條，須違反第43條第2項且情節嚴重；法定區間1萬至5萬元，法條未直接以開戶作為裁罰條件。", "checked": ["duties"], "changed": true}
 {"question": "是互動多預測後來的不滿，還是原本不滿預測之後的互動？", "finding": "對照英國研究原始問卷編碼與作者結果表，生活滿意度單題兩個方向的係數中位數都微弱為負，無法外推澳洲禁令的因果效果。", "checked": ["ukdata", "ukres"], "changed": false}
+{"question": "澳洲可以強制所有人上傳政府證件嗎？", "finding": "澳洲第63DB條涵蓋政府核發的身分證件及條文所列數位身分服務。平台若使用這些途徑，須同時提供依情況合理、無須上述證件或服務的替代方式。", "checked": ["ausid"], "changed": true}
+{"question": "受託驗齡者能永久留存查齡個資嗎？", "finding": "第63F條第3項適用於持有為防止未達齡者持帳而蒐集個資的實體。依蒐集目的使用或揭露後須銷毀；未銷毀視為侵害隱私，可依隱私法申訴。", "checked": ["ausdel"], "changed": true}
+{"question": "另一家媒體轉述的三個月和六個月持有率是否吻合？", "finding": "中央社周年報導列 49%、42%、42%，支持半年持有率下降，未能說明借用帳號比例。", "checked": ["year", "methods"], "changed": false}
+{"question": "報導的完全不使用者能和近四週使用率互補嗎？", "finding": "相減所得 86%、83% 與來稿轉述不同。重查 eSafety 快照及方法原件連線仍受限，保留兩種口徑。", "checked": ["year", "input", "ozpdf"], "changed": false}

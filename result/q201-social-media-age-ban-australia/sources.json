@@ -96,5 +96,26 @@
     "period": "2009–2017 年資料，2019 年發表",
     "title": "Orben、Dienlin 與 Przybylski｜公開分析結果表 1，含兩個預測方向",
     "kind": "作者公開的研究程式與附表"
+  },
+  {
+    "id": "ausid",
+    "url": "https://github.com/lexifina/australia-law/blob/3e984d417a1f2be8bd567fe6265fb5908763cd4c/acts/2021/online-safety-act-2021/s-063DB.md",
+    "title": "澳洲網路安全法第63DB條",
+    "kind": "法規條文公開轉存",
+    "period": "2026-12-18 查閱"
+  },
+  {
+    "id": "ausdel",
+    "url": "https://github.com/lexifina/australia-law/blob/3e984d417a1f2be8bd567fe6265fb5908763cd4c/acts/2021/online-safety-act-2021/s-063F.md",
+    "title": "澳洲網路安全法第63F條",
+    "kind": "法規條文公開轉存",
+    "period": "2026-12-18 查閱"
+  },
+  {
+    "id": "year",
+    "url": "https://github.com/agora0/news/blob/9f59bf56802e1c3f2cca715a58fdb0a6b5e850b3/_posts/_archive/2026-12-10-CNA-澳洲兒少社媒禁令實施週年-當局坦言成效不彰將加強執法.html",
+    "title": "中央社施施編譯｜澳洲兒少社媒禁令實施週年",
+    "period": "2026-12-10",
+    "kind": "轉述路透社、澳洲政府與 eSafety 說明，具名編譯全文存本"
   }
 ]
