@@ -61,5 +61,33 @@
     "title": "聯合報轉載中央社｜主計總處回應受僱報酬占比",
     "period": "2026-12-04",
     "kind": "來稿引述，待原文覆核"
+  },
+  {
+    "id": "survey25",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/08_家庭收支調查/家庭收支調查_歷年_重要指標_民國114年.csv",
+    "title": "114年家庭收支調查報告｜家庭收支重要指標",
+    "kind": "主計總處原表公開轉存",
+    "period": "2024、2025年"
+  },
+  {
+    "id": "tainaninc",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/da77b43d3ce052c0dae88832acb1ec467f1a95eb/docs/data/2026/08/2026-08-19_8831424.json",
+    "title": "臺南市政府主計處｜114年家庭收支調查",
+    "kind": "市府解讀統計原文轉存",
+    "period": "2026-08-19"
+  },
+  {
+    "id": "hh113",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/08_%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E8%AA%BF%E6%9F%A5/%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E8%AA%BF%E6%9F%A5_%E5%B9%B3%E5%9D%87%E6%AF%8F%E6%88%B6%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E4%BE%9D%E5%8F%AF%E6%94%AF%E9%85%8D%E6%89%80%E5%BE%97%E6%8C%89%E6%88%B6%E6%95%B8%E4%BA%94%E7%AD%89%E5%88%86%E4%BD%8D%E5%88%86_%E6%B0%91%E5%9C%8B113%E5%B9%B4.csv",
+    "title": "主計總處｜113 年家庭收支調查第 6 表，依可支配所得按戶數分五組",
+    "period": "2024 年",
+    "kind": "家庭收支調查分組表 CSV 轉存"
+  },
+  {
+    "id": "hh114",
+    "url": "https://github.com/yunching0513/housing/blob/50435f1e9f7ebabf4e93143512f975287ee0b6fd/data_TW/08_%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E8%AA%BF%E6%9F%A5/%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E8%AA%BF%E6%9F%A5_%E5%B9%B3%E5%9D%87%E6%AF%8F%E6%88%B6%E5%AE%B6%E5%BA%AD%E6%94%B6%E6%94%AF%E4%BE%9D%E5%8F%AF%E6%94%AF%E9%85%8D%E6%89%80%E5%BE%97%E6%8C%89%E6%88%B6%E6%95%B8%E4%BA%94%E7%AD%89%E5%88%86%E4%BD%8D%E5%88%86_%E6%B0%91%E5%9C%8B114%E5%B9%B4.csv",
+    "title": "主計總處｜114 年家庭收支調查第 6 表，依可支配所得按戶數分五組",
+    "period": "2025 年",
+    "kind": "家庭收支調查分組表 CSV 轉存"
   }
 ]
