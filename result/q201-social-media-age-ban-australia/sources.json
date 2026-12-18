@@ -75,5 +75,26 @@
     "title": "數發部數位憑證皮夾｜個人資料傳送同意書範例",
     "kind": "數發部提供給介接單位的範本，未必適用每一項服務",
     "period": "2026-12-18 查閱公開版本"
+  },
+  {
+    "id": "duties",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/兒童及少年福利與權益保障法.md",
+    "title": "兒童及少年福利與權益保障法第43、46、91條",
+    "kind": "法律條文公開鏡像；版本另須對照主管機關",
+    "period": "2026-12-18 查閱"
+  },
+  {
+    "id": "ukdata",
+    "url": "https://github.com/OrbenAmy/PNAS_2019/blob/03a02c94427f9ae3aec6aa5dc5106c1ef498c84a/1_data_wrangling.Rmd",
+    "period": "2009–2017 年資料，2019 年發表",
+    "title": "Orben、Dienlin 與 Przybylski｜英國家庭追蹤調查的樣本、題目及編碼",
+    "kind": "作者公開的研究程式與附表"
+  },
+  {
+    "id": "ukres",
+    "url": "https://github.com/OrbenAmy/PNAS_2019/blob/03a02c94427f9ae3aec6aa5dc5106c1ef498c84a/4_results.html",
+    "period": "2009–2017 年資料，2019 年發表",
+    "title": "Orben、Dienlin 與 Przybylski｜公開分析結果表 1，含兩個預測方向",
+    "kind": "作者公開的研究程式與附表"
   }
 ]

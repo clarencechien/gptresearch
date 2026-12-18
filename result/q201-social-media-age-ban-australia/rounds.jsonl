@@ -2,3 +2,6 @@
 {"question": "周年報告的調查到底何時及含誰？", "finding": "比對報告索引及逐頁轉述，重算有效樣本與持有率差。", "checked": ["methods", "ozpdf", "input"], "changed": true}
 {"question": "家長最在意的傷害是否可歸因，台灣有無例子？", "finding": "核對傷害口徑與缺比較組，並讀台灣條文與誤封公告。", "checked": ["methods", "tw", "mod"], "changed": false}
 {"question": "平台查齡一定得收完整身分資料嗎？台灣已有的皮夾能否直接等同帳號管制？", "finding": "歐盟規格可以只驗門檻。數發部的皮夾使用條款與資料傳送範本分開處理，未證明平台已接入或已有統一門檻。", "checked": ["av", "avfields", "twapp", "twterms"], "changed": false}
+{"question": "孩子使用電子產品，台灣法要求家長何時介入？", "finding": "第43條將超過合理時間持續使用並致身心健康受害列為照顧者應制止的行為。", "checked": ["duties"], "changed": true}
+{"question": "開社群帳號會直接使照顧者受罰嗎？", "finding": "依第91條，須違反第43條第2項且情節嚴重；法定區間1萬至5萬元，法條未直接以開戶作為裁罰條件。", "checked": ["duties"], "changed": true}
+{"question": "是互動多預測後來的不滿，還是原本不滿預測之後的互動？", "finding": "對照英國研究原始問卷編碼與作者結果表，生活滿意度單題兩個方向的係數中位數都微弱為負，無法外推澳洲禁令的因果效果。", "checked": ["ukdata", "ukres"], "changed": false}
