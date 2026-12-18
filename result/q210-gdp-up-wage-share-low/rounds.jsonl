@@ -1,0 +1,5 @@
+{"question": "報酬占比下降等於減薪？", "finding": "分母增速高於分子，也會使比率下降。", "checked": ["in"], "changed": true}
+{"question": "受僱報酬可直接當ILO勞動所得？", "finding": "ILO的勞動所得包含自營者勞動部分。", "checked": ["method", "ilo"], "changed": true}
+{"question": "所有家庭都由股利補回？", "finding": "須以不同所得組、持股狀況與股利收入核對。", "checked": ["in"], "changed": true}
+{"question": "原表支持住宿及餐飲合計約 63% 嗎？", "finding": "重算第 4 表，合計為 53.81%，住宿單獨為 64.09%。", "checked": ["book", "check", "in"], "changed": true}
+{"question": "總額和占比能同時往不同方向走嗎？", "finding": "Q57 所記載的報酬與名目 GDP 年增可反推 41.28%，與來稿差約 0.01 個百分點。尚待同版附表。", "checked": ["q57", "t7", "in"], "changed": true}

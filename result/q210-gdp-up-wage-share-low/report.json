@@ -1,0 +1,807 @@
+{
+  "title": "上班族分到的比例變小，薪水就變少了嗎？",
+  "thesis": "受僱報酬總額有增加，只是追不上名目 GDP。電子業擴張會拉低整體占比，光憑這個比率還分不出多少來自分配改變。",
+  "lead": "2025 年，台灣受僱人員報酬總額增加 6.15%，同一口徑的名目 GDP 卻增加 10.66%。這就像把去年的餅放大，受僱者拿到的那塊也變大了，卻占不到原來的比例。這兩個增幅採本站 Q57 對主計總處表 7 的查證紀錄。",
+  "lead_sources": [
+    "q57",
+    "t7"
+  ],
+  "answer": [
+    "來稿列的受僱報酬占比從 2024 年的 43.03% 降到 2025 年的 41.27%，少 1.76 個百分點。報酬總額仍成長，這個比率也沒告訴我們個人的薪資扣掉物價後多了多少。",
+    "主計總處 2024 年年報顯示，電子零組件業每創造一百元增加值，約二十六元是受僱人員報酬。住宿及餐飲業則約五十四元。即使各業內部都沒變，前者占比上升也能拉低全國平均。",
+    "來稿所列的 13.5% 是央行對 2026 年的經濟成長預測。要判斷 AI 對分配的影響，還缺同版兩年各產業的報酬和增加值，以及各群家庭拿到的股利。"
+  ],
+  "answer_sources": [
+    "in",
+    "method",
+    "ilo",
+    "book",
+    "q57",
+    "fore",
+    "udn"
+  ],
+  "sections": [
+    {
+      "heading": "2025 年報酬總額仍在增加，名目 GDP 跑得更快",
+      "paragraphs": [
+        "國內生產毛額（GDP）衡量國內新創造的價值。所得面看的是這些價值分成什麼收入。受僱報酬包括雇主負擔的社會給付，總額也受就業人數和工時影響。",
+        "自己算的，用來稿的前一年占比乘上兩個成長倍數之比，43.03% × 1.0615 ÷ 1.1066 約為 41.28%。與轉述的 41.27% 差約 0.01 個百分點，輸入數字已四捨五入，不能用反推值取代原表。",
+        "兩個年增率都是按當期價格計算。來稿列央行 12 月的 2026 年預測為 13.5%，前三季成長 14.36%。年度和物價處理都不同，不能把 13.5% 直接扣掉 6.15% 當成少分到的錢。"
+      ],
+      "sources": [
+        "q57",
+        "t7",
+        "in",
+        "fore"
+      ],
+      "takeaway": "用金額看報酬成長，用占比看所得分配，兩個問題要各算一次。"
+    },
+    {
+      "heading": "產業組成就能改變總體比率",
+      "paragraphs": [
+        "若分業資料的分母是該業增加值，可用各業增加值占比加權其報酬率。自己算的例子：假設兩業報酬率維持30%與60%，低報酬率產業權重從一半增至六成，整體由45%降為42%。要確定台灣實際變化，須取得連續兩年的同版分業表並處理稅項口徑。",
+        "來稿轉述主計總處的解釋，電子業比重上升是一個原因。要檢驗這個解釋，可以固定前一年各業的報酬占比，只代入第二年的產業權重，再跟實際占比比。其餘差距才進一步檢查各業內部改變及統計調整。"
+      ],
+      "sources": [
+        "in",
+        "udn"
+      ],
+      "takeaway": "資本密集產業擴張可以拉低總體占比；業內分配改變也能造成同樣結果。"
+    },
+    {
+      "heading": "台灣報酬比率不能直接跟國際勞動份額並排",
+      "paragraphs": [
+        "Our World in Data 對 ILOSTAT 的整理把聯合國永續指標10.4.1列為勞動所得占GDP比重。FinanceToolkit 的同指標說明將自營者混合所得中的勞動部分一併計入。單用受僱者報酬會漏掉這一塊。家庭股利與薪資則應另以所得調查檢查，持有股票的戶數和金額都關係到誰實際受惠。",
+        "舉例說，兩名同薪的員工，一人持有台積電或追蹤台灣五十指數的基金，另一人沒有相關持股。即使公司增加配息，兩人的受益也會不同。這是推論。要知道實際差距，還得查持股與所得分組，扣掉保留盈餘和流向其他部門的部分。"
+      ],
+      "sources": [
+        "method",
+        "ilo",
+        "in"
+      ],
+      "takeaway": "未取得同口徑的分業報酬及分組股利資料，不能把變化歸因於AI，也不能說股利已補足所有家庭。"
+    },
+    {
+      "heading": "電子零組件業約分出四分之一，住宿與餐飲合計超過一半",
+      "paragraphs": [
+        "年報第 4 表把同一產業的資料分在左右兩頁。以 2024 年當期價格計，拿受僱報酬除以該業國內生產毛額，電子零組件業為 25.78%，住宿及餐飲業合計為 53.81%。",
+        "來稿提到住宿及餐飲業約 63%。把兩業拆開算，住宿業為 64.09%，餐飲業為 51.51%。住宿業比較接近來稿數字，但仍無法確定原說法用了哪個版本與分母。",
+        "電子零組件業同年固定資本消耗約 1.44 兆元，指設備等資產在生產中耗掉的價值。這筆費用與營業盈餘分列。把受僱者以外的每一元都當成老闆拿回家的利潤，會把折舊與稅也算進去。"
+      ],
+      "sources": [
+        "book",
+        "check",
+        "in"
+      ],
+      "takeaway": "不同產業的分配比例確有差異。單一年份的分業表還無法算出結構改變解釋了多少降幅。"
+    },
+    {
+      "heading": "前一版年報也顯示占比回落，換版本要把基期一併換掉",
+      "paragraphs": [
+        "主計總處 113 年版年報概述採扣除統計差異的 GDP，2024 年列 43.1%。若以帳戶表含統計差異的 GDP 作分母，11,057,527 除以 25,737,088 百萬元，自己算得 42.96%。來稿另外引用 43.03%。",
+        "同一年已出現三個相近的數字。前兩個可從分母重算，第三個仍要回頭核對修訂後表 7。下圖只排同版年度資料，不把 2025 年初步數直接接上去。"
+      ],
+      "sources": [
+        "book",
+        "in",
+        "t7"
+      ],
+      "takeaway": "這十年的高點出現在 2019 年，之後有升有降。要確認歷史最低，還得用完整、同一版本的序列。"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "來稿轉述的報酬比率",
+      "unit": "%",
+      "note": "原表待核；分母為當年GDP。",
+      "rows": [
+        {
+          "label": "2024",
+          "value": 43.03,
+          "period": "年度",
+          "source": "in"
+        },
+        {
+          "label": "2025",
+          "value": 41.27,
+          "period": "年度",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "兩個年份問不同問題",
+      "unit": "指標",
+      "note": "預測與所得面占比各自有期間。",
+      "rows": [
+        {
+          "label": "2026全年",
+          "value": "實質成長預測",
+          "period": "來稿",
+          "source": "in"
+        },
+        {
+          "label": "2025全年",
+          "value": "報酬占比",
+          "period": "來稿",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "產業權重改變的算例",
+      "unit": "%",
+      "note": "算例只示範加權機制，兩業報酬率固定30%、60%。",
+      "rows": [
+        {
+          "label": "各占一半",
+          "value": 45,
+          "period": "自設情境",
+          "source": "in"
+        },
+        {
+          "label": "低報酬率產業占六成",
+          "value": 42,
+          "period": "自設情境",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "結構效果與業內效果怎麼分？",
+      "unit": "對照",
+      "note": "同口徑增加值加權，兩年都需分業資料。",
+      "rows": [
+        {
+          "label": "固定各業報酬率",
+          "value": "觀察權重變動",
+          "period": "方法示意",
+          "source": "in"
+        },
+        {
+          "label": "固定各業權重",
+          "value": "觀察報酬率變動",
+          "period": "方法示意",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "國際勞動所得涵蓋誰？",
+      "unit": "所得",
+      "note": "依財經工具作者對ILO序列之說明。",
+      "rows": [
+        {
+          "label": "受僱者",
+          "value": "受僱者報酬",
+          "period": "方法說明",
+          "source": "method"
+        },
+        {
+          "label": "自營者",
+          "value": "混合所得中的勞動部分",
+          "period": "方法說明",
+          "source": "method"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "家庭是否受惠要配對哪份資料？",
+      "unit": "衡量方式",
+      "note": "分析設計；尚未取得分組原表。",
+      "rows": [
+        {
+          "label": "上班族",
+          "value": "實質薪資中位數",
+          "period": "待查",
+          "source": "in"
+        },
+        {
+          "label": "持股家庭",
+          "value": "分組股利所得",
+          "period": "待查",
+          "source": "in"
+        },
+        {
+          "label": "公司",
+          "value": "營業盈餘及實際分配",
+          "period": "待查",
+          "source": "in"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "同一年、同樣按當期價格，兩個增幅相差 4.51 個百分點",
+      "unit": "%",
+      "note": "依 Q57 引主計總處。自己算的，10.66 減 6.15。",
+      "rows": [
+        {
+          "label": "受僱報酬",
+          "value": 6.15,
+          "period": "2025 初步",
+          "source": "q57"
+        },
+        {
+          "label": "所得面 GDP",
+          "value": 10.66,
+          "period": "2025 初步",
+          "source": "q57"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "2025 年受僱報酬與營業盈餘合占近八成",
+      "unit": "%",
+      "note": "依 Q57 轉述主計總處所得面，不含統計差異。四捨五入後合計 99.99%。",
+      "rows": [
+        {
+          "label": "受僱報酬",
+          "value": 41.27,
+          "period": "2025 初步",
+          "source": "q57"
+        },
+        {
+          "label": "營業盈餘",
+          "value": 38.19,
+          "period": "2025 初步",
+          "source": "q57"
+        },
+        {
+          "label": "固定資本消耗",
+          "value": 16.07,
+          "period": "2025 初步",
+          "source": "q57"
+        },
+        {
+          "label": "生產與進口稅淨額",
+          "value": 4.46,
+          "period": "2025 初步",
+          "source": "q57"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "每百元增加值裡，住宿業的受僱報酬比餐飲業多約十三元",
+      "unit": "%",
+      "note": "自己算的，受僱報酬除以該業增加值。大類包含子類，不能加總。",
+      "rows": [
+        {
+          "label": "電子零組件",
+          "value": 25.78,
+          "period": "2024",
+          "source": "book"
+        },
+        {
+          "label": "製造業全體",
+          "value": 36.03,
+          "period": "2024",
+          "source": "book"
+        },
+        {
+          "label": "住宿及餐飲",
+          "value": 53.81,
+          "period": "2024",
+          "source": "book"
+        },
+        {
+          "label": "僅住宿",
+          "value": 64.09,
+          "period": "2024",
+          "source": "book"
+        },
+        {
+          "label": "僅餐飲",
+          "value": 51.51,
+          "period": "2024",
+          "source": "book"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "電子零組件業的增加值，約三分之一用來反映資本消耗",
+      "unit": "%",
+      "note": "自己算的，分母為 4,414,517 百萬元。",
+      "rows": [
+        {
+          "label": "受僱報酬",
+          "value": 25.78,
+          "period": "2024",
+          "source": "book"
+        },
+        {
+          "label": "營業盈餘",
+          "value": 41.43,
+          "period": "2024",
+          "source": "book"
+        },
+        {
+          "label": "固定資本消耗",
+          "value": 32.64,
+          "period": "2024",
+          "source": "book"
+        },
+        {
+          "label": "稅淨額",
+          "value": 0.15,
+          "period": "2024",
+          "source": "book"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "同版年報中，2019 年占比達 46.4%，2024 年降到 43.1%",
+      "unit": "%",
+      "note": "主計總處 113 年年報概述第 4 頁，不含統計差異。",
+      "rows": [
+        {
+          "label": "2015",
+          "value": 44.2,
+          "period": "2015",
+          "source": "book"
+        },
+        {
+          "label": "2016",
+          "value": 44.1,
+          "period": "2016",
+          "source": "book"
+        },
+        {
+          "label": "2017",
+          "value": 44.5,
+          "period": "2017",
+          "source": "book"
+        },
+        {
+          "label": "2018",
+          "value": 45.8,
+          "period": "2018",
+          "source": "book"
+        },
+        {
+          "label": "2019",
+          "value": 46.4,
+          "period": "2019",
+          "source": "book"
+        },
+        {
+          "label": "2020",
+          "value": 45.1,
+          "period": "2020",
+          "source": "book"
+        },
+        {
+          "label": "2021",
+          "value": 43.7,
+          "period": "2021",
+          "source": "book"
+        },
+        {
+          "label": "2022",
+          "value": 44.1,
+          "period": "2022",
+          "source": "book"
+        },
+        {
+          "label": "2023",
+          "value": 44.4,
+          "period": "2023",
+          "source": "book"
+        },
+        {
+          "label": "2024",
+          "value": 43.1,
+          "period": "2024",
+          "source": "book"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "value": "41.27%",
+      "label": "受僱報酬占比（來稿轉述）",
+      "period": "2025",
+      "source": "in"
+    },
+    {
+      "value": "1.76個百分點",
+      "label": "占比降幅（依來稿試算）",
+      "period": "2024至2025",
+      "source": "in"
+    },
+    {
+      "value": "6.15%",
+      "label": "受僱人員報酬總額名目年增",
+      "period": "2025 年初步，依 Q57 轉述",
+      "source": "q57"
+    }
+  ],
+  "sources": [
+    {
+      "id": "in",
+      "title": "原始來稿：待核主張",
+      "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q210-gdp-up-wage-share-low.md",
+      "kind": "來稿",
+      "period": "2026-12-18"
+    },
+    {
+      "id": "ilo",
+      "title": "Our World in Data 的 ILOSTAT 指標轉換程式",
+      "url": "https://github.com/owid/etl/blob/3afec74f9b99b69b546284e8f2ffa0745422c60b/etl/steps/data/garden/un/2026-02-03/ilostat.py",
+      "kind": "資料編製者程式原件",
+      "period": "2026年資料流程"
+    },
+    {
+      "id": "method",
+      "title": "FinanceToolkit 的 ILO 勞動所得占比欄位說明",
+      "url": "https://github.com/JerBouma/FinanceToolkit/blob/d8c9688fc3c712818b5856b58b2aeab2f1629d67/financetoolkit/economics/sources/ilo_model.py",
+      "kind": "資料工具作者的方法說明",
+      "period": "查閱2026-12-18"
+    },
+    {
+      "id": "book",
+      "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/raw/dgbas_national_accounts_yearbook.pdf",
+      "title": "主計總處 113 年國民所得統計年報｜概述第 4 頁及第 4 表",
+      "period": "2015–2024",
+      "kind": "原始 PDF 存本，已核對檔案雜湊"
+    },
+    {
+      "id": "check",
+      "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/source_manifest.csv",
+      "title": "年報來源、下載日期與 SHA-256 清單",
+      "period": "2026-08-09",
+      "kind": "存檔清單"
+    },
+    {
+      "id": "q57",
+      "url": "https://github.com/clarencechien/gptresearch/blob/b371c7a53b9c5ce84826d707a55a303d33f04268/result/q57-gdp-per-capita-pocket/report.json",
+      "title": "本站 Q57｜主計總處記者會附表摘錄",
+      "period": "2026-11-27",
+      "kind": "前次查證轉述，非獨立的新資料來源"
+    },
+    {
+      "id": "t7",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236908/newstotal11511.pdf#page=29",
+      "title": "主計總處國民所得統計及預測｜表 7",
+      "period": "2025 年初步值",
+      "kind": "原件入口，本次回覆 403，數字依本站前次紀錄"
+    },
+    {
+      "id": "fore",
+      "url": "https://focustaiwan.tw/business/202612170026",
+      "title": "Focus Taiwan｜央行經濟成長預測",
+      "period": "2026-12-17",
+      "kind": "來稿引述，待原文覆核"
+    },
+    {
+      "id": "udn",
+      "url": "https://udn.com/news/story/7238/9920619",
+      "title": "聯合報轉載中央社｜主計總處回應受僱報酬占比",
+      "period": "2026-12-04",
+      "kind": "來稿引述，待原文覆核"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "報酬占比下降等於減薪？",
+      "verdict": "不能由占比推出",
+      "reason": "分母增速高於分子，也會使比率下降。",
+      "sources": [
+        "in"
+      ]
+    },
+    {
+      "claim": "受僱報酬可直接當ILO勞動所得？",
+      "verdict": "涵蓋範圍不同",
+      "reason": "ILO的勞動所得包含自營者勞動部分。",
+      "sources": [
+        "method",
+        "ilo"
+      ]
+    },
+    {
+      "claim": "所有家庭都由股利補回？",
+      "verdict": "證據不足",
+      "reason": "須以不同所得組、持股狀況與股利收入核對。",
+      "sources": [
+        "in"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "用金額看報酬成長，用占比看所得分配，兩個問題要各算一次。",
+        "sources": [
+          "in"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "未取得同口徑的分業報酬及分組股利資料，不能把變化歸因於AI，也不能說股利已補足所有家庭。",
+        "sources": [
+          "method",
+          "ilo",
+          "in"
+        ]
+      },
+      {
+        "text": "來稿轉述主計總處指出，企業盈餘也可能以股利回流家庭。這能解釋部分家庭的收入，仍缺各所得組實際分配。",
+        "sources": [
+          "udn",
+          "in"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "台灣實際有多少是產業結構效果？",
+      "searched": "檢索主計總處數字及新聞轉載；聯合報網址回覆403。",
+      "answer": "待主計總處同版所得面、分業增加值、家庭所得五等分位及稅務股利表。",
+      "sources": [
+        "in",
+        "method"
+      ]
+    },
+    {
+      "question": "有多少降幅來自電子業擴張？",
+      "searched": "比對年報第 4 表、本站 Q57 與 2026 年 11 月新聞附件。附件本次回覆 403。",
+      "answer": "能確認分業占比不同。還缺同版本的 2024、2025 年分業報酬和增加值，無法把降幅歸因給 AI。",
+      "sources": [
+        "book",
+        "t7",
+        "q57"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "2024",
+      "value": 43.03,
+      "unit": "%",
+      "period": "年度",
+      "source": "in",
+      "note": "原表待核；分母為當年GDP。"
+    },
+    {
+      "label": "2025",
+      "value": 41.27,
+      "unit": "%",
+      "period": "年度",
+      "source": "in",
+      "note": "原表待核；分母為當年GDP。"
+    },
+    {
+      "label": "各占一半",
+      "value": 45,
+      "unit": "%",
+      "period": "自設情境",
+      "source": "in",
+      "note": "算例只示範加權機制，兩業報酬率固定30%、60%。"
+    },
+    {
+      "label": "低報酬率產業占六成",
+      "value": 42,
+      "unit": "%",
+      "period": "自設情境",
+      "source": "in",
+      "note": "算例只示範加權機制，兩業報酬率固定30%、60%。"
+    },
+    {
+      "label": "電子零組件增加值",
+      "value": 4414517,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "電子零組件受僱報酬",
+      "value": 1137850,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "製造業全體增加值",
+      "value": 9152478,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "製造業全體受僱報酬",
+      "value": 3297516,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "住宿及餐飲增加值",
+      "value": 685836,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "住宿及餐飲受僱報酬",
+      "value": 369037,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "僅住宿增加值",
+      "value": 125481,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "僅住宿受僱報酬",
+      "value": 80426,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "僅餐飲增加值",
+      "value": 560355,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "僅餐飲受僱報酬",
+      "value": 288611,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表，當期價格。"
+    },
+    {
+      "label": "電子零組件營業盈餘",
+      "value": 1828907,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表。"
+    },
+    {
+      "label": "電子零組件固定資本消耗",
+      "value": 1440931,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表。"
+    },
+    {
+      "label": "電子零組件稅淨額",
+      "value": 6829,
+      "unit": "百萬元",
+      "period": "2024",
+      "source": "book",
+      "note": "第 4 表。"
+    },
+    {
+      "label": "住宿及餐飲約數",
+      "value": 63,
+      "unit": "%",
+      "period": "2024",
+      "source": "in",
+      "note": "原口徑未明"
+    },
+    {
+      "label": "電子零組件約數",
+      "value": 25,
+      "unit": "%",
+      "period": "2024",
+      "source": "in",
+      "note": "來稿轉述"
+    },
+    {
+      "label": "製造業",
+      "value": 32.7,
+      "unit": "%",
+      "period": "2025",
+      "source": "in",
+      "note": "來稿轉述"
+    },
+    {
+      "label": "服務業",
+      "value": 47.3,
+      "unit": "%",
+      "period": "2025",
+      "source": "in",
+      "note": "來稿轉述"
+    },
+    {
+      "label": "全年成長預測",
+      "value": 13.5,
+      "unit": "%",
+      "period": "2026",
+      "source": "in",
+      "note": "央行預測轉述"
+    },
+    {
+      "label": "前三季成長",
+      "value": 14.36,
+      "unit": "%",
+      "period": "2026",
+      "source": "in",
+      "note": "來稿轉述"
+    }
+  ],
+  "rounds": [
+    {
+      "question": "報酬占比下降等於減薪？",
+      "finding": "分母增速高於分子，也會使比率下降。",
+      "checked": [
+        "in"
+      ],
+      "changed": true
+    },
+    {
+      "question": "受僱報酬可直接當ILO勞動所得？",
+      "finding": "ILO的勞動所得包含自營者勞動部分。",
+      "checked": [
+        "method",
+        "ilo"
+      ],
+      "changed": true
+    },
+    {
+      "question": "所有家庭都由股利補回？",
+      "finding": "須以不同所得組、持股狀況與股利收入核對。",
+      "checked": [
+        "in"
+      ],
+      "changed": true
+    },
+    {
+      "question": "原表支持住宿及餐飲合計約 63% 嗎？",
+      "finding": "重算第 4 表，合計為 53.81%，住宿單獨為 64.09%。",
+      "checked": [
+        "book",
+        "check",
+        "in"
+      ],
+      "changed": true
+    },
+    {
+      "question": "總額和占比能同時往不同方向走嗎？",
+      "finding": "Q57 所記載的報酬與名目 GDP 年增可反推 41.28%，與來稿差約 0.01 個百分點。尚待同版附表。",
+      "checked": [
+        "q57",
+        "t7",
+        "in"
+      ],
+      "changed": true
+    }
+  ],
+  "elapsed_seconds": 284,
+  "as_of": "2026-12-18",
+  "status": "evidence_limited",
+  "timing_note": "第 1 批從讀稿、查證到發布前複核共 284 秒。"
+}

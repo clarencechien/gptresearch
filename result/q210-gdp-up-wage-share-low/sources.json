@@ -1,0 +1,65 @@
+[
+  {
+    "id": "in",
+    "title": "原始來稿：待核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/main/inbox/q210-gdp-up-wage-share-low.md",
+    "kind": "來稿",
+    "period": "2026-12-18"
+  },
+  {
+    "id": "ilo",
+    "title": "Our World in Data 的 ILOSTAT 指標轉換程式",
+    "url": "https://github.com/owid/etl/blob/3afec74f9b99b69b546284e8f2ffa0745422c60b/etl/steps/data/garden/un/2026-02-03/ilostat.py",
+    "kind": "資料編製者程式原件",
+    "period": "2026年資料流程"
+  },
+  {
+    "id": "method",
+    "title": "FinanceToolkit 的 ILO 勞動所得占比欄位說明",
+    "url": "https://github.com/JerBouma/FinanceToolkit/blob/d8c9688fc3c712818b5856b58b2aeab2f1629d67/financetoolkit/economics/sources/ilo_model.py",
+    "kind": "資料工具作者的方法說明",
+    "period": "查閱2026-12-18"
+  },
+  {
+    "id": "book",
+    "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/raw/dgbas_national_accounts_yearbook.pdf",
+    "title": "主計總處 113 年國民所得統計年報｜概述第 4 頁及第 4 表",
+    "period": "2015–2024",
+    "kind": "原始 PDF 存本，已核對檔案雜湊"
+  },
+  {
+    "id": "check",
+    "url": "https://github.com/sheyung21-crypto/wage-stagnation-decomposition-tw/blob/ee6e69ac986f202162e4034f8529a3099d77611d/data/source_manifest.csv",
+    "title": "年報來源、下載日期與 SHA-256 清單",
+    "period": "2026-08-09",
+    "kind": "存檔清單"
+  },
+  {
+    "id": "q57",
+    "url": "https://github.com/clarencechien/gptresearch/blob/b371c7a53b9c5ce84826d707a55a303d33f04268/result/q57-gdp-per-capita-pocket/report.json",
+    "title": "本站 Q57｜主計總處記者會附表摘錄",
+    "period": "2026-11-27",
+    "kind": "前次查證轉述，非獨立的新資料來源"
+  },
+  {
+    "id": "t7",
+    "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/10980/236908/newstotal11511.pdf#page=29",
+    "title": "主計總處國民所得統計及預測｜表 7",
+    "period": "2025 年初步值",
+    "kind": "原件入口，本次回覆 403，數字依本站前次紀錄"
+  },
+  {
+    "id": "fore",
+    "url": "https://focustaiwan.tw/business/202612170026",
+    "title": "Focus Taiwan｜央行經濟成長預測",
+    "period": "2026-12-17",
+    "kind": "來稿引述，待原文覆核"
+  },
+  {
+    "id": "udn",
+    "url": "https://udn.com/news/story/7238/9920619",
+    "title": "聯合報轉載中央社｜主計總處回應受僱報酬占比",
+    "period": "2026-12-04",
+    "kind": "來稿引述，待原文覆核"
+  }
+]
