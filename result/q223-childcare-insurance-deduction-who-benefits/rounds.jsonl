@@ -1,0 +1,4 @@
+{"question": "修法適用哪些保費？", "finding": "核對第17條全文，同條列出有無限額的兩組保險。", "checked": ["s1"], "changed": true}
+{"question": "夫妻戶要跨過多少？", "finding": "核對公告引文，合格費用須超過27.2萬元才有比較利益。", "checked": ["s2"], "changed": true}
+{"question": "官方預估能否直接換算保費戶數？", "finding": "讀中央社引財政部說明，預估涵蓋子女免稅額與保費合計；核定戶數仍缺。", "checked": ["s3"], "changed": false}
+{"question": "可列舉保費增加多少，就能多扣多少嗎？", "finding": "固定同一年度的標準扣除額，在夫妻例子中，新增 4 萬元可列舉保費，實際扣除額只增加 6,000 元。去掉 16 萬元醫藥費則沒有差額。", "checked": ["s1", "s2", "s3", "incoming"], "changed": true}

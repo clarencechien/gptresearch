@@ -1,0 +1,11 @@
+{
+  "input": "q223-childcare-insurance-deduction-who-benefits.md",
+  "input_sha256": "1f561656c522de272b61727face85086bf580703b0cc50e95cbf6827a0e27498",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T07:41:30+00:00",
+  "active_seconds": 468,
+  "batch": 1,
+  "next_review_at": "2026-12-26T07:41:30+00:00"
+}

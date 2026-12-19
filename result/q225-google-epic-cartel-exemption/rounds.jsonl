@@ -1,0 +1,4 @@
+{"question": "紐西蘭授權在法律上處理什麼？", "finding": "對照商業法第58、61條，區分申請、實行與決定；未找到本案決定。", "checked": ["s1", "s2"], "changed": true}
+{"question": "美國提案期限能否代表全球總費率？", "finding": "對照2025年具名報導及2026年Google署名公告；20%是特定交易服務費。", "checked": ["s3", "s5"], "changed": true}
+{"question": "台灣開發者的交易能套用嗎？", "finding": "核對說明中心的使用者地區、既有與新安裝、金流選擇，以及其餘市場規則。", "checked": ["s3", "s4"], "changed": false}
+{"question": "20% 能否解讀為一律適用的最終費用上限？", "finding": "現行表分一般新安裝與既有安裝，Google 金流另計。當地授權也要逐條比對申請及書面決定，不能由費率推定法律效果。", "checked": ["s4", "law30", "s1", "s2"], "changed": true}

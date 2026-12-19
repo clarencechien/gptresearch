@@ -1,0 +1,37 @@
+[
+  {
+    "id": "s1",
+    "title": "美光季度公告編號0000723125-26-000042金額摘錄",
+    "url": "https://github.com/cool1990/invest-dashboard_v1/blob/62cf143197be6a785d623829be58853297201fe4/inbox/notes/每日/美港股公告 2026-12-17.md",
+    "period": "美光FY2027第一季，截至2026-12-03",
+    "kind": "公開申報數據轉錄，內附原件連結"
+  },
+  {
+    "id": "s2",
+    "title": "美光公司研究：季報數字及部門比較表",
+    "url": "https://github.com/bluedbs/company-study/blob/c1667f175a46f3dde7c97ab952d4ba5b67619029/analysis/Micron-Technology.md",
+    "period": "美光FY2027第一季，截至2026-12-03",
+    "kind": "財報轉述及表格"
+  },
+  {
+    "id": "s3",
+    "title": "美光投資人法說Quartr摘要存檔",
+    "url": "https://github.com/jameswong2011/InvestmentVault/blob/1ca000f11fa4495dbb381d5a65bb0222cc265a29/Daily Intel/2026-12-18 - Quartr Brief.md",
+    "period": "2026年12月",
+    "kind": "法說摘要轉述，價格及出貨僅為追查線索"
+  },
+  {
+    "id": "s4",
+    "title": "台灣上市公司11月營收明細：公司代號2408",
+    "url": "https://github.com/joy40217/TWSE-daily/blob/1f9d51d6b0bca7df0faa2b85dae52aaa71c9e5e5/data/monthly_revenue/2026/2026-11.csv",
+    "period": "2026年11月",
+    "kind": "台灣上市公司公開申報資料鏡像"
+  },
+  {
+    "id": "filing",
+    "title": "美光 FY2027 第一季財報新聞稿｜8-K 附件 99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+    "period": "2026-12-17",
+    "kind": "SEC 原件定位，直接下載受限。本文使用公開表格轉錄"
+  }
+]

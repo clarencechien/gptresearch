@@ -1,0 +1,51 @@
+[
+  {
+    "id": "s1",
+    "title": "紐西蘭《商業法》第58條全文",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/f697dddb49bc5a1420510c3bd547996d6f9051b1/acts/public/1986/commerce-act/sec-058.md",
+    "period": "本次查閱版本",
+    "kind": "法條原文鏡像"
+  },
+  {
+    "id": "s2",
+    "title": "紐西蘭《商業法》第61條全文",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/f697dddb49bc5a1420510c3bd547996d6f9051b1/acts/public/1986/commerce-act/sec-061.md",
+    "period": "本次查閱版本",
+    "kind": "法條原文鏡像"
+  },
+  {
+    "id": "s3",
+    "title": "Android生態系總裁Sameer Samat公告全文",
+    "url": "https://github.com/fornewid/android-developers-changelog/blob/7a469e388c35e3b2a0968dd9d3821183180ccc2b/docs/blog/posts/a-new-era-for-choice-and-openness.md",
+    "period": "2026-03-04",
+    "kind": "Google署名公告原文鏡像"
+  },
+  {
+    "id": "s4",
+    "title": "Google Play Console說明中心：服務費完整快照",
+    "url": "https://github.com/onemindos/ONEMINDOS/blob/0a730278eb686c986c328cc7690464a0f6243f2b/research-output/evidence/sources/W19/google-play-fees.txt",
+    "period": "截至2026-12-19所查平台規則",
+    "kind": "平台費率文件原文鏡像"
+  },
+  {
+    "id": "s5",
+    "title": "The Verge記者Sean Hollister報導美國和解提案",
+    "url": "https://github.com/AramZS/aramzs.xyz/blob/f92911980d6c1c7e4b5db532a2d74ce9f09323a6/src/content/amplify/2025/11/05/2025-11-05-httpswwwthevergecompolicy813991epic-google-proposed-settlement.md",
+    "period": "2025-11-05",
+    "kind": "具名報導並引提案部分條文"
+  },
+  {
+    "id": "incoming",
+    "title": "Q225 原始提問與未核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q225-google-epic-cartel-exemption.md",
+    "period": "2026-12-19",
+    "kind": "原稿，僅供核對提問"
+  },
+  {
+    "id": "law30",
+    "title": "紐西蘭《商業法》第 30 條｜禁止含卡特爾條款的協議與履行",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/f697dddb49bc5a1420510c3bd547996d6f9051b1/acts/public/1986/commerce-act/sec-030.md",
+    "period": "2026-12-19 查閱",
+    "kind": "法條全文存檔"
+  }
+]

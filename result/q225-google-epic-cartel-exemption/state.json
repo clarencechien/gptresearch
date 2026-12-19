@@ -1,0 +1,11 @@
+{
+  "input": "q225-google-epic-cartel-exemption.md",
+  "input_sha256": "5ba27a094d823840babbd03b6fff6d23c9d3faffaab6a89ce6db4f95d579e36f",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T07:41:30+00:00",
+  "active_seconds": 204,
+  "batch": 1,
+  "next_review_at": "2026-12-26T07:41:30+00:00"
+}

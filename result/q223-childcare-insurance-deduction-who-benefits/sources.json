@@ -1,0 +1,30 @@
+[
+  {
+    "id": "s1",
+    "title": "所得稅法第17條、第126條全文鏡像",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/2a7b441767e7b94fbd6e49f0ef679bfc09bfd23e/docs/所得稅法.md",
+    "period": "115所得年度",
+    "kind": "法規原文鏡像"
+  },
+  {
+    "id": "s2",
+    "title": "所得稅研究資料所引財政部115年度金額公告",
+    "url": "https://github.com/frank890417/taiwan-md/blob/4ee5ad3d936aabdde4d2a0d6cff2bf6f8928884a/reports/research/2026-11/income-topic-01-income-tax.md",
+    "period": "2025年公告",
+    "kind": "官方公告引文及出處彙編"
+  },
+  {
+    "id": "s3",
+    "title": "中央社呂晏慈報導修法公布，全文存檔",
+    "url": "https://github.com/agora0/news/blob/5cb9ab68185f2ced03e877e16374964fd3b7a030/_posts/_archive/2026-09-11-CNA-賴總統公布婚育家庭減稅修法-財部-減稅利益80億.html",
+    "period": "2026-09-11",
+    "kind": "具名採訪轉述"
+  },
+  {
+    "id": "incoming",
+    "title": "Q223 原始提問與未核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q223-childcare-insurance-deduction-who-benefits.md",
+    "period": "2026-12-19",
+    "kind": "原稿，僅供核對提問"
+  }
+]

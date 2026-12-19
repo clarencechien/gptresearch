@@ -1,0 +1,11 @@
+{
+  "input": "q224-micron-margin-who-pays.md",
+  "input_sha256": "ca1b73d84bca2ce873a15e7ba5172dbd583f6187922ee519c731a38a9a8197c1",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T07:41:30+00:00",
+  "active_seconds": 357,
+  "batch": 1,
+  "next_review_at": "2026-12-26T07:41:30+00:00"
+}
