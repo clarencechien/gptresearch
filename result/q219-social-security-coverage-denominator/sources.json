@@ -47,5 +47,40 @@
     "url": "https://github.com/lexifina/taiwan-law/blob/f1531b7b141bc705707d91db0887ee18920391ab/law/1980/D0050078/article/11.md",
     "period": "法規典藏快照 f1531b7",
     "kind": "台灣法律原文，第三方逐條典藏"
+  },
+  {
+    "id": "ilo1",
+    "title": "ILO 社會保障調查資料庫輸出｜leatamberg 典藏",
+    "url": "https://github.com/leatamberg/decouple-wellbeing-income/blob/4d4077e574d105180b4fe552bfc94b38f8111be8/public_data/social_protection_coverage_ILO.csv",
+    "period": "2020 年觀測，TWN、男女合計、整體保障",
+    "kind": "第三方保存的 ILO 統計表，非台灣政府原表"
+  },
+  {
+    "id": "ilo2",
+    "title": "ILO 社會保障調查資料庫輸出｜Ghonaim32 典藏",
+    "url": "https://github.com/Ghonaim32/ironhack-final-project/blob/9dc9106948f71ca91d1bd74674ca135d5fef7a1a/datasets/raw/SP_Coverage_ILO.csv",
+    "period": "2023 年觀測，TWN、男女合計、整體保障",
+    "kind": "第三方保存的 ILO 統計表，非台灣政府原表"
+  },
+  {
+    "id": "ilo3",
+    "title": "ILO 社會保障調查資料庫輸出｜SDMX 格式典藏",
+    "url": "https://github.com/AMGrobelnik/ai-invention-395f4e-education-inequality-and-democratic-eros/blob/3364f5079804d2eff403a313fac77501d46754ea/round-3/dataset-1/src/workspace/raw/ilo/SDG_0131_SEX_T_TOTAL.csv",
+    "period": "2019、2023 年觀測，TWN、男女合計、整體保障",
+    "kind": "第三方保存的 ILO 統計表，非台灣政府原表"
+  },
+  {
+    "id": "tnpay",
+    "title": "臺南市政府新聞及國際關係處｜關懷長者活動，社會局列報七項補助",
+    "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8617437",
+    "period": "2023 年，2024-02-06 發布",
+    "kind": "地方政府新聞稿"
+  },
+  {
+    "id": "tnarchive",
+    "title": "臺南市新聞稿全文存檔｜何帆，社會局長盧禹璁說明補助人次",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/34c9fd03d7bd9309c8e7784eb80e409c20be67a5/docs/data/2024/02/2024-02-06_8617437.json",
+    "period": "2024-02-06",
+    "kind": "政府原文存檔"
   }
 ]

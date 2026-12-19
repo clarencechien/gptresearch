@@ -75,5 +75,26 @@
     "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.SE/2026-10-27_cs.SE.xml",
     "period": "2026-10-27",
     "kind": "arXiv:2610.34763v1 作者摘要存檔"
+  },
+  {
+    "id": "maskdata",
+    "title": "Lindenbauer 等｜SWE-agent 逐題成本與解題結果",
+    "url": "https://github.com/JetBrains-Research/the-complexity-trap/blob/bf15b5fb7d279679035a007ac9a81084d6b9a89a/auxiliary-data/experiment_instance_costs_sweagent.csv",
+    "period": "2025 年研究，公開資料版本 bf15b5f",
+    "kind": "作者逐題資料"
+  },
+  {
+    "id": "maskci",
+    "title": "Lindenbauer 等｜與保留完整歷史相比的配對差異與區間",
+    "url": "https://github.com/JetBrains-Research/the-complexity-trap/blob/bf15b5fb7d279679035a007ac9a81084d6b9a89a/auxiliary-data/paired_ci_diffs_vs_raw.csv",
+    "period": "2025 年研究，公開資料版本 bf15b5f",
+    "kind": "作者統計附表"
+  },
+  {
+    "id": "openprune",
+    "title": "OpenClaw｜工作階段如何清理工具回傳內容",
+    "url": "https://github.com/openclaw/openclaw/blob/a11f4cf536aa15d0d2188cc3ec3cadfbd980d6d4/docs/concepts/session-pruning.md",
+    "period": "2026-12-19 查閱",
+    "kind": "專案官方操作文件"
   }
 ]

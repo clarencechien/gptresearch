@@ -54,5 +54,12 @@
     "url": "https://github.com/CycloneDX/specification/blob/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/bom-1.6.schema.json",
     "period": "1.6 版規格",
     "kind": "標準制定組織原件"
+  },
+  {
+    "id": "full",
+    "title": "Ni、Dietrich 與 Wen｜作者自存預印本全文，樣本設計、表 7、表 8 與研究限制",
+    "url": "https://github.com/MarlinDiary/marlindiary.github.io/blob/7f0c6126f502b66a0bf095208ca3a1fd8c6ff19f/public/papers/keep-me-updated-unity-games.pdf",
+    "period": "2026-11-21 收集，2026-12 預印本",
+    "kind": "作者網站保存的論文 PDF"
   }
 ]

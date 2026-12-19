@@ -7,13 +7,14 @@
   ],
   "answer": [
     "這次試跑確實省了約七成，改的是快取設定，沒有測試刪除對話。提示快取（把請求開頭存起來）讓相同開頭可以按較低的讀取價重用。只在工具清單末端設斷點時，透過程式呼叫工具的模式只公開一個工具，開頭長度未達門檻；原生模式列出 24 個工具，已能重用。多設對話斷點後，兩種模式都能重用較長的對話。",
-    "刪掉舊工具輸出可能破壞從該處往後的快取。若下一回合就是最後一回合，重寫往往難回收；若之後還要反覆讀取一大段已無用的輸出，或即將超出視窗，延後也有代價。門檻應由自己的用量紀錄估，不宜直接套用試跑倍數。另一組研究在 100 個軟體任務上試過只保留最後五筆觀察。提示用量少了約三分之一，需要重新處理的輸入量反而變成約七倍。"
+    "刪掉舊工具輸出可能破壞從該處往後的快取。若下一回合就是最後一回合，重寫往往難回收；若之後還要反覆讀取一大段已無用的輸出，或即將超出視窗，延後也有代價。門檻應由自己的用量紀錄估，不宜直接套用試跑倍數。另一組研究在 100 個軟體任務上試過只保留最後五筆觀察。提示用量少了約三分之一，需要重新處理的輸入量反而變成約七倍。另一次以 Gemini 跑的試驗則出現相反結果。遮掉舊觀察後，497 題的估算費用合計少了約 57%，但仍有 248 題變貴。"
   ],
   "answer_sources": [
     "s1",
     "s2",
     "s3",
-    "physical"
+    "physical",
+    "maskdata"
   ],
   "cards": [
     {
@@ -123,6 +124,35 @@
         "physical",
         "s2"
       ]
+    },
+    {
+      "heading": "另一組實驗在 497 道共同題目上，遮去舊觀察後少花約 57%",
+      "paragraphs": [
+        "自己算的，從作者逐題檔選取 Gemini 2.5 Flash、未開啟額外思考的 SWE-agent。依題號配對後，兩組都有紀錄的 497 題中，保留完整紀錄的成本欄合計 203.1565 美元，遮去舊觀察後合計 88.3615 美元，降幅為 1 − 88.3615 ÷ 203.1565，約 56.51%。兩組各解成 164 題與 178 題。",
+        "自己算的，逐題比較費用，249 題變便宜，合計少花 162.9148 美元。另 248 題變貴，合計多花 48.1198 美元。兩邊題數只差一題，金額相抵後卻省下 114.7950 美元。若分開把兩組費用由低到高排，單題中位數反而從 0.0604 升到 0.0654 美元。",
+        "兩種做法都成功的只有 128 題。另有 36 題只有保留完整紀錄才成功，50 題只有遮掉紀錄才成功，283 題兩邊都沒解成。若只拿共同成功的 128 題核對，兩組合計費用從 22.3477 降為 10.9085 美元，降幅約 51.19%。這個子集排除了失敗的成本，不能代替整批預算。",
+        "作者另發表的配對統計表採 500 題，解題率差的點估計為增加 2.8 個百分點，區間從減少 0.8 到增加 6.4 個百分點。逐題檔中，完整紀錄組有 498 題、遮除組有 499 題；本次只比較兩檔都有的題號，沒有替缺列的任務補上零成本。",
+        "這是另一種模型、代理、計價與完成任務條件下的反例。逐題表沒有逐回合快取讀寫、清理前綴的時點或帳單折扣，不能拿來決定 Anthropic 的排程切換點。"
+      ],
+      "sources": [
+        "maskdata",
+        "maskci",
+        "physical"
+      ],
+      "takeaway": "同一清理動作可能省下估算費用，也可能增加重算量；兩端都要保留實驗條件與計量單位。"
+    },
+    {
+      "heading": "同一套 OpenClaw，清理時機會因連線方式改變",
+      "paragraphs": [
+        "OpenClaw 的工作階段清理文件提供一個實例。啟用依快取有效期清理的模式後，若使用預設端點與 API 金鑰直連 Anthropic 的 Messages 介面，工具結果交由伺服器清理，不用等本機計時器到期。",
+        "以文件的預設公式試算，輸入上限 20 萬個 token 的模型，清理觸發值取 5 萬和上限三成的較大值，也就是 6 萬。每次至少要能清掉 1.25 萬個 token，並保留最近三次工具使用及結果。",
+        "其他符合條件、由本機清理的連線，先等快取有效期過去，再看內容是否已占視窗約三成。這解釋了為何同樣是清舊資料，有時在請求中立刻處理，有時等停頓後才整理。"
+      ],
+      "takeaway": "先辨認實際清理的是哪一端，再比帳單。軟體的預設門檻仍須用個別任務驗證。",
+      "sources": [
+        "openprune",
+        "s2"
+      ]
     }
   ],
   "claims": [
@@ -176,13 +206,20 @@
           "s2",
           "s3"
         ]
+      },
+      {
+        "text": "Gemini 2.5 Flash 的 497 道共同任務，遮去舊觀察組的逐題成本合計比完整歷史組低 56.51%；重算量增加並非所有設定的結果。",
+        "sources": [
+          "maskdata",
+          "physical"
+        ]
       }
     ]
   },
   "gaps": [
     {
       "question": "立即與延後的實測切換點在哪裡？",
-      "searched": "查作者斷點試跑表、廠商快取價目與清理參數。另以 prefix caching、tool outputs、deferred、clearing 搜尋公開研究存檔。 另核對 Anthropic SDK 清理回應、用量及兩種存續時間的寫入明細。",
+      "searched": "查作者斷點試跑表、廠商快取價目與清理參數。另以 prefix caching、tool outputs、deferred、clearing 搜尋公開研究存檔。 另核對 Anthropic SDK 清理回應、用量及兩種存續時間的寫入明細。 另檢查 JetBrains Research 的逐題 cost 與配對附表，未列逐回合快取讀寫。",
       "answer": "已找到刪除舊紀錄導致重算量上升的實驗。仍缺同任務、同成功標準下，立即與延後清除兩組逐回合的收費明細。",
       "sources": [
         "s1",
@@ -191,7 +228,9 @@
         "cleared",
         "usage",
         "ttl",
-        "physical"
+        "physical",
+        "maskdata",
+        "openprune"
       ]
     },
     {
@@ -280,6 +319,27 @@
       "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.SE/2026-10-27_cs.SE.xml",
       "period": "2026-10-27",
       "kind": "arXiv:2610.34763v1 作者摘要存檔"
+    },
+    {
+      "id": "maskdata",
+      "title": "Lindenbauer 等｜SWE-agent 逐題成本與解題結果",
+      "url": "https://github.com/JetBrains-Research/the-complexity-trap/blob/bf15b5fb7d279679035a007ac9a81084d6b9a89a/auxiliary-data/experiment_instance_costs_sweagent.csv",
+      "period": "2025 年研究，公開資料版本 bf15b5f",
+      "kind": "作者逐題資料"
+    },
+    {
+      "id": "maskci",
+      "title": "Lindenbauer 等｜與保留完整歷史相比的配對差異與區間",
+      "url": "https://github.com/JetBrains-Research/the-complexity-trap/blob/bf15b5fb7d279679035a007ac9a81084d6b9a89a/auxiliary-data/paired_ci_diffs_vs_raw.csv",
+      "period": "2025 年研究，公開資料版本 bf15b5f",
+      "kind": "作者統計附表"
+    },
+    {
+      "id": "openprune",
+      "title": "OpenClaw｜工作階段如何清理工具回傳內容",
+      "url": "https://github.com/openclaw/openclaw/blob/a11f4cf536aa15d0d2188cc3ec3cadfbd980d6d4/docs/concepts/session-pruning.md",
+      "period": "2026-12-19 查閱",
+      "kind": "專案官方操作文件"
     }
   ],
   "figures": [
@@ -554,6 +614,78 @@
           "source": "physical"
         }
       ]
+    },
+    {
+      "section": 7,
+      "title": "兩種歷史策略在共同 497 題的成本合計",
+      "unit": "美元",
+      "note": "自己算的：按相同 instance_id 配對，將各組逐題 cost 相加，含未解成的任務。 圖中金額取至美分，較完整精度見正文。",
+      "rows": [
+        {
+          "label": "保留完整紀錄",
+          "value": 203.16,
+          "period": "2025 年研究",
+          "source": "maskdata"
+        },
+        {
+          "label": "遮去舊觀察",
+          "value": 88.36,
+          "period": "2025 年研究",
+          "source": "maskdata"
+        }
+      ]
+    },
+    {
+      "section": 7,
+      "title": "變便宜和變貴的題數幾乎相同，省下的金額卻大得多",
+      "unit": "美元，分別累計增減金額",
+      "note": "自己算的。按相同題號，用遮除組成本減掉保留組。各自加總負差額與正差額的絕對值。 圖中金額取至美分，較完整精度見正文。",
+      "rows": [
+        {
+          "label": "249 題省下",
+          "value": 162.91,
+          "period": "共同 497 題",
+          "source": "maskdata"
+        },
+        {
+          "label": "248 題多花",
+          "value": 48.12,
+          "period": "共同 497 題",
+          "source": "maskdata"
+        }
+      ]
+    },
+    {
+      "section": 7,
+      "title": "遮掉舊內容多解出五十題，也失去原先能解的三十六題",
+      "unit": "題",
+      "note": "自己算的。逐一比對兩組的成功欄位，四組互斥，合計 497 題。",
+      "rows": [
+        {
+          "label": "兩組都解成",
+          "value": 128,
+          "period": "共同 497 題",
+          "source": "maskdata"
+        },
+        {
+          "label": "只有完整紀錄成功",
+          "value": 36,
+          "period": "共同 497 題",
+          "source": "maskdata"
+        },
+        {
+          "label": "只有遮除組成功",
+          "value": 50,
+          "period": "共同 497 題",
+          "source": "maskdata"
+        },
+        {
+          "label": "兩組都未解成",
+          "value": 283,
+          "period": "共同 497 題",
+          "source": "maskdata"
+        }
+      ]
     }
   ],
   "data": [
@@ -700,10 +832,106 @@
       "source": "pilot",
       "unit": "美元",
       "note": "作者固定斷點試跑與帳戶核對紀錄。"
+    },
+    {
+      "label": "共同題數",
+      "value": 497,
+      "unit": "題",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskdata",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "完整紀錄解成",
+      "value": 164,
+      "unit": "題",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskdata",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "遮去舊觀察解成",
+      "value": 178,
+      "unit": "題",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskdata",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "配對成本降幅",
+      "value": 56.51,
+      "unit": "%",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskdata",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "作者附表題數",
+      "value": 500,
+      "unit": "題",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskci",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "成功率差",
+      "value": 2.8,
+      "unit": "百分點",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskci",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "成功率差區間下界",
+      "value": -0.8,
+      "unit": "百分點",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskci",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "成功率差區間上界",
+      "value": 6.4,
+      "unit": "百分點",
+      "period": "2025 年研究，Gemini 2.5 Flash",
+      "source": "maskci",
+      "note": "逐題重算與作者附表採各自母體。"
+    },
+    {
+      "label": "完整組單題中位數",
+      "value": 0.0604,
+      "unit": "美元",
+      "period": "2025 研究",
+      "source": "maskdata",
+      "note": "自己算的。中位數取 497 題，兩組皆成功取 128 題。採逐題 cost 欄。"
+    },
+    {
+      "label": "遮除組單題中位數",
+      "value": 0.0654,
+      "unit": "美元",
+      "period": "2025 研究",
+      "source": "maskdata",
+      "note": "自己算的。中位數取 497 題，兩組皆成功取 128 題。採逐題 cost 欄。"
+    },
+    {
+      "label": "兩組皆成功，完整組總額",
+      "value": 22.3477,
+      "unit": "美元",
+      "period": "2025 研究",
+      "source": "maskdata",
+      "note": "自己算的。中位數取 497 題，兩組皆成功取 128 題。採逐題 cost 欄。"
+    },
+    {
+      "label": "兩組皆成功，遮除組總額",
+      "value": 10.9085,
+      "unit": "美元",
+      "period": "2025 研究",
+      "source": "maskdata",
+      "note": "自己算的。中位數取 497 題，兩組皆成功取 128 題。採逐題 cost 欄。"
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 223,
+  "elapsed_seconds": 305,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -769,7 +997,33 @@
         "s2"
       ],
       "changed": true
+    },
+    {
+      "question": "能否找到清除歷史確實降低成本的反例？",
+      "finding": "依作者逐題費用檔重算 497 組共同題，遮除組合計成本少 56.51%。另辨認作者統計表採 500 題，兩組資料不混合。新增獨立實驗的反證，沒有逐回合排程帳。",
+      "checked": [
+        "maskdata",
+        "maskci"
+      ],
+      "changed": true
+    },
+    {
+      "question": "合計估算費降低，是否大部分題目都受益？",
+      "finding": "逐題比較 249 題降低、248 題增加，合計省 114.795 美元。各組費用中位數由 0.0604 升至 0.0654。交叉核對兩組皆成功的 128 題，成本仍降 51.19%。",
+      "checked": [
+        "maskdata"
+      ],
+      "changed": true
+    },
+    {
+      "question": "實際工具會一律等快取到期嗎？",
+      "finding": "OpenClaw 文件明列直連與本地清理的不同門檻。只有後者的新增清理需要先等有效期，實作說明沒有同題帳單對照。",
+      "checked": [
+        "openprune",
+        "s2"
+      ],
+      "changed": false
     }
   ],
-  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
+  "timing_note": "第 3 批由查證開始至這次複核的經過時間，包含等候複核。"
 }
