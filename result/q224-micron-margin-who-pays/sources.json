@@ -33,5 +33,33 @@
     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
     "period": "2026-12-17",
     "kind": "SEC 原件定位，直接下載受限。本文使用公開表格轉錄"
+  },
+  {
+    "id": "sept",
+    "title": "台灣原價屋商品報價快照｜2026-09-04",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d6d600e1668af2b63ff40ab210744615abc613e6/output/coolpc_20260904_022943.csv",
+    "period": "2026-09-04",
+    "kind": "公開爬取零售標價逐列資料，非成交紀錄"
+  },
+  {
+    "id": "dec",
+    "title": "台灣原價屋商品報價快照｜2026-12-03",
+    "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d6d600e1668af2b63ff40ab210744615abc613e6/output/coolpc_20261203_020436.csv",
+    "period": "2026-12-03",
+    "kind": "公開爬取零售標價逐列資料，非成交紀錄"
+  },
+  {
+    "id": "q426",
+    "title": "美光FY2026第四季法說會預備講稿全文",
+    "url": "https://github.com/codyhouff/Event_Horizon_Fund/blob/79efde8b69e810c98480c249410580377abed825/Analysis 2026-11-08/inputs/research/forecast_audit/micron_q4_2026.txt",
+    "period": "2026-09-30",
+    "kind": "美光公司講稿文字鏡像"
+  },
+  {
+    "id": "q127",
+    "title": "美光FY2027第一季法說會預備講稿｜公司PDF",
+    "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+    "period": "2026-12-17",
+    "kind": "公司原件位置；本次連線受阻，未據此確認原文"
   }
 ]

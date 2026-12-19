@@ -2,3 +2,6 @@
 {"question": "夫妻戶要跨過多少？", "finding": "核對公告引文，合格費用須超過27.2萬元才有比較利益。", "checked": ["s2"], "changed": true}
 {"question": "官方預估能否直接換算保費戶數？", "finding": "讀中央社引財政部說明，預估涵蓋子女免稅額與保費合計；核定戶數仍缺。", "checked": ["s3"], "changed": false}
 {"question": "可列舉保費增加多少，就能多扣多少嗎？", "finding": "固定同一年度的標準扣除額，在夫妻例子中，新增 4 萬元可列舉保費，實際扣除額只增加 6,000 元。去掉 16 萬元醫藥費則沒有差額。", "checked": ["s1", "s2", "s3", "incoming"], "changed": true}
+{"question": "近九成出自哪個年度、哪一群人？", "finding": "由統計處專題反找10月27日財政部公告，對讀存檔第三節，確認113年度全體申報戶。", "checked": ["mof113", "mofcopy"], "changed": true}
+{"question": "列舉醫藥費總額能否代表一戶的典型支出？", "finding": "讀中央社對同一專題的具名報導，以2,954億元及約29%重算約857億元；兩者只支持總額。", "checked": ["cna113", "mof113"], "changed": false}
+{"question": "16萬元是否可由其他政策報導交叉確認？", "finding": "檢查關鍵字命中的生育補助和試算文章，未找到原始醫藥費明細，保留情境標示。", "checked": ["incoming", "s1", "cna113"], "changed": false}

@@ -47,5 +47,40 @@
     "url": "https://github.com/lexifina/new-zealand-law/blob/f697dddb49bc5a1420510c3bd547996d6f9051b1/acts/public/1986/commerce-act/sec-030.md",
     "period": "2026-12-19 查閱",
     "kind": "法條全文存檔"
+  },
+  {
+    "id": "def30",
+    "title": "紐西蘭《商業法》第30A條：卡特爾條款與定價定義",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/main/acts/public/1986/commerce-act/sec-030a.md",
+    "period": "本批查閱版本",
+    "kind": "法規條文鏡像"
+  },
+  {
+    "id": "draft62",
+    "title": "紐西蘭《商業法》第62條：草案與送達",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/main/acts/public/1986/commerce-act/sec-062.md",
+    "period": "本批查閱版本",
+    "kind": "法規條文鏡像"
+  },
+  {
+    "id": "interim",
+    "title": "紐西蘭《商業法》第65AAA條：暫時授權與終止",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/main/acts/public/1986/commerce-act/sec-065aaa.md",
+    "period": "本批查閱版本",
+    "kind": "法規條文鏡像"
+  },
+  {
+    "id": "twapp",
+    "title": "3klife遊戲專案｜第7節網頁收款規格與待確認事項",
+    "url": "https://github.com/eaglhuang/3klife/blob/0e286a31c9028ef0fcb70fef71b251e2c7ffe5b2/docs/遊戲規格文件/系統規格書/伺服器權威防作弊與收據驗證規格書.md",
+    "period": "2026-12-12",
+    "kind": "開發團隊專案文件，規劃及查價紀錄，非帳單"
+  },
+  {
+    "id": "twfee",
+    "title": "Futari｜台灣第三方金流商比較與原始費率頁連結",
+    "url": "https://github.com/FREEDOMPJ2025/futari/blob/49bfa7d34e8c437c14991d292dbc32b57bd39d5f/docs/superpowers/payment-provider-research.md",
+    "period": "本批查閱版本",
+    "kind": "開發專案公開比價筆記，費率為轉錄"
   }
 ]

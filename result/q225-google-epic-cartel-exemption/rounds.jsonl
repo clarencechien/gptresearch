@@ -2,3 +2,7 @@
 {"question": "美國提案期限能否代表全球總費率？", "finding": "對照2025年具名報導及2026年Google署名公告；20%是特定交易服務費。", "checked": ["s3", "s5"], "changed": true}
 {"question": "台灣開發者的交易能套用嗎？", "finding": "核對說明中心的使用者地區、既有與新安裝、金流選擇，以及其餘市場規則。", "checked": ["s3", "s4"], "changed": false}
 {"question": "20% 能否解讀為一律適用的最終費用上限？", "finding": "現行表分一般新安裝與既有安裝，Google 金流另計。當地授權也要逐條比對申請及書面決定，不能由費率推定法律效果。", "checked": ["s4", "law30", "s1", "s2"], "changed": true}
+{"question": "費率上限為何可能需要競爭法審查？", "finding": "核對第30A條涵蓋價格控制、服務競爭關係及紐西蘭市場；能解釋法律問題，仍無本案申請書。", "checked": ["def30", "s1"], "changed": false}
+{"question": "找到暫時或草案文件能否判定最終豁免？", "finding": "讀第62條及65AAA條，暫時授權另有要件與效期；再次搜尋個案未取得具名文件。", "checked": ["draft62", "interim"], "changed": false}
+{"question": "台灣開發者使用外部金流，實付必然低於5%嗎？", "finding": "讀兩個專案的付款規劃，以100元低單價算列示費目6元；這提供最低收費反例，未取得任何一筆Play結算單。", "checked": ["twapp", "twfee", "s4"], "changed": true}
+{"question": "最低收費會讓多小的訂單負擔達到 5%？", "finding": "依兩個專案轉錄之費目，120 元對應 6 元，低於 120 元時占比超過 5%。此為網站收款情境，無法替代商戶帳單。", "checked": ["twapp", "twfee"], "changed": false}

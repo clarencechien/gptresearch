@@ -26,5 +26,26 @@
     "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q223-childcare-insurance-deduction-who-benefits.md",
     "period": "2026-12-19",
     "kind": "原稿，僅供核對提問"
+  },
+  {
+    "id": "mof113",
+    "title": "財政部統計處｜近期經貿與稅收情勢，第三節第2點",
+    "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=ef87690da6d642a19f5de63b3def86c4",
+    "period": "2026-10-27",
+    "kind": "財政部原公告；經新聞稿存檔核文"
+  },
+  {
+    "id": "mofcopy",
+    "title": "財政部新聞稿來源存檔｜以標題搜尋 raw_summary 內第三節全文",
+    "url": "https://github.com/carolkao-fin/news-radar/blob/dbdbdcc9efaecb3156c4f826a1545b51458c63e0/data/news/2026-10-28.json",
+    "period": "2026-10-28",
+    "kind": "官方原文的公開存檔"
+  },
+  {
+    "id": "cna113",
+    "title": "中央社呂晏慈｜財部統計處分析113年度申報情形",
+    "url": "https://www.cna.com.tw/news/afe/202610290122.aspx",
+    "period": "2026-10-29",
+    "kind": "具名報導，核對全文存檔"
   }
 ]

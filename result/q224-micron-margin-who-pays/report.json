@@ -10,13 +10,15 @@
   ],
   "answer": [
     "自己算的，美光營收比前一季增加 93.84 億美元，雲端記憶體及核心資料中心兩部門合計增加 75.16 億美元，約占八成。這個結果能指出增量落在哪些部門，還不能全部歸因於 AI。",
-    "以售價乘上出貨量才能拆解營收。比特出貨量衡量售出的儲存容量；晶圓廠當季產能則衡量能生產多少。法說轉述提供兩類產品的價格與出貨方向，精確貢獻仍待核對公司講稿。"
+    "以售價乘上出貨量才能拆解營收。比特出貨量衡量售出的儲存容量；晶圓廠當季產能則衡量能生產多少。法說轉述提供兩類產品的價格與出貨方向，精確貢獻仍待核對公司講稿。 台灣原價屋的兩日快照可配對152筆記憶體報價，其中123筆上漲，但不能由標價追到實際成交或認定漲幅來自AI。"
   ],
   "answer_sources": [
     "s1",
     "s2",
     "s3",
-    "s4"
+    "s4",
+    "sept",
+    "dec"
   ],
   "cards": [
     {
@@ -53,11 +55,13 @@
     {
       "heading": "部門毛利率不能拿來估客戶漲價",
       "paragraphs": [
-        "毛利率是營收扣除銷貨成本後占營收的比率；平均售價季增率才以之前一季的售價為比較基準。要看消費者有沒有多付錢，還得分開看同規格記憶體的成交價和終端產品價格。"
+        "毛利率是營收扣除銷貨成本後占營收的比率；平均售價季增率才以之前一季的售價為比較基準。要看消費者有沒有多付錢，還得分開看同規格記憶體的成交價和終端產品價格。",
+        "前一季有可核對的公司原文：FY2026第四季NAND出貨容量約增10%、售價約增30%、營收季增42%。用約數自己算，1.10×1.30−1＝43%，與公告差1個百分點。量價交互項及取整，使兩個數字不能直接相加或還原到精確金額。這是前一季的例子。"
       ],
       "sources": [
         "s2",
-        "s3"
+        "s3",
+        "q426"
       ],
       "takeaway": "要將價格與銷量各自換算為美元，仍缺未四捨五入的單價、出貨及產品組合。"
     },
@@ -84,6 +88,20 @@
         "s2",
         "filing"
       ]
+    },
+    {
+      "heading": "台灣152筆同品項記憶體標價中，123筆上漲",
+      "paragraphs": [
+        "比對原價屋在美光財季首尾兩日的公開快照，只留「記憶體 RAM」分類、正整數價格且兩天的小分類及完整品名完全相同、各只出現一次的報價。9月4日有212筆候選，12月3日有185筆，交集152筆；123筆上漲、27筆持平、2筆下跌，個別漲幅的中位數約11.04%。同料號不同組裝優惠若品名不同即分列。",
+        "例如威剛AX5U5600C4616G-DTLABBK黑色32G套裝的一般報價從14,599元升至16,399元；同型號標為組裝價者從12,799元升至15,499元。這是同一零售商的開價，沒有銷量權重，缺貨、下架及改名都可能改變交集。",
+        "同一料號的一般價與組裝價都算進去，會不會放大漲幅？自己算的，拿掉品名明列「組裝價」的兩筆之後，剩下 150 筆仍有 121 筆漲價，漲幅中位數從 11.04% 降到 10.95%。這個檢查只處理明列組裝價的品項，無法排除其他促銷。",
+        "再按用途分組。桌上型有 123 筆，其中 100 筆上漲。筆記型有 24 筆，19 筆上漲。伺服器只有 5 筆，4 筆上漲。由於桌上型占樣本八成，整體中位數反映的主要是桌機記憶體報價。完整配對價格列在附錄。"
+      ],
+      "sources": [
+        "sept",
+        "dec"
+      ],
+      "takeaway": "台灣部分零售模組確有漲價，這組資料尚無法估計手機或汽車買家吸收的成本。"
     }
   ],
   "claims": [
@@ -129,27 +147,37 @@
           "s1",
           "s2"
         ]
+      },
+      {
+        "text": "同一通路仍有27筆配對報價持平、2筆下跌，不能把模組漲價推及所有終端。",
+        "sources": [
+          "sept",
+          "dec"
+        ]
       }
     ]
   },
   "gaps": [
     {
       "question": "價格與出貨各貢獻多少？",
-      "searched": "嘗試讀SEC的8-K附件與10-Q，均遭403。檢索公告編號及公司講稿的公開備份，取得公告摘錄和法說摘要。",
+      "searched": "嘗試讀SEC的8-K附件與10-Q，均遭403。檢索公告編號及公司講稿的公開備份，取得公告摘錄和法說摘要。 已定位本季公司講稿PDF但直連403；另讀前季全文，避免把前季數字移用本季。",
       "answer": "摘要中DRAM售價約增10%、出貨增中個位數；NAND售價增約兩成出頭、出貨減低個位數。這些皆是追查線索，尚不能精確拆帳。",
       "sources": [
         "s1",
         "s3",
-        "filing"
+        "filing",
+        "q127",
+        "q426"
       ]
     },
     {
       "question": "台灣消費者吸收幾成，毛利何時回落？",
-      "searched": "查台灣上市公司營收資料與美光季度比較表。",
-      "answer": "仍需相同型號的台灣成交價、終端廠採購合約及未來各季同口徑毛利。",
+      "searched": "查到原價屋兩期完整CSV，逐列配對同名同類的記憶體報價；未取得含銷量的成交資料、手機及汽車採購合約。",
+      "answer": "能確認部分台灣模組標價上漲，尚無法分攤供應商、整機商及消費者各自負擔，毛利率仍待未來同口徑實績。",
       "sources": [
-        "s2",
-        "s4"
+        "s4",
+        "sept",
+        "dec"
       ]
     }
   ],
@@ -188,6 +216,34 @@
       "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
       "period": "2026-12-17",
       "kind": "SEC 原件定位，直接下載受限。本文使用公開表格轉錄"
+    },
+    {
+      "id": "sept",
+      "title": "台灣原價屋商品報價快照｜2026-09-04",
+      "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d6d600e1668af2b63ff40ab210744615abc613e6/output/coolpc_20260904_022943.csv",
+      "period": "2026-09-04",
+      "kind": "公開爬取零售標價逐列資料，非成交紀錄"
+    },
+    {
+      "id": "dec",
+      "title": "台灣原價屋商品報價快照｜2026-12-03",
+      "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d6d600e1668af2b63ff40ab210744615abc613e6/output/coolpc_20261203_020436.csv",
+      "period": "2026-12-03",
+      "kind": "公開爬取零售標價逐列資料，非成交紀錄"
+    },
+    {
+      "id": "q426",
+      "title": "美光FY2026第四季法說會預備講稿全文",
+      "url": "https://github.com/codyhouff/Event_Horizon_Fund/blob/79efde8b69e810c98480c249410580377abed825/Analysis 2026-11-08/inputs/research/forecast_audit/micron_q4_2026.txt",
+      "period": "2026-09-30",
+      "kind": "美光公司講稿文字鏡像"
+    },
+    {
+      "id": "q127",
+      "title": "美光FY2027第一季法說會預備講稿｜公司PDF",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+      "period": "2026-12-17",
+      "kind": "公司原件位置；本次連線受阻，未據此確認原文"
     }
   ],
   "figures": [
@@ -390,6 +446,90 @@
           "source": "s2"
         }
       ]
+    },
+    {
+      "section": 4,
+      "title": "兩日都出現的台灣記憶體報價，多少上漲？",
+      "unit": "筆",
+      "note": "自己算的：以分類、子分類、完整品名完全匹配，逐筆比較正整數價格；兩日來源見本節。",
+      "rows": [
+        {
+          "label": "上漲",
+          "value": 123,
+          "period": "2026-09-04至2026-12-03",
+          "source": "dec"
+        },
+        {
+          "label": "持平",
+          "value": 27,
+          "period": "2026-09-04至2026-12-03",
+          "source": "dec"
+        },
+        {
+          "label": "下跌",
+          "value": 2,
+          "period": "2026-09-04至2026-12-03",
+          "source": "dec"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "同料號威剛32G套裝，一般與組裝標價各是多少？",
+      "unit": "新臺幣元",
+      "note": "AX5U5600C4616G-DTLABBK，黑色DDR5-5600。保留完整品名的組裝價標記。",
+      "rows": [
+        {
+          "label": "一般／期初",
+          "value": 14599,
+          "period": "2026-09-04",
+          "source": "sept"
+        },
+        {
+          "label": "一般／期末",
+          "value": 16399,
+          "period": "2026-12-03",
+          "source": "dec"
+        },
+        {
+          "label": "組裝／期初",
+          "value": 12799,
+          "period": "2026-09-04",
+          "source": "sept"
+        },
+        {
+          "label": "組裝／期末",
+          "value": 15499,
+          "period": "2026-12-03",
+          "source": "dec"
+        }
+      ]
+    },
+    {
+      "section": 4,
+      "title": "桌機配對報價最多，半數漲幅達約 11%",
+      "unit": "各組漲幅中位數，%",
+      "note": "自己算的。依通路小分類分組，逐筆算出 12 月與 9 月相差的百分比，再分別取中位數。伺服器樣本僅五筆。",
+      "rows": [
+        {
+          "label": "桌上型 123 筆",
+          "value": 11.14,
+          "period": "2026-09-04 至 12-03",
+          "source": "dec"
+        },
+        {
+          "label": "筆記型 24 筆",
+          "value": 8.57,
+          "period": "2026-09-04 至 12-03",
+          "source": "dec"
+        },
+        {
+          "label": "伺服器 5 筆",
+          "value": 26.32,
+          "period": "2026-09-04 至 12-03",
+          "source": "dec"
+        }
+      ]
     }
   ],
   "data": [
@@ -584,10 +724,2498 @@
       "period": "FY26 Q4",
       "source": "s2",
       "note": "前期營收，作為計算季增金額的基準。"
+    },
+    {
+      "label": "候選報價",
+      "value": 212,
+      "unit": "筆",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "正整數價格及唯一子分類、品名"
+    },
+    {
+      "label": "候選報價",
+      "value": 185,
+      "unit": "筆",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "正整數價格及唯一子分類、品名"
+    },
+    {
+      "label": "配對報價",
+      "value": 152,
+      "unit": "筆",
+      "period": "2026-09-04至2026-12-03",
+      "source": "dec",
+      "note": "與9月4日資料取交集"
+    },
+    {
+      "label": "配對漲幅中位數",
+      "value": 11.04,
+      "unit": "%",
+      "period": "2026-09-04至2026-12-03",
+      "source": "dec",
+      "note": "個別變動率＝（12月價÷9月價−1）×100，再取中位數，未按銷量加權"
+    },
+    {
+      "label": "NAND出貨容量季增（約）",
+      "value": 10,
+      "unit": "%",
+      "period": "FY26第四季",
+      "source": "q426",
+      "note": "與前季比較"
+    },
+    {
+      "label": "NAND售價季增（約）",
+      "value": 30,
+      "unit": "%",
+      "period": "FY26第四季",
+      "source": "q426",
+      "note": "與前季比較"
+    },
+    {
+      "label": "NAND營收季增",
+      "value": 42,
+      "unit": "%",
+      "period": "FY26第四季",
+      "source": "q426",
+      "note": "與前季比較"
+    },
+    {
+      "label": "金士頓32GB 3200MHz D4 ECC Reg CL22 DIMM 2R*8 Hynix C Rambus｛KSM32RD8/32HD｝",
+      "value": 15200,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "伺服器專用記憶體 DDR4 RDIMM，基期標價"
+    },
+    {
+      "label": "金士頓32GB 3200MHz D4 ECC Reg CL22 DIMM 2R*8 Hynix C Rambus｛KSM32RD8/32HD｝",
+      "value": 19200,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "伺服器專用記憶體 DDR4 RDIMM，自己算的，較 9 月 +26.32%"
+    },
+    {
+      "label": "金士頓32GB 5600MT/s D5 ECC CL46 DIMM 2Rx8 Hynix A｛KSM56E46BD8KM/32HA｝",
+      "value": 29900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "伺服器專用記憶體 DDR5 ECC DIMM，基期標價"
+    },
+    {
+      "label": "金士頓32GB 5600MT/s D5 ECC CL46 DIMM 2Rx8 Hynix A｛KSM56E46BD8KM/32HA｝",
+      "value": 43800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "伺服器專用記憶體 DDR5 ECC DIMM，自己算的，較 9 月 +46.49%"
+    },
+    {
+      "label": "金士頓16G 5600MT/s D5 ECC Reg CL46 DIMM 1R*8 Hynix A Rambus｛KSM56R46BS8/16HA｝",
+      "value": 17500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "伺服器專用記憶體 DDR5 RDIMM，基期標價"
+    },
+    {
+      "label": "金士頓16G 5600MT/s D5 ECC Reg CL46 DIMM 1R*8 Hynix A Rambus｛KSM56R46BS8/16HA｝",
+      "value": 21300,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "伺服器專用記憶體 DDR5 RDIMM，自己算的，較 9 月 +21.71%"
+    },
+    {
+      "label": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
+      "value": 34500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "伺服器專用記憶體 DDR5 RDIMM，基期標價"
+    },
+    {
+      "label": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
+      "value": 44500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "伺服器專用記憶體 DDR5 RDIMM，自己算的，較 9 月 +28.99%"
+    },
+    {
+      "label": "金士頓96G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Micron C｛KSM64R52BD4/96MC｝",
+      "value": 125000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "伺服器專用記憶體 DDR5 RDIMM，基期標價"
+    },
+    {
+      "label": "金士頓96G 6400MT/s D5 ECC Reg CL52 DIMM 2R*4 Micron C｛KSM64R52BD4/96MC｝",
+      "value": 125000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "伺服器專用記憶體 DDR5 RDIMM，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛UMAX 16GB(雙通道8G*2)DDR3-1600｝含散熱片(512*8)",
+      "value": 1339,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR3，基期標價"
+    },
+    {
+      "label": "｛UMAX 16GB(雙通道8G*2)DDR3-1600｝含散熱片(512*8)",
+      "value": 1650,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR3，自己算的，較 9 月 +23.23%"
+    },
+    {
+      "label": "｛UMAX 8GB DDR3-1600｝(512*8)",
+      "value": 679,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR3，基期標價"
+    },
+    {
+      "label": "｛UMAX 8GB DDR3-1600｝(512*8)",
+      "value": 780,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR3，自己算的，較 9 月 +14.87%"
+    },
+    {
+      "label": "威剛 16GB DDR4-3200｛AD4U3200316G22-SGN｝(1024*8)",
+      "value": 4599,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "威剛 16GB DDR4-3200｛AD4U3200316G22-SGN｝(1024*8)",
+      "value": 4599,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "威剛 32GB DDR4-3200｛AD4U3200732G22-SGN｝(2048*8)",
+      "value": 8999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "威剛 32GB DDR4-3200｛AD4U3200732G22-SGN｝(2048*8)",
+      "value": 9999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +11.11%"
+    },
+    {
+      "label": "威剛 8GB DDR4-3200｛AD4U320038G22-SGN｝(1024*8)",
+      "value": 2299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "威剛 8GB DDR4-3200｛AD4U320038G22-SGN｝(1024*8)",
+      "value": 2299,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "金士頓 32GB DDR4-3200 FURY Beast(獸獵者)｛KF432C16BB/32｝(2048*8)",
+      "value": 9450,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "金士頓 32GB DDR4-3200 FURY Beast(獸獵者)｛KF432C16BB/32｝(2048*8)",
+      "value": 15500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +64.02%"
+    },
+    {
+      "label": "金士頓 32GB DDR4-3200｛KVR32N22D8/32｝(2048*8)",
+      "value": 12000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "金士頓 32GB DDR4-3200｛KVR32N22D8/32｝(2048*8)",
+      "value": 15000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +25.00%"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-2666｝(1024*8)CL19",
+      "value": 3500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-2666｝(1024*8)CL19",
+      "value": 3750,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +7.14%"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-3200｝(1024*8)CL22",
+      "value": 3190,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-3200｝(1024*8)CL22",
+      "value": 3950,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +23.82%"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-3200｝(1024*8)超頻CL16",
+      "value": 3600,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-3200｝(1024*8)超頻CL16",
+      "value": 4250,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +18.06%"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-3200｝(2048*8)超頻CL16",
+      "value": 3600,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 16GB DDR4-3200｝(2048*8)超頻CL16",
+      "value": 4250,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +18.06%"
+    },
+    {
+      "label": "｛UMAX 32GB DDR4-3200｝(2048*8)CL22",
+      "value": 7800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 32GB DDR4-3200｝(2048*8)CL22",
+      "value": 8888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +13.95%"
+    },
+    {
+      "label": "｛UMAX 32GB DDR4-3200｝(2048*8)超頻CL16",
+      "value": 7800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 32GB DDR4-3200｝(2048*8)超頻CL16",
+      "value": 8888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +13.95%"
+    },
+    {
+      "label": "｛UMAX 8GB DDR4-2666｝(1024*8)CL19",
+      "value": 1980,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 8GB DDR4-2666｝(1024*8)CL19",
+      "value": 2150,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +8.59%"
+    },
+    {
+      "label": "｛UMAX 8GB DDR4-3200｝(1024*8)超頻CL16",
+      "value": 1990,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX 8GB DDR4-3200｝(1024*8)超頻CL16",
+      "value": 2190,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4，自己算的，較 9 月 +10.05%"
+    },
+    {
+      "label": "威剛 32GB(雙通16G*2) D4-3200/CL16 D10超頻 黑｛AX4U3200716G16A-DB10｝(2048*8)",
+      "value": 7700,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32GB(雙通16G*2) D4-3200/CL16 D10超頻 黑｛AX4U3200716G16A-DB10｝(2048*8)",
+      "value": 8299,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +7.78%"
+    },
+    {
+      "label": "芝奇 G.SKILL Ripjaws V 32GB(雙通16GB*2) D4-3600 CL18 黑｛F4-3600C18D-32GVK｝",
+      "value": 7600,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 G.SKILL Ripjaws V 32GB(雙通16GB*2) D4-3600 CL18 黑｛F4-3600C18D-32GVK｝",
+      "value": 9200,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +21.05%"
+    },
+    {
+      "label": "芝奇 G.SKILL 幻光戟 16GB(雙通8GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-16GTZR｝",
+      "value": 4300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 G.SKILL 幻光戟 16GB(雙通8GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-16GTZR｝",
+      "value": 5150,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +19.77%"
+    },
+    {
+      "label": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-32GTZR｝",
+      "value": 7950,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-32GTZR｝",
+      "value": 9800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +23.27%"
+    },
+    {
+      "label": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3600 CL16 黑銀｛F4-3600C16D-32GTZRC｝",
+      "value": 8500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3600 CL16 黑銀｛F4-3600C16D-32GTZRC｝",
+      "value": 10500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +23.53%"
+    },
+    {
+      "label": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3200｛F4-3200C16D-32GTZN｝[For AMD]",
+      "value": 7950,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3200｛F4-3200C16D-32GTZN｝[For AMD]",
+      "value": 9999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +25.77%"
+    },
+    {
+      "label": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3600｛F4-3600C16D-32GTZNC｝[For AMD]",
+      "value": 8650,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3600｛F4-3600C16D-32GTZNC｝[For AMD]",
+      "value": 10150,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +17.34%"
+    },
+    {
+      "label": "金士頓 16GB(雙通8GB*2) DDR4-3200 FURY Beast(獸獵)｛KF432C16BBK2/16｝",
+      "value": 6600,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "金士頓 16GB(雙通8GB*2) DDR4-3200 FURY Beast(獸獵)｛KF432C16BBK2/16｝",
+      "value": 6600,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(1024*8)CL19",
+      "value": 7300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(1024*8)CL19",
+      "value": 7800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +6.85%"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(2048*8)CL19",
+      "value": 7300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(2048*8)CL19",
+      "value": 7990,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +9.45%"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)CL16",
+      "value": 7500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)CL16",
+      "value": 8600,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +14.67%"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(2048*8)CL16",
+      "value": 7500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR4 雙通道，基期標價"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(2048*8)CL16",
+      "value": 8800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR4 雙通道，自己算的，較 9 月 +17.33%"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-4000/CL32｛AD5U400016G-S｝",
+      "value": 5499,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-4000/CL32｛AD5U400016G-S｝",
+      "value": 5999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +9.09%"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-4800/CL40｛AD5U480016G-S｝",
+      "value": 5999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-4800/CL40｛AD5U480016G-S｝",
+      "value": 6999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +16.67%"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4616G-SLABBK｝",
+      "value": 7299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4616G-SLABBK｝",
+      "value": 8199,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +12.33%"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-5600/CL46｛AD5U560016G-S｝",
+      "value": 6999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-5600/CL46｛AD5U560016G-S｝",
+      "value": 7999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +14.29%"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-6000/CL48 LancerBlade矮 黑｛AX5U6000C4816G-SLABBK｝",
+      "value": 7499,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "威剛 單條16GB DDR5-6000/CL48 LancerBlade矮 黑｛AX5U6000C4816G-SLABBK｝",
+      "value": 8399,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +12.00%"
+    },
+    {
+      "label": "威剛 單條32GB DDR5-5600/CL46｛AD5U560032G-S｝",
+      "value": 13599,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "威剛 單條32GB DDR5-5600/CL46｛AD5U560032G-S｝",
+      "value": 14999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +10.29%"
+    },
+    {
+      "label": "威剛 單條8GB DDR5-5600/CL46｛AD5U56008G-S｝",
+      "value": 3999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "威剛 單條8GB DDR5-5600/CL46｛AD5U56008G-S｝",
+      "value": 4199,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +5.00%"
+    },
+    {
+      "label": "｛KLEVV(科賦) 單條16GB DDR5-5600｝/CL46",
+      "value": 6250,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦) 單條16GB DDR5-5600｝/CL46",
+      "value": 7388,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +18.21%"
+    },
+    {
+      "label": "｛UMAX 單條16GB DDR5-5600｝/CL46",
+      "value": 6300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛UMAX 單條16GB DDR5-5600｝/CL46",
+      "value": 7300,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +15.87%"
+    },
+    {
+      "label": "｛UMAX 單條32GB DDR5-4800｝/CL40",
+      "value": 12000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛UMAX 單條32GB DDR5-4800｝/CL40",
+      "value": 13500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +12.50%"
+    },
+    {
+      "label": "｛UMAX 單條8GB DDR5-5600｝/CL46",
+      "value": 3550,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛UMAX 單條8GB DDR5-5600｝/CL46",
+      "value": 3990,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +12.39%"
+    },
+    {
+      "label": "｛金士頓 單條16GB DDR5-5600｝(CL36) FURY Beast (獸獵者)",
+      "value": 7550,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛金士頓 單條16GB DDR5-5600｝(CL36) FURY Beast (獸獵者)",
+      "value": 8500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +12.58%"
+    },
+    {
+      "label": "｛金士頓 單條16GB DDR5-5600｝/CL46",
+      "value": 7500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛金士頓 單條16GB DDR5-5600｝/CL46",
+      "value": 8500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +13.33%"
+    },
+    {
+      "label": "｛金士頓 單條16GB DDR5-6000｝(CL30) FURY Beast Black (獸獵者)",
+      "value": 8800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛金士頓 單條16GB DDR5-6000｝(CL30) FURY Beast Black (獸獵者)",
+      "value": 8888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +1.00%"
+    },
+    {
+      "label": "｛金士頓 單條32GB DDR5-5600｝/CL46",
+      "value": 15500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛金士頓 單條32GB DDR5-5600｝/CL46",
+      "value": 17300,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +11.61%"
+    },
+    {
+      "label": "｛金士頓 單條8GB DDR5-5600｝(CL36) FURY Beast (獸獵者)",
+      "value": 4800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 單條，基期標價"
+    },
+    {
+      "label": "｛金士頓 單條8GB DDR5-5600｝(CL36) FURY Beast (獸獵者)",
+      "value": 4990,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 單條，自己算的，較 9 月 +3.96%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 白｛AX5U5600C4616G-DTLABWH｝",
+      "value": 14599,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 白｛AX5U5600C4616G-DTLABWH｝",
+      "value": 16399,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +12.33%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 白｛AX5U5600C4616G-DTLABWH｝~組裝價",
+      "value": 12799,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 白｛AX5U5600C4616G-DTLABWH｝~組裝價",
+      "value": 15499,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +21.10%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4616G-DTLABBK｝",
+      "value": 14599,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4616G-DTLABBK｝",
+      "value": 16399,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +12.33%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4616G-DTLABBK｝~組裝價",
+      "value": 12799,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4616G-DTLABBK｝~組裝價",
+      "value": 15499,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +21.10%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 Lancer RGB白｛AX5U6000C3016G-DCLARWH｝",
+      "value": 17499,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 Lancer RGB白｛AX5U6000C3016G-DCLARWH｝",
+      "value": 19399,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.86%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 Lancer RGB黑｛AX5U6000C3016G-DCLARBK｝",
+      "value": 17499,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 Lancer RGB黑｛AX5U6000C3016G-DCLARBK｝",
+      "value": 19399,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.86%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮 白｛AX5U6000C3016G-DTLABWH｝",
+      "value": 16999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮 白｛AX5U6000C3016G-DTLABWH｝",
+      "value": 18799,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.59%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮 黑｛AX5U6000C3016G-DTLABBK｝",
+      "value": 16999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮 黑｛AX5U6000C3016G-DTLABBK｝",
+      "value": 18799,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.59%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮RGB白｛AX5U6000C3016G-DTLABRWH｝",
+      "value": 17299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮RGB白｛AX5U6000C3016G-DTLABRWH｝",
+      "value": 19099,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.41%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮RGB黑｛AX5U6000C3016G-DTLABRBK｝",
+      "value": 17299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮RGB黑｛AX5U6000C3016G-DTLABRBK｝",
+      "value": 19099,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.41%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮 白｛AX5U6000C3616G-DTLABWH｝",
+      "value": 15999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮 白｛AX5U6000C3616G-DTLABWH｝",
+      "value": 17799,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.25%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮 黑｛AX5U6000C3616G-DTLABBK｝",
+      "value": 15999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮 黑｛AX5U6000C3616G-DTLABBK｝",
+      "value": 17799,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.25%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮RGB白｛AX5U6000C3616G-DTLABRWH｝",
+      "value": 16299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮RGB白｛AX5U6000C3616G-DTLABRWH｝",
+      "value": 18099,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.04%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮RGB黑｛AX5U6000C3616G-DTLABRBK｝",
+      "value": 16299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮RGB黑｛AX5U6000C3616G-DTLABRBK｝",
+      "value": 18099,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.04%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL48 LancerBlade矮 白｛AX5U6000C4816G-DTLABWH｝",
+      "value": 14999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL48 LancerBlade矮 白｛AX5U6000C4816G-DTLABWH｝",
+      "value": 17299,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +15.33%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL48 LancerBlade矮 黑｛AX5U6000C4816G-DTLABBK｝",
+      "value": 14999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6000/CL48 LancerBlade矮 黑｛AX5U6000C4816G-DTLABBK｝",
+      "value": 17299,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +15.33%"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6400/CL32 LancerBlade矮 黑｛AX5U6400C3216G-DTLABBK｝",
+      "value": 16999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 32G(雙通16G*2)D5-6400/CL32 LancerBlade矮 黑｛AX5U6400C3216G-DTLABBK｝",
+      "value": 16999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4632G-DTLABBK｝",
+      "value": 26999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4632G-DTLABBK｝",
+      "value": 31999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +18.52%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer RGB白｛AX5U6000C3032G-DCLARWH｝",
+      "value": 36699,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer RGB白｛AX5U6000C3032G-DCLARWH｝",
+      "value": 38799,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +5.72%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer RGB黑｛AX5U6000C3032G-DCLARBK｝",
+      "value": 36699,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer RGB黑｛AX5U6000C3032G-DCLARBK｝",
+      "value": 38799,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +5.72%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮 白｛AX5U6000C3032G-DTLABWH｝",
+      "value": 35999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮 白｛AX5U6000C3032G-DTLABWH｝",
+      "value": 37599,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +4.44%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮 黑｛AX5U6000C3032G-DTLABBK｝",
+      "value": 35999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮 黑｛AX5U6000C3032G-DTLABBK｝",
+      "value": 37599,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +4.44%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮RGB白｛AX5U6000C3032G-DTLABRWH｝",
+      "value": 36299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮RGB白｛AX5U6000C3032G-DTLABRWH｝",
+      "value": 38199,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +5.23%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮RGB黑｛AX5U6000C3032G-DTLABRBK｝",
+      "value": 36299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 LancerBlade矮RGB黑｛AX5U6000C3032G-DTLABRBK｝",
+      "value": 38199,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +5.23%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer白｛AX5U6000C3032G-DCLAWH｝",
+      "value": 36499,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer白｛AX5U6000C3032G-DCLAWH｝",
+      "value": 38199,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +4.66%"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer黑｛AX5U6000C3032G-DCLABK｝",
+      "value": 36499,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "威剛 64G(雙通32G*2)D5-6000/CL30 Lancer黑｛AX5U6000C3032G-DCLABK｝",
+      "value": 38199,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +4.66%"
+    },
+    {
+      "label": "海盜船 DOMINATOR TITANIUM 32G(16G*2) D5-6000/CL30 灰RGB｛CMP32GX5M2B6000Z30｝",
+      "value": 19200,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 DOMINATOR TITANIUM 32G(16G*2) D5-6000/CL30 灰RGB｛CMP32GX5M2B6000Z30｝",
+      "value": 19200,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "海盜船 DOMINATOR TITANIUM 32G(16G*2) D5-7200/CL34 黑RGB｛CMP32GX5M2X7200C3｝",
+      "value": 21990,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 DOMINATOR TITANIUM 32G(16G*2) D5-7200/CL34 黑RGB｛CMP32GX5M2X7200C3｝",
+      "value": 21990,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "海盜船 VENGEANCE 128G(64G*2)DDR5-6000/CL40 黑｛CMK128GX5M2D6000C40｝",
+      "value": 81000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 VENGEANCE 128G(64G*2)DDR5-6000/CL40 黑｛CMK128GX5M2D6000C40｝",
+      "value": 88888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +9.74%"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6000/CL30 灰｛CMK32GX5M2B6000Z30｝",
+      "value": 17590,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6000/CL30 灰｛CMK32GX5M2B6000Z30｝",
+      "value": 19990,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +13.64%"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6000/CL36 灰RGB｛CMH32GX5M2E6000Z36｝",
+      "value": 15990,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6000/CL36 灰RGB｛CMH32GX5M2E6000Z36｝",
+      "value": 18390,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +15.01%"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6400/CL32 灰RGB｛CMH32GX5M2B6400Z32｝",
+      "value": 17290,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6400/CL32 灰RGB｛CMH32GX5M2B6400Z32｝",
+      "value": 17290,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6400/CL36 灰RGB｛CMH32GX5M2B6400Z36｝",
+      "value": 16990,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 VENGEANCE 32G(16G*2)DDR5-6400/CL36 灰RGB｛CMH32GX5M2B6400Z36｝",
+      "value": 16990,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "海盜船 VENGEANCE 64G(32G*2)DDR5-6400/CL42 黑｛CMK64GX5M2B6400C42｝",
+      "value": 32900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "海盜船 VENGEANCE 64G(32G*2)DDR5-6400/CL42 黑｛CMK64GX5M2B6400C42｝",
+      "value": 32900,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+      "value": 27999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+      "value": 29999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +7.14%"
+    },
+    {
+      "label": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 白色散熱片",
+      "value": 29999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 白色散熱片",
+      "value": 30888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +2.96%"
+    },
+    {
+      "label": "芝奇 Ripjaws S5焰刃32GB(雙通16G*2)D5-6000/CL36黑｛ F5-6000J3636F16GX2-RS5K｝",
+      "value": 15500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 Ripjaws S5焰刃32GB(雙通16G*2)D5-6000/CL36黑｛ F5-6000J3636F16GX2-RS5K｝",
+      "value": 17500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +12.90%"
+    },
+    {
+      "label": "芝奇 Ripjaws S5焰刃64GB(雙通32G*2)D5-6000/C36黑｛F5-6000J3636F32GX2-RS5K｝",
+      "value": 29000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 Ripjaws S5焰刃64GB(雙通32G*2)D5-6000/C36黑｛F5-6000J3636F32GX2-RS5K｝",
+      "value": 32000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.34%"
+    },
+    {
+      "label": "芝奇 RipjawsM5 RGB焰刃32GB(16G*2)D5-6000/CL36黑｛F5-6000J3636F16GX2-RM5RK｝",
+      "value": 16000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 RipjawsM5 RGB焰刃32GB(16G*2)D5-6000/CL36黑｛F5-6000J3636F16GX2-RM5RK｝",
+      "value": 19400,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +21.25%"
+    },
+    {
+      "label": "芝奇 幻鋒戟RGB 32GB(雙通16G*2) D5-6400/CL32黑｛F5-6400J3239G16GX2-TZ5RK｝",
+      "value": 18000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 幻鋒戟RGB 32GB(雙通16G*2) D5-6400/CL32黑｛F5-6400J3239G16GX2-TZ5RK｝",
+      "value": 21500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +19.44%"
+    },
+    {
+      "label": "芝奇 烈焰槍RGB 64GB(雙通32G*2)D5-6000/CL36白｛F5-6000J3636F32GX2-RM5NRW｝",
+      "value": 34000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 烈焰槍RGB 64GB(雙通32G*2)D5-6000/CL36白｛F5-6000J3636F32GX2-RM5NRW｝",
+      "value": 34000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "芝奇 烈焰槍RGB 64GB(雙通32G*2)D5-6000/CL36黑｛F5-6000J3636F32GX2-RM5NRK｝",
+      "value": 34000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 烈焰槍RGB 64GB(雙通32G*2)D5-6000/CL36黑｛F5-6000J3636F32GX2-RM5NRK｝",
+      "value": 34000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 128GB(雙通64GB*2)D5-6000/CL34黑｛F5-6000J3444F64GX2-TZ5NR｝",
+      "value": 86500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 128GB(雙通64GB*2)D5-6000/CL34黑｛F5-6000J3444F64GX2-TZ5NR｝",
+      "value": 98000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +13.29%"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2) D5-6000/CL30黑｛F5-6000J3038F16GX2-TZ5NR｝",
+      "value": 19400,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2) D5-6000/CL30黑｛F5-6000J3038F16GX2-TZ5NR｝",
+      "value": 19400,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-6400/CL30黑｛F5-6400J3039G16GX2-TZ5NR｝",
+      "value": 19800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-6400/CL30黑｛F5-6400J3039G16GX2-TZ5NR｝",
+      "value": 19800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-7200/CL34黑｛F5-7200J3445G16GX2-TZ5NR｝",
+      "value": 19800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-7200/CL34黑｛F5-7200J3445G16GX2-TZ5NR｝",
+      "value": 19800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 64GB(雙通32GB*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-TZ5NR｝",
+      "value": 35000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 焰鋒戟RGB 64GB(雙通32GB*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-TZ5NR｝",
+      "value": 39000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.43%"
+    },
+    {
+      "label": "芝奇 皇家戟RGB 48GB(雙通24GB*2)D5-6000 CL28銀｛F5-6000J2836F24GX2-TR5NS｝",
+      "value": 37890,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 皇家戟RGB 48GB(雙通24GB*2)D5-6000 CL28銀｛F5-6000J2836F24GX2-TR5NS｝",
+      "value": 38000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.29%"
+    },
+    {
+      "label": "芝奇 皇家戟RGB 64GB(雙通32GB*2)D5-6000/CL28銀｛F5-6000J2836G32GX2-TR5NS｝",
+      "value": 42900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇 皇家戟RGB 64GB(雙通32GB*2)D5-6000/CL28銀｛F5-6000J2836G32GX2-TR5NS｝",
+      "value": 45800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +6.76%"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍128GB(雙通64G*2)D5-6000 CL34黑｛F5-6000J3444F64GX2-FX5｝",
+      "value": 85000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍128GB(雙通64G*2)D5-6000 CL34黑｛F5-6000J3444F64GX2-FX5｝",
+      "value": 94500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.18%"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍32GB(雙通16G*2)D5-6000 CL28白｛F5-6000J2836G16GX2-FX5W｝",
+      "value": 19500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍32GB(雙通16G*2)D5-6000 CL28白｛F5-6000J2836G16GX2-FX5W｝",
+      "value": 19500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍32GB(雙通16G*2)D5-6000 CL28黑｛F5-6000J2836G16GX2-FX5｝",
+      "value": 19500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍32GB(雙通16G*2)D5-6000 CL28黑｛F5-6000J2836G16GX2-FX5｝",
+      "value": 19500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍64GB(雙通32G*2)D5-6000 CL28黑｛F5-6000J2836G32GX2-FX5｝",
+      "value": 38900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍64GB(雙通32G*2)D5-6000 CL28黑｛F5-6000J2836G32GX2-FX5｝",
+      "value": 41500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +6.68%"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30白｛F5-6000J3036F48GX2-FX5W｝",
+      "value": 69980,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30白｛F5-6000J3036F48GX2-FX5W｝",
+      "value": 59980,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 -14.29%"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30黑｛F5-6000J3036F48GX2-FX5｝",
+      "value": 69980,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30黑｛F5-6000J3036F48GX2-FX5｝",
+      "value": 59980,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 -14.29%"
+    },
+    {
+      "label": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30白｛F5-6000J3040G32GX2-FX5W｝",
+      "value": 35900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30白｛F5-6000J3040G32GX2-FX5W｝",
+      "value": 39900,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.14%"
+    },
+    {
+      "label": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-FX5｝",
+      "value": 35900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-FX5｝",
+      "value": 39900,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +11.14%"
+    },
+    {
+      "label": "｛Biwin 佰維 Black Opal DW100 RGB 32GB(雙通16GBx2) DDR5-6000｝CL28 黑",
+      "value": 15990,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛Biwin 佰維 Black Opal DW100 RGB 32GB(雙通16GBx2) DDR5-6000｝CL28 黑",
+      "value": 15990,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+      "value": 21800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+      "value": 21800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 黑",
+      "value": 21890,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 黑",
+      "value": 21890,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通16GB*2) DDR5 6000/CL28 URBANE V RGB｝(低矮散熱)",
+      "value": 15488,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通16GB*2) DDR5 6000/CL28 URBANE V RGB｝(低矮散熱)",
+      "value": 17388,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +12.27%"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通16GB*2) DDR5 6400/CL30 URBANE V RGB｝(低矮散熱)",
+      "value": 15888,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通16GB*2) DDR5 6400/CL30 URBANE V RGB｝(低矮散熱)",
+      "value": 17888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +12.59%"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通16GB*2) DDR5 6400/CL32 URBANE V RGB｝(低矮散熱)",
+      "value": 15688,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通16GB*2) DDR5 6400/CL32 URBANE V RGB｝(低矮散熱)",
+      "value": 17588,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +12.11%"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通道16GB*2) DDR5 6400/CL32 CRAS V RGB｝晶燦白",
+      "value": 16088,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)32GB(雙通道16GB*2) DDR5 6400/CL32 CRAS V RGB｝晶燦白",
+      "value": 17788,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +10.57%"
+    },
+    {
+      "label": "｛KLEVV(科賦)48GB(雙通24GB*2) DDR5 6400/CL32 URBANE V RGB｝(低矮散熱)",
+      "value": 21688,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)48GB(雙通24GB*2) DDR5 6400/CL32 URBANE V RGB｝(低矮散熱)",
+      "value": 22688,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +4.61%"
+    },
+    {
+      "label": "｛KLEVV(科賦)64GB(雙通道32GB*2) DDR5 6400/CL32 CRAS V RGB｝晶燦白",
+      "value": 28300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)64GB(雙通道32GB*2) DDR5 6400/CL32 CRAS V RGB｝晶燦白",
+      "value": 34888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +23.28%"
+    },
+    {
+      "label": "｛KLEVV(科賦)64GB(雙通道32GB*2) DDR5 6400/CL32 CRAS V RGB｝曜石黑",
+      "value": 28300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)64GB(雙通道32GB*2) DDR5 6400/CL32 CRAS V RGB｝曜石黑",
+      "value": 34888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +23.28%"
+    },
+    {
+      "label": "｛KLEVV(科賦)64GB(雙通道32GB*2)DDR5 6000/CL30 CRAS V RGB｝曜石黑",
+      "value": 27950,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛KLEVV(科賦)64GB(雙通道32GB*2)DDR5 6000/CL30 CRAS V RGB｝曜石黑",
+      "value": 34388,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +23.03%"
+    },
+    {
+      "label": "｛Origin code Vortex RGB 32GB(雙通16GBx2) DDR5-6200｝(CL26)銀(獨立風扇)",
+      "value": 18690,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛Origin code Vortex RGB 32GB(雙通16GBx2) DDR5-6200｝(CL26)銀(獨立風扇)",
+      "value": 18690,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛Origin code Vortex RGB 48GB(雙通24GBx2) DDR5-6000｝(CL26)銀(獨立風扇)",
+      "value": 28490,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛Origin code Vortex RGB 48GB(雙通24GBx2) DDR5-6000｝(CL26)銀(獨立風扇)",
+      "value": 28490,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛UMAX 16GB(雙通8GB*2) DDR5 5600｝/CL46 含散熱片",
+      "value": 6999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛UMAX 16GB(雙通8GB*2) DDR5 5600｝/CL46 含散熱片",
+      "value": 8200,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +17.16%"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+      "value": 12300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+      "value": 14500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +17.89%"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast RGB｝黑",
+      "value": 16200,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast RGB｝黑",
+      "value": 18500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +14.20%"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast｝白",
+      "value": 16000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast｝白",
+      "value": 18300,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +14.38%"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast｝黑",
+      "value": 16000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast｝黑",
+      "value": 18300,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +14.38%"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-6000/CL30 FURY Beast｝黑 (獸獵者)",
+      "value": 17500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 32GB(雙通16GB*2) DDR5-6000/CL30 FURY Beast｝黑 (獸獵者)",
+      "value": 19000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +8.57%"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-5600/CL36 FURY Beast｝白 (獸獵者)",
+      "value": 30600,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-5600/CL36 FURY Beast｝白 (獸獵者)",
+      "value": 34800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +13.73%"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-5600/CL36 FURY Beast｝黑 (獸獵者)",
+      "value": 30600,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-5600/CL36 FURY Beast｝黑 (獸獵者)",
+      "value": 34800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +13.73%"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-6000/CL30 FURY Beast｝白 (獸獵者)",
+      "value": 33900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-6000/CL30 FURY Beast｝白 (獸獵者)",
+      "value": 38500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +13.57%"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-6000/CL30 FURY Beast｝黑 (獸獵者)",
+      "value": 33900,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "桌上型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "｛金士頓 64GB(雙通32GB*2) DDR5-6000/CL30 FURY Beast｝黑 (獸獵者)",
+      "value": 38500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "桌上型記憶體 DDR5 雙通道，自己算的，較 9 月 +13.57%"
+    },
+    {
+      "label": "金士頓 NB 8GB DDR3L-1600 低電壓｛KVR16LS11/8｝(512*8)",
+      "value": 1600,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR3，基期標價"
+    },
+    {
+      "label": "金士頓 NB 8GB DDR3L-1600 低電壓｛KVR16LS11/8｝(512*8)",
+      "value": 1600,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR3，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR3L-1600｝低電壓(512*8)",
+      "value": 679,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR3，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR3L-1600｝低電壓(512*8)",
+      "value": 780,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR3，自己算的，較 9 月 +14.87%"
+    },
+    {
+      "label": "威剛 NB 16GB DDR4-3200｛AD4S3200316G22-SGN｝(1024*8)",
+      "value": 4599,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "威剛 NB 16GB DDR4-3200｛AD4S3200316G22-SGN｝(1024*8)",
+      "value": 4599,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "威剛 NB 8GB DDR4-3200｛AD4S320038G22-SGN｝(1024*8)",
+      "value": 2299,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "威剛 NB 8GB DDR4-3200｛AD4S320038G22-SGN｝(1024*8)",
+      "value": 2299,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "金士頓 NB 32GB DDR4-3200｛KVR32S22D8/32｝(2048*8)",
+      "value": 14000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "金士頓 NB 32GB DDR4-3200｛KVR32S22D8/32｝(2048*8)",
+      "value": 14000,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "金士頓 NB 8GB DDR4-3200｛KVR32S22S8/8｝(1024*8)",
+      "value": 3300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "金士頓 NB 8GB DDR4-3200｛KVR32S22S8/8｝(1024*8)",
+      "value": 3300,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +0.00%"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
+      "value": 3750,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
+      "value": 3950,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +5.33%"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR4-3200｝(1024*8)",
+      "value": 3950,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR4-3200｝(1024*8)",
+      "value": 4250,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +7.59%"
+    },
+    {
+      "label": "｛UMAX NB 32GB DDR4-3200｝(2048*8)",
+      "value": 8500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 32GB DDR4-3200｝(2048*8)",
+      "value": 8850,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +4.12%"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR4-2666｝(1024*8)",
+      "value": 1999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR4-2666｝(1024*8)",
+      "value": 2150,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +7.55%"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR4-3200｝(1024*8)",
+      "value": 1999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR4，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR4-3200｝(1024*8)",
+      "value": 2190,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR4，自己算的，較 9 月 +9.55%"
+    },
+    {
+      "label": "威剛 NB 16GB DDR5-5600/CL46｛AD5S560016G-S｝",
+      "value": 6999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "威剛 NB 16GB DDR5-5600/CL46｛AD5S560016G-S｝",
+      "value": 7288,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +4.13%"
+    },
+    {
+      "label": "威剛 NB 32GB DDR5-4800/CL40｛AD5S480032G-S｝",
+      "value": 11000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "威剛 NB 32GB DDR5-4800/CL40｛AD5S480032G-S｝",
+      "value": 14500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +31.82%"
+    },
+    {
+      "label": "威剛 NB 32GB DDR5-5600/CL46｛AD5S560032G-S｝",
+      "value": 13599,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "威剛 NB 32GB DDR5-5600/CL46｛AD5S560032G-S｝",
+      "value": 14999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +10.29%"
+    },
+    {
+      "label": "威剛 NB 8GB DDR5-5600/CL46｛AD5S56008G-S｝",
+      "value": 3999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "威剛 NB 8GB DDR5-5600/CL46｛AD5S56008G-S｝",
+      "value": 4199,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +5.00%"
+    },
+    {
+      "label": "美光｛Micron Crucial NB 64GB DDR5 5600｝/CL46",
+      "value": 27999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "美光｛Micron Crucial NB 64GB DDR5 5600｝/CL46",
+      "value": 28888,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +3.18%"
+    },
+    {
+      "label": "金士頓 NB 16GB DDR5 5600｛KVR56S46BS8-16｝/CL46",
+      "value": 7800,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "金士頓 NB 16GB DDR5 5600｛KVR56S46BS8-16｝/CL46",
+      "value": 8600,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +10.26%"
+    },
+    {
+      "label": "金士頓 NB 32GB DDR5 5600｛KVR56S46BD8-32｝/CL46",
+      "value": 14700,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "金士頓 NB 32GB DDR5 5600｛KVR56S46BD8-32｝/CL46",
+      "value": 18500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +25.85%"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR5 4800｝/CL40",
+      "value": 5999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR5 4800｝/CL40",
+      "value": 7500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +25.02%"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR5 5600｝/CL46",
+      "value": 6300,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 16GB DDR5 5600｝/CL46",
+      "value": 7500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +19.05%"
+    },
+    {
+      "label": "｛UMAX NB 32GB DDR5 4800｝/CL40",
+      "value": 11000,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 32GB DDR5 4800｝/CL40",
+      "value": 14500,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +31.82%"
+    },
+    {
+      "label": "｛UMAX NB 32GB DDR5 5600｝/CL46",
+      "value": 12500,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 32GB DDR5 5600｝/CL46",
+      "value": 14800,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +18.40%"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR5 5600｝/CL46",
+      "value": 3700,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5，基期標價"
+    },
+    {
+      "label": "｛UMAX NB 8GB DDR5 5600｝/CL46",
+      "value": 4100,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5，自己算的，較 9 月 +10.81%"
+    },
+    {
+      "label": "美光｛Micron Crucial NB 雙通16G*2 DDR5 5600｝/CL46",
+      "value": 13999,
+      "unit": "元",
+      "period": "2026-09-04",
+      "source": "sept",
+      "note": "筆記型記憶體 DDR5 雙通道，基期標價"
+    },
+    {
+      "label": "美光｛Micron Crucial NB 雙通16G*2 DDR5 5600｝/CL46",
+      "value": 15999,
+      "unit": "元",
+      "period": "2026-12-03",
+      "source": "dec",
+      "note": "筆記型記憶體 DDR5 雙通道，自己算的，較 9 月 +14.29%"
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 357,
+  "elapsed_seconds": 347,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -625,7 +3253,44 @@
         "filing"
       ],
       "changed": true
+    },
+    {
+      "question": "能否以公司講稿直接精確拆開量價？",
+      "finding": "找到本季講稿網址，下載403。讀前季公司原文，以NAND約數重算43%，與報告42%有取整差異。",
+      "checked": [
+        "q127",
+        "q426"
+      ],
+      "changed": false
+    },
+    {
+      "question": "有無台灣同品項的可重算價格？",
+      "finding": "依原價屋兩日完整快照交集找到152筆，逐筆計數123升、27平、2降，漲幅中位數11.04%。",
+      "checked": [
+        "sept",
+        "dec"
+      ],
+      "changed": true
+    },
+    {
+      "question": "能否將這些價格差視為消費者的成本轉嫁？",
+      "finding": "再查同一威剛料號的一般與組裝報價，優惠條件使兩者漲幅不同；兩天均缺實際銷量與成交價。",
+      "checked": [
+        "sept",
+        "dec",
+        "s4"
+      ],
+      "changed": false
+    },
+    {
+      "question": "移除明列組裝優惠的報價後，漲幅是否仍在？",
+      "finding": "重新按完整品名及小分類配對，排除兩筆組裝價，150 筆中有 121 筆漲價，中位數為 10.95%。按用途拆分也可見整批受桌機樣本主導。",
+      "checked": [
+        "sept",
+        "dec"
+      ],
+      "changed": false
     }
   ],
-  "timing_note": "第 1 批由查證開始至這次複核的經過時間，包含等候複核。"
+  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
 }
