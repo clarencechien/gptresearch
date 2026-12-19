@@ -1,0 +1,11 @@
+{
+  "input": "q217-agent-cache-breakpoint-bill.md",
+  "input_sha256": "70a2f738fc52ba98e1f69608b412296bf621f9759ed34920baa73ad7b8378c02",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T06:35:32+00:00",
+  "active_seconds": 228,
+  "batch": 1,
+  "next_review_at": "2026-12-26T06:35:32+00:00"
+}

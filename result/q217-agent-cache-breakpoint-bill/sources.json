@@ -1,0 +1,51 @@
+[
+  {
+    "id": "s1",
+    "title": "Reischl 與 Feurer，編碼代理成本量測論文，試跑表及品質分析",
+    "url": "https://github.com/Max6617/agent-cost-pitfalls/blob/87f89a5ea15ca00e5323c9f7d5bb454a0b82e28d/paper/PAPER.tex",
+    "period": "2026 年預印本",
+    "kind": "作者研究原件"
+  },
+  {
+    "id": "s2",
+    "title": "Anthropic，工具結果清理與快取（研究典藏的文件快照）",
+    "url": "https://github.com/Max6617/agent-cost-pitfalls/blob/87f89a5ea15ca00e5323c9f7d5bb454a0b82e28d/_ev/anthropic-context-editing.md",
+    "period": "查核日可讀快照",
+    "kind": "廠商文件典藏"
+  },
+  {
+    "id": "s3",
+    "title": "Anthropic，提示快取價目與存續時間（研究典藏的文件快照）",
+    "url": "https://github.com/Max6617/agent-cost-pitfalls/blob/87f89a5ea15ca00e5323c9f7d5bb454a0b82e28d/_ev/anthropic-caching.md",
+    "period": "查核日文件所列 Haiku 4.5",
+    "kind": "廠商文件典藏"
+  },
+  {
+    "id": "s4",
+    "title": "Taiwan Rail Live，台灣鐵路服務的用量估價程式",
+    "url": "https://github.com/siriushsu/taiwan-rail-live/blob/b68f8abdf1362353637efdaf64d5133802cef943/scripts/rail_ai_status.mjs",
+    "period": "查核日公開程式",
+    "kind": "台灣應用公開原始碼"
+  },
+  {
+    "id": "pdf",
+    "url": "https://github.com/Max6617/agent-cost-pitfalls/blob/87f89a5ea15ca00e5323c9f7d5bb454a0b82e28d/paper/PAPER.pdf",
+    "title": "Reischl、Feurer｜論文表 3、4、8，計價與成功率",
+    "period": "2026 年",
+    "kind": "作者預印本 PDF"
+  },
+  {
+    "id": "pilot",
+    "url": "https://github.com/Max6617/agent-cost-pitfalls/blob/87f89a5ea15ca00e5323c9f7d5bb454a0b82e28d/_ev/anthropic-pilot-2026-10-03.md",
+    "title": "開發試跑原始紀錄｜快取對照及帳戶扣款核對",
+    "period": "2026-10-03",
+    "kind": "研究團隊的試跑彙整，未附逐筆原始日誌"
+  },
+  {
+    "id": "in",
+    "title": "Q217 來稿與待核數字",
+    "period": "2026-12-19",
+    "kind": "來稿，僅供核對提問",
+    "url": "https://github.com/clarencechien/gptresearch/blob/5a5273f6c706b2f22530f0ba5f903b3db16bda57/inbox/q217-agent-cache-breakpoint-bill.md"
+  }
+]
