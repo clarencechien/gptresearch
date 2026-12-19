@@ -54,5 +54,12 @@
     "url": "https://github.com/NLnetLabs/routinator/releases/tag/v0.16.2",
     "period": "2026-11-23",
     "kind": "維護者具日期發行公告"
+  },
+  {
+    "id": "haetae",
+    "title": "Haetae 維護者｜0.4.0 版變更紀錄",
+    "url": "https://github.com/yunsog/haetae/blob/257aaa8165ee42e93dc11c72d1e5c5124a7bb662/CHANGELOG.md",
+    "period": "2026-11-20",
+    "kind": "維護者版本紀錄"
   }
 ]

@@ -47,5 +47,33 @@
     "url": "https://www.cna.com.tw/news/afe/202610290122.aspx",
     "period": "2026-10-29",
     "kind": "具名報導，核對全文存檔"
+  },
+  {
+    "id": "tab401",
+    "title": "表40-1 綜稅各項扣除額各縣市申報統計表｜原表存檔",
+    "url": "https://github.com/kiang/salary/blob/14d01550e2f9cdedb30ee59420b45cd14a1eb518/raw/isa113/113_40-1.html",
+    "period": "113所得年度",
+    "kind": "財稅申報統計原表之公開鏡像"
+  },
+  {
+    "id": "tab402",
+    "title": "表40-2 綜稅各項扣除額各級距申報統計表｜原表存檔",
+    "url": "https://github.com/kiang/salary/blob/14d01550e2f9cdedb30ee59420b45cd14a1eb518/raw/isa113/113_40-2.html",
+    "period": "113所得年度",
+    "kind": "財稅申報統計原表之公開鏡像"
+  },
+  {
+    "id": "med44",
+    "title": "財政部綜所稅統計表 44-2｜列舉扣除細項戶數及金額，按所得淨額分組",
+    "url": "https://github.com/kiang/salary/blob/14d01550e2f9cdedb30ee59420b45cd14a1eb518/raw/isa113/113_44-2.html",
+    "period": "113 所得年度",
+    "kind": "申報統計原表存檔"
+  },
+  {
+    "id": "med45",
+    "title": "財政部綜所稅統計表 45-2｜列舉扣除細項平均金額，按所得淨額分組",
+    "url": "https://github.com/kiang/salary/blob/14d01550e2f9cdedb30ee59420b45cd14a1eb518/raw/isa113/113_45-2.html",
+    "period": "113 所得年度",
+    "kind": "申報統計原表存檔"
   }
 ]

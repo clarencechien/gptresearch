@@ -75,5 +75,19 @@
     "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2024-09-16.csv",
     "period": "2024-09-16",
     "kind": "轉述勞動部公布數與官員說明"
+  },
+  {
+    "id": "aug26",
+    "title": "中央社張雄風採訪勞動部｜外銷訂單回穩，減班休息降至 181 家、2,406 人",
+    "url": "https://github.com/agora0/news/blob/c547a25c4d0a5823f2b6e2893461571e3dc4b698/_posts/_archive/2026-08-17-CNA-%E5%A4%96%E9%8A%B7%E8%A8%82%E5%96%AE%E5%9B%9E%E7%A9%A9-%E6%B8%9B%E7%8F%AD%E4%BC%91%E6%81%AF%E9%99%8D%E8%87%B3181%E5%AE%B6-2406%E4%BA%BA.html",
+    "period": "2026-08-17",
+    "kind": "署名採訪轉述，公開全文存檔"
+  },
+  {
+    "id": "city",
+    "title": "臺中市政府勞工局｜非自願失業勞工生活補助及子女就學補助",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/71abbeff73bf73e403455cadf434fafa217e9102/News_Content_2_669985.html",
+    "period": "頁面結構化資料標示 2023-03-24 修訂",
+    "kind": "政府服務原文存檔，歷史資格"
   }
 ]

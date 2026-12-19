@@ -5,3 +5,6 @@
 {"question": "相同編號的完整原表或作者庫能否找到？", "finding": "查題名與預印本編號的程式庫搜尋無匹配，原始檔與 PDF 匯出端點均拒絕，兩項例外仍待原表。", "checked": ["s1", "rss"], "changed": false}
 {"question": "AutomationBench 是否只有一種可比較的分數？", "finding": "作者分公開與私有題，並區分部分給分與全題正確，補入判讀分差所需條件。", "checked": ["zap"], "changed": true}
 {"question": "文件檢索的替代解釋能量化嗎？", "finding": "基準作者表 1 的 GPT-5 更換檢索器，答對率相差 14.22 個百分點；獨立於代理數。", "checked": ["bcp"], "changed": true}
+{"question": "用標題、分差與作者名字查得到 v1 表格嗎？", "finding": "arXiv 和 AlphaXiv 的全文連線遭拒；搜尋命中摘要、解讀及無關數字，未取得可重算兩項分差的原表。", "checked": ["s1", "rss", "incoming"], "changed": false}
+{"question": "其他作者是否公開過同模型、同題組的單代理與多代理原表？", "finding": "Kim 等人的圖表 CSV 可直接核對同一固定樣本的五種架構；GPT-5 集中指揮比單代理低 3 個百分點，分散協作則高 13 個百分點。", "checked": ["kgdata", "kgmethod", "kgpub"], "changed": true}
+{"question": "在同一份檔案裡改看全部九款模型，GPT-5 的結果普遍嗎？", "finding": "按架構逐一對照單代理，獨立作答僅 GPT-5 勝出。mini 與 nano 的四種多代理分數都較低。原表沒有足夠資料核對各組費用。", "checked": ["kgdata", "kgmethod"], "changed": true}

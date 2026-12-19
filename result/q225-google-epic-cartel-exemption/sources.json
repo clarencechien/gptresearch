@@ -82,5 +82,26 @@
     "url": "https://github.com/FREEDOMPJ2025/futari/blob/49bfa7d34e8c437c14991d292dbc32b57bd39d5f/docs/superpowers/payment-provider-research.md",
     "period": "本批查閱版本",
     "kind": "開發專案公開比價筆記，費率為轉錄"
+  },
+  {
+    "id": "conditional",
+    "title": "紐西蘭《商業法》第59條｜附授權生效條件之契約",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/f697dddb49bc5a1420510c3bd547996d6f9051b1/acts/public/1986/commerce-act/sec-059.md",
+    "period": "2026-12-19查閱，固定版號",
+    "kind": "法條原文鏡像"
+  },
+  {
+    "id": "prior",
+    "title": "紐西蘭《商業法》第59B條｜核准前既有行為",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/f697dddb49bc5a1420510c3bd547996d6f9051b1/acts/public/1986/commerce-act/sec-059b.md",
+    "period": "2026-12-19查閱，固定版號",
+    "kind": "法條原文鏡像"
+  },
+  {
+    "id": "registration",
+    "title": "紐西蘭《商業法》第60條｜登記、公告及撤回",
+    "url": "https://github.com/lexifina/new-zealand-law/blob/f697dddb49bc5a1420510c3bd547996d6f9051b1/acts/public/1986/commerce-act/sec-060.md",
+    "period": "2026-12-19查閱，固定版號",
+    "kind": "法條原文鏡像"
   }
 ]

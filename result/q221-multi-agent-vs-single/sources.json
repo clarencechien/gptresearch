@@ -54,5 +54,26 @@
     "url": "https://github.com/texttron/BrowseComp-Plus/blob/046949032b0328319cc9a02663a759ec601d9402/BrowseCompPlus_paper.pdf",
     "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
     "kind": "作者庫內論文全文"
+  },
+  {
+    "id": "kgdata",
+    "title": "Kim 等｜已發表研究圖 1、圖 2 的模型與架構原始分數",
+    "url": "https://github.com/ybkim95/agent-scaling/blob/a7d389045256e5904a502b6660f9018a22309680/data/Source_Data_Fig1_Fig2.csv",
+    "period": "2026 年期刊研究配套資料",
+    "kind": "作者原始數據 CSV"
+  },
+  {
+    "id": "kgmethod",
+    "title": "Kim 等｜評測資料來源與抽題說明",
+    "url": "https://github.com/ybkim95/agent-scaling/blob/a7d389045256e5904a502b6660f9018a22309680/DATA_AVAILABILITY.md",
+    "period": "同一研究的資料可用性聲明",
+    "kind": "作者方法文件"
+  },
+  {
+    "id": "kgpub",
+    "title": "Kim 等｜已發表研究與程式版本對照",
+    "url": "https://github.com/ybkim95/agent-scaling/blob/a7d389045256e5904a502b6660f9018a22309680/README.md",
+    "period": "2026 年期刊版",
+    "kind": "作者程式庫說明"
   }
 ]

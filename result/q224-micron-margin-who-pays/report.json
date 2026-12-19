@@ -10,7 +10,7 @@
   ],
   "answer": [
     "自己算的，美光營收比前一季增加 93.84 億美元，雲端記憶體及核心資料中心兩部門合計增加 75.16 億美元，約占八成。這個結果能指出增量落在哪些部門，還不能全部歸因於 AI。",
-    "以售價乘上出貨量才能拆解營收。比特出貨量衡量售出的儲存容量；晶圓廠當季產能則衡量能生產多少。法說轉述提供兩類產品的價格與出貨方向，精確貢獻仍待核對公司講稿。 台灣原價屋的兩日快照可配對152筆記憶體報價，其中123筆上漲，但不能由標價追到實際成交或認定漲幅來自AI。"
+    "公司講稿的逐頁摘錄顯示，DRAM量價俱升；NAND位元出貨減少，營收仍季增18%。單靠出貨增加無法解釋兩類產品。公司披露的是概略變動率，尚不足以精算量、價和產品組合各自貢獻多少美元。台灣原價屋兩日可配對的152筆記憶體報價有123筆上漲；標價無法追到實際成交或確定買家吸收的成本。 同期 134 筆同款筆電整機的標價變動中位數為零，個別機型有漲有跌。"
   ],
   "answer_sources": [
     "s1",
@@ -18,7 +18,8 @@
     "s3",
     "s4",
     "sept",
-    "dec"
+    "dec",
+    "excerpt"
   ],
   "cards": [
     {
@@ -56,22 +57,29 @@
       "heading": "部門毛利率不能拿來估客戶漲價",
       "paragraphs": [
         "毛利率是營收扣除銷貨成本後占營收的比率；平均售價季增率才以之前一季的售價為比較基準。要看消費者有沒有多付錢，還得分開看同規格記憶體的成交價和終端產品價格。",
-        "前一季有可核對的公司原文：FY2026第四季NAND出貨容量約增10%、售價約增30%、營收季增42%。用約數自己算，1.10×1.30−1＝43%，與公告差1個百分點。量價交互項及取整，使兩個數字不能直接相加或還原到精確金額。這是前一季的例子。"
+        "同一季也會看到 87.0%。這是公司調整後的非一般公認會計原則口徑，與前一季相同。按美國一般公認會計原則，自己算的，本季用營收 63,613 百萬美元扣掉銷貨成本 8,448 百萬美元，再除以營收，得到 86.72%，取一位小數是 86.7%。前季以 54,229 百萬美元和 7,182 百萬美元重算約為 86.76%，取一位小數是 86.8%。用未取整的比率相減，實際降幅約 0.04 個百分點。",
+        "本季公司講稿第7頁的公開摘錄把兩條產品線分開。動態隨機存取記憶體（DRAM）營收465億美元、季增17%，位元出貨增加中個位數百分比，價格約漲10%。儲存資料的NAND快閃記憶體營收166億美元、季增18%，位元出貨反而減少低個位數百分比，價格上漲兩成出頭。公司把NAND價格上升歸因於產品組合與供應偏緊。同一頁沒有按固定規格列價；平均價格變動已包含賣出哪些產品的影響。",
+        "前一季有可核對的公司原文：FY2026第四季NAND出貨容量約增10%、售價約增30%、營收季增42%。用約數自己算，1.10×1.30−1＝43%，與公告差1個百分點。量價交互項及取整，使兩個數字不能直接相加或還原到精確金額。這是前一季的例子。",
+        "講稿第8頁對行動與客戶端部門還有直接說明：營收季增3%，價格與產品組合對營收的貢獻，超過位元出貨減少帶來的損失。這使「多出貨」不足以解釋該部門的成長。"
       ],
       "sources": [
         "s2",
         "s3",
-        "q426"
+        "q426",
+        "excerpt"
       ],
       "takeaway": "要將價格與銷量各自換算為美元，仍缺未四捨五入的單價、出貨及產品組合。"
     },
     {
       "heading": "台灣南亞科營收上升，終端轉嫁仍缺交易資料",
       "paragraphs": [
-        "南亞科2026年11月申報營收較10月增加1.83%，備註列「受市場需求成長影響」。這筆資料是公司營收；台灣消費者是否付了更高價格，還須分手機、電腦或汽車核對同規格交易紀錄，排除促銷及產品換代。"
+        "南亞科2026年11月申報營收較10月增加1.83%，備註列「受市場需求成長影響」。這筆資料是公司營收；台灣消費者是否付了更高價格，還須分手機、電腦或汽車核對同規格交易紀錄，排除促銷及產品換代。",
+        "美光10-Q電子申報欄位的公開快照列出，截至12月3日的季度，購置不動產、廠房及設備支出132.10億美元。9月30日公司講稿則預計，苗栗銅鑼廠到2027年年中才會有具規模的產品出貨。前者是全公司當季付出的現金，後者是單一廠區的未來時程，不能用全公司的支出倒推銅鑼當季增加多少出貨。"
       ],
       "sources": [
-        "s4"
+        "s4",
+        "xbrl",
+        "q426"
       ],
       "takeaway": "台灣上游公司的月營收無法替消費者的發票作答。"
     },
@@ -102,6 +110,23 @@
         "dec"
       ],
       "takeaway": "台灣部分零售模組確有漲價，這組資料尚無法估計手機或汽車買家吸收的成本。"
+    },
+    {
+      "heading": "筆電記憶體漲了，整台筆電的標價中位變動卻是零",
+      "paragraphs": [
+        "自己算的。從美光財季首尾的同一通路取出 24 筆筆電用記憶體，19 筆漲、5 筆平，漲幅中位數 8.57%。再看 134 筆同款筆電，56 筆漲、53 筆平、25 筆跌，漲幅中位數為零。兩群各自按品名追蹤，沒有資料能把哪一條模組配到哪一台電腦。",
+        "同樣是 14 吋、16G 記憶體、512G 儲存容量，華碩 Zenbook UM3406GA-0042K430H 從 40,999 元降到 36,111 元，惠普 OmniBook 3 14-hs0018TU 從 37,900 元漲到 39,900 元。不同機型的其他規格、促銷時點都可能不同。",
+        "把條件收緊，要求五次報價都在。固定的 23 筆筆電記憶體到 12 月 3 日比 9 月 4 日高 7.59%（中位數），96 筆整機仍是 0%。延伸到財季結束後的 12 月 19 日，整機中位數才在這幾個觀測日中首次上升，達 1.11%。",
+        "做法是每天選第一份同時涵蓋筆電和記憶體的快照。從筆電分類選小分類以螢幕尺寸開頭的項目，排除平板與配件。記憶體取小分類以「筆記型」開頭的項目。只留正整數標價、同小分類與完整品名當天唯一者。先逐筆算（當日價 ÷ 9 月 4 日價 − 1）× 100，再取中位數。9 月筆電原有 283 筆，連續五次都能配對的只剩 96 筆，換款和下架品不在其中。"
+      ],
+      "takeaway": "這組價格能反駁「零件漲多少，整機就跟漲多少」的直覺。要算誰負擔價差，還得看到採購成本、成交價與銷量。",
+      "sources": [
+        "sept",
+        "pcoct",
+        "pcnov",
+        "dec",
+        "pcend"
+      ]
     }
   ],
   "claims": [
@@ -127,7 +152,8 @@
       "verdict": "證據不足",
       "reason": "法說轉述甚至出現NAND容量出貨季減的例子；出貨本身亦有庫存因素。",
       "sources": [
-        "s3"
+        "s3",
+        "excerpt"
       ]
     }
   ],
@@ -160,24 +186,29 @@
   "gaps": [
     {
       "question": "價格與出貨各貢獻多少？",
-      "searched": "嘗試讀SEC的8-K附件與10-Q，均遭403。檢索公告編號及公司講稿的公開備份，取得公告摘錄和法說摘要。 已定位本季公司講稿PDF但直連403；另讀前季全文，避免把前季數字移用本季。",
-      "answer": "摘要中DRAM售價約增10%、出貨增中個位數；NAND售價增約兩成出頭、出貨減低個位數。這些皆是追查線索，尚不能精確拆帳。",
+      "searched": "嘗試讀SEC的8-K附件與10-Q，均遭403。檢索公告編號及公司講稿的公開備份，取得公告摘錄和法說摘要。 已定位本季公司講稿PDF但直連403；另讀前季全文，避免把前季數字移用本季。 本批比對12月18日10-Q欄位快照與12月17日法說第7、8頁原文摘錄；SEC及公司原PDF直連仍回覆403。",
+      "answer": "法說原文摘錄已核實量價方向及產品營收季增幅度；要精確拆成美元，仍缺未取整的分產品出貨、可比單價及組合明細。",
       "sources": [
         "s1",
         "s3",
         "filing",
         "q127",
-        "q426"
+        "q426",
+        "excerpt",
+        "xbrl"
       ]
     },
     {
       "question": "台灣消費者吸收幾成，毛利何時回落？",
-      "searched": "查到原價屋兩期完整CSV，逐列配對同名同類的記憶體報價；未取得含銷量的成交資料、手機及汽車採購合約。",
+      "searched": "查到原價屋兩期完整CSV，逐列配對同名同類的記憶體報價；未取得含銷量的成交資料、手機及汽車採購合約。 另比對原價屋五期同款筆電及模組標價，無進貨成本與銷量。",
       "answer": "能確認部分台灣模組標價上漲，尚無法分攤供應商、整機商及消費者各自負擔，毛利率仍待未來同口徑實績。",
       "sources": [
         "s4",
         "sept",
-        "dec"
+        "dec",
+        "pcoct",
+        "pcnov",
+        "pcend"
       ]
     }
   ],
@@ -244,6 +275,41 @@
       "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
       "period": "2026-12-17",
       "kind": "公司原件位置；本次連線受阻，未據此確認原文"
+    },
+    {
+      "id": "excerpt",
+      "title": "美光法說原文摘錄｜第7頁產品別營收、量價，第8頁行動與客戶端部門",
+      "url": "https://github.com/peterliu2357-sky/mu-checklist/blob/31470b053f4fddefbd2fc18f5ea27f94093b15e5/data/evidence.json",
+      "period": "2026-12-17",
+      "kind": "公司原文摘錄，第三方保存，附原PDF頁碼與檔案指紋"
+    },
+    {
+      "id": "xbrl",
+      "title": "美光10-Q電子申報欄位與申報編號核對表",
+      "url": "https://github.com/andiroach6-tech/ai-economy-ledger/blob/12cb0192b4aca470c0865710a8bfbfbdaa26a1c2/data/edgar/crosscheck.json",
+      "period": "2026-12-18",
+      "kind": "SEC電子申報結構化欄位，第三方保存"
+    },
+    {
+      "id": "pcoct",
+      "title": "原價屋同日各類商品逐列標價｜2026-10-04",
+      "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d6d600e1668af2b63ff40ab210744615abc613e6/output/coolpc_20261004_023838.csv",
+      "period": "2026-10-04",
+      "kind": "零售報價公開存檔，未含銷量"
+    },
+    {
+      "id": "pcnov",
+      "title": "原價屋同日各類商品逐列標價｜2026-11-04",
+      "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d6d600e1668af2b63ff40ab210744615abc613e6/output/coolpc_20261104_045216.csv",
+      "period": "2026-11-04",
+      "kind": "零售報價公開存檔，未含銷量"
+    },
+    {
+      "id": "pcend",
+      "title": "原價屋同日各類商品逐列標價｜2026-12-19",
+      "url": "https://github.com/TroyWhiteTW/coolpc-crawler/blob/d6d600e1668af2b63ff40ab210744615abc613e6/output/coolpc_20261219_033842.csv",
+      "period": "2026-12-19",
+      "kind": "零售報價公開存檔，未含銷量"
     }
   ],
   "figures": [
@@ -528,6 +594,114 @@
           "value": 26.32,
           "period": "2026-09-04 至 12-03",
           "source": "dec"
+        }
+      ]
+    },
+    {
+      "section": 5,
+      "title": "筆電記憶體的中位漲幅在 11 月觀測日最高",
+      "unit": "相對 9 月 4 日的漲幅中位數，%",
+      "note": "自己算的。五次都出現的 23 筆筆電記憶體標價，未按銷量加權。12 月 19 日已跨出美光該財季。",
+      "rows": [
+        {
+          "label": "09/04",
+          "value": 0.0,
+          "period": "2026-09-04",
+          "source": "sept"
+        },
+        {
+          "label": "10/04",
+          "value": 7.59,
+          "period": "2026-10-04",
+          "source": "pcoct"
+        },
+        {
+          "label": "11/04",
+          "value": 9.55,
+          "period": "2026-11-04",
+          "source": "pcnov"
+        },
+        {
+          "label": "12/03",
+          "value": 7.59,
+          "period": "2026-12-03",
+          "source": "dec"
+        },
+        {
+          "label": "12/19",
+          "value": 7.59,
+          "period": "2026-12-19",
+          "source": "pcend"
+        }
+      ]
+    },
+    {
+      "section": 5,
+      "title": "整機漲幅中位數到 12 月中才超過零",
+      "unit": "相對 9 月 4 日的漲幅中位數，%",
+      "note": "自己算的。五次都出現的 96 筆筆電整機標價，未按銷量加權。12 月 19 日已跨出美光該財季。",
+      "rows": [
+        {
+          "label": "09/04",
+          "value": 0.0,
+          "period": "2026-09-04",
+          "source": "sept"
+        },
+        {
+          "label": "10/04",
+          "value": 0.0,
+          "period": "2026-10-04",
+          "source": "pcoct"
+        },
+        {
+          "label": "11/04",
+          "value": 0.0,
+          "period": "2026-11-04",
+          "source": "pcnov"
+        },
+        {
+          "label": "12/03",
+          "value": 0.0,
+          "period": "2026-12-03",
+          "source": "dec"
+        },
+        {
+          "label": "12/19",
+          "value": 1.11,
+          "period": "2026-12-19",
+          "source": "pcend"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "調整後毛利率持平，一般會計口徑略降",
+      "unit": "營收百分比",
+      "note": "美光合併營收口徑。兩季各自比較一般公認會計原則與公司調整後的毛利率，資料取自公開財報欄位轉錄。",
+      "rows": [
+        {
+          "label": "前季一般",
+          "value": 86.8,
+          "period": "FY2026 第四季",
+          "source": "excerpt"
+        },
+        {
+          "label": "本季一般",
+          "value": 86.7,
+          "period": "FY2027 第一季",
+          "source": "excerpt"
+        },
+        {
+          "label": "前季調整後",
+          "value": 87,
+          "period": "FY2026 第四季",
+          "source": "excerpt"
+        },
+        {
+          "label": "本季調整後",
+          "value": 87,
+          "period": "FY2027 第一季",
+          "source": "excerpt"
         }
       ]
     }
@@ -3212,10 +3386,1202 @@
       "period": "2026-12-03",
       "source": "dec",
       "note": "筆記型記憶體 DDR5 雙通道，自己算的，較 9 月 +14.29%"
+    },
+    {
+      "label": "DRAM營收",
+      "value": 465,
+      "unit": "億美元",
+      "source": "excerpt",
+      "period": "FY2027首季，截至2026-12-03",
+      "note": "依原資料精度列示。"
+    },
+    {
+      "label": "NAND營收",
+      "value": 166,
+      "unit": "億美元",
+      "source": "excerpt",
+      "period": "FY2027首季，截至2026-12-03",
+      "note": "依原資料精度列示。"
+    },
+    {
+      "label": "DRAM營收季增",
+      "value": 17,
+      "unit": "%",
+      "source": "excerpt",
+      "period": "FY2027首季，截至2026-12-03",
+      "note": "依原資料精度列示。"
+    },
+    {
+      "label": "NAND營收季增",
+      "value": 18,
+      "unit": "%",
+      "source": "excerpt",
+      "period": "FY2027首季，截至2026-12-03",
+      "note": "依原資料精度列示。"
+    },
+    {
+      "label": "購置不動產、廠房及設備",
+      "value": 132.1,
+      "unit": "億美元",
+      "source": "xbrl",
+      "period": "FY2027首季，截至2026-12-03",
+      "note": "依原資料精度列示。"
+    },
+    {
+      "label": "筆電記憶體漲／平／跌",
+      "value": "0／23／0",
+      "period": "2026-09-04",
+      "unit": "筆",
+      "source": "sept",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電記憶體漲／平／跌",
+      "value": "15／8／0",
+      "period": "2026-10-04",
+      "unit": "筆",
+      "source": "pcoct",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電記憶體漲／平／跌",
+      "value": "18／5／0",
+      "period": "2026-11-04",
+      "unit": "筆",
+      "source": "pcnov",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電記憶體漲／平／跌",
+      "value": "18／5／0",
+      "period": "2026-12-03",
+      "unit": "筆",
+      "source": "dec",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電記憶體漲／平／跌",
+      "value": "18／5／0",
+      "period": "2026-12-19",
+      "unit": "筆",
+      "source": "pcend",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電整機漲／平／跌",
+      "value": "0／96／0",
+      "period": "2026-09-04",
+      "unit": "筆",
+      "source": "sept",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電整機漲／平／跌",
+      "value": "23／71／2",
+      "period": "2026-10-04",
+      "unit": "筆",
+      "source": "pcoct",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電整機漲／平／跌",
+      "value": "35／50／11",
+      "period": "2026-11-04",
+      "unit": "筆",
+      "source": "pcnov",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電整機漲／平／跌",
+      "value": "45／34／17",
+      "period": "2026-12-03",
+      "unit": "筆",
+      "source": "dec",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "筆電整機漲／平／跌",
+      "value": "49／32／15",
+      "period": "2026-12-19",
+      "unit": "筆",
+      "source": "pcend",
+      "note": "固定五期交集，各與 9 月 4 日比。"
+    },
+    {
+      "label": "微星 Prestige 13 Ultra 7-355/32G/1T/13吋/WIN11 PRO 灰｛A3MG-049TW｝極致輕890g",
+      "value": "63,900 → 59,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。13吋 微星 - 輕薄商務系列 Prestige"
+    },
+    {
+      "label": "HP OmniBook 3 U5-325/16G/512G/14吋 冰川銀｛14-hs0018TU｝",
+      "value": "37,900 → 39,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 HP OmniBook 3"
+    },
+    {
+      "label": "HP ZBook Firefly G11A /R7-PRO 8840HS/8G/512G/14吋 灰｛A8NM6PT｝",
+      "value": "34,900 → 35,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 HP惠普 ZBook Firefly 14 系列〈創意行動達人〉"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-386H/RTX5070Ti/64G/2T/14吋 鉑月銀｛GU405AR-0028H386H-NBLO｝",
+      "value": "139,999 → 139,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "華碩 Zenbook Duo Ultra X7-358H/16G/512G/14吋 灰｛UX8407AA-0083I358H｝雙螢幕觸控",
+      "value": "84,999 → 84,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Duo Ultra X9-388H/32G/1T/14吋 灰｛UX8407AA-0033I388H｝雙螢幕觸控",
+      "value": "109,999 → 109,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Qualcomm/16G/1T/14吋 冰岩灰｛UX3407QA-0102G26100｝超輕盈",
+      "value": "41,999 → 41,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Qualcomm/16G/512G/14吋 冰岩灰｛UX3407QA-0112G26100 ｝超輕盈",
+      "value": "36,999 → 36,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ryzen AI 5-430/16G/512G/14吋 玉石黑｛UM3406GA-0042K430H｝OLED",
+      "value": "40,999 → 36,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 白霧銀｛UX3405CA-0182S225H｝",
+      "value": "39,999 → 38,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 紳士藍｛UX3405CA-0122B225H｝",
+      "value": "39,999 → 38,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 白霧銀｛UX3405CA-0192S255H｝",
+      "value": "44,999 → 42,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 紳士藍｛UX3405CA-0202B255H｝",
+      "value": "44,999 → 42,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 暖煦白｛UX5406AA-0092W355｝",
+      "value": "59,999 → 57,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 曜岩灰｛UX5406AA-0082G355｝",
+      "value": "59,999 → 57,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Ultra 9-386H/32G/1T/14吋 霧岩灰｛UX5406AA-0042G386H｝32G珍品",
+      "value": "76,999 → 76,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 7-255H/RTX5060/32G/1T/14.5吋/黑｛PHN14-71-74GT｝",
+      "value": "84,900 → 86,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Predator Helios Neo 14 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 9-285H/RTX5070/32G/1T/14.5吋/黑｛PHN14-71-96GV｝",
+      "value": "92,900 → 89,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Predator Helios Neo 14 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Swift Air Ultra 7-155H/32G/512G/14吋/粉｛SFA14-71M-72Q2｝",
+      "value": "41,900 → 42,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Swift Air 系列"
+    },
+    {
+      "label": "Acer Swift Air Ultra 7-155H/32G/512G/14吋/銀｛SFA14-71M-791S｝",
+      "value": "41,900 → 42,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Swift Air 系列"
+    },
+    {
+      "label": "Acer Swift Go AI Ultra 5-226V/16G/512G/14吋/藍｛SFG14-75-542S｝〈IPS面板〉",
+      "value": "32,900 → 34,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Swift Go 系列"
+    },
+    {
+      "label": "Acer Swift Go AI Ultra 5-226V/16G/512G/14吋/藍｛SFG14-75-59DG｝",
+      "value": "33,900 → 33,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Swift Go 系列"
+    },
+    {
+      "label": "Acer Swift Go AI Ultra 5-228V/32G/512G/14吋/藍｛SFG14-75-5948｝",
+      "value": "37,900 → 39,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Swift Go 系列"
+    },
+    {
+      "label": "Acer Swift Go AI Ultra 7-258V/32G/1T/14吋/藍｛SFG14-75-76T1｝",
+      "value": "44,900 → 46,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Acer宏碁 Swift Go 系列"
+    },
+    {
+      "label": "Lenovo IdeaPad Pro 5 Ultra X7-358H/32G/1T/14吋/灰｛83SH000NTW｝",
+      "value": "64,618 → 61,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 Lenovo IdeaPad Pro 5 系列"
+    },
+    {
+      "label": "微星 Commercial 14 C5-120U/16G/512G/14吋/WIN11 Pro 灰｛B1MXG-1005TW ｝",
+      "value": "33,900 → 33,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 微星 - 商務系列 Modern S / Prestige / Commercial / Venture"
+    },
+    {
+      "label": "微星 Commercial 14 C7-150U/16G/512G/14吋/WIN11 Pro 灰｛B1MXG-1004TW｝",
+      "value": "36,900 → 36,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 微星 - 商務系列 Modern S / Prestige / Commercial / Venture"
+    },
+    {
+      "label": "微星 Modern 14S AI+ Ultra 5-322/16G/512G/14吋 銀｛G3MG-026TW｝",
+      "value": "34,900 → 34,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 微星 - 商務系列 Modern S / Prestige / Commercial / Venture"
+    },
+    {
+      "label": "微星 Prestige 14 Flip AI+ Ultra X7-358H/32G/1T/14吋/WIN11 Pro 黑｛D3MTG-033TW｝",
+      "value": "63,000 → 74,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 微星 - 商務系列 Modern S / Prestige / Commercial / Venture"
+    },
+    {
+      "label": "DELL Base Core 5-120U/8G/512G/14吋 銀河星跡｛DC14250-R1508STW｝",
+      "value": "23,990 → 23,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 戴爾 DELL Base 系列"
+    },
+    {
+      "label": "DELL Base Ultra 7-255U/32G/1T/14吋 銀河星跡｛D14260-R2708STW｝",
+      "value": "60,990 → 60,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 戴爾 DELL Base 系列"
+    },
+    {
+      "label": "華碩 Vivobook Core 5 120U/8G/512G/14吋 午夜藍｛X1404VA-0381B120U｝",
+      "value": "18,999 → 18,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 華碩 Vivobook GO / Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-226V/16G/512G/14吋 玫瑰金｛S5406SA-0078C226V｝超值OLED",
+      "value": "34,999 → 34,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 華碩 Vivobook GO / Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-226V/16G/512G/14吋 迷霧藍｛S5406SA-0068B226V｝超值OLED",
+      "value": "34,999 → 34,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 華碩 Vivobook GO / Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-325/16G/512G/14吋 鉑金色｛X1407AA-0041D325｝鉑金大方",
+      "value": "32,999 → 32,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 華碩 Vivobook GO / Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 7-256V/16G/512G/14吋 迷霧藍｛S5406SA-0108B256V｝超值OLED",
+      "value": "37,999 → 39,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋 華碩 Vivobook GO / Vivobook 系列"
+    },
+    {
+      "label": "Acer Swift Edge Ultra 7-355/32G/512G/14吋/極光銀｛SFE14-I51-77SW｝",
+      "value": "58,900 → 58,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。14吋/16吋 Acer宏碁 Swift Edge 系列 〈頂級超輕量工作生活筆電〉"
+    },
+    {
+      "label": "華碩 VivoBook R7-7840HS/8G/512G/15吋 午夜藍｛M1502XA-0021B7840HS｝",
+      "value": "27,999 → 26,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15 吋 華碩 VivoBook GO / VivoBook 系列"
+    },
+    {
+      "label": "Genuine捷元 輕巧可拆卸電池｛15V｝i7-1355U/8G/500G/3年保 黑 J0076616",
+      "value": "23,999 → 23,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15.6吋 Genuine捷元 系列"
+    },
+    {
+      "label": "Genuine捷元｛ZEUS 15H｝i5-13420H/RTX4050/8G/512G/WIN11 PRO/3年保 黑 J0074857",
+      "value": "32,499 → 32,499",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15.6吋 Genuine捷元 系列"
+    },
+    {
+      "label": "Acer Aspire 7 Core 5-210H/RTX3050/16G/512G/15.6吋/黑｛A715-59G-55LN｝",
+      "value": "31,900 → 32,688",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Acer宏碁 Aspire 7 系列"
+    },
+    {
+      "label": "Acer Aspire 7 Core 5-210H/RTX4050/16G/512G/15.6吋/黑｛A715-59G-565X｝",
+      "value": "36,900 → 38,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Acer宏碁 Aspire 7 系列"
+    },
+    {
+      "label": "Acer Aspire Lite R7-7730U/8G/512G/15.6吋/白｛AL15-49P-R1J4｝",
+      "value": "19,900 → 21,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Acer宏碁 Aspire Lite 系列"
+    },
+    {
+      "label": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝",
+      "value": "22,900 → 24,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Acer宏碁 Aspire Lite 系列"
+    },
+    {
+      "label": "Acer Aspire Spin Ryzen AI 5 330/16G/512G/15.3吋/銀｛ASP15-61N-R27Y｝〈觸控翻轉〉",
+      "value": "29,900 → 29,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Acer宏碁 Aspire Spin 系列"
+    },
+    {
+      "label": "Acer Aspire Spin Ultra 5-125U/16G/512G/15.3吋/銀｛ASP15-51N-57Z5｝〈觸控翻轉〉",
+      "value": "31,900 → 31,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Acer宏碁 Aspire Spin 系列"
+    },
+    {
+      "label": "Lenovo IdeaPad 3 i3-1315U/8G/512G/15.6吋/藍｛82X700LATW｝",
+      "value": "15,990 → 15,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Lenovo IdeaPad Slim 3 系列"
+    },
+    {
+      "label": "Lenovo LOQ R5-7535HS/RTX3050/16G/512G/15.6吋/灰｛83S000A9TW｝",
+      "value": "29,990 → 31,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Lenovo LOQ 系列"
+    },
+    {
+      "label": "Lenovo LOQ R7-170/RTX4050/16G/512G/15.6吋/灰｛83S000DNTW｝",
+      "value": "35,990 → 35,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Lenovo LOQ 系列"
+    },
+    {
+      "label": "Lenovo LOQ i5-13450HX/RTX4050/16G/512G/15.6吋/灰｛83DV01J3TW｝",
+      "value": "35,990 → 35,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Lenovo LOQ 系列"
+    },
+    {
+      "label": "Lenovo Legion 5 Ultra 7-356H/RTX5060/32G/1T/15.3吋/黑｛83RW0026TW｝",
+      "value": "85,990 → 84,111",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 Lenovo Legion 5 系列"
+    },
+    {
+      "label": "微星 VenturePro 15 Core 7-240H/16G/512G/RTX5050/15.6吋/WIN11 Pro 灰｛A2RWEG-1246TW｝",
+      "value": "52,900 → 52,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 微星 - 輕薄商務系列 Modern / Venture Pro"
+    },
+    {
+      "label": "DELL Pro Essential Ultra 5-225H/16G/512G/15.6吋 黑｛PV15260-R1508BTW｝",
+      "value": "37,990 → 37,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。15吋 戴爾 DELL Pro Essential 系列"
+    },
+    {
+      "label": "HP OmniBook 3 C5-120U/16G/512G/16吋 冰川銀｛16-bu0029TU｝",
+      "value": "34,900 → 34,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 HP OmniBook 3"
+    },
+    {
+      "label": "LG Gram Pro Ultra 7-355/32G/1T/16吋 純淨白｛16Z90U-G.AU87C2｝",
+      "value": "102,500 → 100,278",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 LG Gram Pro 最新的處理器，領航著速度的先驅"
+    },
+    {
+      "label": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 星曜黑｛16Z90U-K.AUB8C2｝",
+      "value": "111,500 → 109,678",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 LG Gram Pro 最新的處理器，領航著速度的先驅"
+    },
+    {
+      "label": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 極光白｛16Z90U-K.AUB7C2｝",
+      "value": "111,500 → 110,389",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 LG Gram Pro 最新的處理器，領航著速度的先驅"
+    },
+    {
+      "label": "技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/16G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
+      "value": "78,900 → 78,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 技嘉 AORUS MASTER 16"
+    },
+    {
+      "label": "技嘉 AORUS MASTER 16 R9-9955HX3D/RTX5080/32G/1T/16吋OLED 黑｛6YJM5TWE64SH｝",
+      "value": "119,900 → 119,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 技嘉 AORUS MASTER 16"
+    },
+    {
+      "label": "技嘉 AORUS MASTER 16 R9-9955HX3D/RTX5090/32G/1T/16吋OLED 黑｛6ZJM6TWE64SH｝",
+      "value": "152,900 → 152,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 技嘉 AORUS MASTER 16"
+    },
+    {
+      "label": "華碩 ROG R9-8940HX/RTX5060/16G/1T/16吋 幻潮黑｛G614PM-0044C8940HX-NBL｝",
+      "value": "65,999 → 65,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 ROG R9-8940HX/RTX5070Ti/16G/1T/16吋 幻潮黑｛G614PR-0074C8940HX-NBL｝",
+      "value": "79,999 → 78,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 ROG R9-8940HX/RTX5080/16G/1T/16吋 幻潮黑｛G614PW-0034C8940HX-NBL｝",
+      "value": "95,999 → 99,997",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-386H/RTX5060/32G/1T/16吋 日蝕灰｛GU606AM-0032I386H-NBLO｝",
+      "value": "95,999 → 109,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-386H/RTX5060/32G/1T/16吋 鉑月銀｛GU606AM-0022H386H-NBLO｝",
+      "value": "95,999 → 109,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-386H/RTX5070Ti/64G/1T/16吋 日蝕灰｛GU606AR-0058I386H-NBLO｝",
+      "value": "139,999 → 139,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-386H/RTX5090/64G/1T/16吋 鉑月銀｛GU606AX-0048H386H-NBLO｝",
+      "value": "189,999 → 189,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 TUF Core 5 210H/RTX4050/16G/512G/16吋 月影灰｛FX607VU-0103A210H｝",
+      "value": "39,999 → 43,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 TUF R9-8940HX/RTX5070/16G/512G/16吋 灰｛FA608PP-0071A8940HX｝好康內洽",
+      "value": "57,999 → 59,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 TUF i5-14450HX/RTX5050/16G/512G/16吋 御鐵灰｛FX608JHR-0031A14450HX｝",
+      "value": "44,999 → 45,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列"
+    },
+    {
+      "label": "華碩 Vivobook Core 7 350/16G/512G/16吋 夜幕灰｛S5652MA-0052G350｝",
+      "value": "41,999 → 41,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-225H/16G/512G/16吋 夜幕灰｛S3607CA-0182G225H｝OLED",
+      "value": "35,999 → 37,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 午夜藍｛X1607AA-0031B325｝",
+      "value": "35,999 → 35,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 夜幕灰｛S3607AA-0052G325｝",
+      "value": "37,999 → 40,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 瑰蜜粉｛S3607AA-0072C325｝",
+      "value": "37,999 → 40,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 酷玩銀｛S3607AA-0062S325｝",
+      "value": "37,999 → 40,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 開心果綠｛S3607AA-0082E325｝",
+      "value": "37,999 → 40,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Vivobook 系列"
+    },
+    {
+      "label": "華碩 Vivobook Qualcomm/16G/512G/16吋 午夜藍｛X1607QA-0051B26100｝",
+      "value": "34,999 → 29,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Qualcomm/16G/512G/16吋 冰岩灰｛UX3607QA-0062G26100｝超輕盈",
+      "value": "41,999 → 39,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "華碩 Zenbook Qualcomm/16G/512G/16吋 沙暮金｛UX3607QA-0052D26100｝超輕盈",
+      "value": "41,999 → 39,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16 吋 華碩 Zenbook 系列"
+    },
+    {
+      "label": "Acer Aspire Lite Ultra 5-125H/16G/512G/16吋/銀｛AL16-74T-56K4｝〈觸控〉",
+      "value": "27,900 → 28,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Aspire Lite 系列"
+    },
+    {
+      "label": "Acer Nitro V R5-240/RTX5050/16G/512G/16吋/黑｛ANV16S-41-R14L｝",
+      "value": "42,900 → 52,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Nitro V 電競機"
+    },
+    {
+      "label": "Acer Nitro V R5-240/RTX5060/16G/512G/16吋/黑｛ANV16S-41-R5FT｝",
+      "value": "56,900 → 56,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Nitro V 電競機"
+    },
+    {
+      "label": "Acer Nitro V Ryzen AI 7 450/RTX5060/16G/512G/16吋/黑｛ANV16-A71-R0P1｝",
+      "value": "58,900 → 58,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Nitro V 電競機"
+    },
+    {
+      "label": "Acer Nitro V Ryzen AI 9 465/RTX5070/16G/512G/16吋/黑｛ANV16-A71-R2A2｝",
+      "value": "65,900 → 66,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Nitro V 電競機"
+    },
+    {
+      "label": "Acer Nitro R9-365/RTX5060/16G/512G/16吋/黑｛AN16S-61-R9JT｝",
+      "value": "56,900 → 56,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Nitro 電競機"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 7-255HX/RTX5060/16G/512G/16吋/黑｛PHN16-73-71BP｝",
+      "value": "55,900 → 65,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Predator Helios Neo 16 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 9-275HX/RTX5060/16G/512G/16吋/黑｛PHN16-73-900P｝",
+      "value": "59,900 → 67,800",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Predator Helios Neo 16 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 9-275HX/RTX5070/16G/512G/16吋/黑｛PHN16-73-92G5｝",
+      "value": "66,900 → 72,800",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Predator Helios Neo 16 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 7-255HX/RTX5060/16G/512G/16吋/黑｛PHN16S-71-79XM｝",
+      "value": "59,900 → 59,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Predator Helios Neo 16S AI 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 9-275HX/RTX5060/16G/512G/16吋/黑｛PHN16S-71-94UX｝",
+      "value": "57,900 → 64,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Predator Helios Neo 16S AI 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 9-275HX/RTX5070/16G/512G/16吋/黑｛PHN16S-71-90J2｝",
+      "value": "66,900 → 68,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Predator Helios Neo 16S AI 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Helios Neo Ultra 9-275HX/RTX5070Ti/32G/1T/16吋/黑｛PHN16S-71-90TD｝",
+      "value": "88,900 → 92,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Predator Helios Neo 16S AI 電競機〈官網登錄送一年延保〉"
+    },
+    {
+      "label": "Acer Swift Air Ryzen AI 5 330/16G/512G/16吋/白｛SFA16-61M-R3W0｝",
+      "value": "34,900 → 34,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Air 系列"
+    },
+    {
+      "label": "Acer Swift Air Ryzen AI 5 330/16G/512G/16吋/銀｛SFA16-61M-R8U8｝【極致輕999克】",
+      "value": "32,900 → 33,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Air 系列"
+    },
+    {
+      "label": "Acer Swift Air Ryzen AI 7 350/16G/512G/16吋/白｛SFA16-61M-R7T5｝",
+      "value": "38,900 → 39,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Air 系列"
+    },
+    {
+      "label": "Acer Swift Air Ryzen AI 7 350/16G/512G/16吋/銀｛SFA16-61M-R1PN｝【極致輕999克】",
+      "value": "35,900 → 38,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Air 系列"
+    },
+    {
+      "label": "Acer Swift Go AI Ultra 5-228V/32G/512G/16吋/黑｛SFG16-74-58QT｝",
+      "value": "39,900 → 43,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Go 系列"
+    },
+    {
+      "label": "Acer Swift Go AI Ultra 7-258V/32G/1T/16吋/黑｛SFG16-74-79T3｝",
+      "value": "45,900 → 48,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Go 系列"
+    },
+    {
+      "label": "Acer Swift Lite R5-240/16G/512G/16吋/銀｛SFL16-41M-R10R｝",
+      "value": "29,900 → 30,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Lite 系列"
+    },
+    {
+      "label": "Acer Swift Lite Ultra 5-115U/16G/512G/16吋/銀｛SFL16-51M-5184｝",
+      "value": "27,900 → 28,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Acer宏碁 Swift Lite 系列"
+    },
+    {
+      "label": "Genuine捷元｛16AI Pro｝Ultra 5-226V/16G/512G/16吋 灰 J0071818【Non OS】",
+      "value": "29,999 → 29,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Genuine捷元 系列"
+    },
+    {
+      "label": "Lenovo IdeaPad 3 Ultra 5-322/16G/512G/16吋/灰｛83US0050TW｝",
+      "value": "32,990 → 32,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 Lenovo IdeaPad Slim 3 系列"
+    },
+    {
+      "label": "微星 Crosshair 16 HX i7-14650HX/RTX5060/16G/1T/16吋 黑｛E14WFK-013TW｝",
+      "value": "59,900 → 59,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Crosshair 16 HX i7-14650HX/RTX5070/16G/1T/16吋 黑｛E14WGK-002TW｝",
+      "value": "67,900 → 64,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Crosshair 16 HX i9-14900HX/RTX5060/16G/1T/16吋 黑｛E14WFK-014TW｝",
+      "value": "64,900 → 62,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5060/16G/512G/16吋 黑｛E2WFK-024TW｝",
+      "value": "62,900 → 62,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Crosshair 16 MAX HX Ultra 9-290HX+/RTX5070/16G/1T/16吋 黑｛E2WGXK-016TW｝",
+      "value": "74,900 → 84,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Crosshair A16 HX R9-8940HX/RTX5060/16G/1T/16吋 黑｛E8WFK-015TW｝",
+      "value": "52,900 → 53,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Raider 16 MAX Ultra 9-290HX+/RTX5080/32G/2T/16吋 黑｛B2WI-028TW｝",
+      "value": "144,900 → 144,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Raider 16 Ultra 9-275HX/RTX5080/16G/1T/16吋 黑｛B2WI-025TW｝",
+      "value": "119,000 → 119,000",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5060/16G/1T/16吋 黑｛B3WF-005TW｝",
+      "value": "85,490 → 89,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Stealth 16 AI+ Ultra 9-386H/RTX5080/32G/1T/16吋 黑｛B3WI-006TW｝",
+      "value": "129,000 → 129,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 極致龍魂系列 Pulse / Crosshair MAX / Stealth / Raider MAX"
+    },
+    {
+      "label": "微星 Modern 16S AI+ Ultra 7-355/16G/1T/16吋 灰｛G3MG-030TW｝",
+      "value": "40,900 → 46,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 微星 - 輕薄商務系列 Prestige / Modern S"
+    },
+    {
+      "label": "DELL Base Ultra 5-322/16G/1T/16吋 暮靄藍｛DS16260-R1508BTW｝〈觸控〉",
+      "value": "67,990 → 65,990",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 戴爾 DELL Base 系列"
+    },
+    {
+      "label": "技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+      "value": "59,900 → 65,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 技嘉 GIGABYTE AERO X16 AI筆電"
+    },
+    {
+      "label": "技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 幻月白｛1WH93TWC94DH｝",
+      "value": "59,900 → 65,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 技嘉 GIGABYTE AERO X16 AI筆電"
+    },
+    {
+      "label": "技嘉 AERO X16 Ryzen AI 9 HX 370/RTX5070/32G/1T/16吋 幻月白｛2WHA3TWC64DH｝",
+      "value": "69,900 → 69,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 技嘉 GIGABYTE AERO X16 AI筆電"
+    },
+    {
+      "label": "技嘉 GAMING A16 Ryzen 7 260/RTX5060/16G/512G/16吋 黑｛3VHK3TW893SH｝",
+      "value": "48,900 → 48,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 技嘉 GIGABYTE GAMING A16"
+    },
+    {
+      "label": "技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
+      "value": "51,900 → 51,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。16吋 技嘉 GIGABYTE GAMING A16"
+    },
+    {
+      "label": "HP OmniBook 3 AI C5-315/16G/512G/17吋 冰川銀｛17-dg0005TU｝",
+      "value": "31,900 → 36,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。17 吋 HP OmniBook 3"
+    },
+    {
+      "label": "LG Gram Pro Ultra 7-355/32G/1T/17吋 曜石黑｛17Z90U-G.AU88C2｝",
+      "value": "106,500 → 106,500",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。17 吋 LG Gram 高科技奈米碳鎂通過美國軍規測試"
+    },
+    {
+      "label": "華碩 TUF Core 5 210H/RTX3050/16G/512G/17吋 月影灰｛FX707VJB-0032A210H｝",
+      "value": "35,999 → 37,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。17 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "Acer Aspire Lite Ultra7-155U/16G/512G/17.3吋/銀｛AL17-52P-78QF｝",
+      "value": "30,900 → 30,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。17吋 Acer宏碁 Aspire Lite 系列"
+    },
+    {
+      "label": "微星 Crosshair 18 HX AI Ultra 9-275HX/RTX5060/16G/1T/18吋 黑｛A2XWFKG-058TW｝",
+      "value": "61,999 → 64,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 微星 - 極致炫彩系列 Vector/Crosshair/Stealth/Raider/Titan 電競霸主"
+    },
+    {
+      "label": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/64G/2T/18吋 黑｛A2WJ-1041TW｝",
+      "value": "199,900 → 199,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 微星 - 極致炫彩系列 Vector/Crosshair/Stealth/Raider/Titan 電競霸主"
+    },
+    {
+      "label": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/96G/4T/18吋 天龍座｛A2WJ-1215TW｝",
+      "value": "229,900 → 229,900",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 微星 - 極致炫彩系列 Vector/Crosshair/Stealth/Raider/Titan 電競霸主"
+    },
+    {
+      "label": "華碩 ROG R9-8940HX/RTX5070/16G/1T/18吋 幻潮黑｛G814PP-0064C8940HX-NBL｝",
+      "value": "75,999 → 75,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-290HX/RTX5070/16G/1T/18吋 幻潮黑｛G815LP-0071C290HX-NBL｝",
+      "value": "81,999 → 81,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-290HX/RTX5080/16G/1T/18吋 電光綠｛G815LW-0071G290HX-NBLM｝",
+      "value": "119,999 → 125,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-290HX/RTX5090/128G/4T/18吋 闇夜黑｛G835LXG-0081A290HX-NBLM｝",
+      "value": "245,999 → 245,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "華碩 ROG Ultra 9-290HX/RTX5090/64G/1T/18吋 闇夜黑｛G835LXG-0171A290HX-NBLM｝",
+      "value": "179,999 → 199,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "華碩 TUF Ryzen AI 7-260/RTX5060/16G/1T/18吋 御鐵灰｛FA808UM-0031A260H｝",
+      "value": "57,999 → 59,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 華碩 TUF Gaming / ROG 電競系列"
+    },
+    {
+      "label": "華碩 Vivobook Ryzen AI 7 445/16G/512G/18吋 藍｛M1807GA-0061B445H｝超大尺寸",
+      "value": "40,999 → 42,999",
+      "unit": "元",
+      "period": "2026-09-04 至 12-03",
+      "source": "dec",
+      "note": "基期見 9 月 4 日報價。18 吋 華碩 Vivobook 系列"
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 347,
+  "elapsed_seconds": 325,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -3290,7 +4656,48 @@
         "dec"
       ],
       "changed": false
+    },
+    {
+      "question": "可否從本季公司講稿摘錄直接核對量價方向？",
+      "finding": "第7頁逐字摘錄顯示DRAM量價俱升、NAND量減價增，兩者營收各季增17%、18%；第8頁也揭露行動與客戶端出貨容量下滑。",
+      "checked": [
+        "excerpt",
+        "q127",
+        "s3"
+      ],
+      "changed": true
+    },
+    {
+      "question": "新增廠房設備能否解釋銅鑼廠在本季的出貨？",
+      "finding": "10-Q結構化欄位記錄132.10億美元購置支出；前季公司講稿預計銅鑼到2027年中才有具規模的產品出貨，兩者計量與期間不同。",
+      "checked": [
+        "xbrl",
+        "q426"
+      ],
+      "changed": false
+    },
+    {
+      "question": "同一通路的筆電整機是否跟著記憶體等幅上漲？",
+      "finding": "兩期配對的 134 筆筆電中位變動為零，24 筆筆電記憶體中位變動為 8.57%。限縮成連續五期同款後，財季末兩項分別為 0% 和 7.59%。未取得實際成交明細。",
+      "checked": [
+        "sept",
+        "pcoct",
+        "pcnov",
+        "dec",
+        "pcend"
+      ],
+      "changed": true
+    },
+    {
+      "question": "為什麼同一季同時看到毛利率持平和下滑？",
+      "finding": "財報欄位轉錄列明調整後兩季均為 87.0%。依合併營收及銷貨成本重算，一般公認會計原則毛利率從 86.8% 降至 86.7%。",
+      "checked": [
+        "excerpt",
+        "s1",
+        "s2"
+      ],
+      "changed": false
     }
   ],
-  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
+  "timing_note": "第 3 批由查證開始至這次複核的經過時間，包含等候複核。"
 }

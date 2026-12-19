@@ -6,3 +6,6 @@
 {"question": "找到暫時或草案文件能否判定最終豁免？", "finding": "讀第62條及65AAA條，暫時授權另有要件與效期；再次搜尋個案未取得具名文件。", "checked": ["draft62", "interim"], "changed": false}
 {"question": "台灣開發者使用外部金流，實付必然低於5%嗎？", "finding": "讀兩個專案的付款規劃，以100元低單價算列示費目6元；這提供最低收費反例，未取得任何一筆Play結算單。", "checked": ["twapp", "twfee", "s4"], "changed": true}
 {"question": "最低收費會讓多小的訂單負擔達到 5%？", "finding": "依兩個專案轉錄之費目，120 元對應 6 元，低於 120 元時占比超過 5%。此為網站收款情境，無法替代商戶帳單。", "checked": ["twapp", "twfee"], "changed": false}
+{"question": "缺個案登錄時，可否將已簽約當成當地條款已生效？", "finding": "第59條允許符合條件的契約將條款效力繫於授權，並約定15個工作日內申請。第59B條保留授權之前的違法責任。", "checked": ["conditional", "prior"], "changed": true}
+{"question": "哪種文件能確認委員會收案？", "finding": "第60條要求登記及公告，申請也可能退回、暫不登記或其後撤回。重查登錄與中英文公開資料仍無本案具名原件。", "checked": ["registration", "draft62"], "changed": false}
+{"question": "外部網頁收款是否只剩金流商費用？", "finding": "分市場表另列既有安裝標準交易外部連結服務費20%，體驗方案15%；標準100元交易扣平台費後剩80元，外部支付商費用另計。", "checked": ["s4"], "changed": true}

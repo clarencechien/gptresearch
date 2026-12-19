@@ -1,17 +1,20 @@
 {
   "title": "把任務拆給多個 AI 代理，什麼時候划算？",
   "thesis": "固定推論預算後，代理數量的效益仍隨模型和任務改變。",
-  "lead": "一篇 12 月 18 日公告的預印本比較四種模型。作者報告，使用 Sonnet 5 與 Gemini 3.8 Flash 時，經最佳化的單代理在所測基準皆追平或勝過多代理，成本及延遲中位數各自出現最大約三倍差距。",
+  "lead": "一篇 12 月 18 日公告的預印本比較四種模型。作者報告，使用 Sonnet 5 與 Gemini 3.8 Flash 時，經最佳化的單代理在所測基準皆追平或勝過多代理，成本通常較低，最大差距約三倍。延遲中位數的最大差距也約三倍。",
   "lead_sources": [
     "s1",
     "rss"
   ],
   "answer": [
     "AI 代理是會依任務選擇下一步、使用工具的模型流程。把相同工作流程留在同一段上下文，並給相同推論計算量，是這篇研究辨認「多一個代理」本身是否有幫助的對照。",
-    "作者也報告，在較舊或較弱的模型，新子代理可減輕長任務提早停止或正確率停滯。來稿列出兩個多代理勝出的分差；摘要沒有列分項表，因此只能核實例外方向。"
+    "作者也報告，在較舊或較弱的模型，新子代理可減輕長任務提早停止或正確率停滯。來稿列出兩個多代理勝出的分差；摘要沒有列分項表，因此只能核實例外方向。",
+    "另一篇已發表的研究把 GPT-5 用在同一組 100 道文件搜尋題。單代理得 37%，集中指揮的多代理得 34%，分散協作則達 50%。即使模型、評測題固定，換一種分工方式也能讓比較結果改變方向。"
   ],
   "answer_sources": [
-    "s1"
+    "s1",
+    "kgdata",
+    "kgmethod"
   ],
   "cards": [
     {
@@ -92,6 +95,21 @@
         "bcp"
       ],
       "takeaway": "要重算來稿的 8.8 與 4.1，需確認題組版本、評分規則、檢索器和雙方原始分數。"
+    },
+    {
+      "heading": "同樣是 GPT-5 做同一批搜尋題，協作方式讓分差改變方向",
+      "paragraphs": [
+        "Kim 等人於 2026 年發表的另一項研究，從 BrowseComp-Plus 全集 830 題固定隨機抽取 100 題。圖 1、圖 2 隨附的原始 CSV 同時列出 GPT-5 在五種架構的分數。把 0 至 1 的分數乘以 100，單代理為 37%，集中指揮為 34%，混合協作為 38%，獨立作答為 44%，分散協作為 50%。",
+        "自己算的，以單代理為基準，集中指揮低 3 個百分點，分散協作高 13 個百分點。這組分數沒有呈現個題成敗的配對、效應的不確定範圍或各組實際花費。它能提供控制模型與題組的對照，仍無法核實來稿中另一組作者、模型及最佳化設定的 4.1 個百分點。",
+        "換個模型，連分散協作也可能落後。同一篇研究裡，GPT-5 mini 的單代理分數是 41%，分散協作是 33%。GPT-5 nano 則從 37% 降到 32%。這兩個模型的四種多代理分數全都低於各自的單代理。",
+        "把原表九款模型全部算進去，集中指揮和分散協作各有六款勝過自己的單代理，混合協作則有七款。獨立作答只有一款勝出，就是 GPT-5。自己算的，每個模型和架構算一次，36 組比較有 20 組分數較高。各組共用題目和基準，不能當成 36 次獨立實驗，也不能拿 20 除以 36 當成部署成功率。"
+      ],
+      "sources": [
+        "kgdata",
+        "kgmethod",
+        "kgpub"
+      ],
+      "takeaway": "比較單代理和多代理時，除了列明模型、資料和預算，還要交代採用哪種協作方式。"
     }
   ],
   "claims": [
@@ -142,7 +160,7 @@
   "gaps": [
     {
       "question": "兩個例外的模型、分母與原表分數為何？",
-      "searched": "搜尋作者題名、AutomationBench、BrowseComp-Plus，核讀作者摘要並直接嘗試 arXiv HTML/PDF，遭網路拒絕。本輪用論文編號、題名搜尋公開作者程式庫，另嘗試 arXiv 原始檔與匯出端點，未取得。已讀兩個基準作者文件及 BrowseComp-Plus 表 1。",
+      "searched": "搜尋作者題名、AutomationBench、BrowseComp-Plus，核讀作者摘要並直接嘗試 arXiv HTML/PDF，遭網路拒絕。本輪用論文編號、題名搜尋公開作者程式庫，另嘗試 arXiv 原始檔與匯出端點，未取得。已讀兩個基準作者文件及 BrowseComp-Plus 表 1。 本輪嘗試 arXiv HTML、PDF 及 AlphaXiv 遭拒，Hugging Face 論文頁回傳 404。以編號與兩個分差交叉搜尋，查到摘要彙整，未取得 v1 原表。另找到 Kim 等人期刊論文圖 1、2 原始 CSV，兩篇研究的模型與實驗設定不同。",
       "answer": "等待 v1 全文結果表與附錄；台灣個案也缺同預算單代理對照。",
       "sources": [
         "s1",
@@ -150,7 +168,9 @@
         "s3",
         "rss",
         "bcp",
-        "zap"
+        "zap",
+        "kgdata",
+        "kgmethod"
       ]
     }
   ],
@@ -210,6 +230,27 @@
       "url": "https://github.com/texttron/BrowseComp-Plus/blob/046949032b0328319cc9a02663a759ec601d9402/BrowseCompPlus_paper.pdf",
       "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
       "kind": "作者庫內論文全文"
+    },
+    {
+      "id": "kgdata",
+      "title": "Kim 等｜已發表研究圖 1、圖 2 的模型與架構原始分數",
+      "url": "https://github.com/ybkim95/agent-scaling/blob/a7d389045256e5904a502b6660f9018a22309680/data/Source_Data_Fig1_Fig2.csv",
+      "period": "2026 年期刊研究配套資料",
+      "kind": "作者原始數據 CSV"
+    },
+    {
+      "id": "kgmethod",
+      "title": "Kim 等｜評測資料來源與抽題說明",
+      "url": "https://github.com/ybkim95/agent-scaling/blob/a7d389045256e5904a502b6660f9018a22309680/DATA_AVAILABILITY.md",
+      "period": "同一研究的資料可用性聲明",
+      "kind": "作者方法文件"
+    },
+    {
+      "id": "kgpub",
+      "title": "Kim 等｜已發表研究與程式版本對照",
+      "url": "https://github.com/ybkim95/agent-scaling/blob/a7d389045256e5904a502b6660f9018a22309680/README.md",
+      "period": "2026 年期刊版",
+      "kind": "作者程式庫說明"
     }
   ],
   "figures": [
@@ -426,6 +467,76 @@
           "source": "bcp"
         }
       ]
+    },
+    {
+      "section": 5,
+      "title": "固定 GPT-5 與 100 題後，五種架構的表現",
+      "unit": "%",
+      "note": "Kim 等人的固定隨機子集。將原始 performance 乘以 100，各列均為相同模型與題組。",
+      "rows": [
+        {
+          "label": "單代理",
+          "value": 37,
+          "period": "2026 年期刊版",
+          "source": "kgdata"
+        },
+        {
+          "label": "集中指揮",
+          "value": 34,
+          "period": "2026 年期刊版",
+          "source": "kgdata"
+        },
+        {
+          "label": "混合協作",
+          "value": 38,
+          "period": "2026 年期刊版",
+          "source": "kgdata"
+        },
+        {
+          "label": "獨立作答",
+          "value": 44,
+          "period": "2026 年期刊版",
+          "source": "kgdata"
+        },
+        {
+          "label": "分散協作",
+          "value": 50,
+          "period": "2026 年期刊版",
+          "source": "kgdata"
+        }
+      ]
+    },
+    {
+      "section": 5,
+      "title": "讓多個代理獨立作答，九款模型只有一款勝過單代理",
+      "unit": "分數提高的模型數，分母為 9",
+      "note": "自己算的。使用作者的 BrowseComp-Plus 抽樣評測分數，逐模型與自己的單代理比較，只計較高者。這裡沒有扣除時間或成本差異。",
+      "rows": [
+        {
+          "label": "集中指揮",
+          "value": 6,
+          "period": "Kim 等，2026",
+          "source": "kgdata"
+        },
+        {
+          "label": "分散協作",
+          "value": 6,
+          "period": "Kim 等，2026",
+          "source": "kgdata"
+        },
+        {
+          "label": "混合協作",
+          "value": 7,
+          "period": "Kim 等，2026",
+          "source": "kgdata"
+        },
+        {
+          "label": "獨立作答",
+          "value": 1,
+          "period": "Kim 等，2026",
+          "source": "kgdata"
+        }
+      ]
     }
   ],
   "data": [
@@ -500,10 +611,98 @@
       "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
       "source": "bcp",
       "note": "同一張表的端到端答對率。"
+    },
+    {
+      "label": "集中指揮相對單代理",
+      "value": -3,
+      "unit": "個百分點",
+      "period": "2026 年期刊版",
+      "source": "kgdata",
+      "note": "34−37"
+    },
+    {
+      "label": "分散協作相對單代理",
+      "value": 13,
+      "unit": "個百分點",
+      "period": "2026 年期刊版",
+      "source": "kgdata",
+      "note": "50−37"
+    },
+    {
+      "label": "claude-3-7-sonnet-20250219",
+      "value": "26.26／34.34／29.29／33.33／18.18",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "claude-sonnet-4-20250514",
+      "value": "29.29／32.32／37.37／41.41／11.11",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "claude-sonnet-4-5",
+      "value": "34.34／42.86／43.43／40.40／14.14",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "gemini-2.0-flash",
+      "value": "17.00／22.00／18.00／20.00／10.00",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "gemini-2.5-flash",
+      "value": "28.00／31.00／26.00／32.00／21.00",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "gemini-2.5-pro",
+      "value": "36.00／37.00／43.00／40.00／24.00",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "gpt-5",
+      "value": "37.00／34.00／50.00／38.00／44.00",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "gpt-5-mini",
+      "value": "41.00／26.00／33.00／24.00／25.00",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
+    },
+    {
+      "label": "gpt-5-nano",
+      "value": "37.00／27.00／32.00／33.00／18.00",
+      "unit": "%",
+      "period": "Kim 等，2026",
+      "source": "kgdata",
+      "note": "依序為單代理、集中、分散、混合、獨立。分數乘以 100，保留兩位小數。"
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 261,
+  "elapsed_seconds": 191,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -563,7 +762,36 @@
         "bcp"
       ],
       "changed": true
+    },
+    {
+      "question": "用標題、分差與作者名字查得到 v1 表格嗎？",
+      "finding": "arXiv 和 AlphaXiv 的全文連線遭拒；搜尋命中摘要、解讀及無關數字，未取得可重算兩項分差的原表。",
+      "checked": [
+        "s1",
+        "rss",
+        "incoming"
+      ],
+      "changed": false
+    },
+    {
+      "question": "其他作者是否公開過同模型、同題組的單代理與多代理原表？",
+      "finding": "Kim 等人的圖表 CSV 可直接核對同一固定樣本的五種架構；GPT-5 集中指揮比單代理低 3 個百分點，分散協作則高 13 個百分點。",
+      "checked": [
+        "kgdata",
+        "kgmethod",
+        "kgpub"
+      ],
+      "changed": true
+    },
+    {
+      "question": "在同一份檔案裡改看全部九款模型，GPT-5 的結果普遍嗎？",
+      "finding": "按架構逐一對照單代理，獨立作答僅 GPT-5 勝出。mini 與 nano 的四種多代理分數都較低。原表沒有足夠資料核對各組費用。",
+      "checked": [
+        "kgdata",
+        "kgmethod"
+      ],
+      "changed": true
     }
   ],
-  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
+  "timing_note": "第 3 批由查證開始至這次複核的經過時間，包含等候複核。"
 }
