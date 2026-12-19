@@ -1,0 +1,44 @@
+[
+  {
+    "id": "s1",
+    "title": "國際勞工組織，永續發展指標 1.3.1 方法資料（世界銀行資料庫）",
+    "url": "https://github.com/worldbank/sdg-metadata/blob/d3a3ca3e2bbff861991faf03530dfacd09d044aa/translations-metadata/en/1-3-1a.yml",
+    "period": "2022-03-31 版方法",
+    "kind": "主管國際組織方法原文"
+  },
+  {
+    "id": "s2",
+    "title": "歐盟執委會規則第 10/2008 號，社會保障統計核心分類",
+    "url": "https://github.com/legalize-dev/legalize-eu/blob/a622013c980605973edae0cdf93266916f84e703/eu/e8/32008R0010.md",
+    "period": "2008 年發布的規則原文",
+    "kind": "歐盟法規原文典藏"
+  },
+  {
+    "id": "s3",
+    "title": "國民年金法，第 2、29 條等",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/d3e29d8bed49f0c7e8604efe41aaa54705be0844/laws/國民年金法.md",
+    "period": "2020-06-03 修正版",
+    "kind": "台灣法條原文典藏"
+  },
+  {
+    "id": "s4",
+    "title": "全民健康保險法，第 1 條等",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/d3e29d8bed49f0c7e8604efe41aaa54705be0844/laws/全民健康保險法.md",
+    "period": "2023-06-28 修正版",
+    "kind": "台灣法條原文典藏"
+  },
+  {
+    "id": "in",
+    "title": "Q219 來稿與待核主張",
+    "period": "2026-12-19",
+    "kind": "原始提問，未作為獨立證據",
+    "url": "https://github.com/clarencechien/gptresearch/blob/5a5273f6c706b2f22530f0ba5f903b3db16bda57/inbox/q219-social-security-coverage-denominator.md"
+  },
+  {
+    "id": "bank",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/57aa9deaa67fb1e65023adaea796c4d30d018dcf/docs/data/2026/07/2026-07-30_8827919.json",
+    "title": "台南市政府社會局｜南市實物愛心銀行深耕社區，全市布建率達 100%",
+    "period": "2026-07-30",
+    "kind": "市府新聞稿全文存檔"
+  }
+]
