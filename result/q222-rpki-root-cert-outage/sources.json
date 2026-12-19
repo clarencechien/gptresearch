@@ -1,0 +1,37 @@
+[
+  {
+    "id": "s1",
+    "title": "觀察十一月 RPKI 事故期間的 BGP：RIPE Labs 與 Cloudflare 聯合署名分析",
+    "url": "https://labs.ripe.net/author/next-hopself/observing-bgp-during-the-november-rpki-incident",
+    "period": "2026-11-18，UTC",
+    "kind": "事故觀測者原文，經 Cloudflare 同文存檔核讀"
+  },
+  {
+    "id": "s2",
+    "title": "MANRS 網路營運實作指南",
+    "url": "https://github.com/manrs-tools/manrs-implementation-guide/blob/8f180725b5908094c772b26142b61308ac0d636f/MANRS-Network_Implementation_Guide.md",
+    "period": "查核時公開版本",
+    "kind": "營運社群原始指南"
+  },
+  {
+    "id": "s3",
+    "title": "Cloud Native Taiwan：網路互連與台灣位址管理教材",
+    "url": "https://github.com/cloud-native-taiwan/infra-labs-docs/blob/9499ecec444d6c3deb9a7d672c8d7f295106e297/docs/self-paced-labs/frr_bgp.md",
+    "period": "查核時公開版本",
+    "kind": "台灣社群原始教材"
+  },
+  {
+    "id": "incoming",
+    "title": "Q222 原始提問與未核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q222-rpki-root-cert-outage.md",
+    "period": "2026-12-19",
+    "kind": "原稿，僅供核對提問"
+  },
+  {
+    "id": "cf",
+    "title": "Cloudflare 與 RIPE Labs｜十一月事故觀測全文",
+    "url": "https://github.com/Cloudflare-Mining/Cloudflare-Datamining/blob/3fb2d0f13e5792f7d400c831f929bcecb8ab60ab/data/blog/bgp-during-rpki-outage.html",
+    "period": "2026 年 11 月事故",
+    "kind": "同篇觀測報告的公開全文存檔"
+  }
+]

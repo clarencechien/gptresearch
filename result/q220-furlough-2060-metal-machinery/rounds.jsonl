@@ -1,0 +1,4 @@
+{"question": "官方統計收什麼？", "finding": "目錄列出企業向縣市政府通報，並區別通報與實施。", "checked": ["s1"], "changed": true}
+{"question": "過去兩期是否保持固定占比？", "finding": "4 月與 11 月的全體占比不同。", "checked": ["s2", "s3"], "changed": true}
+{"question": "變動可否追到訂單？", "finding": "12 月報導追到一家企業，其餘企業缺明細。", "checked": ["s4"], "changed": true}
+{"question": "占新增近九成是否代表占全體近九成？", "finding": "11 月中人數加淨增量推得 1,678 人，約占 12 月初全體 64.05%，而 411/452 是淨增加的 90.93%。未把十二月初當作最新一期。", "checked": ["nov", "dec"], "changed": true}

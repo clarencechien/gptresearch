@@ -1,0 +1,11 @@
+{
+  "input": "q222-rpki-root-cert-outage.md",
+  "input_sha256": "ad60bc87b8e184554567a4e0a959bb589ec029d94294d4b34ccfef455f1ccf0a",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T07:39:13+00:00",
+  "active_seconds": 154,
+  "batch": 1,
+  "next_review_at": "2026-12-26T07:39:13+00:00"
+}

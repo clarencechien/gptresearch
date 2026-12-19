@@ -1,0 +1,11 @@
+{
+  "input": "q221-multi-agent-vs-single.md",
+  "input_sha256": "d3221a6339b4bf1a3f30907b5fbd79531faa8676d73c2c6ce80d133a2f9b5db3",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T07:39:13+00:00",
+  "active_seconds": 255,
+  "batch": 1,
+  "next_review_at": "2026-12-26T07:39:13+00:00"
+}

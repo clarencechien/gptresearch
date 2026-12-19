@@ -1,0 +1,374 @@
+{
+  "title": "提前發布的根憑證，讓哪些路由在觀測站消失？",
+  "thesis": "同一份授權資料暫時缺席，接受與拒絕「查無資料」的網路出現相反的觀測結果。",
+  "lead": "2026 年 11 月 18 日，RIPE NCC 的新根憑證在有效時間前進入發布流程。研究者在 RIPE 路由觀測站看到數千個原先無效的位址前綴出現，另有最多 85 個原先有效的前綴消失。這是特定觀測站看到的路由變化，無法逐一認定終端斷線。",
+  "lead_sources": [
+    "s1",
+    "cf"
+  ],
+  "answer": [
+    "RPKI 是公布網路位址路由授權的基礎設施。根憑證位於授權鏈頂端；部分網路一度查不到原有的授權。「查無資料」表示當下缺少判定依據，與「已有資料且不符授權」含義不同。",
+    "研究作者判斷，有些上游網路拒收「查無資料」的路由，未在資料缺失時繼續放行。這讓原本有效的路由也可能消失。報告沒有逐一證實哪些業者造成這些變化，也算不出有多少台灣用戶受影響。"
+  ],
+  "answer_sources": [
+    "s1",
+    "s2"
+  ],
+  "cards": [
+    {
+      "value": "最多 85 個",
+      "label": "原有效、在觀測站消失的前綴",
+      "period": "2026-11-18，UTC",
+      "source": "s1"
+    },
+    {
+      "value": "約 15 分鐘",
+      "label": "新憑證可於生效前被看到的最長時間",
+      "period": "2026-11-18，UTC",
+      "source": "s1"
+    },
+    {
+      "value": "1 小時",
+      "label": "判定前綴消失所用的事前對照間隔",
+      "period": "2026-11-18，UTC",
+      "source": "s1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "新憑證提早約十五分鐘可見，各網路受影響的時間不同",
+      "paragraphs": [
+        "事故報告比較伺服器存取紀錄與驗證器的監測輸出；各系統讀取新資料的時刻不同。分析另以當天穩定的路由觀測連線追蹤公告。"
+      ],
+      "sources": [
+        "s1"
+      ],
+      "takeaway": "約十五分鐘是發布與有效時間的落差，個別網路的恢復時間另計。"
+    },
+    {
+      "heading": "部分網路可能拒收「查無資料」的路由，連原本有效的也受影響",
+      "paragraphs": [
+        "位址前綴是一組可由網路公告的連續位址。失效時仍接受查無資料的公告，稱為 fail-open。研究者發現部分網路作相反選擇，導致原本有效的前綴失去可見性。",
+        "另一邊新增可見的無效公告，可能源於流量調度或設定錯誤。觀測前綴與公告來源，仍不足以判定發布者的意圖。",
+        "作者先找出事件前一小時還看得見的有效前綴，再比對事故期間哪些前綴消失。最多 85 個是同時看不見的前綴數。要把它換算成斷線事件，還得知道哪些地方當時實際連不上服務、持續多久，以及是否有其他可用路徑。"
+      ],
+      "sources": [
+        "s1",
+        "cf"
+      ],
+      "takeaway": "有無授權資料及上游採用的政策，須分開判讀。"
+    },
+    {
+      "heading": "台灣能核對資源管理角色，營運商採用率仍缺分母",
+      "paragraphs": [
+        "台灣社群教材交代 TWNIC 管理本地網路號碼資源，MANRS 指南也列出台灣的國家級網路註冊機構。這些資料未列各家業者的路由接受政策。",
+        "復原方向上，事故作者建議提高驗證系統的多樣性，並避免把暫時的授權狀態對外傳遞而引發多餘更新。要核對改善是否完成，仍需日期明確的營運公告。"
+      ],
+      "sources": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "takeaway": "驗證某家台灣 ISP 是否實施來源驗證，需要該業者的政策聲明或有日期的測量。"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "提前 15 分鐘",
+      "verdict": "約數成立",
+      "reason": "原文區分發布流程起點與憑證有效起點；兩時刻相隔 15 分 41 秒。",
+      "sources": [
+        "s1",
+        "incoming"
+      ]
+    },
+    {
+      "claim": "85 條合法路由全部斷線",
+      "verdict": "證據只達觀測站可見性",
+      "reason": "最多 85 個原有效前綴消失，缺少端到端服務中斷測量。",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "無效公告出現即代表惡意事件",
+      "verdict": "無法認定",
+      "reason": "作者列出調度及意外設定等可能解釋。",
+      "sources": [
+        "s1"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "收集器觀測到原有效前綴消失，符合部分上游拒收查無資料公告的解釋。",
+        "sources": [
+          "s1"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "單一收集體系無法重建每位使用者的實際連線，亦無法逐一歸責。",
+        "sources": [
+          "s1"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "哪些台灣業者受影響？改善措施已上線了嗎？",
+      "searched": "查 RIPE Labs 事故分析的 Cloudflare 全文、MANRS 指南、台灣網路教材與 TWNIC 公開程式庫關鍵字。",
+      "answer": "沒有同日台灣用戶測量與逐家事後公告；待查營運商政策、路由觀測範圍及變更日期。",
+      "sources": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "觀察十一月 RPKI 事故期間的 BGP：RIPE Labs 與 Cloudflare 聯合署名分析",
+      "url": "https://labs.ripe.net/author/next-hopself/observing-bgp-during-the-november-rpki-incident",
+      "period": "2026-11-18，UTC",
+      "kind": "事故觀測者原文，經 Cloudflare 同文存檔核讀"
+    },
+    {
+      "id": "s2",
+      "title": "MANRS 網路營運實作指南",
+      "url": "https://github.com/manrs-tools/manrs-implementation-guide/blob/8f180725b5908094c772b26142b61308ac0d636f/MANRS-Network_Implementation_Guide.md",
+      "period": "查核時公開版本",
+      "kind": "營運社群原始指南"
+    },
+    {
+      "id": "s3",
+      "title": "Cloud Native Taiwan：網路互連與台灣位址管理教材",
+      "url": "https://github.com/cloud-native-taiwan/infra-labs-docs/blob/9499ecec444d6c3deb9a7d672c8d7f295106e297/docs/self-paced-labs/frr_bgp.md",
+      "period": "查核時公開版本",
+      "kind": "台灣社群原始教材"
+    },
+    {
+      "id": "incoming",
+      "title": "Q222 原始提問與未核主張",
+      "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q222-rpki-root-cert-outage.md",
+      "period": "2026-12-19",
+      "kind": "原稿，僅供核對提問"
+    },
+    {
+      "id": "cf",
+      "title": "Cloudflare 與 RIPE Labs｜十一月事故觀測全文",
+      "url": "https://github.com/Cloudflare-Mining/Cloudflare-Datamining/blob/3fb2d0f13e5792f7d400c831f929bcecb8ab60ab/data/blog/bgp-during-rpki-outage.html",
+      "period": "2026 年 11 月事故",
+      "kind": "同篇觀測報告的公開全文存檔"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "發布時刻與憑證起效時刻",
+      "unit": "對照",
+      "note": "均為協調世界時；開始發布至有效起點相差 15 分 41 秒，實際每台看到的時間不一。",
+      "rows": [
+        {
+          "label": "14:10:02",
+          "value": "進入發布流程",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        },
+        {
+          "label": "14:25:43",
+          "value": "新憑證開始有效",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "收集器如何界定事故樣本",
+      "unit": "對照",
+      "note": "穩定的觀測連線減少額外噪音，但無法代表每位使用者。",
+      "rows": [
+        {
+          "label": "觀測點",
+          "value": "RIPE RIS 路由收集器",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        },
+        {
+          "label": "連線",
+          "value": "僅納入當天穩定的連線",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        },
+        {
+          "label": "授權基準",
+          "value": "事故前授權資料快照",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "原本無效的公告為何突然出現",
+      "unit": "對照",
+      "note": "作者對收集器可見性的解釋。",
+      "rows": [
+        {
+          "label": "事故前",
+          "value": "授權資料可判斷公告無效",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        },
+        {
+          "label": "事故中",
+          "value": "部分網路一時查無資料",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        },
+        {
+          "label": "觀察結果",
+          "value": "數千個原先無效的前綴變得可見",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "原本有效的公告為何反而消失",
+      "unit": "對照",
+      "note": "作者以事故前一小時可見者為對照，未量測終端流量。",
+      "rows": [
+        {
+          "label": "事故前",
+          "value": "可見且原先判為有效",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        },
+        {
+          "label": "事故中",
+          "value": "部分上游拒收查無資料者",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        },
+        {
+          "label": "觀察結果",
+          "value": "最多 85 個前綴失去可見性",
+          "period": "2026-11-18，UTC",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "台灣的位址管理和路由營運分屬不同角色",
+      "unit": "對照",
+      "note": "台灣社群教材說明 TWNIC 管理資源；實際收送路由由各網路營運者決定。",
+      "rows": [
+        {
+          "label": "TWNIC",
+          "value": "管理台灣網路號碼資源",
+          "period": "查核時公開版本",
+          "source": "s3"
+        },
+        {
+          "label": "網路營運者",
+          "value": "決定路由交換政策",
+          "period": "查核時公開版本",
+          "source": "s3"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "路由授權能回答的問題",
+      "unit": "對照",
+      "note": "依 MANRS 指南，來源與完整傳遞路徑是不同的驗證範圍。",
+      "rows": [
+        {
+          "label": "來源驗證",
+          "value": "哪個網路獲授權發布位址前綴",
+          "period": "查核時公開版本",
+          "source": "s2"
+        },
+        {
+          "label": "路徑驗證",
+          "value": "涉及公告經過的網路序列",
+          "period": "查核時公開版本",
+          "source": "s2"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "原有效、在觀測站消失的前綴",
+      "value": "最多 85 個",
+      "unit": "",
+      "period": "2026-11-18，UTC",
+      "source": "s1",
+      "note": "數字卡口徑見指標名稱。"
+    },
+    {
+      "label": "新憑證可於生效前被看到的最長時間",
+      "value": "約 15 分鐘",
+      "unit": "",
+      "period": "2026-11-18，UTC",
+      "source": "s1",
+      "note": "數字卡口徑見指標名稱。"
+    },
+    {
+      "label": "判定前綴消失所用的事前對照間隔",
+      "value": "1 小時",
+      "unit": "",
+      "period": "2026-11-18，UTC",
+      "source": "s1",
+      "note": "數字卡口徑見指標名稱。"
+    }
+  ],
+  "as_of": "2026-12-19",
+  "elapsed_seconds": 154,
+  "status": "evidence_limited",
+  "rounds": [
+    {
+      "question": "事故時間與數字如何算？",
+      "finding": "核對聯合署名分析的 UTC 時戳、樣本選擇及 85 的上限。",
+      "checked": [
+        "s1"
+      ],
+      "changed": true
+    },
+    {
+      "question": "來源授權足以保證連線嗎？",
+      "finding": "MANRS 區分來源驗證與路徑驗證，支持縮小可歸因的範圍。",
+      "checked": [
+        "s2"
+      ],
+      "changed": false
+    },
+    {
+      "question": "台灣資料能否證明當日過濾政策？",
+      "finding": "本地教材交代註冊機構職責，未給營運商當日政策或全台部署率。",
+      "checked": [
+        "s3"
+      ],
+      "changed": false
+    },
+    {
+      "question": "最多 85 個能否改寫為 85 起斷線？",
+      "finding": "原文比較事故前一小時及事故中的路由可見性。沒有逐用戶的服務可達性資料，不能據此推出斷線數。",
+      "checked": [
+        "cf",
+        "s1"
+      ],
+      "changed": false
+    }
+  ],
+  "timing_note": "第 1 批由查證開始至這次複核的經過時間，包含等候複核。"
+}

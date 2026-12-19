@@ -1,0 +1,44 @@
+[
+  {
+    "id": "s1",
+    "title": "What Do Additional Agents Buy?（增加代理帶來什麼？作者摘要，經 arXiv RSS 存檔核讀）",
+    "url": "https://arxiv.org/abs/2612.28759",
+    "period": "2026-12-18 預印本 v1 摘要",
+    "kind": "作者預印本摘要"
+  },
+  {
+    "id": "s2",
+    "title": "BrowseComp-Plus 作者：固定語料與檢索評估",
+    "url": "https://github.com/texttron/BrowseComp-Plus/blob/046949032b0328319cc9a02663a759ec601d9402/README.md",
+    "period": "研究期間所查版本",
+    "kind": "評測作者原始文件"
+  },
+  {
+    "id": "s3",
+    "title": "Taiwan.md 多語同步流程與品質記錄",
+    "url": "https://github.com/frank890417/taiwan-md/blob/4ee5ad3d936aabdde4d2a0d6cff2bf6f8928884a/docs/pipelines/SQUEEZE-MODELS-MAX-PIPELINE.md",
+    "period": "2026-12-07 專案文件",
+    "kind": "台灣內容專案原始設計文件"
+  },
+  {
+    "id": "incoming",
+    "title": "Q221 原始提問與未核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q221-multi-agent-vs-single.md",
+    "period": "2026-12-19",
+    "kind": "原稿，僅供核對提問"
+  },
+  {
+    "id": "anth",
+    "title": "Anthropic｜團隊如何建置多代理研究系統",
+    "url": "https://github.com/Max6617/agent-cost-pitfalls/blob/87f89a5ea15ca00e5323c9f7d5bb454a0b82e28d/_ev/anthropic-multiagent.html",
+    "period": "2025 年研究系統案例",
+    "kind": "廠商工程團隊原文存檔，自家評測"
+  },
+  {
+    "id": "rss",
+    "title": "What Do Additional Agents Buy?｜作者摘要存檔",
+    "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.MA/2026-12-18_cs.MA.xml",
+    "period": "2026-12-18",
+    "kind": "arXiv 2612.28759 作者摘要，與預印本同源"
+  }
+]

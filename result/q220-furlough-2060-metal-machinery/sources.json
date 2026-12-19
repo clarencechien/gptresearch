@@ -1,0 +1,58 @@
+[
+  {
+    "id": "s1",
+    "title": "勞動部開放資料目錄鏡像：勞雇雙方協商減少工時概況（40169）",
+    "url": "https://github.com/OpenData-TW/data.gov.tw/blob/d6610be2c2209a6c76d191efb2f30fd223323200/Stats/資料清單/2020-09-25_497_行政院+勞動部.csv",
+    "period": "2020 年目錄",
+    "kind": "官方目錄存檔"
+  },
+  {
+    "id": "s2",
+    "title": "減班休息家數、人數雙下修 勞動部：訂單回穩",
+    "url": "https://www.cna.com.tw/news/ahel/202604160100.aspx",
+    "period": "2026-04-16",
+    "kind": "中央社記者採訪勞動部官員，轉述；全文由公開存檔核讀"
+  },
+  {
+    "id": "s3",
+    "title": "減班休息2168人 創114年4月中以來新低",
+    "url": "https://www.cna.com.tw/news/ahel/202611160071.aspx",
+    "period": "2026-11-16",
+    "kind": "中央社記者採訪勞動部官員，轉述；全文由公開存檔核讀"
+  },
+  {
+    "id": "s4",
+    "title": "勞動部：減班休息2620人 單一金屬製品業者增100多人",
+    "url": "https://www.cna.com.tw/news/ahel/202612010079.aspx",
+    "period": "2026-12-01",
+    "kind": "中央社記者採訪勞動部官員，轉述；全文由公開存檔核讀"
+  },
+  {
+    "id": "incoming",
+    "title": "Q220 原始提問與未核主張",
+    "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q220-furlough-2060-metal-machinery.md",
+    "period": "2026-12-19",
+    "kind": "原稿，僅供核對提問"
+  },
+  {
+    "id": "apr",
+    "title": "中央社記者張雄風｜減班休息通報採訪存檔",
+    "url": "https://github.com/agora0/2604/blob/79c036a4ff477d5db3acec2f59385a676ea3c826/_posts/2026-04-16-CNA-減班休息家數-人數雙下修-勞動部-訂單回穩.html",
+    "period": "2026-04-16",
+    "kind": "同篇報導全文備份，非獨立來源"
+  },
+  {
+    "id": "nov",
+    "title": "中央社記者吳欣紜｜減班休息通報採訪存檔",
+    "url": "https://github.com/agora0/news/blob/5cb9ab68185f2ced03e877e16374964fd3b7a030/_posts/_archive/2026-11-16-CNA-減班休息2168人-創114年4月中以來新低.html",
+    "period": "2026-11-16",
+    "kind": "同篇報導全文備份，非獨立來源"
+  },
+  {
+    "id": "dec",
+    "title": "中央社記者張雄風｜減班休息通報採訪存檔",
+    "url": "https://github.com/agora0/news/blob/5cb9ab68185f2ced03e877e16374964fd3b7a030/_posts/_archive/2026-12-01-CNA-勞動部-減班休息2620人-單一金屬製品業者增100多人.html",
+    "period": "2026-12-01",
+    "kind": "同篇報導全文備份，非獨立來源"
+  }
+]

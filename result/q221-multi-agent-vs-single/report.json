@@ -1,0 +1,423 @@
+{
+  "title": "把任務拆給多個 AI 代理，什麼時候划算？",
+  "thesis": "固定推論預算後，代理數量的效益仍隨模型和任務改變。",
+  "lead": "一篇 12 月 18 日公告的預印本比較四種模型。作者報告，使用 Sonnet 5 與 Gemini 3.8 Flash 時，經最佳化的單代理在所測基準皆追平或勝過多代理，成本及延遲中位數各自出現最大約三倍差距。",
+  "lead_sources": [
+    "s1",
+    "rss"
+  ],
+  "answer": [
+    "AI 代理是會依任務選擇下一步、使用工具的模型流程。把相同工作流程留在同一段上下文，並給相同推論計算量，是這篇研究辨認「多一個代理」本身是否有幫助的對照。",
+    "作者也報告，在較舊或較弱的模型，新子代理可減輕長任務提早停止或正確率停滯。來稿列出兩個多代理勝出的分差；摘要沒有列分項表，因此只能核實例外方向。"
+  ],
+  "answer_sources": [
+    "s1"
+  ],
+  "cards": [
+    {
+      "value": "4 種",
+      "label": "受測基礎模型",
+      "period": "2026-12-18 預印本 v1 摘要",
+      "source": "s1"
+    },
+    {
+      "value": "最多約 3 倍",
+      "label": "單、多代理成本差距",
+      "period": "2026-12-18 預印本 v1 摘要",
+      "source": "s1"
+    },
+    {
+      "value": "最多約 3 倍",
+      "label": "單、多代理延遲中位數差距",
+      "period": "2026-12-18 預印本 v1 摘要",
+      "source": "s1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "同一流程與同一預算才測得到代理數的效益",
+      "paragraphs": [
+        "研究涵蓋推理、商務自動化、文件研究及軟體工程。作者允許最佳化工具選單代理或多代理，通常選出單代理。摘要未列每項的美元成本與耗時。"
+      ],
+      "sources": [
+        "s1"
+      ],
+      "takeaway": "三倍描述觀測到的最大差距，部署預算仍要按實際任務估算。"
+    },
+    {
+      "heading": "長任務提早停止時，新的上下文可能有幫助",
+      "paragraphs": [
+        "作者將較弱模型的部分增益歸因於子代理獲得新的上下文。文件研究還可能受檢索器影響：BrowseComp-Plus 用固定語料將檢索條件納入控制。",
+        "來稿列出兩個自動最佳化的例外，分別是 AutomationBench 高 8.8 個百分點、BrowseComp-Plus 高 4.1 個百分點。這些分差仍待原表確認，摘要無法核對各自的模型、起始分數和重跑變異。"
+      ],
+      "sources": [
+        "s1",
+        "s2",
+        "incoming",
+        "rss"
+      ],
+      "takeaway": "換模型、語料或檢索器，都需重新量測。"
+    },
+    {
+      "heading": "台灣的多語流程顯示，調度也在解決服務可用性",
+      "paragraphs": [
+        "Taiwan.md 維護文件記錄多模型翻譯分派、配額與品質閘門；文件提到逐一核對網址是否維持原值。模型調度可以處理配額與翻譯覆蓋，這些目標不同於學術題目的單次正確率。"
+      ],
+      "sources": [
+        "s3"
+      ],
+      "takeaway": "這份專案紀錄可核對在地做法，無法量出多代理相對效益或全台採用率。"
+    },
+    {
+      "heading": "換成可以多花算力的研究工作，多代理曾明顯勝出",
+      "paragraphs": [
+        "Anthropic 工程團隊公布的內部研究評測中，以 Claude Opus 4 分派工作給 Claude Sonnet 4 子代理，表現比單用 Opus 4 高 90.2%。例如要查一長串公司的董事名單，不同代理能各查不同公司，再把結果整理到一起。",
+        "這組反例換了模型組合，也沒有把運算量固定。團隊另報告，一般代理大約使用普通聊天四倍的 token（模型處理文字的單位），多代理約十五倍。兩個倍數都以聊天為基準，不能當成這項評測的實付費用。",
+        "這是推論。台灣團隊若要同時研究九個互不相干的題目，可以先把每題能用的模型、時間與資料權限固定，再比較整批完成時間、逐篇來源錯誤和每篇通過審稿的費用。這回答的是能否更快交齊，不等同於單題推理是否更準。"
+      ],
+      "takeaway": "採購前要分別測同一預算下的品質，以及願意多花費時能縮短多少等候時間。",
+      "sources": [
+        "anth",
+        "s1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim": "單代理一律節省三倍",
+      "verdict": "過度延伸",
+      "reason": "作者用的是最大差距，且有模型與任務條件。",
+      "sources": [
+        "s1",
+        "incoming"
+      ]
+    },
+    {
+      "claim": "來稿稱 AutomationBench 高 8.8 個百分點、BrowseComp-Plus 高 4.1 個百分點",
+      "verdict": "待核兩列原表",
+      "reason": "作者摘要承認部分模型有例外，但無逐項分數與對照組。",
+      "sources": [
+        "s1",
+        "s2",
+        "incoming"
+      ]
+    }
+  ],
+  "sides": {
+    "support": [
+      {
+        "text": "較新受測模型在相同流程與推論資源下，單代理已追平或勝出。",
+        "sources": [
+          "s1"
+        ]
+      }
+    ],
+    "counter": [
+      {
+        "text": "較弱模型出現長序列停滯時，獨立上下文可帶來實測優勢。",
+        "sources": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Anthropic 內部研究評測的多代理配置高出 90.2%，但模型和運算預算並未固定。",
+        "sources": [
+          "anth"
+        ]
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "question": "兩個例外的模型、分母與原表分數為何？",
+      "searched": "搜尋作者題名、AutomationBench、BrowseComp-Plus，核讀作者摘要並直接嘗試 arXiv HTML/PDF，遭網路拒絕。",
+      "answer": "等待 v1 全文結果表與附錄；台灣個案也缺同預算單代理對照。",
+      "sources": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "What Do Additional Agents Buy?（增加代理帶來什麼？作者摘要，經 arXiv RSS 存檔核讀）",
+      "url": "https://arxiv.org/abs/2612.28759",
+      "period": "2026-12-18 預印本 v1 摘要",
+      "kind": "作者預印本摘要"
+    },
+    {
+      "id": "s2",
+      "title": "BrowseComp-Plus 作者：固定語料與檢索評估",
+      "url": "https://github.com/texttron/BrowseComp-Plus/blob/046949032b0328319cc9a02663a759ec601d9402/README.md",
+      "period": "研究期間所查版本",
+      "kind": "評測作者原始文件"
+    },
+    {
+      "id": "s3",
+      "title": "Taiwan.md 多語同步流程與品質記錄",
+      "url": "https://github.com/frank890417/taiwan-md/blob/4ee5ad3d936aabdde4d2a0d6cff2bf6f8928884a/docs/pipelines/SQUEEZE-MODELS-MAX-PIPELINE.md",
+      "period": "2026-12-07 專案文件",
+      "kind": "台灣內容專案原始設計文件"
+    },
+    {
+      "id": "incoming",
+      "title": "Q221 原始提問與未核主張",
+      "url": "https://github.com/clarencechien/gptresearch/blob/835f899b7947b8a885d7fa3bcd4aa8e4bd5050bd/inbox/q221-multi-agent-vs-single.md",
+      "period": "2026-12-19",
+      "kind": "原稿，僅供核對提問"
+    },
+    {
+      "id": "anth",
+      "title": "Anthropic｜團隊如何建置多代理研究系統",
+      "url": "https://github.com/Max6617/agent-cost-pitfalls/blob/87f89a5ea15ca00e5323c9f7d5bb454a0b82e28d/_ev/anthropic-multiagent.html",
+      "period": "2025 年研究系統案例",
+      "kind": "廠商工程團隊原文存檔，自家評測"
+    },
+    {
+      "id": "rss",
+      "title": "What Do Additional Agents Buy?｜作者摘要存檔",
+      "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.MA/2026-12-18_cs.MA.xml",
+      "period": "2026-12-18",
+      "kind": "arXiv 2612.28759 作者摘要，與預印本同源"
+    }
+  ],
+  "figures": [
+    {
+      "section": 0,
+      "title": "作者如何控制推論資源",
+      "unit": "對照",
+      "note": "此比較限論文採用的任務與模型。",
+      "rows": [
+        {
+          "label": "先固定",
+          "value": "工作流程與推論時計算量",
+          "period": "2026-12-18 預印本 v1 摘要",
+          "source": "s1"
+        },
+        {
+          "label": "單代理",
+          "value": "同一上下文執行流程",
+          "period": "2026-12-18 預印本 v1 摘要",
+          "source": "s1"
+        },
+        {
+          "label": "多代理",
+          "value": "把部分工作分給獨立上下文",
+          "period": "2026-12-18 預印本 v1 摘要",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "section": 0,
+      "title": "同樣的「三倍」對應兩種量",
+      "unit": "對照",
+      "note": "分別是作者摘要所列最大差距，並無證據顯示同一任務同時達到兩個極值。",
+      "rows": [
+        {
+          "label": "成本",
+          "value": "比較任務執行費用",
+          "period": "2026-12-18 預印本 v1 摘要",
+          "source": "s1"
+        },
+        {
+          "label": "延遲",
+          "value": "比較任務耗時中位數",
+          "period": "2026-12-18 預印本 v1 摘要",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "模型版本改變結論的範圍",
+      "unit": "對照",
+      "note": "僅限作者所測的模型。",
+      "rows": [
+        {
+          "label": "Sonnet 5、Gemini 3.8 Flash",
+          "value": "單代理追平或勝出",
+          "period": "2026-12-18 預印本 v1 摘要",
+          "source": "s1"
+        },
+        {
+          "label": "Sonnet 4.6、Qwen3-235B",
+          "value": "部分情境多代理勝出",
+          "period": "2026-12-18 預印本 v1 摘要",
+          "source": "s1"
+        }
+      ]
+    },
+    {
+      "section": 1,
+      "title": "文件檢索評測如何隔離變因",
+      "unit": "對照",
+      "note": "依評測作者設計。",
+      "rows": [
+        {
+          "label": "題目",
+          "value": "使用 BrowseComp 推理查詢",
+          "period": "研究期間所查版本",
+          "source": "s2"
+        },
+        {
+          "label": "搜尋空間",
+          "value": "固定且經人員核實的文件",
+          "period": "研究期間所查版本",
+          "source": "s2"
+        },
+        {
+          "label": "對照",
+          "value": "固定代理可比較不同檢索器",
+          "period": "研究期間所查版本",
+          "source": "s2"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "台灣多語流程要處理的工作",
+      "unit": "對照",
+      "note": "依 Taiwan.md 維護文件整理。",
+      "rows": [
+        {
+          "label": "輸入",
+          "value": "待補或過時的多語頁面",
+          "period": "2026-12-07 專案文件",
+          "source": "s3"
+        },
+        {
+          "label": "處理",
+          "value": "按任務優先順序分派翻譯",
+          "period": "2026-12-07 專案文件",
+          "source": "s3"
+        },
+        {
+          "label": "驗收",
+          "value": "檢查來源網址、譯文與缺漏",
+          "period": "2026-12-07 專案文件",
+          "source": "s3"
+        }
+      ]
+    },
+    {
+      "section": 2,
+      "title": "從專案文件能核實到哪裡",
+      "unit": "對照",
+      "note": "此圖區別專案觀測與台灣採用率。",
+      "rows": [
+        {
+          "label": "可見",
+          "value": "版本變更及翻譯品質紀錄",
+          "period": "2026-12-07 專案文件",
+          "source": "s3"
+        },
+        {
+          "label": "缺項",
+          "value": "同模型同預算的單代理對照",
+          "period": "2026-12-07 專案文件",
+          "source": "s3"
+        },
+        {
+          "label": "全台",
+          "value": "單案無法估計導入比例",
+          "period": "2026-12-07 專案文件",
+          "source": "s3"
+        }
+      ]
+    },
+    {
+      "section": 3,
+      "title": "廠商觀察到多代理的文字用量高於一般代理",
+      "unit": "普通聊天＝1 倍",
+      "note": "Anthropic 工程團隊的一般用量觀察，不是同算力試驗，也未提供此處每類個別任務的帳單。",
+      "rows": [
+        {
+          "label": "普通聊天",
+          "value": 1,
+          "period": "廠商研究案例",
+          "source": "anth"
+        },
+        {
+          "label": "一般代理",
+          "value": 4,
+          "period": "廠商研究案例",
+          "source": "anth"
+        },
+        {
+          "label": "多代理",
+          "value": 15,
+          "period": "廠商研究案例",
+          "source": "anth"
+        }
+      ]
+    }
+  ],
+  "data": [
+    {
+      "label": "受測基礎模型",
+      "value": "4 種",
+      "unit": "",
+      "period": "2026-12-18 預印本 v1 摘要",
+      "source": "s1",
+      "note": "數字卡口徑見指標名稱。"
+    },
+    {
+      "label": "單、多代理成本差距",
+      "value": "最多約 3 倍",
+      "unit": "",
+      "period": "2026-12-18 預印本 v1 摘要",
+      "source": "s1",
+      "note": "數字卡口徑見指標名稱。"
+    },
+    {
+      "label": "單、多代理延遲中位數差距",
+      "value": "最多約 3 倍",
+      "unit": "",
+      "period": "2026-12-18 預印本 v1 摘要",
+      "source": "s1",
+      "note": "數字卡口徑見指標名稱。"
+    }
+  ],
+  "as_of": "2026-12-19",
+  "elapsed_seconds": 255,
+  "status": "evidence_limited",
+  "rounds": [
+    {
+      "question": "作者摘要的三倍指什麼？",
+      "finding": "對應成本與延遲中位數的最大差距，並限定模型。",
+      "checked": [
+        "s1"
+      ],
+      "changed": true
+    },
+    {
+      "question": "基準測的是即時網頁嗎？",
+      "finding": "BrowseComp-Plus 作者以固定文件庫控制檢索環境。",
+      "checked": [
+        "s2"
+      ],
+      "changed": true
+    },
+    {
+      "question": "台灣專案是否驗證同等效能？",
+      "finding": "維護文件記錄分派與品質規則，但缺同預算對照。",
+      "checked": [
+        "s3"
+      ],
+      "changed": false
+    },
+    {
+      "question": "有實際研究系統從多代理受益嗎？",
+      "finding": "廠商自評較單代理高 90.2%，對照組並未固定模型配置和推論預算。這項反例不能當作同算力下的單題增益。",
+      "checked": [
+        "anth",
+        "rss"
+      ],
+      "changed": true
+    }
+  ],
+  "timing_note": "第 1 批由查證開始至這次複核的經過時間，包含等候複核。"
+}

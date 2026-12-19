@@ -1,0 +1,4 @@
+{"question": "事故時間與數字如何算？", "finding": "核對聯合署名分析的 UTC 時戳、樣本選擇及 85 的上限。", "checked": ["s1"], "changed": true}
+{"question": "來源授權足以保證連線嗎？", "finding": "MANRS 區分來源驗證與路徑驗證，支持縮小可歸因的範圍。", "checked": ["s2"], "changed": false}
+{"question": "台灣資料能否證明當日過濾政策？", "finding": "本地教材交代註冊機構職責，未給營運商當日政策或全台部署率。", "checked": ["s3"], "changed": false}
+{"question": "最多 85 個能否改寫為 85 起斷線？", "finding": "原文比較事故前一小時及事故中的路由可見性。沒有逐用戶的服務可達性資料，不能據此推出斷線數。", "checked": ["cf", "s1"], "changed": false}

@@ -1,0 +1,4 @@
+{"question": "作者摘要的三倍指什麼？", "finding": "對應成本與延遲中位數的最大差距，並限定模型。", "checked": ["s1"], "changed": true}
+{"question": "基準測的是即時網頁嗎？", "finding": "BrowseComp-Plus 作者以固定文件庫控制檢索環境。", "checked": ["s2"], "changed": true}
+{"question": "台灣專案是否驗證同等效能？", "finding": "維護文件記錄分派與品質規則，但缺同預算對照。", "checked": ["s3"], "changed": false}
+{"question": "有實際研究系統從多代理受益嗎？", "finding": "廠商自評較單代理高 90.2%，對照組並未固定模型配置和推論預算。這項反例不能當作同算力下的單題增益。", "checked": ["anth", "rss"], "changed": true}

@@ -1,0 +1,11 @@
+{
+  "input": "q220-furlough-2060-metal-machinery.md",
+  "input_sha256": "1c3dac125ec56bb2e91e8b9a50e7875c75c9badc48558ba9308ea5fb56f0ce2c",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T07:39:13+00:00",
+  "active_seconds": 339,
+  "batch": 1,
+  "next_review_at": "2026-12-26T07:39:13+00:00"
+}
