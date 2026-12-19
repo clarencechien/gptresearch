@@ -2,3 +2,4 @@
 {"question": "更新後的修正率是否同一分母？", "finding": "作者稱受影響案例，全文端點無法讀取，保留去重單位。", "checked": ["s1", "s2"], "changed": true}
 {"question": "台灣有同口徑資料嗎？", "finding": "核讀資安署工作坊與數產署展會紀錄，只證實本地成分盤點實務。", "checked": ["s3", "s4"], "changed": false}
 {"question": "直接套件換版時，間接套件一定跟著升級嗎？", "finding": "Unity 6.0 手冊把直接要求、套件自身要求和已解析的組合分開。預設 lowest 不主動升級間接依賴，管理器盡可能重用鎖定結果。這是機制佐證，無從估計它在跨生態系樣本裡的歸因比例。", "checked": ["unitydoc", "unitylock"], "changed": true}
+{"question": "清單未列下游依賴足以認定成品已經修正嗎？", "finding": "CycloneDX 1.6 分別定義空項目、未記錄節點與完整性聲明。新增年度追蹤的判讀條件。重試原論文全文仍未能核對 45.9% 的整數分母。", "checked": ["cdx", "s1"], "changed": true}

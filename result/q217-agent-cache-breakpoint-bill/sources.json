@@ -47,5 +47,33 @@
     "period": "2026-12-19",
     "kind": "來稿，僅供核對提問",
     "url": "https://github.com/clarencechien/gptresearch/blob/5a5273f6c706b2f22530f0ba5f903b3db16bda57/inbox/q217-agent-cache-breakpoint-bill.md"
+  },
+  {
+    "id": "usage",
+    "title": "Anthropic Python SDK｜每次請求的輸入、輸出、快取寫入與讀取",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/bf66a99f6773d0df1946f966f28df46e65737af8/src/anthropic/types/usage.py",
+    "period": "原始碼版本 bf66a99",
+    "kind": "供應商公開介面定義"
+  },
+  {
+    "id": "ttl",
+    "title": "Anthropic Python SDK｜五分鐘與一小時快取寫入明細",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/bf66a99f6773d0df1946f966f28df46e65737af8/src/anthropic/types/cache_creation.py",
+    "period": "原始碼版本 bf66a99",
+    "kind": "供應商公開介面定義"
+  },
+  {
+    "id": "cleared",
+    "title": "Anthropic Python SDK｜每次工具清理的回應欄位",
+    "url": "https://github.com/anthropics/anthropic-sdk-python/blob/bf66a99f6773d0df1946f966f28df46e65737af8/src/anthropic/types/beta/beta_clear_tool_uses_20250919_edit_response.py",
+    "period": "原始碼版本 bf66a99",
+    "kind": "供應商公開介面定義"
+  },
+  {
+    "id": "physical",
+    "title": "The Physical Cost of Context｜編碼代理的輸入量、重算量與品質",
+    "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.SE/2026-10-27_cs.SE.xml",
+    "period": "2026-10-27",
+    "kind": "arXiv:2610.34763v1 作者摘要存檔"
   }
 ]

@@ -96,6 +96,19 @@
         "unitylock"
       ],
       "takeaway": "這些規則解釋了一種可能的延遲原因。它們只適用於 Unity 套件管理器，不能直接說明跨平台樣本裡每一筆未更新的原因。"
+    },
+    {
+      "heading": "盤點清單少一個節點，更新統計就多一個未知數",
+      "paragraphs": [
+        "軟體物料清單（SBOM）記錄成品用到哪些元件。CycloneDX 1.6 要求，已知沒有下游依賴的元件應在依賴圖留下空項目；完全沒出現在圖上的元件則可能還有未知依賴。清單也可以另外標記關係資料的完整程度。",
+        "這是推論。若台灣業者要按年度統計修補進度，先固定發行版本與納入的元件範圍，分列已知有依賴、已確認無依賴與資料缺漏，再對照不同版本。把漏列一律當作已處理，改善幅度會失真。研究摘要沒有提供採用這項標準的證據。"
+      ],
+      "sources": [
+        "cdx",
+        "s1",
+        "s3"
+      ],
+      "takeaway": "盤點覆蓋範圍與修補率要分開報告。"
     }
   ],
   "claims": [
@@ -147,13 +160,19 @@
         "sources": [
           "s1"
         ]
+      },
+      {
+        "text": "清單看不到依賴，亦可能是紀錄不完整。CycloneDX 區分空的依賴項目與完全缺席的節點，跨版本盤點須先確認兩版涵蓋範圍。",
+        "sources": [
+          "cdx"
+        ]
       }
     ]
   },
   "gaps": [
     {
       "question": "45.9% 究竟以哪一種受影響案例去重？",
-      "searched": "核讀 arXiv 公告摘要並嘗試讀預印本 PDF；本次全文端點拒絕連線。",
+      "searched": "核讀 arXiv 公告摘要並嘗試讀預印本 PDF；本次全文端點拒絕連線。 本輪重試 arXiv HTML、PDF 均被拒絕，另查公開全文索引的論文編號與 45.9，未取得作者的方法表。",
       "answer": "摘要只稱受影響案例，沒有列分子、分母的整數或分析流程，故不換算為遊戲款數。",
       "sources": [
         "s1",
@@ -219,6 +238,13 @@
       "title": "Unity 手冊｜Lock files，套件組合與重現性",
       "period": "Unity 6.0",
       "kind": "官方手冊公開轉存"
+    },
+    {
+      "id": "cdx",
+      "title": "CycloneDX｜軟體物料清單 1.6 的依賴圖與資料完整性",
+      "url": "https://github.com/CycloneDX/specification/blob/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/bom-1.6.schema.json",
+      "period": "1.6 版規格",
+      "kind": "標準制定組織原件"
     }
   ],
   "figures": [
@@ -373,6 +399,32 @@
           "source": "unitylock"
         }
       ]
+    },
+    {
+      "section": 5,
+      "title": "清單漏列一個元件，仍無法判定它有沒有間接依賴",
+      "unit": "物料清單紀錄",
+      "note": "依 CycloneDX 1.6 的依賴關係定義整理。用途在解讀盤點範圍，沒有用這種清單去反推研究的樣本比例。",
+      "rows": [
+        {
+          "label": "列出依賴關係",
+          "value": "可追蹤已知關係",
+          "period": "CycloneDX 1.6",
+          "source": "cdx"
+        },
+        {
+          "label": "有項目，依賴為空",
+          "value": "已知沒有下游依賴",
+          "period": "CycloneDX 1.6",
+          "source": "cdx"
+        },
+        {
+          "label": "完全沒有項目",
+          "value": "關係仍可能未知",
+          "period": "CycloneDX 1.6",
+          "source": "cdx"
+        }
+      ]
     }
   ],
   "data": [
@@ -394,7 +446,7 @@
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 205,
+  "elapsed_seconds": 175,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -432,7 +484,16 @@
         "unitylock"
       ],
       "changed": true
+    },
+    {
+      "question": "清單未列下游依賴足以認定成品已經修正嗎？",
+      "finding": "CycloneDX 1.6 分別定義空項目、未記錄節點與完整性聲明。新增年度追蹤的判讀條件。重試原論文全文仍未能核對 45.9% 的整數分母。",
+      "checked": [
+        "cdx",
+        "s1"
+      ],
+      "changed": true
     }
   ],
-  "timing_note": "本批由開始查證至發布前複核的經過時間。"
+  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
 }

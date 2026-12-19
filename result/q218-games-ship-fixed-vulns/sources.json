@@ -47,5 +47,12 @@
     "title": "Unity 手冊｜Lock files，套件組合與重現性",
     "period": "Unity 6.0",
     "kind": "官方手冊公開轉存"
+  },
+  {
+    "id": "cdx",
+    "title": "CycloneDX｜軟體物料清單 1.6 的依賴圖與資料完整性",
+    "url": "https://github.com/CycloneDX/specification/blob/52dc6af1178c975df9b4e880ed34fee682daa7de/schema/bom-1.6.schema.json",
+    "period": "1.6 版規格",
+    "kind": "標準制定組織原件"
   }
 ]

@@ -7,12 +7,13 @@
   ],
   "answer": [
     "這次試跑確實省了約七成，改的是快取設定，沒有測試刪除對話。提示快取（把請求開頭存起來）讓相同開頭可以按較低的讀取價重用。只在工具清單末端設斷點時，透過程式呼叫工具的模式只公開一個工具，開頭長度未達門檻；原生模式列出 24 個工具，已能重用。多設對話斷點後，兩種模式都能重用較長的對話。",
-    "刪掉舊工具輸出可能破壞從該處往後的快取。若下一回合就是最後一回合，重寫往往難回收；若之後還要反覆讀取一大段已無用的輸出，或即將超出視窗，延後也有代價。門檻應由自己的用量紀錄估，不宜直接套用試跑倍數。"
+    "刪掉舊工具輸出可能破壞從該處往後的快取。若下一回合就是最後一回合，重寫往往難回收；若之後還要反覆讀取一大段已無用的輸出，或即將超出視窗，延後也有代價。門檻應由自己的用量紀錄估，不宜直接套用試跑倍數。另一組研究在 100 個軟體任務上試過只保留最後五筆觀察。提示用量少了約三分之一，需要重新處理的輸入量反而變成約七倍。"
   ],
   "answer_sources": [
     "s1",
     "s2",
-    "s3"
+    "s3",
+    "physical"
   ],
   "cards": [
     {
@@ -95,6 +96,33 @@
         "pdf"
       ],
       "takeaway": "同一台帳戶上的全部扣款能用來核對計價。要比較兩個設定，得先扣掉範圍不同的測試費，再說清楚算的是一次嘗試還是一次成功。"
+    },
+    {
+      "heading": "同一筆請求可以同時留下清除量與計價用量",
+      "paragraphs": [
+        "Anthropic 的測試版工具清理介面分別回報清除多少輸入 token、多少次工具使用。一般用量回應則另列快取讀取與寫入，寫入還可按五分鐘和一小時拆分。寫入總數和這兩個明細屬於同一筆用量，對帳時不能重複加總。",
+        "這是推論。要測清理排程，可按同一任務保存各回合的清除紀錄及後續請求的用量，按當期單價計費，再比對完成任務數。只觀察清除當下的 token 減量，看不到後續重建前綴的代價。"
+      ],
+      "sources": [
+        "cleared",
+        "usage",
+        "ttl",
+        "s3"
+      ],
+      "takeaway": "清除量描述刪了多少，逐回合用量才能算出兩種排程各花多少。"
+    },
+    {
+      "heading": "只保留最後五筆觀察，模型反而要重算七倍的輸入",
+      "paragraphs": [
+        "另一組研究用 mini-SWE-agent 跑 100 個 SWE-bench Verified 軟體任務。研究者讓代理先讀入一批資料，再測試遮掉舊紀錄、只留最後五筆觀察的做法。每題平均可重用的內容少了約 13.59 萬個 token，提示總量雖然下降，實際重算的工作卻增多。",
+        "相較於保留紀錄的做法，提示總量少 33.3%，沒命中快取而需要重新處理的輸入量增加 608.5%。這是增幅，所以總量約為原來的 7.09 倍。用來推估 GPU 能耗的指標也上升 125.6%，且清理策略沒通過研究設定的品質門檻。",
+        "這組試驗量的是運算工作量和能耗指標。它沒有比較相同工作在兩種清理時點下的供應商發票，也不能把重算倍數套到美元帳單。"
+      ],
+      "takeaway": "若清理後必須重算長段舊紀錄，只追蹤提示縮短多少，可能把額外工作誤當節省。",
+      "sources": [
+        "physical",
+        "s2"
+      ]
     }
   ],
   "claims": [
@@ -154,12 +182,16 @@
   "gaps": [
     {
       "question": "立即與延後的實測切換點在哪裡？",
-      "searched": "查作者斷點試跑表、廠商快取價目與清理參數。另以 prefix caching、tool outputs、deferred、clearing 搜尋公開研究存檔。",
-      "answer": "原件沒有同批任務兩種刪除排程的完整帳，因此只能列出試算條件。",
+      "searched": "查作者斷點試跑表、廠商快取價目與清理參數。另以 prefix caching、tool outputs、deferred、clearing 搜尋公開研究存檔。 另核對 Anthropic SDK 清理回應、用量及兩種存續時間的寫入明細。",
+      "answer": "已找到刪除舊紀錄導致重算量上升的實驗。仍缺同任務、同成功標準下，立即與延後清除兩組逐回合的收費明細。",
       "sources": [
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "cleared",
+        "usage",
+        "ttl",
+        "physical"
       ]
     },
     {
@@ -220,6 +252,34 @@
       "period": "2026-12-19",
       "kind": "來稿，僅供核對提問",
       "url": "https://github.com/clarencechien/gptresearch/blob/5a5273f6c706b2f22530f0ba5f903b3db16bda57/inbox/q217-agent-cache-breakpoint-bill.md"
+    },
+    {
+      "id": "usage",
+      "title": "Anthropic Python SDK｜每次請求的輸入、輸出、快取寫入與讀取",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/blob/bf66a99f6773d0df1946f966f28df46e65737af8/src/anthropic/types/usage.py",
+      "period": "原始碼版本 bf66a99",
+      "kind": "供應商公開介面定義"
+    },
+    {
+      "id": "ttl",
+      "title": "Anthropic Python SDK｜五分鐘與一小時快取寫入明細",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/blob/bf66a99f6773d0df1946f966f28df46e65737af8/src/anthropic/types/cache_creation.py",
+      "period": "原始碼版本 bf66a99",
+      "kind": "供應商公開介面定義"
+    },
+    {
+      "id": "cleared",
+      "title": "Anthropic Python SDK｜每次工具清理的回應欄位",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/blob/bf66a99f6773d0df1946f966f28df46e65737af8/src/anthropic/types/beta/beta_clear_tool_uses_20250919_edit_response.py",
+      "period": "原始碼版本 bf66a99",
+      "kind": "供應商公開介面定義"
+    },
+    {
+      "id": "physical",
+      "title": "The Physical Cost of Context｜編碼代理的輸入量、重算量與品質",
+      "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.SE/2026-10-27_cs.SE.xml",
+      "period": "2026-10-27",
+      "kind": "arXiv:2610.34763v1 作者摘要存檔"
     }
   ],
   "figures": [
@@ -442,6 +502,58 @@
           "source": "pilot"
         }
       ]
+    },
+    {
+      "section": 5,
+      "title": "一次清理要對哪兩組紀錄",
+      "unit": "回應欄位",
+      "note": "來源是 SDK 型別；欄位定義不代表已有配對實驗。",
+      "rows": [
+        {
+          "label": "清理回應",
+          "value": "清除工具次數及輸入量",
+          "period": "bf66a99",
+          "source": "cleared"
+        },
+        {
+          "label": "後續用量",
+          "value": "快取讀取及寫入",
+          "period": "bf66a99",
+          "source": "usage"
+        },
+        {
+          "label": "寫入明細",
+          "value": "五分鐘及一小時",
+          "period": "bf66a99",
+          "source": "ttl"
+        }
+      ]
+    },
+    {
+      "section": 6,
+      "title": "提示縮短了，需要重算的輸入卻大增",
+      "unit": "相對變動（%）",
+      "note": "基準為預先讀入資料後保留紀錄，對照只留最後五筆觀察。三項分別對各自基準計算，不可加總。",
+      "rows": [
+        {
+          "label": "提示總量",
+          "value": -33.3,
+          "period": "100 個任務",
+          "source": "physical"
+        },
+        {
+          "label": "未命中輸入處理量",
+          "value": 608.5,
+          "period": "100 個任務",
+          "source": "physical"
+        },
+        {
+          "label": "GPU 能耗代理值",
+          "value": 125.6,
+          "period": "100 個任務",
+          "source": "physical"
+        }
+      ]
     }
   ],
   "data": [
@@ -591,7 +703,7 @@
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 228,
+  "elapsed_seconds": 223,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -638,7 +750,26 @@
         "s3"
       ],
       "changed": true
+    },
+    {
+      "question": "刪除量能否直接當成本節省？",
+      "finding": "供應商分開回報清除 token 與快取讀寫用量；寫入另按有效期拆分。新增可核對的觀測欄位，仍缺相同任務的兩種排程帳。",
+      "checked": [
+        "cleared",
+        "usage",
+        "ttl"
+      ],
+      "changed": true
+    },
+    {
+      "question": "有沒有刪除歷史反而增加工作的實驗？",
+      "finding": "作者摘要的百題測試顯示提示量減 33.3%，未命中處理量增 608.5%。這能支持成本機制，仍不能推得兩種排程的帳單比值。",
+      "checked": [
+        "physical",
+        "s2"
+      ],
+      "changed": true
     }
   ],
-  "timing_note": "本批由開始查證至發布前複核的經過時間。"
+  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
 }

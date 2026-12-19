@@ -40,5 +40,12 @@
     "title": "台南市政府社會局｜南市實物愛心銀行深耕社區，全市布建率達 100%",
     "period": "2026-07-30",
     "kind": "市府新聞稿全文存檔"
+  },
+  {
+    "id": "aidlaw",
+    "title": "臺灣《社會救助法》第 11 條｜生活扶助的給付方式",
+    "url": "https://github.com/lexifina/taiwan-law/blob/f1531b7b141bc705707d91db0887ee18920391ab/law/1980/D0050078/article/11.md",
+    "period": "法規典藏快照 f1531b7",
+    "kind": "台灣法律原文，第三方逐條典藏"
   }
 ]
