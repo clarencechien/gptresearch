@@ -33,5 +33,26 @@
     "url": "https://github.com/Cloudflare-Mining/Cloudflare-Datamining/blob/3fb2d0f13e5792f7d400c831f929bcecb8ab60ab/data/blog/bgp-during-rpki-outage.html",
     "period": "2026 年 11 月事故",
     "kind": "同篇觀測報告的公開全文存檔"
+  },
+  {
+    "id": "poema",
+    "title": "Poema IX｜台灣接入與非營利虛擬交換中心說明",
+    "url": "https://github.com/PoemaIX/KSKB-IX/blob/2ee114ef86a3b4f39cc4385f2e7a9e5def369bca/docs/index.md",
+    "period": "公開營運文件，版本 2ee114e",
+    "kind": "營運者原件"
+  },
+  {
+    "id": "policy",
+    "title": "Poema IX｜路由伺服器的來源驗證政策",
+    "url": "https://github.com/PoemaIX/KSKB-IX/blob/2ee114ef86a3b4f39cc4385f2e7a9e5def369bca/docs/RS.md",
+    "period": "公開營運文件，版本 2ee114e",
+    "kind": "營運者公開政策文件"
+  },
+  {
+    "id": "release",
+    "title": "NLnet Labs｜Routinator v0.16.2 官方發行紀錄",
+    "url": "https://github.com/NLnetLabs/routinator/releases/tag/v0.16.2",
+    "period": "2026-11-23",
+    "kind": "維護者具日期發行公告"
   }
 ]

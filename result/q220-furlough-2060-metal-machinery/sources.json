@@ -54,5 +54,26 @@
     "url": "https://github.com/agora0/news/blob/5cb9ab68185f2ced03e877e16374964fd3b7a030/_posts/_archive/2026-12-01-CNA-勞動部-減班休息2620人-單一金屬製品業者增100多人.html",
     "period": "2026-12-01",
     "kind": "同篇報導全文備份，非獨立來源"
+  },
+  {
+    "id": "aug24",
+    "title": "金屬機電業者與花蓮災後通報｜財經新聞逐篇全文存檔",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2024-08-16.csv",
+    "period": "2024-08-16",
+    "kind": "轉述勞動部公布數與官員說明"
+  },
+  {
+    "id": "apr25",
+    "title": "實施 1,989 人及個別產業訂單變動｜財經新聞逐篇全文存檔",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-04-01.csv",
+    "period": "2025-04-01",
+    "kind": "轉述勞動部公布數與官員說明"
+  },
+  {
+    "id": "sept24",
+    "title": "製造業占比的分母衝突｜財經新聞逐篇全文存檔",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2024-09-16.csv",
+    "period": "2024-09-16",
+    "kind": "轉述勞動部公布數與官員說明"
   }
 ]

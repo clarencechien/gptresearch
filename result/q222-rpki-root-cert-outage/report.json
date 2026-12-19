@@ -70,6 +70,20 @@
         "s3"
       ],
       "takeaway": "驗證某家台灣 ISP 是否實施來源驗證，需要該業者的政策聲明或有日期的測量。"
+    },
+    {
+      "heading": "台灣可核對一個交換中心的政策，仍缺事故當日的營運紀錄",
+      "paragraphs": [
+        "Poema IX 自述為非營利分布式虛擬網際網路交換中心，提供台灣接入與實驗交流。其公開政策明載，路由伺服器啟用來源驗證，拒收判為 Invalid（無效）的路由。所引段落沒有就此次事故說明 NotFound（查無資料）的處理。",
+        "這份文件的政策適用於該交換中心的路由伺服器，不能替單一會員網路或全台商用 ISP 作答。就全球善後而言，Routinator 的 v0.16.2 在 11 月 23 日發布，發布說明未載明實作事故報告提及的 RFC 10097。另有新版的事實，仍不足以核實特定業者已完成改善。"
+      ],
+      "sources": [
+        "poema",
+        "policy",
+        "release",
+        "cf"
+      ],
+      "takeaway": "公開政策、軟體發版及 11 月 18 日的實際用戶連線，是三種不同證據。"
     }
   ],
   "claims": [
@@ -120,12 +134,16 @@
   "gaps": [
     {
       "question": "哪些台灣業者受影響？改善措施已上線了嗎？",
-      "searched": "查 RIPE Labs 事故分析的 Cloudflare 全文、MANRS 指南、台灣網路教材與 TWNIC 公開程式庫關鍵字。",
-      "answer": "沒有同日台灣用戶測量與逐家事後公告；待查營運商政策、路由觀測範圍及變更日期。",
+      "searched": "查 RIPE Labs 事故分析的 Cloudflare 全文、MANRS 指南、台灣網路教材與 TWNIC 公開程式庫關鍵字。另查台灣交換中心政策、中華電信與來源驗證關鍵字、APNIC 台灣統計及 PeeringDB 業者資料，後兩服務在本環境無法讀取。並核對 NLnet Labs 11 月 23 日發行紀錄。",
+      "answer": "可核對 Poema IX 宣告拒收已判無效的路由；尚缺事故當日逐家 ISP 對查無資料的處置紀錄、端到端可達性測量及本次改善的上線公告。",
       "sources": [
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "cf",
+        "poema",
+        "policy",
+        "release"
       ]
     }
   ],
@@ -164,6 +182,27 @@
       "url": "https://github.com/Cloudflare-Mining/Cloudflare-Datamining/blob/3fb2d0f13e5792f7d400c831f929bcecb8ab60ab/data/blog/bgp-during-rpki-outage.html",
       "period": "2026 年 11 月事故",
       "kind": "同篇觀測報告的公開全文存檔"
+    },
+    {
+      "id": "poema",
+      "title": "Poema IX｜台灣接入與非營利虛擬交換中心說明",
+      "url": "https://github.com/PoemaIX/KSKB-IX/blob/2ee114ef86a3b4f39cc4385f2e7a9e5def369bca/docs/index.md",
+      "period": "公開營運文件，版本 2ee114e",
+      "kind": "營運者原件"
+    },
+    {
+      "id": "policy",
+      "title": "Poema IX｜路由伺服器的來源驗證政策",
+      "url": "https://github.com/PoemaIX/KSKB-IX/blob/2ee114ef86a3b4f39cc4385f2e7a9e5def369bca/docs/RS.md",
+      "period": "公開營運文件，版本 2ee114e",
+      "kind": "營運者公開政策文件"
+    },
+    {
+      "id": "release",
+      "title": "NLnet Labs｜Routinator v0.16.2 官方發行紀錄",
+      "url": "https://github.com/NLnetLabs/routinator/releases/tag/v0.16.2",
+      "period": "2026-11-23",
+      "kind": "維護者具日期發行公告"
     }
   ],
   "figures": [
@@ -333,7 +372,7 @@
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 154,
+  "elapsed_seconds": 156,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -368,7 +407,33 @@
         "s1"
       ],
       "changed": false
+    },
+    {
+      "question": "有台灣接入的營運者是否公開路由驗證政策？",
+      "finding": "Poema IX 的官方專案文件證實其性質與台灣接入範圍。",
+      "checked": [
+        "poema"
+      ],
+      "changed": true
+    },
+    {
+      "question": "公開政策能辨認哪些上游沒有失效放行嗎？",
+      "finding": "當地交換中心明載拒收無效路由，所查說明沒有記錄事故日如何對待查無資料。",
+      "checked": [
+        "policy",
+        "cf"
+      ],
+      "changed": false
+    },
+    {
+      "question": "事故之後的發版能否直接算作完成改善？",
+      "finding": "查 11 月 23 日 v0.16.2 發行說明，未載明完成該 RFC，無法推定任何部署。",
+      "checked": [
+        "release",
+        "cf"
+      ],
+      "changed": false
     }
   ],
-  "timing_note": "第 1 批由查證開始至這次複核的經過時間，包含等候複核。"
+  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
 }

@@ -40,5 +40,19 @@
     "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.MA/2026-12-18_cs.MA.xml",
     "period": "2026-12-18",
     "kind": "arXiv 2612.28759 作者摘要，與預印本同源"
+  },
+  {
+    "id": "zap",
+    "title": "Zapier｜AutomationBench 1.5 評分定義與題組版本",
+    "url": "https://github.com/zapier/AutomationBench/blob/e1d85becb7390225abee492e154712c9a2566098/README.md",
+    "period": "AutomationBench 1.5 公開版",
+    "kind": "評測作者原件"
+  },
+  {
+    "id": "bcp",
+    "title": "Chen 等｜BrowseComp-Plus 作者論文，表 1",
+    "url": "https://github.com/texttron/BrowseComp-Plus/blob/046949032b0328319cc9a02663a759ec601d9402/BrowseCompPlus_paper.pdf",
+    "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+    "kind": "作者庫內論文全文"
   }
 ]

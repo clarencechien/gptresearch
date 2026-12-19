@@ -2,3 +2,7 @@
 {"question": "過去兩期是否保持固定占比？", "finding": "4 月與 11 月的全體占比不同。", "checked": ["s2", "s3"], "changed": true}
 {"question": "變動可否追到訂單？", "finding": "12 月報導追到一家企業，其餘企業缺明細。", "checked": ["s4"], "changed": true}
 {"question": "占新增近九成是否代表占全體近九成？", "finding": "11 月中人數加淨增量推得 1,678 人，約占 12 月初全體 64.05%，而 411/452 是淨增加的 90.93%。未把十二月初當作最新一期。", "checked": ["nov", "dec"], "changed": true}
+{"question": "兩千零六十是否能對上同日金屬機電原表？", "finding": "針對日期與數字交叉檢索未找到同日原表；2024 年 8 月另一期的分子分母可核對。", "checked": ["aug24", "incoming"], "changed": false}
+{"question": "全國變化能否直接歸因金屬機電訂單？", "finding": "兩個歷史快照分別見花蓮災後通報及全體增加而單廠復工的反例。", "checked": ["aug24", "apr25"], "changed": true}
+{"question": "新聞所印百分比和同日人數相符嗎？", "finding": "另一歷史報導所印 84.8% 無法用同日分子分母重算，列作衝突版本。", "checked": ["sept24"], "changed": true}
+{"question": "用人數或家數衡量，哪一種集中度更高？", "finding": "把同日通報分成互斥兩組。金屬機電每家平均減班人數為其餘產業約 2.04 倍，故其人數占比高於家數占比。原題日期的分子仍待官方表。", "checked": ["aug24"], "changed": false}

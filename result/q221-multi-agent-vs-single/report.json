@@ -80,6 +80,18 @@
         "anth",
         "s1"
       ]
+    },
+    {
+      "heading": "同一模型換檢索器，答對率也能差 14 個百分點以上",
+      "paragraphs": [
+        "在 BrowseComp-Plus 作者的表 1，GPT-5 搭配按文字比對的 BM25 檢索器，答對率為 55.90%；改用以語意向量搜尋的 Qwen3-Embed-8B，為 70.12%。自己算的，70.12−55.90＝14.22 個百分點。這項實驗控制模型和提示，沒有比較代理數，不能拿來佐證來稿的 4.1 個百分點。",
+        "Zapier 公開的 AutomationBench 1.5 有六個領域，各五題，共 30 題，較早公開版本有 600 題。它另列 200 題基礎操作，不計入總分。官方榜單使用不同分布的私有題。單題可計達成條件的比例，也可計是否滿足全部條件，兩者分母不同。"
+      ],
+      "sources": [
+        "zap",
+        "bcp"
+      ],
+      "takeaway": "要重算來稿的 8.8 與 4.1，需確認題組版本、評分規則、檢索器和雙方原始分數。"
     }
   ],
   "claims": [
@@ -130,12 +142,15 @@
   "gaps": [
     {
       "question": "兩個例外的模型、分母與原表分數為何？",
-      "searched": "搜尋作者題名、AutomationBench、BrowseComp-Plus，核讀作者摘要並直接嘗試 arXiv HTML/PDF，遭網路拒絕。",
+      "searched": "搜尋作者題名、AutomationBench、BrowseComp-Plus，核讀作者摘要並直接嘗試 arXiv HTML/PDF，遭網路拒絕。本輪用論文編號、題名搜尋公開作者程式庫，另嘗試 arXiv 原始檔與匯出端點，未取得。已讀兩個基準作者文件及 BrowseComp-Plus 表 1。",
       "answer": "等待 v1 全文結果表與附錄；台灣個案也缺同預算單代理對照。",
       "sources": [
         "s1",
         "s2",
-        "s3"
+        "s3",
+        "rss",
+        "bcp",
+        "zap"
       ]
     }
   ],
@@ -181,6 +196,20 @@
       "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.MA/2026-12-18_cs.MA.xml",
       "period": "2026-12-18",
       "kind": "arXiv 2612.28759 作者摘要，與預印本同源"
+    },
+    {
+      "id": "zap",
+      "title": "Zapier｜AutomationBench 1.5 評分定義與題組版本",
+      "url": "https://github.com/zapier/AutomationBench/blob/e1d85becb7390225abee492e154712c9a2566098/README.md",
+      "period": "AutomationBench 1.5 公開版",
+      "kind": "評測作者原件"
+    },
+    {
+      "id": "bcp",
+      "title": "Chen 等｜BrowseComp-Plus 作者論文，表 1",
+      "url": "https://github.com/texttron/BrowseComp-Plus/blob/046949032b0328319cc9a02663a759ec601d9402/BrowseCompPlus_paper.pdf",
+      "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+      "kind": "作者庫內論文全文"
     }
   ],
   "figures": [
@@ -353,6 +382,50 @@
           "source": "anth"
         }
       ]
+    },
+    {
+      "section": 4,
+      "title": "三種模型在同一評測更換檢索器的答對率",
+      "unit": "%",
+      "note": "每對只在同一模型內比較，語意檢索皆用 Qwen3-Embed-8B；沒有比較代理數。",
+      "rows": [
+        {
+          "label": "GPT-4.1／BM25",
+          "value": 14.58,
+          "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+          "source": "bcp"
+        },
+        {
+          "label": "GPT-4.1／語意檢索",
+          "value": 35.42,
+          "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+          "source": "bcp"
+        },
+        {
+          "label": "o3／BM25",
+          "value": 49.28,
+          "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+          "source": "bcp"
+        },
+        {
+          "label": "o3／語意檢索",
+          "value": 63.49,
+          "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+          "source": "bcp"
+        },
+        {
+          "label": "GPT-5／BM25",
+          "value": 55.9,
+          "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+          "source": "bcp"
+        },
+        {
+          "label": "GPT-5／語意檢索",
+          "value": 70.12,
+          "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+          "source": "bcp"
+        }
+      ]
     }
   ],
   "data": [
@@ -379,10 +452,58 @@
       "period": "2026-12-18 預印本 v1 摘要",
       "source": "s1",
       "note": "數字卡口徑見指標名稱。"
+    },
+    {
+      "label": "GPT-4.1／BM25",
+      "value": 14.58,
+      "unit": "%",
+      "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+      "source": "bcp",
+      "note": "同一張表的端到端答對率。"
+    },
+    {
+      "label": "GPT-4.1／語意檢索",
+      "value": 35.42,
+      "unit": "%",
+      "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+      "source": "bcp",
+      "note": "同一張表的端到端答對率。"
+    },
+    {
+      "label": "o3／BM25",
+      "value": 49.28,
+      "unit": "%",
+      "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+      "source": "bcp",
+      "note": "同一張表的端到端答對率。"
+    },
+    {
+      "label": "o3／語意檢索",
+      "value": 63.49,
+      "unit": "%",
+      "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+      "source": "bcp",
+      "note": "同一張表的端到端答對率。"
+    },
+    {
+      "label": "GPT-5／BM25",
+      "value": 55.9,
+      "unit": "%",
+      "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+      "source": "bcp",
+      "note": "同一張表的端到端答對率。"
+    },
+    {
+      "label": "GPT-5／語意檢索",
+      "value": 70.12,
+      "unit": "%",
+      "period": "BrowseComp-Plus 作者論文表 1，版本 0469490",
+      "source": "bcp",
+      "note": "同一張表的端到端答對率。"
     }
   ],
   "as_of": "2026-12-19",
-  "elapsed_seconds": 255,
+  "elapsed_seconds": 261,
   "status": "evidence_limited",
   "rounds": [
     {
@@ -417,7 +538,32 @@
         "rss"
       ],
       "changed": true
+    },
+    {
+      "question": "相同編號的完整原表或作者庫能否找到？",
+      "finding": "查題名與預印本編號的程式庫搜尋無匹配，原始檔與 PDF 匯出端點均拒絕，兩項例外仍待原表。",
+      "checked": [
+        "s1",
+        "rss"
+      ],
+      "changed": false
+    },
+    {
+      "question": "AutomationBench 是否只有一種可比較的分數？",
+      "finding": "作者分公開與私有題，並區分部分給分與全題正確，補入判讀分差所需條件。",
+      "checked": [
+        "zap"
+      ],
+      "changed": true
+    },
+    {
+      "question": "文件檢索的替代解釋能量化嗎？",
+      "finding": "基準作者表 1 的 GPT-5 更換檢索器，答對率相差 14.22 個百分點；獨立於代理數。",
+      "checked": [
+        "bcp"
+      ],
+      "changed": true
     }
   ],
-  "timing_note": "第 1 批由查證開始至這次複核的經過時間，包含等候複核。"
+  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
 }
