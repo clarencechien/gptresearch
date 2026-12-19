@@ -1,0 +1,51 @@
+[
+  {
+    "id": "s1",
+    "title": "Ni、Dietrich 與 Wen，Unity 遊戲第三方依賴實證研究，第一版",
+    "url": "https://arxiv.org/abs/2612.21120",
+    "period": "2026-12-15 公告的預印本摘要",
+    "kind": "作者預印本（摘要由公告存檔核讀）"
+  },
+  {
+    "id": "s2",
+    "title": "arXiv 電腦安全分類公告，含作者原文摘要",
+    "url": "https://github.com/ehijano/rss_fetch/blob/351322846d4c3f3cc157d690e929412a39e1d85c/rss_data/cs.CR/2026-12-15_cs.CR.xml",
+    "period": "2026-12-15 公告的預印本摘要",
+    "kind": "作者摘要的公開存檔，與預印本同源"
+  },
+  {
+    "id": "s3",
+    "title": "資通安全署與國家資通安全研究院辦理軟體物料清單工作坊",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/eaecb5c4c7af433b9931a2f26f8acf9e210545fc/ACS/press/news/press/19580.html",
+    "period": "2026-04-29",
+    "kind": "台灣政府新聞稿"
+  },
+  {
+    "id": "s4",
+    "title": "數位產業署，臺灣資安館展出上市前成分檢測平台",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/eaecb5c4c7af433b9931a2f26f8acf9e210545fc/ADI/news/latest-news/19600.html",
+    "period": "2026 年展會",
+    "kind": "台灣政府新聞稿"
+  },
+  {
+    "id": "in",
+    "title": "Q218 來稿與待核主張",
+    "period": "2026-12-19",
+    "kind": "原始提問，未作為獨立證據",
+    "url": "https://github.com/clarencechien/gptresearch/blob/5a5273f6c706b2f22530f0ba5f903b3db16bda57/inbox/q218-games-ship-fixed-vulns.md"
+  },
+  {
+    "id": "unitydoc",
+    "url": "https://github.com/j2blasco/unity-6000-docs/blob/df739d6e5b16281bb7d1e8e7f8ce69fffdd058b9/docs/https___docs_unity3d_com_6000_0_Documentation_Manual_upm_manifestPrj_html.md",
+    "title": "Unity 手冊｜Project manifest，直接依賴與間接升級策略",
+    "period": "Unity 6.0",
+    "kind": "官方手冊公開轉存"
+  },
+  {
+    "id": "unitylock",
+    "url": "https://github.com/j2blasco/unity-6000-docs/blob/df739d6e5b16281bb7d1e8e7f8ce69fffdd058b9/docs/https___docs_unity3d_com_6000_0_Documentation_Manual_upm_conflicts_auto_html.md",
+    "title": "Unity 手冊｜Lock files，套件組合與重現性",
+    "period": "Unity 6.0",
+    "kind": "官方手冊公開轉存"
+  }
+]

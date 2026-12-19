@@ -1,0 +1,11 @@
+{
+  "input": "q218-games-ship-fixed-vulns.md",
+  "input_sha256": "2f8a6bf402de34d4492d0f2e165befbdaf5d2e7e89d8d90eaecada706babf6e2",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-19T06:37:49+00:00",
+  "active_seconds": 205,
+  "batch": 1,
+  "next_review_at": "2026-12-26T06:37:49+00:00"
+}
