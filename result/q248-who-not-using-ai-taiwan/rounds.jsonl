@@ -1,0 +1,4 @@
+{"question": "哪些台灣組別的採用或付費數有可讀的具名來源？", "finding": "發布會報導可核全體與部分年齡、學歷組；依同組率重算差距與條件付費率。", "checked": ["tw", "orig", "twcopy"], "changed": true}
+{"question": "新手受益的研究用哪個版本？", "finding": "作者期刊定稿為 5,172 人、15%；2023 工作論文為 5,179 人、14%。", "checked": ["early", "paper"], "changed": true}
+{"question": "焦慮的題目能否跨國比較？", "finding": "台灣發布會將落後、近用、效益與依賴分開，Pew 原表未取得，無法作同口徑比較。", "checked": ["tw", "q", "pew", "twcopy"], "changed": false}
+{"question": "同一時期的微軟國際指標是否也顯示台灣過半？", "finding": "2026 年前兩季分別為 31.8% 與 33.8%。原報告分母為 15 至 64 歲，依彙總匿名紀錄校正，不能用兩個指標的差距指認誰高估。", "checked": ["ms1", "ms2", "msdata", "tw", "twcopy"], "changed": true}

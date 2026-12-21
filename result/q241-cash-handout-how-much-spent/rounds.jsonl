@@ -1,0 +1,5 @@
+{"question": "Q1 前次到帳可核對到哪一步？", "finding": "數發部原件核實線上903萬819人、占38.7%，但沒有領款後的用途。", "checked": ["mod"], "changed": true}
+{"question": "Q2 下一輪2,357億元的日期與性質？", "finding": "讀12月18日立院表決報導，將次輪預算與前次實際發放分列。", "checked": ["vote", "votecopy"], "changed": true}
+{"question": "Q3 季度資料有獨立替代解釋嗎？", "finding": "4月30日概估記者會同列股票財富與觀光。來稿5月PDF未能連線，版本分列。", "checked": ["q", "in", "qcopy"], "changed": true}
+{"question": "Q4 日本三種資料量到相同的消費嗎？", "finding": "研究共同作者列出三種資料，並載明銀行模型觀察總提款與ATM提款，修正「提款即消費」；一成的原始係數仍待重核。", "checked": ["toy", "reg", "lit", "j"], "changed": true}
+{"question": "其他國家同一筆給付的消費比例為何能差數倍？", "finding": "美國 2008 年利用發款時間估計，非耐久財約占 12% 至 30%，納入耐久財後整體約 50% 至 90%。另一次問卷的人數占比和自報金額也不相同。", "checked": ["us08", "us20"], "changed": true}

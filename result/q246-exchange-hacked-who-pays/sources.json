@@ -1,0 +1,79 @@
+[
+  {
+    "id": "law",
+    "title": "全國法規資料庫《虛擬資產服務法》全文 56 條，資料存檔",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0400163.json",
+    "period": "2026 年 7 月 22 日制定公布",
+    "kind": "法律原文公開資料副本"
+  },
+  {
+    "id": "f",
+    "title": "金管會法規資料，含總統公布令編號及登載日期",
+    "url": "https://github.com/kimchaewonforever/law_bus/blob/f2a4749a63dfd3d921e7b454fc10768878c7f82f/fsc_laws.json",
+    "period": "2026 年 8 月 13 日刊載公布令",
+    "kind": "金管會法規公告資料存檔"
+  },
+  {
+    "id": "v",
+    "title": "中央社高華謙，金管會說明八項子法方向與營業保證金",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/_archive/2026-11-03-CNA-金管會-vasp業者實收資本額門檻最低5千萬-全業務5億.html",
+    "period": "2026 年 11 月 3 日",
+    "kind": "具名記者會報導存檔，規劃中"
+  },
+  {
+    "id": "d",
+    "title": "工商時報報導存檔，金管會談金融消費爭議適用時程",
+    "url": "https://github.com/akitata928/ctee-paper-daily-pages/blob/87762ee5b8545556781e44494158d8d57340f4c9/ctee-paper-daily/data/2026-12-04.json",
+    "period": "2026 年 12 月 4 日",
+    "kind": "報紙文摘存檔"
+  },
+  {
+    "id": "c",
+    "title": "美國紐約南區破產法院 Celsius Earn 帳戶財產歸屬裁定",
+    "url": "https://github.com/cryptocurrencyregulation/cryptocurrency-regulation-book/blob/e442aeac248a5f1e5609df3e1c76b9b1fd17e7d0/ch_Celsius.asciidoc",
+    "period": "2023 年 1 月 4 日",
+    "kind": "法院裁定原文，法規教材所收錄"
+  },
+  {
+    "id": "annual",
+    "title": "PlainBTC 摘引 Chainalysis 失竊資產報告及 The Record 報導",
+    "url": "https://github.com/PopovVA/plainbtc/blob/0696e9511617c3e865922eb4de234fae6bb6f211/i18n/content/chainalysis-crypto-thefts-hit-record-10-billion-in-2026-dec-2026/en.txt",
+    "period": "2026 年 12 月 18 日，統計至 12 月初",
+    "kind": "研究機構數字的轉述存檔"
+  },
+  {
+    "id": "comp",
+    "title": "Brad Studio 彙整 CNBC、TechCrunch 等幣安備付進度報導及原文連結",
+    "url": "https://github.com/ahgnodmik/bradstudio-blog/blob/4802d3138b972ab2a22f6b9a953343fbb59bfa30/content-ops/english/2026-11-02/binance-6-3-billion-hack-withdrawals-frozen-funds-user-checklist.html",
+    "period": "2026 年 10 月 31 日至 11 月 1 日",
+    "kind": "跨媒體轉述存檔"
+  },
+  {
+    "id": "nov",
+    "title": "幣安事件持續報導存檔，引述公司後續提撥資金聲明",
+    "url": "https://github.com/arvinkil2/news/blob/19d8375ae6163633cd5c585dfa48cd33623f6189/content/stories/2026-10-29-binance-suspected-hack-hot-wallets.md",
+    "period": "更新至 2026 年 11 月 3 日",
+    "kind": "媒體轉述，未查核客戶逐筆提領"
+  },
+  {
+    "id": "b",
+    "title": "Fortune 報導引述幣託聲明的新聞資料存檔",
+    "url": "https://github.com/john-macklem/objective-news-data/blob/4ce6a34b0e3a28ab4c06c214778f56c13d59818e/cache/news_2025-06-03.json",
+    "period": "2025 年 6 月 3 日",
+    "kind": "新聞標題及公司原話節錄"
+  },
+  {
+    "id": "j",
+    "title": "Chainalysis《2025 加密犯罪報告》DMM Bitcoin 個案",
+    "url": "https://github.com/jacobdjwilson/awesome-annual-security-reports/blob/435a68519f4f1fbf185639aa2073260b54f80fd8/Markdown Conversions/2025/Chainalysis-Crypto-Crime-Report-2025.md",
+    "period": "2024 年事故，2025 年報告",
+    "kind": "分析公司報告文字備份"
+  },
+  {
+    "id": "i",
+    "title": "Q246 原始來稿與案件查證線索",
+    "url": "https://github.com/clarencechien/gptresearch/blob/2c1f2ce8158ba98291e4f1cb27890e6ef45e7638/inbox/q246-exchange-hacked-who-pays.md",
+    "period": "2026 年 12 月",
+    "kind": "未核來稿，僅記錄主張"
+  }
+]

@@ -1,0 +1,5 @@
+{"question": "實驗直接測了什麼？", "finding": "取得作者論文與逐人資料；特定指令任務受影響，辨字持平。", "checked": ["p", "a"], "changed": true}
+{"question": "台灣 2025 的第三名與分數是否相容？", "finding": "國家教育統計中心表 R1 與 OECD 跨期表轉錄一致，且 2012 均分更高。", "checked": ["n", "t", "o"], "changed": true}
+{"question": "大型統合結果是否直接支持兒童的時數門檻？", "finding": "查到研究筆記所引摘要數據，無法驗證注意力子集，不足以推出時數門檻。", "checked": ["m", "p"], "changed": false}
+{"question": "晨讀規模是否可彌補兒少因果缺口？", "finding": "無法取得去重名冊；即使取得，也需單獨的比較研究才能估計成效。", "checked": ["i", "p"], "changed": false}
+{"question": "平均下降有可能只來自少數極端值嗎？", "finding": "配對作者資料後，TikTok 組前瞻記憶有 12 人下降、1 人不變、2 人進步，中位變化為負 34.52 個百分點。辨字的中位變化為零。", "checked": ["a", "p"], "changed": false}

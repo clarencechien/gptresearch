@@ -1,0 +1,5 @@
+{"question": "母法如何安排所有權、求償及生效？", "finding": "原文可分辨第 11、15、16、18、19、26、27、36 至 38、55 與 56 條，主管機關資料另證公布令。", "checked": ["law", "f"], "changed": true}
+{"question": "後續記者會是否已令規則生效？", "finding": "11 月報導是子法方向，12 月初仍待專法時程；無法核實施行令日曆日。", "checked": ["v", "d", "law"], "changed": false}
+{"question": "幣安是否一直只有九成，幣託的估值是否等於已賠？", "finding": "發現九成五及後續足額資金說法；幣託可核公司聲稱儲備充足，尚缺最終對帳。", "checked": ["comp", "nov", "b", "v"], "changed": true}
+{"question": "國外帳戶有無與單純保管不同的法律效果？", "finding": "取得 Celsius 裁定原文，確認 Earn 與其他帳戶適用範圍；DMM 有移轉安排。", "checked": ["c", "j"], "changed": false}
+{"question": "全球失竊比例能否推個人風險？", "finding": "查報告轉述，終點為 12 月初，歸因與保管類型分母仍不完整。", "checked": ["annual", "i"], "changed": false}

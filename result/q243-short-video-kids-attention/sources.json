@@ -1,0 +1,51 @@
+[
+  {
+    "id": "p",
+    "title": "Chiossi 等，短影音與前瞻記憶，CHI 2023 論文全文",
+    "url": "https://github.com/mimuc/media-prospective-memory/blob/fa46679fdca74842f752f7dbfea341be3bceaa55/chiossi2023short.pdf",
+    "period": "2023 年",
+    "kind": "作者公開論文原件"
+  },
+  {
+    "id": "a",
+    "title": "Chiossi 團隊，每人每項任務正確率檔案",
+    "url": "https://github.com/mimuc/media-prospective-memory/blob/fa46679fdca74842f752f7dbfea341be3bceaa55/data/acc.csv",
+    "period": "2023 年實驗",
+    "kind": "研究團隊原始資料"
+  },
+  {
+    "id": "n",
+    "title": "美國國家教育統計中心 PISA 2025 閱讀表 R1",
+    "url": "https://github.com/Sabrina-Moore/Global-Literacy-Dashboard/blob/63a33c8bdb1c335a877b10622bdac985af235b5b/OldData/uncleanCSV/pisa2025_reading_rates.csv",
+    "period": "2025 年施測，2026 年發布",
+    "kind": "官方統計表第三方存檔"
+  },
+  {
+    "id": "t",
+    "title": "OECD PISA 表 I.B1.2a.37 等逐格轉錄，內含原表儲存格位置",
+    "url": "https://github.com/uygarcatal6/pisa-turkiye-replication/blob/102f70031e64dd52da415cded7fdaac0faceda9b/data/derived/pisa_scores_long.csv",
+    "period": "2006–2025 年",
+    "kind": "第三方轉錄官方統計"
+  },
+  {
+    "id": "o",
+    "title": "OECD《PISA 2025》第一卷第 2 章文字存檔",
+    "url": "https://github.com/socialdataibero/PISA_Claude/blob/51e4f4a4c5139fe6ee182de6c95286db568f18f2/docs/contexto/01-oecd-vol1-cap2-desempeno-2025.txt",
+    "period": "2026 年 9 月 8 日",
+    "kind": "官方報告文字第三方備份"
+  },
+  {
+    "id": "m",
+    "title": "具名論文與數據的研究筆記，轉述 Nguyen 等統合研究",
+    "url": "https://github.com/huzaifashuja/vera/blob/3246c3085d818dae22ac413ab6e2ce590010d4de/docs/RESEARCH.md",
+    "period": "2025 年研究",
+    "kind": "第三方產品研究筆記，非論文原表"
+  },
+  {
+    "id": "i",
+    "title": "Q243 原始來稿與所引活動、調查線索",
+    "url": "https://github.com/clarencechien/gptresearch/blob/2c1f2ce8158ba98291e4f1cb27890e6ef45e7638/inbox/q243-short-video-kids-attention.md",
+    "period": "2026 年 12 月",
+    "kind": "未核來稿，僅記錄主張"
+  }
+]

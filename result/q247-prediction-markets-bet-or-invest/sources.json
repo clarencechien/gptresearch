@@ -1,0 +1,93 @@
+[
+  {
+    "id": "law",
+    "title": "公職人員選舉罷免法第103條之1，法務部法規資料 XML 留存版",
+    "url": "https://github.com/kong0107/mojLawSplitXML/blob/905ba6321d6fa3e8e85b24d053093c9ade4c3311/FalVMingLing/D0020010.xml",
+    "period": "2026-07-01 全法異動版",
+    "kind": "法條原文鏡像"
+  },
+  {
+    "id": "us",
+    "title": "美國商品期貨交易委員會，賭場型產品與交換契約定義，聯邦公報文件2026-21376",
+    "url": "https://github.com/lexifina/united-states-federal-register-law/blob/849aa664b19815e3d7c23363cd3b3f8e39c3a93b/federal-register/2026/2026-21376.md",
+    "period": "2026-10-19 生效",
+    "kind": "主管機關暫行最終規則原文鏡像"
+  },
+  {
+    "id": "tw",
+    "title": "中央社楊思瑞，男涉下注選舉賭盤，支付公庫10萬元南檢緩起訴",
+    "url": "https://www.cna.com.tw/news/asoc/202610020273.aspx",
+    "period": "2026-10-02",
+    "kind": "具名轉述南檢新聞稿，經全文存檔核讀"
+  },
+  {
+    "id": "market",
+    "title": "Wolfers 與 Zitzewitz，預測市場，NBER 10504",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/10504.json",
+    "period": "2004-05",
+    "kind": "作者摘要存檔，研究綜述"
+  },
+  {
+    "id": "b",
+    "title": "Baker 等，線上運動投注與弱勢家戶財務，NBER 33108",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/33108.json",
+    "period": "2024-12 修訂",
+    "kind": "作者摘要存檔，家庭交易資料研究"
+  },
+  {
+    "id": "q",
+    "title": "研究來稿 Q247",
+    "url": "https://github.com/clarencechien/gptresearch/blob/2c1f2ce8158ba98291e4f1cb27890e6ef45e7638/inbox/q247-prediction-markets-bet-or-invest.md",
+    "period": "2026-12-20",
+    "kind": "來稿，未核主張"
+  },
+  {
+    "id": "modeldata",
+    "title": "Kiernan Nicholls｜美國期中選舉逐日預測、勝選結果與評分",
+    "url": "https://github.com/k5cents/models-markets/blob/47fd763f01de196586ca6e8f2ecb221e873b62ed/data/new/compare.csv",
+    "period": "2018 年美國國會選舉，2020 年整理",
+    "kind": "研究者公開逐場資料"
+  },
+  {
+    "id": "modeldesc",
+    "title": "Kiernan Nicholls｜Models and Markets 資料來源與模型定義",
+    "url": "https://github.com/k5cents/models-markets/blob/47fd763f01de196586ca6e8f2ecb221e873b62ed/README.md",
+    "period": "2018 年選舉",
+    "kind": "研究者方法文件"
+  },
+  {
+    "id": "modelcalc",
+    "title": "Kiernan Nicholls｜預測值合併與命中計算程式",
+    "url": "https://github.com/k5cents/models-markets/blob/47fd763f01de196586ca6e8f2ecb221e873b62ed/code/03-compare-methods.R",
+    "period": "2020 年",
+    "kind": "公開分析程式"
+  },
+  {
+    "id": "twpen",
+    "title": "《中華民國刑法》第 266 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/C0000001.json",
+    "period": "2026-11-20 版本",
+    "kind": "法務部法規資料存檔"
+  },
+  {
+    "id": "twlot",
+    "title": "《運動彩券發行條例》第 3 至 5 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/H0120050.json",
+    "period": "2025-07-02 版本",
+    "kind": "法務部法規資料存檔"
+  },
+  {
+    "id": "twft",
+    "title": "《期貨交易法》第 3、5 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0400100.json",
+    "period": "2023-06-28 版本",
+    "kind": "法務部法規資料存檔"
+  },
+  {
+    "id": "twcopy",
+    "title": "中央社楊思瑞，男涉下注選舉賭盤，支付公庫10萬元南檢緩起訴｜查閱存檔",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/_archive/2026-10-02-CNA-男涉下注選舉賭盤-支付公庫10萬元南檢緩起訴.html",
+    "period": "2026-10-02",
+    "kind": "與原件同源的全文存檔，非獨立佐證"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "input": "q241-cash-handout-how-much-spent.md",
+  "input_sha256": "67b657aeca4b4e2c9b04537b9a854ac464facd7b315f356ebfd068b183fb0bdd",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-21T01:26:06+00:00",
+  "active_seconds": 606,
+  "batch": 1,
+  "next_review_at": "2026-12-28T01:26:06+00:00"
+}

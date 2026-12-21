@@ -1,0 +1,86 @@
+[
+  {
+    "id": "in",
+    "title": "Q242 研究題庫來稿",
+    "url": "https://github.com/clarencechien/gptresearch/blob/2c1f2ce8158ba98291e4f1cb27890e6ef45e7638/inbox/q242-nvidia-rent-not-sell-entity-list.md",
+    "period": "2026-12",
+    "kind": "來稿，待核主張"
+  },
+  {
+    "id": "cna",
+    "title": "中央社鍾榮峰，輝達只租不賣防堵轉運，台廠與雲端業者影響",
+    "url": "https://www.cna.com.tw/news/afe/202612190015.aspx",
+    "period": "2026-12-19",
+    "kind": "採訪轉述，已讀全文存檔；分析師預測與現場業者說法分列"
+  },
+  {
+    "id": "annual",
+    "title": "輝達 FY2026 Form 10-K，公司會計政策、毛利與資本支出",
+    "url": "https://github.com/AyushmanGupta21/long-context-retrieval-fidelity/blob/c1458fb5d772d28800a3aa3eec72288127e0e7f6/data/documents/nvidia_2026_10k.txt",
+    "period": "截至2026-01-25",
+    "kind": "公司年報文字存檔，一手"
+  },
+  {
+    "id": "q",
+    "title": "輝達 FY2027 第三季財報，SEC附件99.1",
+    "url": "https://github.com/investzhadrayev-creator/consilium-code/blob/6fb574ba4e33d515f40827173b9463f6586d5ad9/Reports/releases/NVDA/2026-11-17_0001045810-26-000088_ex99-1.txt",
+    "period": "截至2026-10-25，11-17發布",
+    "kind": "公司財報新聞稿存檔，一手"
+  },
+  {
+    "id": "dell",
+    "title": "Dell Technologies 季報附註4，客戶融資及設備出租",
+    "url": "https://github.com/fabianslo108/manager_sentiment/blob/f2a7063a6ed8362b52af94dcc4427beda4f0e774/batch_work/batch_000/input/2024/12/10-Q/20241210_10-Q_edgar_data_1571996_0001571996-24-000143.txt",
+    "period": "截至2024-11-01",
+    "kind": "同業公司季報存檔，一手；用以比較租賃分類"
+  },
+  {
+    "id": "law",
+    "title": "全國法規資料庫，《貿易法》第13條",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0090004",
+    "period": "2019-12-25異動版本",
+    "kind": "法律原文，查讀全國法規資料庫條文存檔"
+  },
+  {
+    "id": "list",
+    "title": "Whitespace，台灣被列名實體及美國措施報導彙整",
+    "url": "https://github.com/whitespace-dc/whitespace/blob/ea77e6c991d34fbb9e953c1b39426e6b6cd73f7f/src/content/news/regulatory/2026-12-20-us-bis-adds-12-taiwanese-entities-to-entity-list-over-ai-server-diversion.md",
+    "period": "2026-12-18事件",
+    "kind": "二手整理，僅作數量與後續查詢線索"
+  },
+  {
+    "id": "fr",
+    "title": "Federal Register，2026-26009 公開檢視頁",
+    "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+    "period": "預定2026-12-22刊登",
+    "kind": "官方原件索引，連線受阻，條文與過渡期限未核"
+  },
+  {
+    "id": "acct",
+    "title": "智邦回應與中央社報導索引，12月19日新聞存檔",
+    "url": "https://github.com/RoyZeng0317/websites/blob/6d81399c01d1b5ba02228f38860cc1b11f15c87c/Stocks/backend/data/news/2026-12-19.json",
+    "period": "2026-12-19",
+    "kind": "新聞轉述與公司公告索引，未取得監管機關更正文"
+  },
+  {
+    "id": "bisnov",
+    "title": "美國商務部工業與安全局｜遠端存取先進半導體暫行最終規則，文件 2026-23529，文書負擔估計",
+    "url": "https://github.com/lexifina/united-states-federal-register-law/blob/849aa664b19815e3d7c23363cd3b3f8e39c3a93b/federal-register/2026/2026-23529.md",
+    "period": "2026-11-19 生效",
+    "kind": "聯邦公報全文存檔，RIN 0694-AK50"
+  },
+  {
+    "id": "cnacopy",
+    "title": "中央社鍾榮峰，輝達只租不賣防堵轉運，台廠與雲端業者影響｜查閱存檔",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-19-CNA-輝達只租不賣防堵轉運-台廠與ai雲端業者影響一次看.html",
+    "period": "2026-12-19",
+    "kind": "與原件同源的全文存檔，非獨立佐證"
+  },
+  {
+    "id": "lawcopy",
+    "title": "全國法規資料庫，《貿易法》第13條｜查閱存檔",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0090004.json",
+    "period": "2019-12-25異動版本",
+    "kind": "與原件同源的全文存檔，非獨立佐證"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "in",
+    "title": "Q241 研究題庫來稿",
+    "url": "https://github.com/clarencechien/gptresearch/blob/2c1f2ce8158ba98291e4f1cb27890e6ef45e7638/inbox/q241-cash-handout-how-much-spent.md",
+    "period": "2026-12",
+    "kind": "來稿，待核主張"
+  },
+  {
+    "id": "mod",
+    "title": "數位發展部，普發現金一萬元線上登記領取成果",
+    "url": "https://github.com/moda-gov-tw/moda-official-website-frontend/blob/b2232c1392564dc21541b40cc2ba4ebd9328cc66/press/press-releases/19598.html",
+    "period": "2026-05-05，05-29 更新",
+    "kind": "官方發布檔案，一手"
+  },
+  {
+    "id": "vote",
+    "title": "中央社，立院通過總預算普發一萬先予動支案",
+    "url": "https://www.cna.com.tw/news/aipl/202612180247.aspx",
+    "period": "2026-12-18",
+    "kind": "記者採訪，已讀全文存檔"
+  },
+  {
+    "id": "q",
+    "title": "中央社潘姿羽，主計總處首季經濟成長概估記者會",
+    "url": "https://www.cna.com.tw/news/afe/202604300317.aspx",
+    "period": "2026-04-30",
+    "kind": "記者採訪，已讀全文存檔"
+  },
+  {
+    "id": "toy",
+    "title": "外山雄太，日本特別定額給付的三種調查",
+    "url": "https://github.com/yutatoyama/AppliedEconometrics2021/blob/f43b9b9adda80ed9eef141d5a1851625d859c8d5/01_Introduction/Introduction.Rmd",
+    "period": "2021 年課程／2020 年給付",
+    "kind": "銀行研究共同作者教材，一手"
+  },
+  {
+    "id": "reg",
+    "title": "外山雄太，銀行研究的事件時間估計式",
+    "url": "https://github.com/yutatoyama/AppliedEconometrics2021/blob/f43b9b9adda80ed9eef141d5a1851625d859c8d5/05_Panel_DID/Panel3_DID.rmd",
+    "period": "2021 年課程／2019–2020 資料",
+    "kind": "作者教材，一手"
+  },
+  {
+    "id": "lit",
+    "title": "日本給付研究書目，含 RIETI 原論文索引",
+    "url": "https://github.com/tetokawata/UnderGradEconML/blob/877e9097a6ab94641eeacb822d88728e6bbe7950/Data/LiteratureList.tsv",
+    "period": "2021 年發表",
+    "kind": "書目，可核原件名稱與連結"
+  },
+  {
+    "id": "j",
+    "title": "服部、古村、宇南山，日本特別定額給付與家戶消費",
+    "url": "https://www.rieti.go.jp/jp/publications/summary/21060001.html",
+    "period": "2021-06，DP 21-E-043",
+    "kind": "論文原件索引，本次原站連線受阻，數值待複核"
+  },
+  {
+    "id": "us08",
+    "title": "Parker、Souleles、Johnson、McClelland｜2008 年美國振興給付與消費",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/16684.json",
+    "period": "2008 年發放，2011 年 NBER 工作論文 16684",
+    "kind": "研究作者摘要存檔，使用隨機發放時點"
+  },
+  {
+    "id": "us20",
+    "title": "Coibion、Gorodnichenko、Weber｜美國消費者如何使用振興支票",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/27693.json",
+    "period": "2020 年 8 月，NBER 工作論文 27693",
+    "kind": "研究作者摘要存檔，消費者問卷"
+  },
+  {
+    "id": "qcopy",
+    "title": "中央社潘姿羽，主計總處首季經濟成長概估記者會｜查閱存檔",
+    "url": "https://github.com/agora0/2604/blob/79c036a4ff477d5db3acec2f59385a676ea3c826/_posts/2026-04-30-CNA-ai帶動出口投資齊揚-首季gdp成長13.69-近39年新高.html",
+    "period": "2026-04-30",
+    "kind": "與原件同源的全文存檔，非獨立佐證"
+  },
+  {
+    "id": "votecopy",
+    "title": "中央社，立院通過總預算普發一萬先予動支案｜查閱存檔",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-18-CNA-立院通過總預算普發1萬先予動支案-白投反對綠全數棄權.html",
+    "period": "2026-12-18",
+    "kind": "與原件同源的全文存檔，非獨立佐證"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "tw",
+    "title": "中央社趙敏雅，報告：52%台灣民眾使用生成式AI，學歷落差擴大",
+    "url": "https://www.cna.com.tw/news/afe/202612150340.aspx",
+    "period": "2026-12-15",
+    "kind": "記者採訪 TWNIC 發表會；經全文存檔核讀"
+  },
+  {
+    "id": "paper",
+    "title": "Brynjolfsson、Li 與 Raymond，工作中的生成式 AI，作者 Danielle Li 刊載期刊定稿摘要",
+    "url": "https://github.com/danielle-li/danielle-li.github.io/blob/fdee9fd2d6a4ca6b992d2ea3a3ffe06f1235efab/docs/_papers/generative-ai-at-work.md",
+    "period": "2025-05，經濟學季刊",
+    "kind": "研究作者原文"
+  },
+  {
+    "id": "early",
+    "title": "同一研究的 NBER 工作論文 31161，作者摘要存檔",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/31161.json",
+    "period": "2023-11 修訂",
+    "kind": "先前版本，不能與定稿當兩個樣本"
+  },
+  {
+    "id": "q",
+    "title": "研究來稿 Q248，頁碼與待核數值",
+    "url": "https://github.com/clarencechien/gptresearch/blob/2c1f2ce8158ba98291e4f1cb27890e6ef45e7638/inbox/q248-who-not-using-ai-taiwan.md",
+    "period": "2026-12-20",
+    "kind": "來稿，未核主張"
+  },
+  {
+    "id": "orig",
+    "title": "台灣網路資訊中心，2026 台灣網路報告（原表待補核）",
+    "url": "https://report.twnic.tw/2026/assets/download/TWNIC_TaiwanInternetReport_2026_CH_all.pdf",
+    "period": "2026 年度",
+    "kind": "原始報告定位；本次無法讀取，非獨立數據依據"
+  },
+  {
+    "id": "pew",
+    "title": "Pew Research Center，美國民眾對 AI 的看法（題本待核）",
+    "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+    "period": "2026-12-09",
+    "kind": "研究原頁定位；本次未取得問卷及表格"
+  },
+  {
+    "id": "msdata",
+    "title": "微軟 AI Economy Institute｜全球 AI 普及率季度更新逐地區資料表",
+    "url": "https://github.com/microsoft/ai-diffusion-report/blob/507c31611c2af77abf44de43036f3ea1d599c248/data/AI_Diffusion_Q22026_Update.csv",
+    "period": "2025 上半年至 2026 第二季",
+    "kind": "發布機構原始 CSV"
+  },
+  {
+    "id": "ms2",
+    "title": "微軟 AI Economy Institute｜2026 年第二季 AI 普及報告，方法說明及經濟體附表",
+    "url": "https://github.com/microsoft/ai-diffusion-report/blob/507c31611c2af77abf44de43036f3ea1d599c248/reports/Microsoft-AI-Diffusion-Report-2026-Q2.pdf",
+    "period": "2026 年第二季",
+    "kind": "發布機構原始 PDF"
+  },
+  {
+    "id": "ms1",
+    "title": "微軟 AI Economy Institute｜2026 年第一季 AI 普及報告",
+    "url": "https://github.com/microsoft/ai-diffusion-report/blob/507c31611c2af77abf44de43036f3ea1d599c248/reports/Microsoft-AI-Diffusion-Report-2026-Q1.pdf",
+    "period": "2026 年第一季",
+    "kind": "發布機構原始 PDF"
+  },
+  {
+    "id": "twcopy",
+    "title": "中央社趙敏雅，報告：52%台灣民眾使用生成式AI，學歷落差擴大｜查閱存檔",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-15-CNA-報告-52-台灣民眾使用生成式ai-學歷落差擴大.html",
+    "period": "2026-12-15",
+    "kind": "與原件同源的全文存檔，非獨立佐證"
+  }
+]

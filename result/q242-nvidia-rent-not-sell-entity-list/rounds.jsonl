@@ -1,0 +1,5 @@
+{"question": "Q1 所謂只租不賣涵蓋全部市場嗎？", "finding": "讀完整中央社採訪並與11月公司財報對照，分開已出貨產品和區域雲端客群方案。", "checked": ["cna", "q", "cnacopy"], "changed": true}
+{"question": "Q2 美國名單與台灣出口人何者可自原件核對？", "finding": "核到台灣貿易法第13條；美國正式規則原站無法取得，數量限二手整理，更正限公司表態。", "checked": ["law", "list", "acct", "fr", "lawcopy"], "changed": true}
+{"question": "Q3 保有所有權能否直接推論折舊？", "finding": "戴爾出租人附註提供銷售型與營業租賃的實例；拒以硬體法律所有權推認輝達會計處理。", "checked": ["dell", "annual"], "changed": true}
+{"question": "Q4 毛利率變動是否已有其他一手解釋？", "finding": "年報列產品組合與H20提列，且11月財報早於12月方案，完整切開展望與實績。", "checked": ["annual", "q"], "changed": true}
+{"question": "可量化的合規成本有多少？", "finding": "11 月的遠端算力規則列明兩項文書工時及成本。合計年增 490 小時，未含個別台廠的全面合規成本或客戶分攤。", "checked": ["bisnov"], "changed": true}
