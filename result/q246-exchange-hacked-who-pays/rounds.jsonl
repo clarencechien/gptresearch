@@ -3,3 +3,5 @@
 {"question": "幣安是否一直只有九成，幣託的估值是否等於已賠？", "finding": "發現九成五及後續足額資金說法；幣託可核公司聲稱儲備充足，尚缺最終對帳。", "checked": ["comp", "nov", "b", "v"], "changed": true}
 {"question": "國外帳戶有無與單純保管不同的法律效果？", "finding": "取得 Celsius 裁定原文，確認 Earn 與其他帳戶適用範圍；DMM 有移轉安排。", "checked": ["c", "j"], "changed": false}
 {"question": "全球失竊比例能否推個人風險？", "finding": "查報告轉述，終點為 12 月初，歸因與保管類型分母仍不完整。", "checked": ["annual", "i"], "changed": false}
+{"question": "業者未處理，台灣客戶何時能申請金融評議？", "finding": "核對金保法第 13 條，補入業者 30 日及消費者 60 日期限，各自起算點不同，須先確認適用。", "checked": ["fcp", "d"], "changed": true}
+{"question": "公布程序能證明所有平台與舊案已納入嗎？", "finding": "第 3 條另有主管機關公告路徑；搜尋金保法、穩定幣及虛擬資產服務商的公告，另查行政院施行令字號，未取得指定生效日期的命令。", "checked": ["fcp", "d", "law"], "changed": false}

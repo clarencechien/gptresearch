@@ -2,3 +2,6 @@
 {"question": "新手受益的研究用哪個版本？", "finding": "作者期刊定稿為 5,172 人、15%；2023 工作論文為 5,179 人、14%。", "checked": ["early", "paper"], "changed": true}
 {"question": "焦慮的題目能否跨國比較？", "finding": "台灣發布會將落後、近用、效益與依賴分開，Pew 原表未取得，無法作同口徑比較。", "checked": ["tw", "q", "pew", "twcopy"], "changed": false}
 {"question": "同一時期的微軟國際指標是否也顯示台灣過半？", "finding": "2026 年前兩季分別為 31.8% 與 33.8%。原報告分母為 15 至 64 歲，依彙總匿名紀錄校正，不能用兩個指標的差距指認誰高估。", "checked": ["ms1", "ms2", "msdata", "tw", "twcopy"], "changed": true}
+{"question": "不同於客服現場的研究也見到表現差距縮小嗎？", "finding": "查得 453 名專業人士的預註冊隨機寫作實驗，平均耗時少 40%、品質高 18%；樣本教育程度限制外推。", "checked": ["writing", "paper"], "changed": true}
+{"question": "其他國家的普及率能用來檢驗台灣高齡差距嗎？", "finding": "美國全國代表性調查限定 18–64 歲並區分工作使用頻率，不能補出台灣高齡組或全體民眾的同口徑差距。", "checked": ["bick", "tw"], "changed": false}
+{"question": "常用工具的人領得較多，能否推回個人加薪幅度？", "finding": "Bick 等人圖 6c 的每日使用組時薪約高 30%，上週部分工作日使用組約高 15%。觀察性調查無法排除職務和採用先後的差異。", "checked": ["bick", "writing"], "changed": false}

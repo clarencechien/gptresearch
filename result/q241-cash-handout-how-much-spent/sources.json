@@ -82,5 +82,40 @@
     "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-18-CNA-立院通過總預算普發1萬先予動支案-白投反對綠全數棄權.html",
     "period": "2026-12-18",
     "kind": "與原件同源的全文存檔，非獨立佐證"
+  },
+  {
+    "id": "treas",
+    "title": "中央社呂晏慈引述財政部國庫署4月27日新聞稿",
+    "url": "https://www.cna.com.tw/news/afe/202604270102.aspx",
+    "period": "截至2026-04-26",
+    "kind": "署名採訪轉述，全文存檔"
+  },
+  {
+    "id": "edu",
+    "title": "經濟學教材，2008年刺激付款與耐久財支出練習",
+    "url": "https://github.com/quarcs-lab/macro102-site/blob/a67bb8232689308d63d492901128810b3495f85c/src/ch11-the-is-curve.qmd",
+    "period": "2008年給付／2013年論文",
+    "kind": "教學原件，轉述研究"
+  },
+  {
+    "id": "retjan",
+    "title": "中央社曾筠庭｜春節落點使一月零售與餐飲衰退",
+    "url": "https://github.com/agora0/2603/blob/a50d6a7f52205ccc1c01a4154f145fc4d8ec105b/_posts/2026-03-05-CNA-1%E6%9C%88%E6%89%B9%E7%99%BC%E6%A5%AD%E7%87%9F%E6%A5%AD%E9%A1%8D%E5%B9%B4%E5%A2%9E32-%E5%89%B5%E6%96%B0%E9%AB%98-%E9%9B%B6%E5%94%AE%E9%A4%90%E9%A3%B2%E7%9A%86%E8%A1%B0%E9%80%80.html",
+    "period": "2026-03-05",
+    "kind": "具名記者轉述經濟部統計處，報導全文存檔"
+  },
+  {
+    "id": "retfeb",
+    "title": "中央社曾筠庭｜前兩月零售與餐飲營業額創同期新高",
+    "url": "https://github.com/agora0/2603/blob/a50d6a7f52205ccc1c01a4154f145fc4d8ec105b/_posts/2026-03-24-CNA-%E5%89%8D2%E6%9C%88%E9%9B%B6%E5%94%AE%E9%A4%90%E9%A3%B2%E7%87%9F%E6%A5%AD%E9%A1%8D%E5%AF%AB%E5%90%8C%E6%9C%9F%E6%96%B0%E9%AB%98-%E7%B6%93%E9%83%A8%E4%BC%B03%E6%9C%88%E9%9B%B6%E5%94%AE%E6%81%90%E7%BF%BB%E9%BB%91.html",
+    "period": "2026-03-24",
+    "kind": "具名記者轉述經濟部統計處，報導全文存檔"
+  },
+  {
+    "id": "retmar",
+    "title": "中央社曾筠庭｜三月零售餐飲創同期新高，首季數據",
+    "url": "https://github.com/agora0/2604/blob/79c036a4ff477d5db3acec2f59385a676ea3c826/_posts/2026-04-23-CNA-%E7%B6%93%E9%83%A8-3%E6%9C%88%E9%9B%B6%E5%94%AE%E9%A4%90%E9%A3%B2%E7%87%9F%E6%A5%AD%E9%A1%8D%E5%89%B5%E5%90%8C%E6%9C%9F%E6%96%B0%E9%AB%98-%E5%85%A7%E9%9C%80%E5%8B%95%E8%83%BD%E5%BB%B6%E7%BA%8C.html",
+    "period": "2026-04-23",
+    "kind": "具名記者轉述經濟部統計處，報導全文存檔"
   }
 ]

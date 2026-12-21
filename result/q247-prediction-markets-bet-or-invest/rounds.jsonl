@@ -3,3 +3,5 @@
 {"question": "線上運彩能否代表事件市場的家戶損益？", "finding": "家戶研究支持儲蓄受壓的警訊，樣本商品並非跨平台事件合約。", "checked": ["b"], "changed": true}
 {"question": "固定同一批選舉後，命中數與機率誤差的排名一致嗎？", "finding": "2018 年 10 月 30 日的 95 場美國國會選舉預測，市場多猜中三場，平均機率平方誤差卻較大。比較組是含民調的模型，無法推論 2024 年單一平台。", "checked": ["modeldata", "modeldesc", "modelcalc"], "changed": true}
 {"question": "台灣能買運彩、能交易利率期貨，是否等於同題事件合約都獲准？", "finding": "核對刑法第 266 條、運彩條例第 3 至 5 條及期貨交易法第 3、5 條。發行資格、契約與市場有各自要求，僅憑預測標的無法認定准許交易。", "checked": ["twpen", "twlot", "twft", "law"], "changed": false}
+{"question": "台灣合法運彩的發行人怎麼決定？", "finding": "核對同一法條的兩個存檔並追到管理辦法第 7 至 9 條，確認年度發行計畫須審查核定，網路銷售須揭示投注資訊。", "checked": ["twlot", "sport", "sreg"], "changed": false}
+{"question": "2024 美國大選有沒有可拆解的預測偏差？", "finding": "有結合來源的模型顯示忽略跨州相關可能偏差超過 10 個百分點；仍缺同時點、同評分的市場對民調對照。另查橋檢起訴與 710 億元未取得原件。", "checked": ["joint", "q", "market"], "changed": true}

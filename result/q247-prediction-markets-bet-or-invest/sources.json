@@ -89,5 +89,26 @@
     "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/_archive/2026-10-02-CNA-男涉下注選舉賭盤-支付公庫10萬元南檢緩起訴.html",
     "period": "2026-10-02",
     "kind": "與原件同源的全文存檔，非獨立佐證"
+  },
+  {
+    "id": "sport",
+    "title": "運動彩券發行條例，第 4、5 條",
+    "url": "https://github.com/kong0107/mojLawSplitXML/blob/905ba6321d6fa3e8e85b24d053093c9ade4c3311/FalVMingLing/H0120050.xml",
+    "period": "2025-07-02 全法修正版",
+    "kind": "法規原文鏡像"
+  },
+  {
+    "id": "joint",
+    "title": "美國選民偏好的共同變動：以 2024 美國總統選舉建模，NBER 33339",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/33339.json",
+    "period": "2024 選舉",
+    "kind": "作者工作論文摘要存檔"
+  },
+  {
+    "id": "sreg",
+    "title": "運動彩券管理辦法第 7 至 9 條｜發行計畫及網路交易揭示",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/H0120053.json",
+    "period": "2015-07-27 修正版本",
+    "kind": "法規原文資料存檔"
   }
 ]

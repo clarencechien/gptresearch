@@ -68,5 +68,19 @@
     "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-15-CNA-報告-52-台灣民眾使用生成式ai-學歷落差擴大.html",
     "period": "2026-12-15",
     "kind": "與原件同源的全文存檔，非獨立佐證"
+  },
+  {
+    "id": "writing",
+    "title": "Noy 與 Zhang，生成式人工智慧生產力效果的實驗證據，Science",
+    "url": "https://github.com/anamaria1214/bibliometry/blob/a2a3f5d407fc0a6777208d9f14f43a5aac664cfa/data/raw/SemanticScholar/semantic_scholar_20251019_152304.bib",
+    "period": "2023-07",
+    "kind": "論文作者摘要之書目存檔"
+  },
+  {
+    "id": "bick",
+    "title": "Bick、Blandin 與 Deming，生成式 AI 的快速採用，NBER 32966",
+    "url": "https://github.com/elasticity-ai/stylized-facts/blob/d8a50e8926a3351bfa5e9a81b82c4fd7933bc518/references/text/bick2024rapid.txt",
+    "period": "2025-02 修訂，觀察 2024 年底",
+    "kind": "作者工作論文全文存檔"
   }
 ]
