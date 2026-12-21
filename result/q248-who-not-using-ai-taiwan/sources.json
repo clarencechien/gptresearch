@@ -82,5 +82,19 @@
     "url": "https://github.com/elasticity-ai/stylized-facts/blob/d8a50e8926a3351bfa5e9a81b82c4fd7933bc518/references/text/bick2024rapid.txt",
     "period": "2025-02 修訂，觀察 2024 年底",
     "kind": "作者工作論文全文存檔"
+  },
+  {
+    "id": "dk",
+    "title": "Humlum、Vestergaard｜丹麥勞工採用 ChatGPT 的差距，PNAS（DOI 10.1073/pnas.2414972121）",
+    "period": "2024-12-30 線上發表",
+    "kind": "作者摘要｜OpenAlex 書目轉存，未取得全文",
+    "url": "https://github.com/miracmenekse/ybs-kariyer-2026-2031/blob/73d29a883b2e5b26d633db68c0d6be9194c8cd00/ham/q4_landmark_labor.json"
+  },
+  {
+    "id": "log",
+    "title": "Chatterji 等｜人們如何使用 ChatGPT",
+    "period": "2025-09-15 研究稿",
+    "kind": "研究原文文字轉存｜依作者正文與方法",
+    "url": "https://github.com/visual-snow/seshat/blob/b5adc7cac0218dc43375ce35b79bada25e472595/parsed/openai/how-people-use-chatgpt-economic-research.md"
   }
 ]

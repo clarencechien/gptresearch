@@ -110,5 +110,47 @@
     "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/H0120053.json",
     "period": "2015-07-27 修正版本",
     "kind": "法規原文資料存檔"
+  },
+  {
+    "id": "nj",
+    "title": "第三巡迴｜KalshiEX v. Flaherty，新澤西案 25-1922",
+    "url": "https://github.com/lexifina/united-states-ca3-caselaw/blob/6522738c4d8dfcf51ed5214eff6fa5892928ef06/decisions/united-states-court-of-appeals-for-the-third-circu/2026/cap-cl-10838220.md",
+    "period": "2026-04-06",
+    "kind": "聯邦上訴法院裁判全文存檔（CourtListener 轉存）"
+  },
+  {
+    "id": "nv",
+    "title": "第九巡迴｜KalshiEX v. Assad，內華達案 25-7516",
+    "url": "https://github.com/lexifina/united-states-ca9-caselaw/blob/0f8cd7c68b8f2213daeb2d97bee610478bc7100f/decisions/united-states-court-of-appeals-for-the-ninth-circu/2026/cap-cl-10961457.md",
+    "period": "2026-08-28",
+    "kind": "聯邦上訴法院裁判全文存檔（CourtListener 轉存）"
+  },
+  {
+    "id": "ot",
+    "title": "第六巡迴｜KalshiEX v. Schuler／Orgel，俄亥俄與田納西合併上訴",
+    "url": "https://github.com/lexifina/united-states-ca6-caselaw/blob/328a21e2e174bf567b924e570156db09dc3a7934/decisions/united-states-court-of-appeals-for-the-sixth-circu/2026/cap-cl-10984000.md",
+    "period": "2026-09-25",
+    "kind": "聯邦上訴法院裁判全文存檔（CourtListener 轉存）"
+  },
+  {
+    "id": "dc",
+    "title": "哥倫比亞特區巡迴｜KalshiEX v. CFTC，國會控制權合約案 24-5205",
+    "url": "https://github.com/lexifina/united-states-cadc-caselaw/blob/d6c97408c5ccc6e0e40575de31128269fc546243/decisions/united-states-court-of-appeals-for-the-district-of/2024/cap-cl-10128675.md",
+    "period": "2024-10-02",
+    "kind": "聯邦上訴法院裁判全文存檔（CourtListener 轉存）"
+  },
+  {
+    "id": "kvol",
+    "title": "DefiLlama 公開程式，Kalshi 的成交金額與名目成交量算法",
+    "url": "https://github.com/DefiLlama/dimension-adapters/blob/aa13510529817f5d5f399e179cd19c54b5c7ea1c/dexs/kalshi.ts",
+    "period": "2026-12-21 查閱，版本 aa13510",
+    "kind": "統計方法原始碼"
+  },
+  {
+    "id": "pvol",
+    "title": "DefiLlama 公開程式，Polymarket 的成交金額與名目成交量算法",
+    "url": "https://github.com/DefiLlama/dimension-adapters/blob/aa13510529817f5d5f399e179cd19c54b5c7ea1c/dexs/polymarket/index.ts",
+    "period": "2026-12-21 查閱，版本 aa13510",
+    "kind": "統計方法原始碼"
   }
 ]

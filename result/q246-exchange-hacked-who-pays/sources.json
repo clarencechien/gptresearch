@@ -82,5 +82,19 @@
     "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0380226.json",
     "period": "2023 年 12 月 6 日異動版本",
     "kind": "法律原文副本"
+  },
+  {
+    "id": "jlaw",
+    "title": "日本《資金決済に関する法律》第 63 條之 11、之 11 之 2 與之 19 之 2",
+    "url": "https://github.com/Kohei-Wada/houritsu/blob/aa31ae034fc2b8cb91062e4611d433b084f6ca5d/laws/act/421/421AC0000000059.md",
+    "period": "2026 年 8 月 12 日版本標記",
+    "kind": "法律原文公開副本"
+  },
+  {
+    "id": "jn",
+    "title": "CoinDesk 報導 Coincheck 開始日圓補償，新聞資料集保存節錄",
+    "url": "https://github.com/babakhm83/LLM_UT_FINAL_PROJECT/blob/3e5e1b02bdcedc7c1420b226c3505dbf01d6677b/BITCOIN_PRICE_PREDICTOR/Datasets/outputs_btc_effects/prompts_debug/2018-03-12.prompt.txt",
+    "period": "2018 年 3 月 12 日",
+    "kind": "具名媒體轉述，未取得客戶實付清冊"
   }
 ]

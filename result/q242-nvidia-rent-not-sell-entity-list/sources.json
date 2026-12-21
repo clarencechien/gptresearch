@@ -82,5 +82,33 @@
     "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/J0090004.json",
     "period": "2019-12-25異動版本",
     "kind": "與原件同源的全文存檔，非獨立佐證"
+  },
+  {
+    "id": "frpage",
+    "title": "美國聯邦公報，新增及修訂實體清單公開檢視登錄頁",
+    "url": "https://github.com/EveMissLab/agiright-evidence/blob/911d45d1b1a6c9e02b1a241d41a571f080846703/topic-2026-000646/20261219T090354Z/raw.html",
+    "period": "2026-12-18公開檢視",
+    "kind": "官方登錄頁HTML之公開存檔，未含規則正文"
+  },
+  {
+    "id": "acctfull",
+    "title": "中央社鍾榮峰，智邦聲明與德晉重大訊息",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-19-CNA-%E6%99%BA%E9%82%A6-%E9%9D%9E%E5%B1%AC%E7%BE%8E%E5%88%97%E7%AE%A1%E5%AF%A6%E9%AB%94-%E8%88%87%E8%8F%AF%E9%81%8B%E7%84%A1%E8%82%A1%E6%AC%8A%E9%97%9C%E4%BF%82%E5%B0%87%E7%94%B3%E8%AB%8Bbis%E6%9B%B4%E6%AD%A3.html",
+    "period": "2026-12-19",
+    "kind": "具名記者轉述公司說法，報導全文"
+  },
+  {
+    "id": "industry",
+    "title": "中央社鍾榮峰，訪問劉佩真、黃文清談交貨及查核",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-19-CNA-%E7%BE%8E%E5%A2%9E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B8%85%E5%96%AE-%E5%B0%88%E5%AE%B6-%E6%81%90%E5%8A%A0%E5%8A%87%E9%9B%B6%E7%B5%84%E4%BB%B6%E8%88%87%E4%BC%BA%E6%9C%8D%E5%99%A8%E4%BB%A3%E5%B7%A5%E5%BB%A0%E5%87%BA%E8%B2%A8%E9%81%9E%E5%BB%B6.html",
+    "period": "2026-12-19",
+    "kind": "具名採訪，分析師判斷"
+  },
+  {
+    "id": "cnalist",
+    "title": "中央社張欣瑜，引述聯邦公報公開文件",
+    "url": "https://github.com/agora0/news/blob/98bc2b310e088e11a8d8490c0ec15545814b5b5d/_posts/2026-12-19-CNA-%E7%BE%8E%E6%96%B0%E5%A2%9E47%E5%AF%A6%E9%AB%94%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E9%BB%91%E5%90%8D%E5%96%AE-%E5%8F%B0%E7%81%A310%E4%BC%81%E6%A5%AD2%E4%BA%BA%E5%85%A5%E5%88%97.html",
+    "period": "2026-12-19",
+    "kind": "具名記者轉述規則內容"
   }
 ]

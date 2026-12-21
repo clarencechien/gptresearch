@@ -54,5 +54,19 @@
     "url": "https://github.com/adrianajianu05/Experimental-Cognitive-Science-Study/blob/e988196384d48b3f11ca67a484b4cba85ab50eb4/project.qmd",
     "period": "查閱於 2026-12-21",
     "kind": "作者專案原稿；未見同儕審查或逐人檔案"
+  },
+  {
+    "id": "rt",
+    "title": "Chiossi 等公開實驗逐次反應時間資料",
+    "url": "https://github.com/mimuc/media-prospective-memory/blob/fa46679fdca74842f752f7dbfea341be3bceaa55/data/rt.csv",
+    "period": "2023 年 CHI 研究",
+    "kind": "作者原始資料"
+  },
+  {
+    "id": "meta14",
+    "title": "MetaCheck 核查紀錄，列出中國大學生短影音與情緒研究的題名及資料檔",
+    "url": "https://github.com/Lakens/psyarxiv_metacheck/blob/2bf2210bd037d456c57f91857ebca56e2a356410/2kg8t_v3/index.html",
+    "period": "2026 年 12 月 16 日",
+    "kind": "研究資料登錄查核；僅供辨識研究對象與終點"
   }
 ]

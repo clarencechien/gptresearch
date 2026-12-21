@@ -5,3 +5,5 @@
 {"question": "全球失竊比例能否推個人風險？", "finding": "查報告轉述，終點為 12 月初，歸因與保管類型分母仍不完整。", "checked": ["annual", "i"], "changed": false}
 {"question": "業者未處理，台灣客戶何時能申請金融評議？", "finding": "核對金保法第 13 條，補入業者 30 日及消費者 60 日期限，各自起算點不同，須先確認適用。", "checked": ["fcp", "d"], "changed": true}
 {"question": "公布程序能證明所有平台與舊案已納入嗎？", "finding": "第 3 條另有主管機關公告路徑；搜尋金保法、穩定幣及虛擬資產服務商的公告，另查行政院施行令字號，未取得指定生效日期的命令。", "checked": ["fcp", "d", "law"], "changed": false}
+{"question": "日本保管帳戶的優先權涵蓋哪些財產？", "finding": "核讀 2026 年版本資金決済法，確認法定條件下業者須自備同種類同數量的幣，且特定客戶就分管資產及履約保證幣有優先權。", "checked": ["jlaw"], "changed": true}
+{"question": "既往日本案例是否一律原幣返還？", "finding": "CoinDesk 當年引述 Coincheck，報導按每枚 NEM 88.549 日圓開始補償；未取得公司原件與每戶收款資料。該案早於本次引用法條版本。", "checked": ["jn", "jlaw"], "changed": false}
