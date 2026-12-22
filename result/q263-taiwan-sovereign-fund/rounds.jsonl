@@ -1,0 +1,6 @@
+{"question": "Q1 央行反對的是什麼？", "finding": "核讀當日新聞稿的署名轉述，區分設立基金與無償撥用。", "checked": ["c"], "changed": true}
+{"question": "Q2 專責機構與管理額度是否相同？", "finding": "核讀國發會記者會及籌資專題，確認資本額的對象與提案階段。", "checked": ["n", "v"], "changed": true}
+{"question": "Q3 月底存底與概數是否一致？", "finding": "核讀三期政府月報，確認 11 月底的精確存量及變化。", "checked": ["m", "o", "p"], "changed": true}
+{"question": "Q4 國際經驗及風險可否改變結論？", "finding": "檢索治理原則、挪威損失並對照署名報導；未見可以推定台灣契約或預期報酬的證據。", "checked": ["v", "c"], "changed": false}
+{"question": "Q5 台灣政府的債務及央行繳庫怎麼認列？", "finding": "公債須依發行主體和法定範圍判斷，央行匯兌準備及盈餘另有規則。另比對既有基金的法定用途。", "checked": ["bank", "debt", "industry", "stability", "ls"], "changed": true}
+{"question": "Q6 可否把基金規模增加當成預算收入？", "finding": "挪威 2022 年投資損失與淨值變動方向不同。新加坡預算演說另以長期預期實質報酬設定支用上限。", "checked": ["nbim", "sg15", "sg18"], "changed": false}

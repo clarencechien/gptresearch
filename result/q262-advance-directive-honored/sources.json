@@ -1,0 +1,100 @@
+[
+  {
+    "id": "in",
+    "title": "Q262 研究題庫來稿",
+    "url": "https://github.com/clarencechien/gptresearch/blob/9af58d64733f0fd7c1c891c7a97aaa75f8606eab/inbox/q262-advance-directive-honored.md",
+    "period": "2026-12",
+    "kind": "來稿，待核主張"
+  },
+  {
+    "id": "c",
+    "title": "中央社曾以寧｜立法院三讀修正病主法",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/2026-12-22-CNA-病人自主權利法修正三讀-配偶親屬不得代撤回預立醫療決定.html",
+    "period": "2026-12-22",
+    "kind": "署名轉述"
+  },
+  {
+    "id": "l",
+    "title": "立法院院會影音逐字轉錄",
+    "url": "https://github.com/baize404/ly-analysis/blob/e352f37782170e78aa1d13ca8d838699a0494b47/docs/m/2026-12-22-plenary-11-6-11/transcript.txt",
+    "period": "2026-12-22",
+    "kind": "會議機器辨識轉存，文字有誤，僅交叉確認程序"
+  },
+  {
+    "id": "o",
+    "title": "病人自主權利法，修正前版本",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/病人自主權利法.md",
+    "period": "本次修正前條文",
+    "kind": "法條全文轉存"
+  },
+  {
+    "id": "h",
+    "title": "安寧緩和醫療條例",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/安寧緩和醫療條例.md",
+    "period": "修法當日查核",
+    "kind": "法條全文轉存"
+  },
+  {
+    "id": "r",
+    "title": "Detering 等｜澳洲醫院預立照護諮商隨機試驗",
+    "url": "https://github.com/Marowalker/retrain_w2v/blob/53bfc557ec72762aff57cdeb64cb654b5d126adb/data/pmc_data/non_comm_use.0-9A-B_txt/BMJ/BMJ_2010_Mar_23_340_c1345.txt",
+    "period": "2010 年發表，追蹤六個月",
+    "kind": "研究論文全文轉存"
+  },
+  {
+    "id": "f",
+    "title": "預立醫療諮商問答教材",
+    "url": "https://github.com/costoxff/BDA_group8/blob/e5403c1ea84d802222197d30020394f264e80d56/documents/ACP_zh-tw.md",
+    "period": "載有 2025 年 5 月給付調整",
+    "kind": "轉述資料，不代表院所當日報價"
+  },
+  {
+    "id": "fees",
+    "title": "全民健康保險醫療服務給付項目及支付標準｜02028C 預立醫療照護諮商費",
+    "url": "https://github.com/dreamcheap2000/Clinical-Medicine/blob/a44a7dcc8bc7d890beaf00ddc957a175d2c07a89/PHCEP/data/nhi/nhi.json#L5354-L5364",
+    "period": "2026-04-01 第 181 版",
+    "kind": "支付標準摘錄轉存，未核後續版次"
+  },
+  {
+    "id": "portal",
+    "title": "我的 E 政府｜面對死亡，我們能做的事前規劃有哪些？",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/9fadfacaea88ea02fc1511ec35d04f1fbb604966/News_Content_26_510004.html",
+    "period": "2026-03-27 內容更新",
+    "kind": "政府說明全文轉存"
+  },
+  {
+    "id": "map",
+    "title": "衛福部｜預立醫療照護諮商醫療機構查詢",
+    "url": "https://hpcod.mohw.gov.tw/HospWeb/RWD/PageType/acp/HospitalMap.aspx",
+    "period": "2026 年 3 月政府說明所列",
+    "kind": "服務入口，依政府說明提供，未核即時名單"
+  },
+  {
+    "id": "cosmos",
+    "title": "Aasmul 等｜挪威護理之家 COSMOS 群組隨機試驗",
+    "url": "https://github.com/AndrejAngelovski/deep_seek_hackathon/blob/dfca4059b7aecafb7e3bece6c1dfd7c470d18db7/papers/PMC6289020.txt",
+    "period": "2018 年，追蹤至第 9 個月",
+    "kind": "學術論文全文轉存"
+  },
+  {
+    "id": "survey",
+    "title": "中央社沈佩瑤｜世界安寧日，衛福部次長說明意願註記與認知調查",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/_archive/2026-10-17-CNA-調查指逾半有預立醫療意願者未與家人談-衛福部籲先說好.html",
+    "period": "2026-10-17，註記截至 9 月",
+    "kind": "署名報導轉述，全文轉存"
+  },
+  {
+    "id": "corig",
+    "title": "中央社曾以寧｜立法院三讀修正病主法｜原刊連結",
+    "url": "https://www.cna.com.tw/news/aipl/202612220035.aspx",
+    "period": "2026-12-22",
+    "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  },
+  {
+    "id": "surveyorig",
+    "title": "中央社沈佩瑤｜世界安寧日，衛福部次長說明意願註記與認知調查｜原刊連結",
+    "url": "https://www.cna.com.tw/news/ahel/202610170063.aspx",
+    "period": "2026-10-17，註記截至 9 月",
+    "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  }
+]

@@ -1,0 +1,6 @@
+{"question": "Q1 三讀改了什麼？", "finding": "比對中央社與院會紀錄，確認議決程序及轉診義務。", "checked": ["c", "l"], "changed": true}
+{"question": "Q2 既有法律如何區分？", "finding": "對讀兩部法，釐清適用病況、本人意思與家屬角色。", "checked": ["o", "h"], "changed": true}
+{"question": "Q3 諮商有直接結局證據嗎？", "finding": "核讀澳洲試驗全文的死亡子群、介入內容及分母。", "checked": ["r"], "changed": true}
+{"question": "Q4 能給出台灣執行率、目前費率嗎？", "finding": "10 月報導可核到 9 月預立醫療註記 16.4 萬人次。全國符合條件分母與執行量未核得，費用教材僅提供舊例。", "checked": ["f", "in", "survey"], "changed": true}
+{"question": "Q5 「不知道意願」和「知道但未照做」有何不同？", "finding": "澳洲試驗意願不明者為 3 與 17 人，已知未照做為 1 與 2 人。挪威試驗亦顯示早期溝通改善未必持續。", "checked": ["r", "cosmos"], "changed": true}
+{"question": "Q6 能否用健保諮商件數推估落實率？", "finding": "支付標準轉錄的 02028C 以諮商、簽署與上傳為申報條件。尚需臨床適用情境與實際處置才能計算執行比例。", "checked": ["fees", "f", "portal", "o"], "changed": false}

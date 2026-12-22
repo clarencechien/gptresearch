@@ -1,0 +1,128 @@
+[
+  {
+    "id": "in",
+    "title": "Q263 研究題庫來稿",
+    "url": "https://github.com/clarencechien/gptresearch/blob/9af58d64733f0fd7c1c891c7a97aaa75f8606eab/inbox/q263-taiwan-sovereign-fund.md",
+    "period": "2026-12",
+    "kind": "來稿，待核主張"
+  },
+  {
+    "id": "c",
+    "title": "中央社潘姿羽｜央行澄清主權基金立場",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/2026-12-22-CNA-遭質疑壓抑匯率-不贊同主權基金-央行駁-與事實不符.html",
+    "period": "2026-12-22",
+    "kind": "署名轉述央行新聞稿"
+  },
+  {
+    "id": "n",
+    "title": "中央社賴于榛｜國發會說明專責機構資本額",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/_archive/2026-12-03-CNA-國發會-規劃主權基金-擬以資本額300億元成立專責機構.html",
+    "period": "2026-12-03",
+    "kind": "署名轉述記者會"
+  },
+  {
+    "id": "v",
+    "title": "中央社潘姿羽｜戰略投資、籌資方案與學者質疑",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/_archive/2026-12-05-CNA-搶稀土能源-併海外通路-台灣主權基金操盤戰略與挑戰一次看.html",
+    "period": "2026-12-05",
+    "kind": "署名專題，含國發會彙整"
+  },
+  {
+    "id": "m",
+    "title": "我的E政府｜115年11月底外匯存底",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/9fadfacaea88ea02fc1511ec35d04f1fbb604966/News_Content_11_927885.html",
+    "period": "2026 年 11 月底",
+    "kind": "政府新聞全文轉存"
+  },
+  {
+    "id": "o",
+    "title": "我的E政府｜115年10月底外匯存底",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/9fadfacaea88ea02fc1511ec35d04f1fbb604966/News_Content_11_921943.html",
+    "period": "2026 年 10 月底",
+    "kind": "政府新聞全文轉存"
+  },
+  {
+    "id": "p",
+    "title": "我的E政府｜115年9月底外匯存底",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/9fadfacaea88ea02fc1511ec35d04f1fbb604966/News_Content_11_914359.html",
+    "period": "2026 年 9 月底",
+    "kind": "政府新聞全文轉存"
+  },
+  {
+    "id": "bank",
+    "title": "中央銀行法第 41 至 43 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/中央銀行法.md",
+    "period": "2014-01-08 修正版",
+    "kind": "法規全文轉存"
+  },
+  {
+    "id": "debt",
+    "title": "公共債務法第 4、5 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/公共債務法.md",
+    "period": "2021-06-09 修正版",
+    "kind": "法規全文轉存"
+  },
+  {
+    "id": "industry",
+    "title": "產業創新條例第 29、30 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/產業創新條例.md",
+    "period": "2026-09-30 修正版",
+    "kind": "法規全文轉存"
+  },
+  {
+    "id": "stability",
+    "title": "國家金融安定基金設置及管理條例第 1、8 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/國家金融安定基金設置及管理條例.md",
+    "period": "2016-11-09 修正版",
+    "kind": "法規全文轉存"
+  },
+  {
+    "id": "ls",
+    "title": "勞動基準法第 56 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/勞動基準法.md",
+    "period": "2024-07-31 修正版",
+    "kind": "法規全文轉存"
+  },
+  {
+    "id": "nbim",
+    "title": "挪威政府全球退休基金｜2025 年報第 15 頁基金價值變動表",
+    "url": "https://github.com/MosesRahnama/Alts-ETL-Analytics-Project/blob/fe5dd265983be4e79d2f526d22d1a0496d736db7/data/documents/grids/Financials_NBIM_GPFG_Annual_Report_2025.csv",
+    "period": "2021 至 2025 年",
+    "kind": "年報表格轉錄，原 PDF 本輪無法下載"
+  },
+  {
+    "id": "sg15",
+    "title": "新加坡財政預算演說｜儲備投資收益如何進入預算",
+    "url": "https://github.com/parleh-mate/singapore-budget-speeches/blob/41e11b6bb5d6f8aa13d5e4a05eda69cfcc1b2466/output_markdown/2015.md",
+    "period": "2015 年",
+    "kind": "財政預算演說原文轉存"
+  },
+  {
+    "id": "sg18",
+    "title": "新加坡財政預算演說｜儲備投資收益如何進入預算",
+    "url": "https://github.com/parleh-mate/singapore-budget-speeches/blob/41e11b6bb5d6f8aa13d5e4a05eda69cfcc1b2466/output_markdown/2018.md",
+    "period": "2018 年",
+    "kind": "財政預算演說原文轉存"
+  },
+  {
+    "id": "corig",
+    "title": "中央社潘姿羽｜央行澄清主權基金立場｜原刊連結",
+    "url": "https://www.cna.com.tw/news/afe/202612220276.aspx",
+    "period": "2026-12-22",
+    "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  },
+  {
+    "id": "norig",
+    "title": "中央社賴于榛｜國發會說明專責機構資本額｜原刊連結",
+    "url": "https://www.cna.com.tw/news/aipl/202612030128.aspx",
+    "period": "2026-12-03",
+    "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  },
+  {
+    "id": "vorig",
+    "title": "中央社潘姿羽｜戰略投資、籌資方案與學者質疑｜原刊連結",
+    "url": "https://www.cna.com.tw/news/afe/202612050067.aspx",
+    "period": "2026-12-05",
+    "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  }
+]

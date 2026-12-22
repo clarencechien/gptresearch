@@ -1,0 +1,6 @@
+{"question": "Q1 交通部公布的是哪個母體？", "finding": "核讀中央社記者會報導全文，確認是事故件數及配備狀態。", "checked": ["c"], "changed": true}
+{"question": "Q2 能否核對個案啟用與車型件數？", "finding": "檢索運安會及車型件數，兩家新聞原站存取受限，保留分歧。", "checked": ["in", "c"], "changed": false}
+{"question": "Q3 國外研究是否能分辨效果？", "finding": "核讀美國研究的署名報導，按功能及配備組區分。", "checked": ["u"], "changed": true}
+{"question": "Q4 高配的效果能否全歸置中？", "finding": "再查低速道路結果、頭燈與工區辨識限制，皆不能作單一原因判定。", "checked": ["u", "c"], "changed": false}
+{"question": "Q5 哪種實車測試能反駁「遇靜止車一定沒用」？", "finding": "核讀美國 2023 年六車測試。同一車可通過靜止前車測試，在減速情境卻曾碰到目標。", "checked": ["trial"], "changed": true}
+{"question": "Q6 會不會因為誤煞反而遭追撞？", "finding": "核讀美國對車廠異議的正式答覆，誤觸頻率仍難量化。另以台灣事故件數對不同假設里程重算，風險方向會反轉。", "checked": ["limits", "c"], "changed": false}

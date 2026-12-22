@@ -1,0 +1,11 @@
+{
+  "input": "q261-driver-assist-crash-risk.md",
+  "input_sha256": "2b09a89f9fa3e28e8dcf0a6df7ec1b09368d2bb42c9e5414be08b4d358f10f74",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-22T12:56:10+00:00",
+  "active_seconds": 609,
+  "batch": 1,
+  "next_review_at": "2026-12-29T12:56:10+00:00"
+}

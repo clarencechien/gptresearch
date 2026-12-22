@@ -1,0 +1,51 @@
+[
+  {
+    "id": "in",
+    "title": "Q261 研究題庫來稿",
+    "url": "https://github.com/clarencechien/gptresearch/blob/9af58d64733f0fd7c1c891c7a97aaa75f8606eab/inbox/q261-driver-assist-crash-risk.md",
+    "period": "2026-12",
+    "kind": "來稿，待核主張"
+  },
+  {
+    "id": "c",
+    "title": "中央社余曉涵｜交通部記者會報導（全文轉存）",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/2026-12-22-CNA-追撞國道緩撞車事故率前3高車型出爐-volvo-xc90居首.html",
+    "period": "2026-12-22",
+    "kind": "署名轉述"
+  },
+  {
+    "id": "u",
+    "title": "Jonathan M. Gitlin，Ars Technica｜美國公路安全保險協會與公路損失資料研究所的事故及理賠研究（全文轉存）",
+    "url": "https://github.com/textbrowser/spot-on-shared-pages/blob/a39b4a6d8b25838883a3ed594849ab7453d211bd/ar/https%253A%252F%252Farstechnica.com%252Fcars%252F2024%252F07%252Fpartial-automated-driving-systems-dont-make-driving-safer-study-finds%252F",
+    "period": "2024-07",
+    "kind": "署名轉述"
+  },
+  {
+    "id": "trial",
+    "title": "美國國家公路交通安全管理局｜聯邦公報 2024-09054，前車煞車測試",
+    "url": "https://github.com/lexifina/united-states-federal-register-law/blob/849aa664b19815e3d7c23363cd3b3f8e39c3a93b/federal-register/2024/2024-09054.md#L497-L513",
+    "period": "2023 年實測，2024 年 5 月公布",
+    "kind": "主管機關原文轉存"
+  },
+  {
+    "id": "limits",
+    "title": "美國國家公路交通安全管理局｜聯邦公報 2024-27349，對誤煞質疑的回覆",
+    "url": "https://github.com/lexifina/united-states-federal-register-law/blob/849aa664b19815e3d7c23363cd3b3f8e39c3a93b/federal-register/2024/2024-27349.md#L223-L277",
+    "period": "2024 年 11 月",
+    "kind": "主管機關原文轉存"
+  },
+  {
+    "id": "corig",
+    "title": "中央社余曉涵｜交通部記者會報導｜原刊連結",
+    "url": "https://www.cna.com.tw/news/ahel/202612220176.aspx",
+    "period": "2026-12-22",
+    "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  },
+  {
+    "id": "uorig",
+    "title": "Jonathan M. Gitlin，Ars Technica｜美國公路安全保險協會與公路損失資料研究所的事故及理賠研究｜原刊連結",
+    "url": "https://arstechnica.com/cars/2024/07/partial-automated-driving-systems-dont-make-driving-safer-study-finds/",
+    "period": "2024-07",
+    "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  }
+]
