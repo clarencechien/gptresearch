@@ -47,5 +47,33 @@
     "url": "https://arstechnica.com/cars/2024/07/partial-automated-driving-systems-dont-make-driving-safer-study-finds/",
     "period": "2024-07",
     "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  },
+  {
+    "id": "g23",
+    "url": "https://github.com/tkue801labweb/law1.0/blob/8044957c6a847f01e060fe9e7c9173c170e9a561/data/regulations/高公局施工之交通管制守則.txt",
+    "title": "高速公路局｜施工之交通管制守則，移動性緩撞設施",
+    "period": "2023-01-19 函示版本",
+    "kind": "主管機關守則轉存，依文件內日期"
+  },
+  {
+    "id": "h23",
+    "url": "https://github.com/ronnywang/ivod-transcript/blob/28badcbd59bfd44833205375f7c3096a6eabe2a0/output/20230424/1M_145471",
+    "title": "立法院質詢影音的公開轉錄｜追問工程緩撞車事故原因",
+    "period": "2023-04-24",
+    "kind": "語音辨識轉錄，只證明質詢內容"
+  },
+  {
+    "id": "sgodata",
+    "title": "美國國家公路交通安全管理局｜SGO 2021-01 駕駛輔助事故通報 CSV",
+    "url": "https://github.com/datasets/automated-vehicle-crashes/blob/aa208ef16daccc148ff5149a52160ba282227500/archive/current/SGO-2021-01_Incident_Reports_ADAS.csv",
+    "period": "提交月份 2025-06 至 2026-11",
+    "kind": "原始資料公開轉存，按通報編號與版本重算"
+  },
+  {
+    "id": "sgodef",
+    "title": "美國國家公路交通安全管理局｜事故通報資料字典，欄位 1、2、22、40、60",
+    "url": "https://github.com/datasets/automated-vehicle-crashes/blob/aa208ef16daccc148ff5149a52160ba282227500/archive/current/SGO-2021-01_Data_Element_Definitions.pdf",
+    "period": "2026-12-15 版",
+    "kind": "主管機關 PDF 全文轉存"
   }
 ]

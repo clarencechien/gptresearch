@@ -4,3 +4,7 @@
 {"question": "Q4 高配的效果能否全歸置中？", "finding": "再查低速道路結果、頭燈與工區辨識限制，皆不能作單一原因判定。", "checked": ["u", "c"], "changed": false}
 {"question": "Q5 哪種實車測試能反駁「遇靜止車一定沒用」？", "finding": "核讀美國 2023 年六車測試。同一車可通過靜止前車測試，在減速情境卻曾碰到目標。", "checked": ["trial"], "changed": true}
 {"question": "Q6 會不會因為誤煞反而遭追撞？", "finding": "核讀美國對車廠異議的正式答覆，誤觸頻率仍難量化。另以台灣事故件數對不同假設里程重算，風險方向會反轉。", "checked": ["limits", "c"], "changed": false}
+{"question": "Q7 緩撞車防的是碰撞發生，還是碰撞後果？", "finding": "查 2023 年施工管制守則，移動性緩撞設施靠變形吸能；施工類型及車道會影響配置，風險比較要記下工區暴露。", "checked": ["g23"], "changed": true}
+{"question": "Q8 國會質詢能補上每輛車的啟用紀錄嗎？", "finding": "查閱 2023 年 4 月 24 日質詢轉錄，確有針對啟用與速差的發言，未附車輛事件紀錄；不能驗證 216／73 件或歸因。", "checked": ["h23", "in"], "changed": false}
+{"question": "Q9 通報上寫有用系統，可以當成撞擊時仍在用嗎？", "finding": "美國欄位 22 涵蓋事故前 30 秒至事故結束。美國 73 份初報據稱啟用中，5 份最新版確認未啟用。", "checked": ["sgodef", "sgodata"], "changed": true}
+{"question": "Q10 能用美國工區紀錄補台灣緩撞車的啟用比例嗎？", "finding": "先保留每份報告的最高版本，再篩選工區，得到 37 個不同事故識別碼。通報篩選和道路母體不同，不能換算台灣風險。", "checked": ["sgodata", "sgodef", "c", "g23"], "changed": false}

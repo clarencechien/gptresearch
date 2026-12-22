@@ -4,3 +4,7 @@
 {"question": "Q4 國際經驗及風險可否改變結論？", "finding": "檢索治理原則、挪威損失並對照署名報導；未見可以推定台灣契約或預期報酬的證據。", "checked": ["v", "c"], "changed": false}
 {"question": "Q5 台灣政府的債務及央行繳庫怎麼認列？", "finding": "公債須依發行主體和法定範圍判斷，央行匯兌準備及盈餘另有規則。另比對既有基金的法定用途。", "checked": ["bank", "debt", "industry", "stability", "ls"], "changed": true}
 {"question": "Q6 可否把基金規模增加當成預算收入？", "finding": "挪威 2022 年投資損失與淨值變動方向不同。新加坡預算演說另以長期預期實質報酬設定支用上限。", "checked": ["nbim", "sg15", "sg18"], "changed": false}
+{"question": "Q7 有償運用外匯具體是什麼交易？", "finding": "核讀楊金龍 11 月 16 日答詢轉述及歷史議事錄，分開發債購匯和委託管理；委託報酬仍未定。", "checked": ["novbank", "minutesold"], "changed": true}
+{"question": "Q8 每種可能的債券都由財政部償還嗎？", "finding": "國發會 11 月 11 日另提公司債及共同投資；發行主體不同，須分別查契約、預算與擔保，未見已發行證據。", "checked": ["novndc", "n", "debt"], "changed": true}
+{"question": "Q9 看到專責公司發債就能斷定國庫保證嗎？", "finding": "公司法第 248 條把還款來源、擔保及保證人分列。另查台灣建設公債償付規則，發行人與還款預算均須核實。", "checked": ["corp", "build", "novndc", "debt"], "changed": false}
+{"question": "Q10 央行委託的錢能否在需要時提前拿回？", "finding": "韓國法要求分帳並容許提前收回特約，施行令列明條件。台灣具體契約仍缺，不能直接援用韓國門檻。", "checked": ["kic", "kreg", "novbank"], "changed": true}

@@ -96,5 +96,26 @@
     "url": "https://www.cna.com.tw/news/ahel/202610170063.aspx",
     "period": "2026-10-17，註記截至 9 月",
     "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  },
+  {
+    "id": "pts",
+    "url": "https://github.com/a0m6hbm9/test3/blob/ce4a08aca882dbdc690396b64f95990f88cf7b6ecd2cd1648f3be584f45e0f87/feeds/ptsnews_50.md",
+    "title": "公視新聞網吳仲安｜病人自主權利法修正案三讀，預立醫療決定家屬不得代撤",
+    "period": "2026-12-22 17:18 更新",
+    "kind": "具名報導全文轉存，轉述衛福部"
+  },
+  {
+    "id": "audit",
+    "title": "Detering 等，BMJ Open｜澳洲 51 處照護據點病歷稽核，表 3",
+    "url": "https://github.com/Marowalker/retrain_w2v/blob/53bfc557ec72762aff57cdeb64cb654b5d126adb/data/pmc_data/non_comm_use.0-9A-B_txt/BMJ_Open/PMC6340468.txt",
+    "period": "2017-09 至 2018-01，2019 年發表",
+    "kind": "同行審查論文全文轉存，doi 10.1136/bmjopen-2018-025255"
+  },
+  {
+    "id": "sgstudy",
+    "title": "Tan 等，BMJ Open｜新加坡預立照護偏好回溯研究，表 2",
+    "url": "https://github.com/Marowalker/retrain_w2v/blob/53bfc557ec72762aff57cdeb64cb654b5d126adb/data/pmc_data/non_comm_use.0-9A-B_txt/BMJ_Open/PMC6367977.txt",
+    "period": "2011-01 至 2015-12，2019 年發表",
+    "kind": "同行審查論文全文轉存，doi 10.1136/bmjopen-2018-024662"
   }
 ]

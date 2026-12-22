@@ -4,3 +4,7 @@
 {"question": "Q4 能給出台灣執行率、目前費率嗎？", "finding": "10 月報導可核到 9 月預立醫療註記 16.4 萬人次。全國符合條件分母與執行量未核得，費用教材僅提供舊例。", "checked": ["f", "in", "survey"], "changed": true}
 {"question": "Q5 「不知道意願」和「知道但未照做」有何不同？", "finding": "澳洲試驗意願不明者為 3 與 17 人，已知未照做為 1 與 2 人。挪威試驗亦顯示早期溝通改善未必持續。", "checked": ["r", "cosmos"], "changed": true}
 {"question": "Q6 能否用健保諮商件數推估落實率？", "finding": "支付標準轉錄的 02028C 以諮商、簽署與上傳為申報條件。尚需臨床適用情境與實際處置才能計算執行比例。", "checked": ["fees", "f", "portal", "o"], "changed": false}
+{"question": "Q7 12 月的 17 萬採人或人次？", "finding": "公視引衛福部明載累計簽署逾 17 萬人次；不宜由此計算人口涵蓋率。", "checked": ["pts", "survey"], "changed": true}
+{"question": "Q8 病歷記載能直接產出全國執行率嗎？", "finding": "核對修正前第 17 條及三讀報導，個案病歷有保存義務，臨床書面意願還可能更新；未取得跨院可比較分母。", "checked": ["o", "pts"], "changed": false}
+{"question": "Q9 不做心肺復甦等於不接受其他治療嗎？", "finding": "新加坡論文表 2 兩題各有 2,685 人，依總數可重算至少 1,677 人同選不嘗試心肺復甦與有限度治療。這是偏好，未追蹤實際處置。", "checked": ["sgstudy", "h", "o"], "changed": true}
+{"question": "Q10 找得到文件能視為已執行嗎？", "finding": "澳洲病歷稽核限定 15 分鐘尋找，原樣本可得率 29.8%，加權後 21.4%。兩個比例都沒有直接量到處置是否符合意願。", "checked": ["audit", "pts", "o"], "changed": false}

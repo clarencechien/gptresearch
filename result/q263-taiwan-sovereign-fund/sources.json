@@ -124,5 +124,54 @@
     "url": "https://www.cna.com.tw/news/afe/202612050067.aspx",
     "period": "2026-12-05",
     "kind": "與全文轉存為同一篇。查證使用轉存版。"
+  },
+  {
+    "id": "novbank",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/_archive/2026-11-16-CNA-主權基金300億起步規模小-楊金龍-投石問路審慎為宜.html",
+    "title": "中央社潘姿羽｜央行總裁在立法院說明發債購匯與委託管理兩條路",
+    "period": "2026-11-16",
+    "kind": "署名報導全文轉存"
+  },
+  {
+    "id": "novndc",
+    "url": "https://github.com/agora0/news/blob/8b2cbb42573909b5fc9fb1706c069b88fd1fde11/_posts/_archive/2026-11-11-CNA-國發會盼年底完成主權基金專法草案-初期規模擬300億.html",
+    "title": "中央社趙敏雅｜國發會主委在立法院說明規劃與公司債選項",
+    "period": "2026-11-11",
+    "kind": "署名報導全文轉存"
+  },
+  {
+    "id": "minutesold",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/2/FIN/15.md",
+    "title": "立法院第八屆第二會期財政委員會第十五次會議｜央行總裁說明外匯存底的流動性目的",
+    "period": "第八屆第二會期",
+    "kind": "歷史議事錄全文轉存，非本次草案"
+  },
+  {
+    "id": "corp",
+    "title": "台灣《公司法》第 248 條｜發行條件、擔保與保證人",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/公司法.md",
+    "period": "2025-12-26 修正版",
+    "kind": "法條全文轉存"
+  },
+  {
+    "id": "build",
+    "title": "台灣《中央政府建設公債及借款條例》第 1、5 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/中央政府建設公債及借款條例.md",
+    "period": "2002-05-29 修正版",
+    "kind": "法條全文轉存，作既有制度對照"
+  },
+  {
+    "id": "kic",
+    "title": "韓國《韓國投資公社法》｜第 2、5、30、33、34、36 條",
+    "url": "https://github.com/legalize-kr/legalize-kr/blob/77625a77d85dbba61de4ab31b13ff6fed0bded22/kr/한국투자공사법/법률.md",
+    "period": "2026-01-02 施行版",
+    "kind": "韓文法條轉存，法令編號 009920"
+  },
+  {
+    "id": "kreg",
+    "title": "韓國《韓國投資公社法施行令》｜第 11、13 條",
+    "url": "https://github.com/legalize-kr/legalize-kr/blob/77625a77d85dbba61de4ab31b13ff6fed0bded22/kr/한국투자공사법/시행령.md",
+    "period": "2026-01-02 施行版",
+    "kind": "韓文法條轉存，法令編號 009989"
   }
 ]
