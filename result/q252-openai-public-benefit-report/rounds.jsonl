@@ -1,0 +1,6 @@
+{"question": "一般州法要求哪些公益治理與揭露？", "finding": "章程揭示特定公益，董事平衡利益，對股東定期報告；第三方認證可另加。", "checked": ["s362", "s365", "s366"], "changed": true}
+{"question": "OpenAI是否只受州法的一般報告頻率約束？", "finding": "改組備忘錄比一般法更具體，明定至少每年全面公開；基金會持專屬治理權。", "checked": ["mou", "gov"], "changed": true}
+{"question": "誰能促使公司履行義務？", "finding": "法條界定股東提告門檻，備忘錄另明定特定變更通知及爭議法院。", "checked": ["s367", "s365", "mou"], "changed": false}
+{"question": "公司公開數字是否等同外部確信？", "finding": "以台灣企業附錄七、八檢驗確信範圍應如何辨識；OpenAI報告原件與相關意見書仍缺。", "checked": ["tw", "in", "s366"], "changed": false}
+{"question": "連模型安全決策都須平衡股東金錢利益嗎？", "finding": "第 8、9 段另列安全與資安的使命限制與核准權，不能只讀一般州法。", "checked": ["moutxt", "s365"], "changed": true}
+{"question": "能在年度報告以外的原文找到每週 3 億人的說法嗎？", "finding": "7 月健康產品公告已採此門檻，1 月及 6 月仍列逾 2.3 億。確認公司口徑，不足以證明使用者健康改善或獲得外部確信。", "checked": ["h1", "h6", "h7", "ads"], "changed": true}

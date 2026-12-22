@@ -1,0 +1,5 @@
+{"question": "哪一部分可以立即用？", "finding": "依行政方案分齡試算可動用現金與專戶累計。", "checked": ["aug", "plan"], "changed": true}
+{"question": "年度經費與動支狀態是否同一口徑？", "finding": "預算科目為1,849.42474億元；條例三讀與普發現金動支各有其對象。", "checked": ["bud", "dec", "leg"], "changed": true}
+{"question": "現金與給假對生育是否都有證據？", "finding": "兩個制度有國外準實驗研究，不能外推為台灣三種政策的效果排序。", "checked": ["qc", "at", "review"], "changed": false}
+{"question": "三年內多出的第二胎，追蹤十年後還在嗎？", "finding": "奧地利表 IV 的基本估計從 4.5 降為 3 個百分點，延長追蹤仍見差距，未觀察終身總生育。", "checked": ["atdata", "at"], "changed": true}
+{"question": "台灣計畫實施前的出生人數有沒有一致的比較基礎？", "finding": "重算逐月資料，2026 年前十月 77,481 人加上 11 月 7,923 人，與內政部統計轉述的 85,404 人相符。這是政策實施前的基準。", "checked": ["nov", "bdata"], "changed": false}

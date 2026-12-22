@@ -1,0 +1,86 @@
+[
+  {
+    "id": "in",
+    "title": "Q251 研究題庫來稿",
+    "url": "https://github.com/clarencechien/gptresearch/blob/e3009951fc3fc9be55c1fde885fc3ebc0dfbd0fd/inbox/q251-child-allowance-5000.md",
+    "period": "2026-12",
+    "kind": "來稿，待核主張"
+  },
+  {
+    "id": "aug",
+    "title": "山腳教會禮拜堂啟用 副總統盼共同打造友善育兒環境",
+    "url": "https://www.cna.com.tw/news/aipl/202608300077.aspx",
+    "period": "2026-08-30",
+    "kind": "中央社署名轉述，全文存檔"
+  },
+  {
+    "id": "leg",
+    "title": "未來帳戶完成三讀 藍擬推幼兒健保全額補助",
+    "url": "https://www.cna.com.tw/news/aipl/202608010188.aspx",
+    "period": "2026-08-01",
+    "kind": "中央社署名轉述，全文存檔"
+  },
+  {
+    "id": "dec",
+    "title": "普發1萬可先動支 政院：全力配合執行農曆年前領取",
+    "url": "https://www.cna.com.tw/news/aipl/202612180290.aspx",
+    "period": "2026-12-18",
+    "kind": "中央社署名轉述，全文存檔"
+  },
+  {
+    "id": "plan",
+    "title": "卓榮泰：人口對策新戰略含成長津貼 堅持整套同時進行",
+    "url": "https://www.cna.com.tw/news/aipl/202608140096.aspx",
+    "period": "2026-08-14",
+    "kind": "中央社署名轉述，全文存檔"
+  },
+  {
+    "id": "bud",
+    "title": "圖解116年總預算 社福支出破兆、國防公務預算編列逾6000億",
+    "url": "https://www.cna.com.tw/news/aipl/202610015002.aspx",
+    "period": "2026-10-01",
+    "kind": "中央社署名轉述，全文存檔"
+  },
+  {
+    "id": "qc",
+    "title": "Milligan：魁北克新生兒津貼的生育反應",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/8845.json",
+    "period": "2002年工作論文",
+    "kind": "研究者原始摘要存檔"
+  },
+  {
+    "id": "review",
+    "title": "Olivetti 與 Petrongolo：高所得國家家庭政策的經濟後果",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/23051.json",
+    "period": "2017年",
+    "kind": "研究綜述作者摘要存檔"
+  },
+  {
+    "id": "at",
+    "title": "Lalive 與 Zweimüller：奧地利育嬰假與第二胎",
+    "url": "https://doi.org/10.1162/qjec.2009.124.3.1363",
+    "period": "2009年期刊版",
+    "kind": "作者接受稿全文，經存檔核讀"
+  },
+  {
+    "id": "atdata",
+    "title": "Lalive 與 Zweimüller，蘇黎世大學接受稿表 IV 與註 20",
+    "url": "https://github.com/AMindToThink/PublicPaperKeyWords/blob/724c7eddafd25ee3ed7fe20d5f41ab596405b019/data/txtpapers2024-04-21/Female_Labor_Force_Participation/How_Does_Parental_Leave_Affect_Fertility_and_Return_to_Work[que]_Evidence_from_Two_Natural_Experiments.txt",
+    "period": "2009，追蹤 1990 年初產者",
+    "kind": "原論文接受稿全文文字轉存"
+  },
+  {
+    "id": "bdata",
+    "title": "內政部戶政司戶籍人口統計速報，歷年與逐月出生數",
+    "url": "https://github.com/readyfly321go-boop/Taiwan-Preliminary-Population-Statistics/blob/213b8fb5443fc94ba929a1fa2186f196339aa59e/population-data.js",
+    "period": "至 2026 年 10 月",
+    "kind": "公開資料轉存，核對年度與分月合計，未取得部會原檔"
+  },
+  {
+    "id": "nov",
+    "title": "客新聞蔡依璇，台灣 11 月新生兒 7,923 人",
+    "url": "https://github.com/a0m6hbm9/test3/blob/7ba9c67b95785a408b9a99cb15463573245706d5548ae7a41165ef5a53c2c2fc/feeds/hakkanews_50.md",
+    "period": "2026-12-10",
+    "kind": "轉述內政部 11 月戶口統計，報導存檔"
+  }
+]

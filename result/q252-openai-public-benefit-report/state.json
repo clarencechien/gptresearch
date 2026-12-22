@@ -1,0 +1,11 @@
+{
+  "input": "q252-openai-public-benefit-report.md",
+  "input_sha256": "a95e5644a6a80e8566fcf4cfcb7105e36541c087c515bcf02ec9c96adb0b443d",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-22T01:10:50+00:00",
+  "active_seconds": 351,
+  "batch": 1,
+  "next_review_at": "2026-12-29T01:10:50+00:00"
+}

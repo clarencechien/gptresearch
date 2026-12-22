@@ -1,0 +1,11 @@
+{
+  "input": "q251-child-allowance-5000.md",
+  "input_sha256": "b66db00d1695c6970b9465b623dbd48616d78c3191355e2e7d46c128add32103",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-22T01:10:50+00:00",
+  "active_seconds": 506,
+  "batch": 1,
+  "next_review_at": "2026-12-29T01:10:50+00:00"
+}

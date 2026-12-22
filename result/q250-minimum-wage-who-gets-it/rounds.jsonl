@@ -1,0 +1,6 @@
+{"question": "決議與生效日是否確定？", "finding": "以正式公告報導與前一年度部會新聞稿核對新舊門檻。", "checked": ["final", "mol"], "changed": true}
+{"question": "182.7萬與78.46萬是本國勞工嗎？", "finding": "10月分項說明及9月全體估計顯示兩項加總屬全體。", "checked": ["cost", "sep", "oct"], "changed": true}
+{"question": "法律或成本資料能否還原精確人頭？", "finding": "法律界定門檻與適用者，報導列估計，均未揭露估計底表。", "checked": ["law", "cost"], "changed": false}
+{"question": "成本能否轉換成裁員數？", "finding": "核對美國研究以工資分布辨認工作轉移的方法，台灣成本試算沒有這些觀察值。", "checked": ["us", "cost"], "changed": false}
+{"question": "跨州工作總量不變，能排除工時下降嗎？", "finding": "美國跨州作者摘要與西雅圖不同口徑估計並讀，工作數不能代替總工時。", "checked": ["ceng", "sea"], "changed": true}
+{"question": "機器取代人力能否在不同業別直接觀察？", "finding": "麥當勞未見點餐機採用與最低工資關聯，人口調查卻看到部分勞工更易失去工作。台灣還缺同店長期對照。", "checked": ["auto", "mcd"], "changed": false}

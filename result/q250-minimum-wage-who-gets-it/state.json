@@ -1,0 +1,11 @@
+{
+  "input": "q250-minimum-wage-who-gets-it.md",
+  "input_sha256": "06fb5967d5fcfb361872c6c91c5b3e4b281773cf789042f948890f900b1790bf",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-22T01:10:50+00:00",
+  "active_seconds": 610,
+  "batch": 1,
+  "next_review_at": "2026-12-29T01:10:50+00:00"
+}
