@@ -8,3 +8,7 @@
 {"question": "Q8 病歷記載能直接產出全國執行率嗎？", "finding": "核對修正前第 17 條及三讀報導，個案病歷有保存義務，臨床書面意願還可能更新；未取得跨院可比較分母。", "checked": ["o", "pts"], "changed": false}
 {"question": "Q9 不做心肺復甦等於不接受其他治療嗎？", "finding": "新加坡論文表 2 兩題各有 2,685 人，依總數可重算至少 1,677 人同選不嘗試心肺復甦與有限度治療。這是偏好，未追蹤實際處置。", "checked": ["sgstudy", "h", "o"], "changed": true}
 {"question": "Q10 找得到文件能視為已執行嗎？", "finding": "澳洲病歷稽核限定 15 分鐘尋找，原樣本可得率 29.8%，加權後 21.4%。兩個比例都沒有直接量到處置是否符合意願。", "checked": ["audit", "pts", "o"], "changed": false}
+{"question": "既有電子檔能證明新的電子簽署已開放嗎？", "finding": "修正前施行細則第 6、9 條明載掃描檔存記與效力；三讀報導指向由本人製作電子文件，兩種程序不同。", "checked": ["bylaw18", "pts"], "changed": true}
+{"question": "想比較台北各院收費，應查哪幾欄？", "finding": "核讀衛生局資料集歷史目錄，個人與團體總費用均含行政費用，另列補助；目錄不提供當日實付價格。", "checked": ["taipeifee", "f"], "changed": false}
+{"question": "若病人改選拒絕，或受任代理人聯絡不到，還能只看文件嗎？", "finding": "修法前施行細則第 7、8 條分別規範代理順位與書面拒絕的例外，需分開查新制及生效日期。", "checked": ["bylaw18", "o", "pts"], "changed": true}
+{"question": "親屬無法出席及費用通知，修法前怎麼處理？", "finding": "管理辦法第 5 至 9 條列明事前費用資訊與無法參與的書面程序。北市資料集原檔受限，無法據此報出現價。", "checked": ["provider", "taipeifee", "tpcatalog"], "changed": false}

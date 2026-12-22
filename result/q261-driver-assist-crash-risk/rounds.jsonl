@@ -8,3 +8,7 @@
 {"question": "Q8 國會質詢能補上每輛車的啟用紀錄嗎？", "finding": "查閱 2023 年 4 月 24 日質詢轉錄，確有針對啟用與速差的發言，未附車輛事件紀錄；不能驗證 216／73 件或歸因。", "checked": ["h23", "in"], "changed": false}
 {"question": "Q9 通報上寫有用系統，可以當成撞擊時仍在用嗎？", "finding": "美國欄位 22 涵蓋事故前 30 秒至事故結束。美國 73 份初報據稱啟用中，5 份最新版確認未啟用。", "checked": ["sgodef", "sgodata"], "changed": true}
 {"question": "Q10 能用美國工區紀錄補台灣緩撞車的啟用比例嗎？", "finding": "先保留每份報告的最高版本，再篩選工區，得到 37 個不同事故識別碼。通報篩選和道路母體不同，不能換算台灣風險。", "checked": ["sgodata", "sgodef", "c", "g23"], "changed": false}
+{"question": "台灣公開電收統計能補上啟用里程嗎？", "finding": "逐項核對高公局 M03A、M07A、M08A 目錄，通行量、平均里程、旅次數按車種分類，還不能分出工區啟用里程。", "checked": ["tdcs"], "changed": false}
+{"question": "公開事故資料能否用肇因研判代替啟用紀錄？", "finding": "核對台灣交通事故資料欄位轉錄，撞擊部位、行動狀態與肇因研判都不直接記錄系統開關。另查 Focus 52／55 件，仍無主管機關原表。", "checked": ["fields", "c"], "changed": false}
+{"question": "有偵測、有警告就等於有煞車嗎？", "finding": "美國運安會對卡爾弗市事故的調查記錄到撞前約 0.49 秒的聲光提醒，緊急煞車未啟動。", "checked": ["fire", "har"], "changed": true}
+{"question": "系統限制和駕駛分心是否只能二選一？", "finding": "山景城報告將兩者並列。附錄 B 可重建加速過程，維修狀態影響撞擊後果。兩案均不足以估計台灣工區風險。", "checked": ["har", "g23"], "changed": false}

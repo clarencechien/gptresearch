@@ -75,5 +75,33 @@
     "url": "https://github.com/datasets/automated-vehicle-crashes/blob/aa208ef16daccc148ff5149a52160ba282227500/archive/current/SGO-2021-01_Data_Element_Definitions.pdf",
     "period": "2026-12-15 版",
     "kind": "主管機關 PDF 全文轉存"
+  },
+  {
+    "id": "tdcs",
+    "url": "https://github.com/OpenData-TW/data.gov.tw/blob/d6610be2c2209a6c76d191efb2f30fd223323200/Stats/資料清單/2020-09-25_466_行政院+交通部.csv",
+    "title": "政府資料開放平臺｜交通部高速公路局電收交通統計資料集目錄",
+    "period": "2020-09-25 目錄快照",
+    "kind": "政府資料集目錄轉存；僅核對資料集的統計對象"
+  },
+  {
+    "id": "fields",
+    "url": "https://github.com/g0v-data/g0v-hackmd-archive/blob/e427af564cc51a71fac6ba3f812cc8ea2776bc55/notes/4IZcm3KAS1WCetvUhX825Q.md",
+    "title": "g0v 交通事故資料筆記｜事故與關係人欄位清單",
+    "period": "公開資料版本依筆記所列",
+    "kind": "民間整理及欄位轉錄，非最新警政內部表單"
+  },
+  {
+    "id": "har",
+    "title": "美國國家運輸安全委員會｜山景城固定式緩撞設施碰撞調查 NTSB/HAR-20/01",
+    "url": "https://github.com/olayis/accident-causation-corpus/blob/ca2c6a5b82b18dbfcbb738c5cdf02ff66c1e444a/corpus/ntsb-har-2001.txt",
+    "period": "2018-03-23 事故，2020-02-25 通過",
+    "kind": "事故調查原文轉存，正文第 5、6、58 頁與附錄 B 表 3"
+  },
+  {
+    "id": "fire",
+    "title": "同份 NTSB 調查第 1.11.2 節｜加州卡爾弗市消防車追撞案",
+    "url": "https://github.com/olayis/accident-causation-corpus/blob/ca2c6a5b82b18dbfcbb738c5cdf02ff66c1e444a/corpus/ntsb-har-2001.txt#L1865-L1895",
+    "period": "2018-01-22 事故",
+    "kind": "同一份報告第 27 至 28 頁及註 43，非另一份獨立研究"
   }
 ]

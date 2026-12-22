@@ -117,5 +117,33 @@
     "url": "https://github.com/Marowalker/retrain_w2v/blob/53bfc557ec72762aff57cdeb64cb654b5d126adb/data/pmc_data/non_comm_use.0-9A-B_txt/BMJ_Open/PMC6367977.txt",
     "period": "2011-01 至 2015-12，2019 年發表",
     "kind": "同行審查論文全文轉存，doi 10.1136/bmjopen-2018-024662"
+  },
+  {
+    "id": "bylaw18",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/L0020199.json",
+    "title": "病人自主權利法施行細則｜第 6 至 9 條、第 13 至 16 條",
+    "period": "2018-10-03 發布，2019-01-06 施行的版本",
+    "kind": "法規資料庫全文轉存，三讀前規定"
+  },
+  {
+    "id": "taipeifee",
+    "url": "https://github.com/OpenData-TW/data.gov.tw/blob/d6610be2c2209a6c76d191efb2f30fd223323200/Stats/資料清單/2020-09-25_22003_臺北市_r.csv",
+    "title": "臺北市政府衛生局｜預立醫療照護諮商機構資料集欄位（編號 121987）",
+    "period": "2020-09-25 目錄快照",
+    "kind": "政府開放資料目錄轉存，僅核對欄位"
+  },
+  {
+    "id": "provider",
+    "title": "提供預立醫療照護諮商之醫療機構管理辦法｜第 5、6、8、9 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/L0020198.json",
+    "period": "2018-10-03 發布版",
+    "kind": "修法前法規原文轉存"
+  },
+  {
+    "id": "tpcatalog",
+    "title": "臺北市政府衛生局開放資料目錄｜121987 下載位置",
+    "url": "https://github.com/caasi/tw-odc/blob/b7ea6d81d57c1d80999a9e949d07689bfaeda585/data_taipei_a2f0876c/manifest.json",
+    "period": "本輪檢視日 2026-12-22",
+    "kind": "目錄轉存，原始下載連線受限，未作現行報價"
   }
 ]

@@ -8,3 +8,7 @@
 {"question": "Q8 每種可能的債券都由財政部償還嗎？", "finding": "國發會 11 月 11 日另提公司債及共同投資；發行主體不同，須分別查契約、預算與擔保，未見已發行證據。", "checked": ["novndc", "n", "debt"], "changed": true}
 {"question": "Q9 看到專責公司發債就能斷定國庫保證嗎？", "finding": "公司法第 248 條把還款來源、擔保及保證人分列。另查台灣建設公債償付規則，發行人與還款預算均須核實。", "checked": ["corp", "build", "novndc", "debt"], "changed": false}
 {"question": "Q10 央行委託的錢能否在需要時提前拿回？", "finding": "韓國法要求分帳並容許提前收回特約，施行令列明條件。台灣具體契約仍缺，不能直接援用韓國門檻。", "checked": ["kic", "kreg", "novbank"], "changed": true}
+{"question": "若政府替未來公司承擔跨年度支出，可在哪裡查？", "finding": "核對預算法第 9 條全文，預算書須列表說明可能造成未來支出的擔保、保證或契約；重大者另向立法院報告，尚未取得本案紀錄。", "checked": ["budget9", "corp"], "changed": true}
+{"question": "外匯存底管理原本是否只保管、不投資？", "finding": "核讀 1993 年總統府留存央行報告，安全、流動及收益均在考量之內。歷史原則不能證明新基金已取得投資授權或約定資產贖回期限。", "checked": ["pres93", "minutesold", "novbank"], "changed": false}
+{"question": "基金管理機構的原表與年報轉錄是否一致？", "finding": "網頁存檔確認 2022 年虧損及期末價值。2026 年上半年匯率抵銷約四分之一投資收益，仍需分列。", "checked": ["norweb", "nbim"], "changed": false}
+{"question": "能用聯準會的日匯率重現報導的美元數字嗎？", "finding": "兩份存檔的 250 筆報價一致。以年末及全年日均匯率分別試算，虧損約 1,664 億及 1,703 億美元。報導未載算法，台灣承擔風險的條款也尚未確定。", "checked": ["fx", "fx2", "norweb", "v"], "changed": false}

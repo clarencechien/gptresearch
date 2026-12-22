@@ -173,5 +173,40 @@
     "url": "https://github.com/legalize-kr/legalize-kr/blob/77625a77d85dbba61de4ab31b13ff6fed0bded22/kr/한국투자공사법/시행령.md",
     "period": "2026-01-02 施行版",
     "kind": "韓文法條轉存，法令編號 009989"
+  },
+  {
+    "id": "budget9",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/fe5e990f13c7eb8377f0b790b0c27b5d0c6a7a3f/laws/預算法.md",
+    "title": "預算法｜第 9 條，跨年度擔保、保證或契約的預算揭露",
+    "period": "依轉存法規版本",
+    "kind": "法律全文轉存"
+  },
+  {
+    "id": "pres93",
+    "url": "https://github.com/kiang/www.president.gov.tw/blob/7e5cb2fd3eedc86c6678c2996e0e23c808c3915c/news_json/1993/3195.json",
+    "title": "總統府新聞資料｜央行總裁謝森中報告外匯存底運用原則，同日多則活動合刊",
+    "period": "1993-06-21",
+    "kind": "政府新聞全文轉存；歷史說明，非現行投資契約"
+  },
+  {
+    "id": "norweb",
+    "title": "挪威央行投資管理部門（NBIM）｜基金價值與變動，關鍵數字表",
+    "url": "https://github.com/narve/nor-eco/blob/224fb5d1ee9923434122b315f326bc1fb448aeac/data/raw/nbim-fondsverdi/2026-10-27.html",
+    "period": "截至 2026-06-30，含 2022 年回列",
+    "kind": "管理機構網頁全文轉存，已核表內數字"
+  },
+  {
+    "id": "fx",
+    "title": "美國聯準會 DEXNOUS｜每美元兌挪威克朗日資料",
+    "url": "https://github.com/paul821/fiscal-limit/blob/9de08bdafb04526b9e998ad459ef361c60fc80b4/data/raw/DEXNOUS.csv",
+    "period": "2022 年 1 月 3 日至 12 月 30 日",
+    "kind": "FRED 日序列轉存，原站未能開啟"
+  },
+  {
+    "id": "fx2",
+    "title": "美國聯準會 DEXNOUS｜另一份日資料存檔",
+    "url": "https://github.com/unbalancedparentheses/forex-centuries/blob/a6ba656e060e0b3a7fb3176d52de5a8bfe7b9c74/data/sources/fred/daily/fred_nok_usd.csv",
+    "period": "2022 年",
+    "kind": "同一序列的第二份轉存，用於核對抄錄"
   }
 ]
