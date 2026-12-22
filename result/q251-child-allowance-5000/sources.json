@@ -66,7 +66,7 @@
     "id": "atdata",
     "title": "Lalive 與 Zweimüller，蘇黎世大學接受稿表 IV 與註 20",
     "url": "https://github.com/AMindToThink/PublicPaperKeyWords/blob/724c7eddafd25ee3ed7fe20d5f41ab596405b019/data/txtpapers2024-04-21/Female_Labor_Force_Participation/How_Does_Parental_Leave_Affect_Fertility_and_Return_to_Work[que]_Evidence_from_Two_Natural_Experiments.txt",
-    "period": "2009，追蹤 1990 年初產者",
+    "period": "2009 年，追蹤 1990、1996 年初產者",
     "kind": "原論文接受稿全文文字轉存"
   },
   {
@@ -124,5 +124,26 @@
     "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/30685.json",
     "period": "2022-11",
     "kind": "作者摘要轉存，未取全文"
+  },
+  {
+    "id": "pre26",
+    "title": "政院提115年度追加預算：兒少津貼前置作業經費",
+    "url": "https://www.cna.com.tw/news/aipl/202609030032.aspx",
+    "period": "2026-09-03",
+    "kind": "中央社署名報導，轉述行政院預算案"
+  },
+  {
+    "id": "caucus",
+    "title": "立法院第11屆第6會期115年度追加預算黨團協商會議紀錄",
+    "url": "https://github.com/baize404/ly-analysis/blob/b858aece11368077c0bf19f6be3765162f563cf4/docs/m/2026-11-19-caucus-2026111740/transcript.txt",
+    "period": "2026-11-19",
+    "kind": "立法院會議逐字紀錄存檔，保留案不等於凍結決議"
+  },
+  {
+    "id": "passpre",
+    "title": "立院三讀115年度追加預算，歲出全數照列",
+    "url": "https://www.cna.com.tw/news/aipl/202611200186.aspx",
+    "period": "2026-11-20",
+    "kind": "中央社署名報導，轉述院會議決"
   }
 ]

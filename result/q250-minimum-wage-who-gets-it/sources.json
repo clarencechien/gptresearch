@@ -138,5 +138,33 @@
     "url": "https://github.com/frank890417/taiwan-md/blob/0c7d222c3f5cf2b53f669a3f061fc8d9b393b67f/reports/research/2026-11/income-topic-02-pension.md",
     "period": "2026 年適用分級表、2026-10-21 費率公告",
     "kind": "表格與公告文字轉存，原站未能連線"
+  },
+  {
+    "id": "update27",
+    "title": "勞保局：116年投保分級表、分擔金額表及試算系統已更新",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/2a78e304c13c0d61479b936db7dd76d3f655b024/News_Content_11_927822.html",
+    "period": "116-01-01起適用",
+    "kind": "政府公告全文存檔"
+  },
+  {
+    "id": "adjust27",
+    "title": "勞動部：最低工資調整後勞保局主動辦理投保薪資與勞退提繳工資逕調",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/2a78e304c13c0d61479b936db7dd76d3f655b024/News_Content_11_927826.html",
+    "period": "2026年12月公告，2027-01-01生效",
+    "kind": "政府公告全文存檔"
+  },
+  {
+    "id": "history",
+    "title": "勞動部勞動條件及就業平等司｜歷年基本工資調整",
+    "url": "https://github.com/frank890417/taiwan-md/blob/5836cf22e1c339ecbe5e1f167291866a554c0e38/reports/research/2026-09/%E8%AA%B0%E7%AE%97%E4%BD%8E%E8%96%AA-raw/mol-%E6%AD%B7%E5%B9%B4%E5%9F%BA%E6%9C%AC%E5%B7%A5%E8%B3%87%E8%AA%BF%E6%95%B4.txt",
+    "period": "2015 至 2024，2026-09-18 擷取",
+    "kind": "部會原文轉存"
+  },
+  {
+    "id": "series",
+    "title": "台灣數據轉錄｜主計總處總體統計資料庫 A030101015 年消費者物價指數",
+    "url": "https://github.com/frank890417/taiwan-md/blob/5836cf22e1c339ecbe5e1f167291866a554c0e38/src/data/income/wage-series.json",
+    "period": "2016 至 2025，2021 年為 100",
+    "kind": "統計轉錄，未獨立核對主計總處原表"
   }
 ]

@@ -8,3 +8,5 @@
 {"question": "台灣的永續揭露是否一律要會計師查核？", "finding": "金管會投信命令要求董事會通過並分階段揭露，但允許該資訊無須經會計師查核或複核；這個監管範圍不同於企業永續報告的指定確信項目。", "checked": ["fsctrust", "tw"], "changed": false}
 {"question": "有取樣方法的研究能否複算每週健康提問人數？", "finding": "抽樣研究是每段對話取一則訊息，且健康類含美容與健身，無法用 5.7% 回推不同期間的獨立人數。", "checked": ["msgstudy", "h7"], "changed": false}
 {"question": "醫師參與評測能證實公益報告的健康結果嗎？", "finding": "原論文指出評量單次回答，沒有測量個別照護流程的病人健康結果。", "checked": ["benchpaper", "benchpost"], "changed": false}
+{"question": "OpenAI年度公開報告是否另有德拉瓦州個案承諾？", "finding": "司法部不反對函第15點同樣列年度公開使命報告。與加州第17段、德拉瓦一般州法第366條並讀，可分清兩州改組條件和股東報告最低要求。", "checked": ["deorder", "mou", "s366", "dearchive"], "changed": true}
+{"question": "台灣2027年的50億元門檻能當作確信範圍嗎？", "finding": "金管會藍圖按資本額定年報永續資訊適用年度；個別公司永續報告有限確信與投信業財務資訊規則各另有範圍。", "checked": ["twroad", "tw", "fsctrust"], "changed": false}

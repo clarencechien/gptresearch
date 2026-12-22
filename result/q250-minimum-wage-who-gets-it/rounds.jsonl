@@ -8,3 +8,6 @@
 {"question": "移工調查與小企業薪資能否補足交叉表？", "finding": "事業單位與家庭看護薪資分開估、薪資和加班費也分開；企業規模統計為全年總薪資中位數，都不能重算當年受惠人頭。", "checked": ["mig25", "earn24"], "changed": false}
 {"question": "數投保級距能否補回受惠人數？", "finding": "2026 年第三級涵蓋 30,301 至 31,800 元，包含新門檻兩邊的人。", "checked": ["table26", "ins", "final"], "changed": true}
 {"question": "多扣 65 元及雇主多提 84 元，能當成同一筆薪資變化嗎？", "finding": "勞保及就保自付合併試算與分開取整有別，勞退是另筆雇主提繳。", "checked": ["ins", "irule", "emp", "pen", "table26"], "changed": false}
+{"question": "能否用勞保局2027年自動調整的名單取代9月受惠估計？", "finding": "逕調有特定投保身分和舊級距，災保涵蓋範圍又不同；1月實際名冊預定2月25日前寄發，不是受惠估算底表。", "checked": ["adjust27", "table26", "cost"], "changed": true}
+{"question": "116年普通事故費率與適用表是否已公布？", "finding": "官方確認扣除就保後採12%及分擔表已更新；原站的含就保合計表檔號26671連線受限，30,900元精確扣款仍待核讀。", "checked": ["update27", "irule", "emp"], "changed": false}
+{"question": "2016 年時薪與年物價基期會改變比較嗎？", "finding": "勞動部存檔顯示 2016 年 10 月另調為 126 元。到 2027 年增幅按年初或年底分別為 70.83% 與 62.70%。另按年物價轉錄重算 2016 至 2025 年實質月薪底線提高 24.98%。", "checked": ["history", "mol", "final", "series"], "changed": true}

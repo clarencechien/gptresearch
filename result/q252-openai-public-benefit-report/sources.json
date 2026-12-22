@@ -145,5 +145,26 @@
     "url": "https://github.com/kimchaewonforever/law_bus/blob/f2a4749a63dfd3d921e7b454fc10768878c7f82f/fsc_laws.json",
     "period": "2026-09-03",
     "kind": "命令原文轉存"
+  },
+  {
+    "id": "deorder",
+    "title": "德拉瓦州司法部致OpenAI的改組不反對條件函，第15至18點",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.433688/gov.uscourts.cand.433688.460.6.pdf",
+    "period": "2025-10-28；2026-04-10作為法院卷證提出",
+    "kind": "監管機關函件原文，經法院附件全文存檔核讀"
+  },
+  {
+    "id": "twroad",
+    "title": "朱漢崙：金管會公布上市櫃公司接軌IFRS永續揭露準則藍圖",
+    "url": "https://money.udn.com/money/amp/story/5613/7376426",
+    "period": "2023-08-17原公告時程",
+    "kind": "聯合報署名報導，經全文存檔核讀"
+  },
+  {
+    "id": "dearchive",
+    "title": "德拉瓦州司法部改組不反對函｜法院卷證 460-6 第 15 至 18 點可搜尋文字",
+    "url": "https://github.com/AppleLamps/e-v-a/blob/3fcc919144323db3f68349528cd8e83b2ed3fa17/court-case-md/gov.uscourts.cand.433688.460.6.md",
+    "period": "2025-10-28",
+    "kind": "本輪核讀的法院附件轉存，與原函為同一來源"
   }
 ]
