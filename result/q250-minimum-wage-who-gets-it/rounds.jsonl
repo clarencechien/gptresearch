@@ -4,3 +4,7 @@
 {"question": "成本能否轉換成裁員數？", "finding": "核對美國研究以工資分布辨認工作轉移的方法，台灣成本試算沒有這些觀察值。", "checked": ["us", "cost"], "changed": false}
 {"question": "跨州工作總量不變，能排除工時下降嗎？", "finding": "美國跨州作者摘要與西雅圖不同口徑估計並讀，工作數不能代替總工時。", "checked": ["ceng", "sea"], "changed": true}
 {"question": "機器取代人力能否在不同業別直接觀察？", "finding": "麥當勞未見點餐機採用與最低工資關聯，人口調查卻看到部分勞工更易失去工作。台灣還缺同店長期對照。", "checked": ["auto", "mcd"], "changed": false}
+{"question": "收入調查能否直接數出當年度受惠人口？", "finding": "同一歷史調查改限全時就少34.4萬人；薪資區間不能辨別恰領底薪或時薪受惠者。", "checked": ["man23", "sep", "cost"], "changed": false}
+{"question": "移工調查與小企業薪資能否補足交叉表？", "finding": "事業單位與家庭看護薪資分開估、薪資和加班費也分開；企業規模統計為全年總薪資中位數，都不能重算當年受惠人頭。", "checked": ["mig25", "earn24"], "changed": false}
+{"question": "數投保級距能否補回受惠人數？", "finding": "2026 年第三級涵蓋 30,301 至 31,800 元，包含新門檻兩邊的人。", "checked": ["table26", "ins", "final"], "changed": true}
+{"question": "多扣 65 元及雇主多提 84 元，能當成同一筆薪資變化嗎？", "finding": "勞保及就保自付合併試算與分開取整有別，勞退是另筆雇主提繳。", "checked": ["ins", "irule", "emp", "pen", "table26"], "changed": false}

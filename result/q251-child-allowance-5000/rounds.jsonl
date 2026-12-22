@@ -3,3 +3,7 @@
 {"question": "現金與給假對生育是否都有證據？", "finding": "兩個制度有國外準實驗研究，不能外推為台灣三種政策的效果排序。", "checked": ["qc", "at", "review"], "changed": false}
 {"question": "三年內多出的第二胎，追蹤十年後還在嗎？", "finding": "奧地利表 IV 的基本估計從 4.5 降為 3 個百分點，延長追蹤仍見差距，未觀察終身總生育。", "checked": ["atdata", "at"], "changed": true}
 {"question": "台灣計畫實施前的出生人數有沒有一致的比較基礎？", "finding": "重算逐月資料，2026 年前十月 77,481 人加上 11 月 7,923 人，與內政部統計轉述的 85,404 人相符。這是政策實施前的基準。", "checked": ["nov", "bdata"], "changed": false}
+{"question": "搜到未滿18歲可因重病提前領款的法條，是否證實成長津貼設計？", "finding": "核對該法適用對象、資金來源與條號，是既有兒少教育發展帳戶；不能補成新專戶規則。", "checked": ["oldacct", "aug"], "changed": false}
+{"question": "已有孩子的家庭可否把每月5,000元一律再加一筆自育津貼？", "finding": "既有服務另分子女順位、安置與公共或準公共托育資格；未取得新制的併領執行文件或實際首撥公告。", "checked": ["yun", "aug", "dec"], "changed": false}
+{"question": "新增托育人數可以當成家長新就業人數嗎？", "finding": "魁北克約三分之一的新增托育使用來自原已工作的母親，跨國文獻也顯示原照顧安排影響結果。", "checked": ["qcday", "home"], "changed": true}
+{"question": "多數托育研究看到母親就業改善，孩子和出生數也都改善嗎？", "finding": "22 篇研究中 21 篇至少一項母親就業結果為正向。魁北克長期追蹤看到部分兒童後續結果較差，兩者都無法估算台灣新增出生數。", "checked": ["care22", "qcchild"], "changed": false}

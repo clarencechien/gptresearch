@@ -91,6 +91,49 @@
         "in",
         "adsdate"
       ]
+    },
+    {
+      "heading": "Anthropic 的信託可選多數董事，股東至少每兩年收到公益報告",
+      "paragraphs": [
+        "Anthropic在2023年成立長期公益信託時，公開說明最初由5位沒有財務利害關係的成員組成，規劃隨時間取得選任與解任多數董事的權力。2026年10月26日的S-1申報稿進一步載明，T類股具有選舉多數董事的特定權利，對一般提交股東會事項則原則上沒有投票權。這是申報當時的設計，未以申報稿推斷最後成交日。",
+        "同一申報稿寫，公司至少每兩年向股東說明促進章程公益及受公司行為實質影響者最佳利益的整體表現與自評，延遲報告或外界負面評價可能損害公司的公益公司聲譽。董事選任權和對股東報告是兩種不同機制；這份申報稿並未據此證明公司有一份與OpenAI相同的加州年度報告備忘錄。"
+      ],
+      "takeaway": "查問誰能換董事，應讀該公司的股份與信託設計；查問誰能要求看報告，須另讀其章程、內規與對監管機關的承諾。",
+      "sources": [
+        "ltbt",
+        "ants1",
+        "gov",
+        "mou"
+      ]
+    },
+    {
+      "heading": "台灣投信要揭露永續資訊，這份命令允許免經會計師查核或複核",
+      "paragraphs": [
+        "金管會2026年9月3日就證券投資信託事業發布命令。管理資產達6,000億元者，從2027會計年度編製永續相關財務資訊、2028年起申報。第三點要求董事會決議通過，也明寫這類資訊得無須經簽證會計師查核或複核。",
+        "這項門檻按投信的管理資產計，與一般上市公司的實收資本額不同。前文統一企業永續報告列出指定項目的有限確信；兩份制度文件的報告種類與確信範圍也不同。"
+      ],
+      "takeaway": "即使都使用「永續」兩字，應分別核對報導主體、法源、適用年度和第三方覆核範圍。",
+      "sources": [
+        "fsctrust",
+        "tw",
+        "fscfile"
+      ]
+    },
+    {
+      "heading": "把訊息占比乘上每週使用人數，算不出有多少人問健康問題",
+      "paragraphs": [
+        "一份有公開取樣方法的研究，可以示範分母為什麼重要。Chatterji 等人從約 110 萬段 ChatGPT 對話各抽一則訊息，再按日期的總訊息量加權。圖 9 顯示，2024 年 5 月 15 日至 2025 年 6 月 26 日，「健康、健身、美容或自我照顧」占 5.7%。運動計畫與保養建議也可能分到這一類。",
+        "研究排除了未登入、自報未滿 18 歲及退出訓練資料分享等情況。即使兩人各自只在某一週問過健康問題，其中一人另開了許多段對話，抽到兩人訊息的機率也會不同。這個 5.7% 無法重算 2026 年每週超過 3 億人的說法。",
+        "那麼，可否從回答品質反推公益成效？OpenAI 於 2025 年 5 月發布的 HealthBench 是一套健康問答測驗。262 名醫師參與設計，針對 5,000 段多輪對話制定 48,562 項評分準則。論文說明，每題評量模型對該段對話的一次回答，沒有追蹤特定照護流程中的健康結果。",
+        "這是推論。若台灣醫療機構想知道回答是否幫上忙，可選定一項就醫流程，先記錄原本的延誤率與錯誤率，再用相同定義做比較。醫師參與出題，不能替代外部機構查核公益報告裡的人數。"
+      ],
+      "takeaway": "問的人多、模型答得好、患者狀況改善，各需要一套證據。",
+      "sources": [
+        "msgstudy",
+        "h7",
+        "benchpaper",
+        "benchpost"
+      ]
     }
   ],
   "claims": [
@@ -124,25 +167,30 @@
   "gaps": [
     {
       "question": "12億週用戶、免費占比、健康詢問規模及首次發表日能否獨立驗證？",
-      "searched": "查報告標題、特定用語、公開程式碼索引與轉引的PDF路徑；公司網頁及CDN均無法在此次連線核讀。 另讀公司 1、6、7 月健康公告及 8 月廣告說明。7 月可確認公司當時已公布每週逾 3 億人提問。",
+      "searched": "查報告標題、特定用語、公開程式碼索引與轉引的PDF路徑；公司網頁及CDN均無法在此次連線核讀。 另讀公司 1、6、7 月健康公告及 8 月廣告說明。7 月可確認公司當時已公布每週逾 3 億人提問。 第二批重連報告原站、公司CDN PDF，均遇403；也查報告完整網址、原文關鍵句及公司公告鏡像，未取得全文。 另核公開使用研究的抽樣規則和 HealthBench 評測設計。兩份文件各自衡量訊息與回答，均非公益報告的獨立使用人數稽核。",
       "answer": "應再取得報告原版、方法附錄及外部確信意見，確認日期、去重和健康分類。原始精確計數、台灣分項與是否曾有任何第三方查核仍待查。",
       "sources": [
         "in",
         "h1",
         "h6",
         "h7",
-        "ads"
+        "ads",
+        "msgstudy",
+        "benchpaper"
       ]
     },
     {
       "question": "其他公司同樣名為PBC，是否有相同外部承諾？",
-      "searched": "讀德拉瓦法條、OpenAI公司治理說明與加州改組備忘錄。",
-      "answer": "不能把此備忘錄套至Anthropic；尚待其章程、股東文件及獨立認證範圍，台灣各資本額分階段時程亦非此案例能證實。",
+      "searched": "讀德拉瓦法條、OpenAI公司治理說明與加州改組備忘錄。 第二批核讀Anthropic登記申報稿、信託設計原文及金管會投信命令。",
+      "answer": "已取得Anthropic的2023信託公告與2026年10月S-1，能確認T類股多數董事選任及每兩年至少一次股東報告；仍未取得其年度公開或第三方確信的獨立文件。台灣投信時程已查，上市公司各實收資本額時程仍應依適用命令另查。",
       "sources": [
         "s362",
         "s366",
         "mou",
-        "tw"
+        "tw",
+        "ltbt",
+        "ants1",
+        "fsctrust"
       ]
     }
   ],
@@ -244,6 +292,55 @@
       "url": "https://github.com/ai-native-engineer/openai-mirror/blob/ed331d20ba4304f4b66874de2c8f500e2a472076/openai.com/index/chatgpt-connects-health-records-and-healthcare-sources.md",
       "period": "2026-08-31",
       "kind": "公司網頁存檔，僅用於核對廣告公告日期"
+    },
+    {
+      "id": "ltbt",
+      "title": "Anthropic說明長期公益信託的治理權限",
+      "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "period": "2023-09-19公告",
+      "kind": "公司治理原文，經全文存檔核讀"
+    },
+    {
+      "id": "ants1",
+      "title": "Anthropic, PBC 首次公開申報S-1，治理與風險說明",
+      "url": "https://github.com/fbmonteiro07/wiki-empresas/blob/f27c7d6914d3696cc11d9fd1d306b1bf89fdffbe/_wiki/_meta/research/2026-10-26-anthropic-s1/filing-readable.txt",
+      "period": "2026-10-26申報版本",
+      "kind": "公司公開說明書申報稿，經全文存檔核讀"
+    },
+    {
+      "id": "fsctrust",
+      "title": "金管會令：投信事業編製永續相關財務資訊的時程及規則",
+      "url": "https://www.fsc.gov.tw/ch/home.jsp?id=3&parentpath=0&mcustomize=lawnew_view.jsp&dataserno=202609030001&dtable=NewsLaw",
+      "period": "2026-09-03，金管證投字第1150382996號",
+      "kind": "金管會命令全文存檔"
+    },
+    {
+      "id": "msgstudy",
+      "title": "Chatterji 等｜人們如何使用 ChatGPT，第 3.2 節、圖 9 及附錄 A",
+      "url": "https://github.com/visual-snow/seshat/blob/b5adc7cac0218dc43375ce35b79bada25e472595/parsed/openai/how-people-use-chatgpt-economic-research.md",
+      "period": "2025-09-15",
+      "kind": "研究全文轉存，作者含 OpenAI 人員"
+    },
+    {
+      "id": "benchpaper",
+      "title": "Arora 等｜HealthBench 醫療對話評測的設計與限制，第 9 節",
+      "url": "https://github.com/visual-snow/seshat/blob/b5adc7cac0218dc43375ce35b79bada25e472595/parsed/openai/healthbench-evaluating-large-language-models-towar.md",
+      "period": "2025-05",
+      "kind": "OpenAI 論文全文轉存"
+    },
+    {
+      "id": "benchpost",
+      "title": "OpenAI｜HealthBench 評測發布說明",
+      "url": "https://github.com/ai-native-engineer/openai-mirror/blob/ed331d20ba4304f4b66874de2c8f500e2a472076/openai.com/index/healthbench.md",
+      "period": "2025-05-12",
+      "kind": "公司原文轉存"
+    },
+    {
+      "id": "fscfile",
+      "title": "金管會命令全文彙集，查發文字號金管證投字第 1150382996 號",
+      "url": "https://github.com/kimchaewonforever/law_bus/blob/f2a4749a63dfd3d921e7b454fc10768878c7f82f/fsc_laws.json",
+      "period": "2026-09-03",
+      "kind": "命令原文轉存"
     }
   ],
   "figures": [
@@ -454,6 +551,96 @@
           "source": "h7"
         }
       ]
+    },
+    {
+      "section": 6,
+      "title": "投信分三批適用，編製年度和申報年相差一年",
+      "unit": "管理資產規模與起始年",
+      "note": "金管會命令第二點，單位為新臺幣億元。下列是投信事業的門檻，不能套用到其他上市公司。",
+      "rows": [
+        {
+          "label": "6,000 億以上",
+          "value": "2027 編製，2028 申報",
+          "period": "2026-09-03 命令",
+          "source": "fsctrust"
+        },
+        {
+          "label": "3,000 億至未滿 6,000 億",
+          "value": "2028 編製，2029 申報",
+          "period": "2026-09-03 命令",
+          "source": "fsctrust"
+        },
+        {
+          "label": "1,000 億至未滿 3,000 億",
+          "value": "2029 編製，2030 申報",
+          "period": "2026-09-03 命令",
+          "source": "fsctrust"
+        }
+      ]
+    },
+    {
+      "section": 7,
+      "title": "健康相關類別占全部抽樣訊息的 5.7%，範圍也涵蓋健身與美容",
+      "unit": "占全部加權訊息，%",
+      "note": "原研究圖 9，僅列實用指引這一大類的四個子項。四項合計占全部訊息 28.3%。不代表四組不同的人。",
+      "rows": [
+        {
+          "label": "教學與輔導",
+          "value": 10.2,
+          "period": "2024-05-15 至 2025-06-26",
+          "source": "msgstudy"
+        },
+        {
+          "label": "如何做某件事",
+          "value": 8.5,
+          "period": "2024-05-15 至 2025-06-26",
+          "source": "msgstudy"
+        },
+        {
+          "label": "健康等自我照顧",
+          "value": 5.7,
+          "period": "2024-05-15 至 2025-06-26",
+          "source": "msgstudy"
+        },
+        {
+          "label": "發想創意",
+          "value": 3.9,
+          "period": "2024-05-15 至 2025-06-26",
+          "source": "msgstudy"
+        }
+      ]
+    },
+    {
+      "section": 7,
+      "title": "醫師寫了評分準則，評測沒有追蹤病人",
+      "unit": "評測設計與範圍",
+      "note": "依 HealthBench 首版論文。各列單位不同，無法相加。",
+      "rows": [
+        {
+          "label": "參與評測設計",
+          "value": "262 名醫師",
+          "period": "2025-05",
+          "source": "benchpaper"
+        },
+        {
+          "label": "測驗題材",
+          "value": "5,000 段對話",
+          "period": "2025-05",
+          "source": "benchpaper"
+        },
+        {
+          "label": "判讀回答的依據",
+          "value": "48,562 項準則",
+          "period": "2025-05",
+          "source": "benchpaper"
+        },
+        {
+          "label": "特定流程的健康結果",
+          "value": "未測量",
+          "period": "2025-05",
+          "source": "benchpaper"
+        }
+      ]
     }
   ],
   "data": [
@@ -512,6 +699,22 @@
       "period": "2026-06-18 公告所述近兩個月",
       "source": "h6",
       "note": "公司內部監測，相對變化。"
+    },
+    {
+      "label": "Anthropic信託最初規劃成員",
+      "value": 5,
+      "unit": "人",
+      "period": "2023-09-19",
+      "source": "ltbt",
+      "note": "原公告設計，非報告截止日的現任人數。"
+    },
+    {
+      "label": "投信首階段適用之管理資產門檻",
+      "value": 6000,
+      "unit": "億元",
+      "period": "2027會計年度",
+      "source": "fsctrust",
+      "note": "投信資產管理規模，非上市公司實收資本額。"
     }
   ],
   "rounds": [
@@ -573,6 +776,43 @@
         "ads"
       ],
       "changed": true
+    },
+    {
+      "question": "另一家公益公司的股東文件是否也要求相同年度公開承諾？",
+      "finding": "Anthropic的S-1披露向股東至少每兩年報告一次，以及T類股可選任多數董事；信託公告交代原始設計。沒有從這兩份文件證實等同OpenAI的年度公開承諾。",
+      "checked": [
+        "ltbt",
+        "ants1",
+        "mou"
+      ],
+      "changed": true
+    },
+    {
+      "question": "台灣的永續揭露是否一律要會計師查核？",
+      "finding": "金管會投信命令要求董事會通過並分階段揭露，但允許該資訊無須經會計師查核或複核；這個監管範圍不同於企業永續報告的指定確信項目。",
+      "checked": [
+        "fsctrust",
+        "tw"
+      ],
+      "changed": false
+    },
+    {
+      "question": "有取樣方法的研究能否複算每週健康提問人數？",
+      "finding": "抽樣研究是每段對話取一則訊息，且健康類含美容與健身，無法用 5.7% 回推不同期間的獨立人數。",
+      "checked": [
+        "msgstudy",
+        "h7"
+      ],
+      "changed": false
+    },
+    {
+      "question": "醫師參與評測能證實公益報告的健康結果嗎？",
+      "finding": "原論文指出評量單次回答，沒有測量個別照護流程的病人健康結果。",
+      "checked": [
+        "benchpaper",
+        "benchpost"
+      ],
+      "changed": false
     }
   ],
   "sides": {
@@ -618,6 +858,6 @@
   ],
   "as_of": "2026-12-22",
   "status": "evidence_limited",
-  "elapsed_seconds": 351,
-  "timing_note": "第 1 批由查證開始至這次複核的經過時間，包含等候複核。"
+  "elapsed_seconds": 188,
+  "timing_note": "第 2 批由查證開始至這次複核的經過時間，包含等候複核。"
 }

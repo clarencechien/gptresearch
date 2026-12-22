@@ -96,5 +96,54 @@
     "url": "https://github.com/ai-native-engineer/openai-mirror/blob/ed331d20ba4304f4b66874de2c8f500e2a472076/openai.com/index/chatgpt-connects-health-records-and-healthcare-sources.md",
     "period": "2026-08-31",
     "kind": "公司網頁存檔，僅用於核對廣告公告日期"
+  },
+  {
+    "id": "ltbt",
+    "title": "Anthropic說明長期公益信託的治理權限",
+    "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+    "period": "2023-09-19公告",
+    "kind": "公司治理原文，經全文存檔核讀"
+  },
+  {
+    "id": "ants1",
+    "title": "Anthropic, PBC 首次公開申報S-1，治理與風險說明",
+    "url": "https://github.com/fbmonteiro07/wiki-empresas/blob/f27c7d6914d3696cc11d9fd1d306b1bf89fdffbe/_wiki/_meta/research/2026-10-26-anthropic-s1/filing-readable.txt",
+    "period": "2026-10-26申報版本",
+    "kind": "公司公開說明書申報稿，經全文存檔核讀"
+  },
+  {
+    "id": "fsctrust",
+    "title": "金管會令：投信事業編製永續相關財務資訊的時程及規則",
+    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=3&parentpath=0&mcustomize=lawnew_view.jsp&dataserno=202609030001&dtable=NewsLaw",
+    "period": "2026-09-03，金管證投字第1150382996號",
+    "kind": "金管會命令全文存檔"
+  },
+  {
+    "id": "msgstudy",
+    "title": "Chatterji 等｜人們如何使用 ChatGPT，第 3.2 節、圖 9 及附錄 A",
+    "url": "https://github.com/visual-snow/seshat/blob/b5adc7cac0218dc43375ce35b79bada25e472595/parsed/openai/how-people-use-chatgpt-economic-research.md",
+    "period": "2025-09-15",
+    "kind": "研究全文轉存，作者含 OpenAI 人員"
+  },
+  {
+    "id": "benchpaper",
+    "title": "Arora 等｜HealthBench 醫療對話評測的設計與限制，第 9 節",
+    "url": "https://github.com/visual-snow/seshat/blob/b5adc7cac0218dc43375ce35b79bada25e472595/parsed/openai/healthbench-evaluating-large-language-models-towar.md",
+    "period": "2025-05",
+    "kind": "OpenAI 論文全文轉存"
+  },
+  {
+    "id": "benchpost",
+    "title": "OpenAI｜HealthBench 評測發布說明",
+    "url": "https://github.com/ai-native-engineer/openai-mirror/blob/ed331d20ba4304f4b66874de2c8f500e2a472076/openai.com/index/healthbench.md",
+    "period": "2025-05-12",
+    "kind": "公司原文轉存"
+  },
+  {
+    "id": "fscfile",
+    "title": "金管會命令全文彙集，查發文字號金管證投字第 1150382996 號",
+    "url": "https://github.com/kimchaewonforever/law_bus/blob/f2a4749a63dfd3d921e7b454fc10768878c7f82f/fsc_laws.json",
+    "period": "2026-09-03",
+    "kind": "命令原文轉存"
   }
 ]

@@ -82,5 +82,47 @@
     "url": "https://github.com/a0m6hbm9/test3/blob/7ba9c67b95785a408b9a99cb15463573245706d5548ae7a41165ef5a53c2c2fc/feeds/hakkanews_50.md",
     "period": "2026-12-10",
     "kind": "轉述內政部 11 月戶口統計，報導存檔"
+  },
+  {
+    "id": "oldacct",
+    "title": "兒童及少年未來教育與發展帳戶條例第3、6、16、17條",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050205",
+    "period": "2018-06-06公布條文",
+    "kind": "法規原文，經全文存檔核讀"
+  },
+  {
+    "id": "yun",
+    "title": "雲林縣政府育有未滿二歲兒童育兒津貼申請",
+    "url": "https://github.com/EGovGit/SiteHtml/blob/2a78e304c13c0d61479b936db7dd76d3f655b024/News_Content_2_402209.html",
+    "period": "第二批回查既有申辦頁；非2027年撥款公告",
+    "kind": "政府申辦服務說明存檔"
+  },
+  {
+    "id": "care22",
+    "title": "Halim、Perova 與 Reynolds｜低中所得國家托育與母親的勞動市場表現，世界銀行研究觀察第 38 卷",
+    "url": "https://github.com/AMindToThink/PublicPaperKeyWords/blob/724c7eddafd25ee3ed7fe20d5f41ab596405b019/data/txtpapers2024-04-21/Female_Labor_Force_Participation/lkac003.txt",
+    "period": "2022 年線上發表，期刊第 38 卷",
+    "kind": "研究綜述全文文字存檔，DOI 10.1093/wbro/lkac003"
+  },
+  {
+    "id": "qcday",
+    "title": "Baker 等｜普及托育、母親工作與家庭福祉，NBER 11832",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/11832.json",
+    "period": "2005-12",
+    "kind": "作者摘要轉存，未取全文"
+  },
+  {
+    "id": "qcchild",
+    "title": "Baker 等｜魁北克普及托育的長期追蹤，NBER 21571",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/21571.json",
+    "period": "2015-09",
+    "kind": "作者摘要轉存，未取全文"
+  },
+  {
+    "id": "home",
+    "title": "Albanesi 等｜家庭、勞動市場及政策，NBER 30685",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/30685.json",
+    "period": "2022-11",
+    "kind": "作者摘要轉存，未取全文"
   }
 ]

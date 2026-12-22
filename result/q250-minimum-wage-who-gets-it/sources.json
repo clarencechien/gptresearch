@@ -82,5 +82,61 @@
     "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/28506.json",
     "period": "2021 年 2 月",
     "kind": "作者研究摘要存檔，美國研究，未取全文"
+  },
+  {
+    "id": "mig25",
+    "title": "勞動部114年移工管理及運用調查統計結果",
+    "url": "https://github.com/frank890417/taiwan-md/blob/5836cf22e1c339ecbe5e1f167291866a554c0e38/reports/research/2026-09/%E8%AA%B0%E7%AE%97%E4%BD%8E%E8%96%AA-raw/mol-114%E5%B9%B4%E7%A7%BB%E5%B7%A5%E7%AE%A1%E7%90%86%E5%8F%8A%E9%81%8B%E7%94%A8%E8%AA%BF%E6%9F%A5%E7%B5%B1%E8%A8%88%E7%B5%90%E6%9E%9C.txt",
+    "period": "2025年6月薪資；2026-01-12發布",
+    "kind": "勞動部新聞稿全文存檔"
+  },
+  {
+    "id": "earn24",
+    "title": "行政院主計總處113年工業及服務業受僱員工全年總薪資中位數及分布",
+    "url": "https://github.com/frank890417/taiwan-md/blob/5836cf22e1c339ecbe5e1f167291866a554c0e38/reports/research/2026-09/%E8%AA%B0%E7%AE%97%E4%BD%8E%E8%96%AA-raw/113-%E6%96%B0%E8%81%9E%E7%A8%BF.txt",
+    "period": "2024年資料；2025-11-25發布",
+    "kind": "統計機關新聞稿全文存檔"
+  },
+  {
+    "id": "man23",
+    "title": "鄭琪芳：112年人力運用調查的受僱者主要工作收入分組",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/4499430",
+    "period": "2023年5月調查；2023-11-23報導",
+    "kind": "自由時報署名轉述，經全文存檔核讀"
+  },
+  {
+    "id": "ins",
+    "title": "勞工保險條例第 13 至 15 條",
+    "url": "https://github.com/kong0107/mojLawSplitXML/blob/905ba6321d6fa3e8e85b24d053093c9ade4c3311/FalVMingLing/N0050001.xml",
+    "period": "2026-01-21 異動版",
+    "kind": "法務部法規 XML 轉存"
+  },
+  {
+    "id": "emp",
+    "title": "就業保險法第 8、40、41 條",
+    "url": "https://github.com/kong0107/mojLawSplitXML/blob/905ba6321d6fa3e8e85b24d053093c9ade4c3311/FalVMingLing/N0050021.xml",
+    "period": "2026-12-02 異動版",
+    "kind": "法務部法規 XML 轉存"
+  },
+  {
+    "id": "pen",
+    "title": "勞工退休金條例第 14 條",
+    "url": "https://github.com/kong0107/mojLawSplitXML/blob/905ba6321d6fa3e8e85b24d053093c9ade4c3311/FalVMingLing/N0030020.xml",
+    "period": "2019-05-15 異動版",
+    "kind": "法務部法規 XML 轉存"
+  },
+  {
+    "id": "irule",
+    "title": "勞工保險條例施行細則第 33 條",
+    "url": "https://github.com/kong0107/mojLawSplitXML/blob/905ba6321d6fa3e8e85b24d053093c9ade4c3311/FalVMingLing/N0050002.xml",
+    "period": "2025-01-06 異動版",
+    "kind": "法務部法規 XML 轉存"
+  },
+  {
+    "id": "table26",
+    "title": "勞保局投保薪資分級表及費率公告，存檔 B1 與 RATE6",
+    "url": "https://github.com/frank890417/taiwan-md/blob/0c7d222c3f5cf2b53f669a3f061fc8d9b393b67f/reports/research/2026-11/income-topic-02-pension.md",
+    "period": "2026 年適用分級表、2026-10-21 費率公告",
+    "kind": "表格與公告文字轉存，原站未能連線"
   }
 ]

@@ -4,3 +4,7 @@
 {"question": "公司公開數字是否等同外部確信？", "finding": "以台灣企業附錄七、八檢驗確信範圍應如何辨識；OpenAI報告原件與相關意見書仍缺。", "checked": ["tw", "in", "s366"], "changed": false}
 {"question": "連模型安全決策都須平衡股東金錢利益嗎？", "finding": "第 8、9 段另列安全與資安的使命限制與核准權，不能只讀一般州法。", "checked": ["moutxt", "s365"], "changed": true}
 {"question": "能在年度報告以外的原文找到每週 3 億人的說法嗎？", "finding": "7 月健康產品公告已採此門檻，1 月及 6 月仍列逾 2.3 億。確認公司口徑，不足以證明使用者健康改善或獲得外部確信。", "checked": ["h1", "h6", "h7", "ads"], "changed": true}
+{"question": "另一家公益公司的股東文件是否也要求相同年度公開承諾？", "finding": "Anthropic的S-1披露向股東至少每兩年報告一次，以及T類股可選任多數董事；信託公告交代原始設計。沒有從這兩份文件證實等同OpenAI的年度公開承諾。", "checked": ["ltbt", "ants1", "mou"], "changed": true}
+{"question": "台灣的永續揭露是否一律要會計師查核？", "finding": "金管會投信命令要求董事會通過並分階段揭露，但允許該資訊無須經會計師查核或複核；這個監管範圍不同於企業永續報告的指定確信項目。", "checked": ["fsctrust", "tw"], "changed": false}
+{"question": "有取樣方法的研究能否複算每週健康提問人數？", "finding": "抽樣研究是每段對話取一則訊息，且健康類含美容與健身，無法用 5.7% 回推不同期間的獨立人數。", "checked": ["msgstudy", "h7"], "changed": false}
+{"question": "醫師參與評測能證實公益報告的健康結果嗎？", "finding": "原論文指出評量單次回答，沒有測量個別照護流程的病人健康結果。", "checked": ["benchpaper", "benchpost"], "changed": false}
