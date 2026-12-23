@@ -1,0 +1,93 @@
+[
+  {
+    "id": "稿",
+    "title": "Q277 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/ff1b8ab07bf3be3dace62bc87be9b0ccb100f22d/inbox/q277-bus-driver-shortage.md",
+    "period": "2026-12-23",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "運",
+    "title": "《汽車客運概況》公路客運欄，表註 7–9，資料來源公路局",
+    "url": "https://github.com/yfchinn/Data_Mining_HW1_G02/blob/5b5832a331780e0a739928a75f394730b716fc68/data/汽車客運概況.csv",
+    "period": "2026-09-29 更新，至 7 月",
+    "kind": "政府統計表 CSV 公開轉存，2025 數據已釐正"
+  },
+  {
+    "id": "罰",
+    "title": "中央社 黃巧雯〈國光客運又擅自減班 公路局再罰9萬元〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/2026-12-23-CNA-國光客運又擅自減班-公路局再罰9萬元.html",
+    "period": "2026-12-23",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "權",
+    "title": "中央社 黃巧雯〈公路局收回國光客運1路線經營權 6路線留校察看〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/_archive/2026-12-01-CNA-公路局收回國光客運1路線經營權-6路線留校察看.html",
+    "period": "2026-12-01",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "替",
+    "title": "中央社 黃巧雯〈近一年31條代駛、5條停駛 公路局檢討國道客運路網整併〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/_archive/2026-12-02-CNA-近一年31條代駛-5條停駛-公路局檢討國道客運路網整併.html",
+    "period": "2026-12-02",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "調",
+    "title": "中央社 黃巧雯〈國光客運2天取消65班致歉 啟動緊急調度、聯繫遊覽車疏運〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/_archive/2026-10-15-CNA-國光客運2天取消65班致歉-啟動緊急調度-聯繫遊覽車疏運.html",
+    "period": "2026-10-15",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "裁",
+    "title": "中央社 黃巧雯〈國光客運又減班 公路局再罰9萬〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/_archive/2026-10-30-CNA-國光客運又減班-公路局再罰9萬.html",
+    "period": "2026-10-30",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "招",
+    "title": "中央社 葉臻〈桃園招募畢業僑外生投入公車駕駛 最高補助33萬元〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/_archive/2026-08-21-CNA-桃園招募畢業僑外生投入公車駕駛-最高補助33萬元.html",
+    "period": "2026-08-21",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "補",
+    "title": "《大眾運輸補貼辦法》第 3、6、9、12 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/K0020034.json",
+    "period": "2006-09-25 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "指",
+    "title": "指南汽車客運股份有限公司徵才 8622391",
+    "url": "https://github.com/fychao/CYU-BigData-2018/blob/0c1291d05f2559983ceee0b81f70fa53e2cb5d9e/20181110/jobs/8622391.json",
+    "period": "2018-11-10 存檔",
+    "kind": "歷史職缺自述，存檔日與刊登日不同概念"
+  },
+  {
+    "id": "基",
+    "title": "基隆汽車客運股份有限公司徵才 8631791",
+    "url": "https://github.com/fychao/CYU-BigData-2018/blob/0c1291d05f2559983ceee0b81f70fa53e2cb5d9e/20181110/jobs/8631791.json",
+    "period": "2018-11-10 存檔",
+    "kind": "歷史職缺自述，存檔日與刊登日不同概念"
+  },
+  {
+    "id": "興",
+    "title": "興南汽車客運股份有限公司徵才 8603917",
+    "url": "https://github.com/fychao/CYU-BigData-2018/blob/0c1291d05f2559983ceee0b81f70fa53e2cb5d9e/20181110/jobs/8603917.json",
+    "period": "2018-11-10 存檔",
+    "kind": "歷史職缺自述，存檔日與刊登日不同概念"
+  },
+  {
+    "id": "國",
+    "title": "國光汽車客運股份有限公司徵才 8607719",
+    "url": "https://github.com/fychao/CYU-BigData-2018/blob/0c1291d05f2559983ceee0b81f70fa53e2cb5d9e/20181110/jobs/8607719.json",
+    "period": "2018-11-10 存檔",
+    "kind": "歷史職缺自述，存檔日與刊登日不同概念"
+  }
+]

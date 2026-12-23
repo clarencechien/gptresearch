@@ -1,0 +1,11 @@
+{
+  "input": "q276-bond-etf-tax-exemption.md",
+  "input_sha256": "243a2b3bc8c2b49f24d83695ba43933230913432dbdca8d3ff9b01b5e2b0d7fb",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-23T13:06:57+00:00",
+  "active_seconds": 443,
+  "batch": 1,
+  "next_review_at": "2026-12-30T13:06:57+00:00"
+}

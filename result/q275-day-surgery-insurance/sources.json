@@ -1,0 +1,58 @@
+[
+  {
+    "id": "稿",
+    "title": "Q275 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/ff1b8ab07bf3be3dace62bc87be9b0ccb100f22d/inbox/q275-day-surgery-insurance.md",
+    "period": "2026-12-23",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "定",
+    "title": "宏泰人壽享好康終身醫療健康保險樣本，第 2、11–14、16 條",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/1344a59e1741540842d64aa8c5c6c33777d467a1/clauses/3717.txt",
+    "period": "2011-02-22 備查，2024-10-01 修訂",
+    "kind": "契約樣本文字轉存，依此版本試算"
+  },
+  {
+    "id": "實",
+    "title": "國泰人壽好實在自負額住院醫療健康保險附約，第 2–6 條及附表",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/1344a59e1741540842d64aa8c5c6c33777d467a1/clauses/1704.txt",
+    "period": "2024-07-01 備查版",
+    "kind": "契約條款文字轉存，依此版本試算"
+  },
+  {
+    "id": "健",
+    "title": "《全民健康保險法》第 43、47、48、51 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/L0060001.json",
+    "period": "2023-06-28 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "裁",
+    "title": "最高法院 115 年度台上字第 1236 號民事裁定，理由二及主文",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2026/115年度台上字第1236號民事裁定.md",
+    "period": "2026-10-14",
+    "kind": "司法文書全文轉存，注意原審認定與第三審程序"
+  },
+  {
+    "id": "會",
+    "title": "中央社 曾以寧〈衛福部盤點71項手術 2027年擬推當日住院手術給付〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/2026-12-23-CNA-衛福部盤點71項手術-2027年擬推當日住院手術給付.html",
+    "period": "2026-12-23",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "訪",
+    "title": "中央社 陳婕翎〈當日住院手術健保擬給付 專家：改革「商保卡健保」〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/2026-12-23-CNA-當日住院手術健保擬給付-專家-改革-商保卡健保.html",
+    "period": "2026-12-23",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "價",
+    "title": "《保險商品銷售前程序作業準則》第 9 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0390044.json",
+    "period": "2025-07-30 版",
+    "kind": "法規原文轉存，依所列版本"
+  }
+]

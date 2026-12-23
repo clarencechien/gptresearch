@@ -1,0 +1,86 @@
+[
+  {
+    "id": "稿",
+    "title": "Q276 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/ff1b8ab07bf3be3dace62bc87be9b0ccb100f22d/inbox/q276-bond-etf-tax-exemption.md",
+    "period": "2026-12-23",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "法",
+    "title": "《證券交易稅條例》第 1、2、2 條之 1",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0340078.json",
+    "period": "2025-01-02 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "三讀",
+    "title": "中央社 王承中〈立院三讀 債券及債券ETF證交稅停徵延長10年〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/2026-12-22-CNA-立院三讀-債券及債券etf證交稅停徵延長10年.html",
+    "period": "2026-12-22",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "部",
+    "title": "中央社 呂晏慈〈財部：債券證交稅停徵再延10年 活絡債券市場〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/2026-12-22-CNA-財部-債券證交稅停徵再延10年-活絡債券市場.html",
+    "period": "2026-12-22",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "會",
+    "title": "中央社 曾仁凱〈債券ETF證交稅停徵延長10年 投信公會：有利市場發展〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/2026-12-23-CNA-債券etf證交稅停徵延長10年-投信公會-有利市場發展.html",
+    "period": "2026-12-23",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "估",
+    "title": "中央社 呂晏慈〈債券免徵證交稅延長10年 財政部估每年帶動150億稅收成長〉",
+    "url": "https://github.com/agora0/news/blob/039e7f4b4840725a225557ed2706a314bc2bf9a7/_posts/2026-10-01-CNA-債券免徵證交稅延長10年-財政部估每年帶動150億稅收成長.html",
+    "period": "2026-10-01",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "院",
+    "title": "中央社 楊堯茹〈政院提修法 債券及債券ETF證交稅停徵延長10年〉",
+    "url": "https://github.com/agora0/news/blob/039e7f4b4840725a225557ed2706a314bc2bf9a7/_posts/2026-10-01-CNA-政院提修法-債券及債券etf證交稅停徵延長10年.html",
+    "period": "2026-10-01",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "櫃",
+    "title": "中央社 何秀玲〈上櫃債券ETF連10週吸金 估淨流入760億元〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/_archive/2026-10-20-CNA-上櫃債券etf連10週吸金-估淨流入760億元.html",
+    "period": "2026-10-20",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "議",
+    "title": "立法院第 11 屆第 6 會期第 11 次會議，09:36:36 劉書彬發言",
+    "url": "https://github.com/baize404/ly-analysis/blob/148c236f512ab046a1d889f15377361613a2ffc4/docs/m/2026-12-22-plenary-11-6-11/transcript.txt",
+    "period": "2026-12-22",
+    "kind": "第三方議場逐字轉錄，有同音錯字。僅定位數字說法，未核正式公報"
+  },
+  {
+    "id": "甲",
+    "title": "櫃買盤後行情，00679B 元大美債 20 年列",
+    "url": "https://github.com/jash-git/Hermes-Agent-Taiwan-Stock-Day-Trading-Team/blob/63ced08ae02537bf1f3281b65a405e435dd9c8b9/實測備份/profiles/dt_orchestrator/skills/twse-free-daily/raw_data/tpex_20260520.csv",
+    "period": "2026-05-20",
+    "kind": "逐檔 CSV 轉存，取成交金額、筆數、單位數"
+  },
+  {
+    "id": "乙",
+    "title": "櫃買盤後行情，00679B 元大美債 20 年列",
+    "url": "https://github.com/jash-git/Hermes-Agent-Taiwan-Stock-Day-Trading-Team/blob/63ced08ae02537bf1f3281b65a405e435dd9c8b9/實測備份/profiles/dt_orchestrator/skills/twse-free-daily/raw_data/tpex_20260521.csv",
+    "period": "2026-05-21",
+    "kind": "逐檔 CSV 轉存，取成交金額、筆數、單位數"
+  },
+  {
+    "id": "欄",
+    "title": "行情轉存的資料來源與櫃買欄位處理",
+    "url": "https://github.com/jash-git/Hermes-Agent-Taiwan-Stock-Day-Trading-Team/blob/63ced08ae02537bf1f3281b65a405e435dd9c8b9/實測備份/profiles/dt_orchestrator/skills/twse-free-daily/scripts/fetch_twse_daily.py",
+    "period": "2026 年 5 月檔案對照",
+    "kind": "轉存程式，用於核對來源與欄位"
+  }
+]

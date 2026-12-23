@@ -1,0 +1,11 @@
+{
+  "input": "q277-bus-driver-shortage.md",
+  "input_sha256": "2cd40dd643bbd6a5f20769bbd92bf3ac7f7f067a519fa4413bb0c4674484128d",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-23T13:10:06+00:00",
+  "active_seconds": 502,
+  "batch": 1,
+  "next_review_at": "2026-12-30T13:10:06+00:00"
+}
