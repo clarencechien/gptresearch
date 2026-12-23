@@ -82,5 +82,33 @@
     "url": "https://github.com/jash-git/Hermes-Agent-Taiwan-Stock-Day-Trading-Team/blob/63ced08ae02537bf1f3281b65a405e435dd9c8b9/實測備份/profiles/dt_orchestrator/skills/twse-free-daily/scripts/fetch_twse_daily.py",
     "period": "2026 年 5 月檔案對照",
     "kind": "轉存程式，用於核對來源與欄位"
+  },
+  {
+    "id": "初",
+    "title": "中央社 呂晏慈〈立院初審 債券及債券ETF證交稅停徵延長10年〉",
+    "url": "https://github.com/agora0/news/blob/88250d49a2345009517b1290a35688e09d4156b4/_posts/_archive/2026-11-11-CNA-立院初審-債券及債券etf證交稅停徵延長10年.html",
+    "period": "2026-11-11",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "送",
+    "title": "《納稅者權利保護法施行細則》第 4 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0340144.json",
+    "period": "2026-05-25 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "評",
+    "title": "《稅式支出評估作業辦法》第 5、7 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0340159.json",
+    "period": "2020-02-04 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "賣",
+    "title": "三大法人交易檔 20180430_M4.csv，自營商（避險）買進、賣出、買賣超欄",
+    "url": "https://github.com/wellstseng/StockGradingSystem/blob/ad45899da7b944efaf1467563e14629dcc67da05/res/legalperson/20180430_M4.csv",
+    "period": "2018-04-30（依檔名）",
+    "kind": "第三方歷史 CSV，未與官方原檔逐筆核對，僅用於辨別欄位"
   }
 ]

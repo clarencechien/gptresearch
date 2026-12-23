@@ -89,5 +89,26 @@
     "url": "https://github.com/fychao/CYU-BigData-2018/blob/0c1291d05f2559983ceee0b81f70fa53e2cb5d9e/20181110/jobs/8607719.json",
     "period": "2018-11-10 存檔",
     "kind": "歷史職缺自述，存檔日與刊登日不同概念"
+  },
+  {
+    "id": "北",
+    "title": "臺北市公共運輸處《臺北市聯營公共汽車行車效率—按路線分》表 20621-01-04",
+    "url": "https://github.com/Ti-wb/bus-analysis/blob/e5e6e252558370436c747875cd322cf6262087d8/raw_data/pto_extended/20621-01-04行車效率按路線分114.pdf",
+    "period": "2025 全年，2026-03-25 編製",
+    "kind": "市府統計表 PDF 轉存，核對行駛段次、里程、人次與收入"
+  },
+  {
+    "id": "勞",
+    "title": "臺北市公共運輸處委託東吳大學《115 年臺北市市區公車營運服務指標評鑑》第 1 期，附錄 A-49",
+    "url": "https://github.com/Ti-wb/bus-analysis/blob/e5e6e252558370436c747875cd322cf6262087d8/raw_data/pto_extended/115年第1期臺北市市區公車營運服務指標評鑑總體報告書.txt",
+    "period": "2026-06，附錄列 2025 年案件",
+    "kind": "委託評鑑報告文字轉存，核對裁處表"
+  },
+  {
+    "id": "南",
+    "title": "臺南市政府〈「新營－高鐵嘉義站」快捷公車 4 月 1 日繼續開行〉",
+    "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/data/2013/03/2013-03-29_140266.json",
+    "period": "2013-03-29",
+    "kind": "市府新聞稿轉存，有每班平均值，未附完整班表"
   }
 ]

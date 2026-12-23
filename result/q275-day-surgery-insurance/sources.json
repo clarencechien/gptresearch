@@ -54,5 +54,47 @@
     "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0390044.json",
     "period": "2025-07-30 版",
     "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "富",
+    "title": "富邦人壽門診手術團體健康保險附加條款，第 2 至 4 條、附表二第 8 項",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/1344a59e1741540842d64aa8c5c6c33777d467a1/clauses/2980.txt",
+    "period": "2021-10-28 備查",
+    "kind": "保單條款文字轉存，適用版本以本人契約為準"
+  },
+  {
+    "id": "處",
+    "title": "國泰人壽特定處置健康保險附加條款，第 1、7、8 條及附表二",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/1344a59e1741540842d64aa8c5c6c33777d467a1/clauses/1449.txt",
+    "period": "2019-12-31 修正",
+    "kind": "保單條款文字轉存，適用版本以本人契約為準"
+  },
+  {
+    "id": "金",
+    "title": "宏泰人壽金術適醫療健康保險附約，第 2、4、10 條及附表二",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/1344a59e1741540842d64aa8c5c6c33777d467a1/clauses/3778.txt",
+    "period": "2026-06-30 備查",
+    "kind": "保單條款文字轉存，適用版本以本人契約為準"
+  },
+  {
+    "id": "鏡",
+    "title": "最高法院 105 年度台上字第 1294 號民事裁定，理由末段",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2016/105年度台上字第1294號民事裁定.md",
+    "period": "2016-08-03",
+    "kind": "裁定全文轉存，原審認定見理由"
+  },
+  {
+    "id": "審",
+    "title": "《全民健康保險醫療費用申報與核付及醫療服務審查辦法》第 19 至 21 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/L0060006.json",
+    "period": "2025-04-28 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "追",
+    "title": "健保署醫院總額指標，資料集 18595 至 18597",
+    "url": "https://github.com/caasi/tw-odc/blob/b7ea6d81d57c1d80999a9e949d07689bfaeda585/info_nhi_gov_tw_6ca55808/manifest.json",
+    "period": "2026-12-23 查閱",
+    "kind": "開放資料目錄轉存，只核對指標名稱"
   }
 ]
