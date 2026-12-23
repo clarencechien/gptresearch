@@ -99,7 +99,7 @@
   },
   {
     "id": "勞",
-    "title": "臺北市公共運輸處委託東吳大學《115 年臺北市市區公車營運服務指標評鑑》第 1 期，附錄 A-49",
+    "title": "臺北市公共運輸處委託東吳大學《115 年臺北市市區公車營運服務指標評鑑》第 1 期，附錄 A-49、表 4.3.2 至 4.3.4、附錄 A-296",
     "url": "https://github.com/Ti-wb/bus-analysis/blob/e5e6e252558370436c747875cd322cf6262087d8/raw_data/pto_extended/115年第1期臺北市市區公車營運服務指標評鑑總體報告書.txt",
     "period": "2026-06，附錄列 2025 年案件",
     "kind": "委託評鑑報告文字轉存，核對裁處表"
@@ -110,5 +110,26 @@
     "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/data/2013/03/2013-03-29_140266.json",
     "period": "2013-03-29",
     "kind": "市府新聞稿轉存，有每班平均值，未附完整班表"
+  },
+  {
+    "id": "離",
+    "title": "最高法院 114 年度台上字第 82 號民事裁定，理由二",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2025/114年度台上字第82號民事裁定.md",
+    "period": "2025-11-27",
+    "kind": "裁定全文轉存，工資與終止事由為原審認定，第三審程序駁回"
+  },
+  {
+    "id": "待",
+    "title": "最高法院 109 年度台上字第 1398 號民事判決，待命、包車工時與薪資明細",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2020/109年度台上字第1398號民事判決.md",
+    "period": "2020-08-06",
+    "kind": "判決全文轉存，廢棄發回，未判定最終責任"
+  },
+  {
+    "id": "班",
+    "title": "《汽車運輸業管理規則》第 19 條之 2",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/K0040003.json",
+    "period": "2026-11-06 版",
+    "kind": "法規原文轉存，依所列版本"
   }
 ]

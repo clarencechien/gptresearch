@@ -96,5 +96,33 @@
     "url": "https://github.com/caasi/tw-odc/blob/b7ea6d81d57c1d80999a9e949d07689bfaeda585/info_nhi_gov_tw_6ca55808/manifest.json",
     "period": "2026-12-23 查閱",
     "kind": "開放資料目錄轉存，只核對指標名稱"
+  },
+  {
+    "id": "永",
+    "title": "國泰人壽永樂住院醫療定期健康保險，第 2、11、15 條",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/ecce08db9479011855da9de858ef8a211b1e3dca/clauses/1448.txt",
+    "period": "2015-08-04 修正，2012 年備查",
+    "kind": "保險契約文字轉存，適用範圍限該版本"
+  },
+  {
+    "id": "馨",
+    "title": "富邦人壽長馨健康保險附約，第 28 條",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/ecce08db9479011855da9de858ef8a211b1e3dca/clauses/2918.txt",
+    "period": "2017-04-21 備查",
+    "kind": "保險契約文字轉存，適用範圍限該版本"
+  },
+  {
+    "id": "友",
+    "title": "友邦人壽溫馨醫靠住院日額健康保險附約，第 8 條",
+    "url": "https://github.com/a0917625816-afk/medical-policy/blob/ecce08db9479011855da9de858ef8a211b1e3dca/clauses/4522.txt",
+    "period": "2022-12-02 修訂",
+    "kind": "保險契約文字轉存，適用範圍限該版本"
+  },
+  {
+    "id": "試",
+    "title": "Cooper 等，英國子宮息肉門診與手術室切除隨機試驗，BMJ 350:h1398，方法、結果及表 2、3",
+    "url": "https://github.com/Marowalker/retrain_w2v/blob/53bfc557ec72762aff57cdeb64cb654b5d126adb/data/pmc_data/non_comm_use.0-9A-B_txt/BMJ/BMJ_2015_Mar_23_350_h1398.txt",
+    "period": "2015-03-23 刊，術後六個月追蹤",
+    "kind": "同儕審查論文全文轉存，DOI 10.1136/bmj.h1398，PMCID PMC4370502"
   }
 ]

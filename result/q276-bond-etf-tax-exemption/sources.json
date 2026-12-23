@@ -110,5 +110,103 @@
     "url": "https://github.com/wellstseng/StockGradingSystem/blob/ad45899da7b944efaf1467563e14629dcc67da05/res/legalperson/20180430_M4.csv",
     "period": "2018-04-30（依檔名）",
     "kind": "第三方歷史 CSV，未與官方原檔逐筆核對，僅用於辨別欄位"
+  },
+  {
+    "id": "費17",
+    "title": "投信投顧公會境內基金費用比率，2017 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2017.csv",
+    "period": "2017 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費18",
+    "title": "投信投顧公會境內基金費用比率，2018 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2018.csv",
+    "period": "2018 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費19",
+    "title": "投信投顧公會境內基金費用比率，2019 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2019.csv",
+    "period": "2019 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費20",
+    "title": "投信投顧公會境內基金費用比率，2020 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2020.csv",
+    "period": "2020 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費21",
+    "title": "投信投顧公會境內基金費用比率，2021 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2021.csv",
+    "period": "2021 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費22",
+    "title": "投信投顧公會境內基金費用比率，2022 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2022.csv",
+    "period": "2022 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費23",
+    "title": "投信投顧公會境內基金費用比率，2023 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2023.csv",
+    "period": "2023 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費24",
+    "title": "投信投顧公會境內基金費用比率，2024 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2024.csv",
+    "period": "2024 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "費25",
+    "title": "投信投顧公會境內基金費用比率，2025 年表",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/extraData/TW_Analysis/投信投顧公會基金費用比率/2025.csv",
+    "period": "2025 年",
+    "kind": "公會年度 CSV 轉存，按中文欄名讀取新臺幣累積金額與比率"
+  },
+  {
+    "id": "欄位",
+    "title": "境內基金費用比率下載程式，原始查詢 IN2211，見第 4717 行起",
+    "url": "https://github.com/z-Wind/stockTools/blob/cf5915e7c4f361ae00cc0b8e5b8ce8a3a96cb02d/tw_analysis_data.py",
+    "period": "2026-12-23 核讀",
+    "kind": "第三方程式，核對取表方式"
+  },
+  {
+    "id": "分類",
+    "title": "基金基本資料類別欄，AH22 分類字串",
+    "url": "https://github.com/oingg-tw/oingg-gov-ts/blob/c3bdd28b926ac711b35687040decbeb95e40c989/src/domains/fundBasicInfo/parser.ts",
+    "period": "2026-12-23 核讀",
+    "kind": "第三方欄位說明，只用來辨識類型，非稅務資格"
+  },
+  {
+    "id": "營",
+    "title": "《加值型及非加值型營業稅法》第 11 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0340080.json",
+    "period": "2025-05-28 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "所",
+    "title": "《所得稅法》第 5 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0340003.json",
+    "period": "2026-09-11 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "券",
+    "title": "《證券商財務報告編製準則》第 17、27 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/G0400026.json",
+    "period": "2026-04-28 版",
+    "kind": "法規原文轉存，依所列版本"
   }
 ]
