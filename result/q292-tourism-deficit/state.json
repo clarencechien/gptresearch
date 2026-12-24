@@ -1,0 +1,11 @@
+{
+  "input": "q292-tourism-deficit.md",
+  "input_sha256": "00da2a39e0cb7be983c8500d7e145638aa1a4648ae9bd639952efac3aae4a9e6",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-24T16:46:54+00:00",
+  "active_seconds": 334,
+  "batch": 1,
+  "next_review_at": "2026-12-31T16:46:54+00:00"
+}

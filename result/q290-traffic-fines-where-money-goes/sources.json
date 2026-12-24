@@ -1,0 +1,51 @@
+[
+  {
+    "id": "稿",
+    "title": "Q290 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/cbecf9921b4a422f34f58d71c90002a86ad6f76a/inbox/q290-traffic-fines-where-money-goes.md",
+    "period": "2026-12-24",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "法",
+    "title": "《道路交通違規罰鍰收入分配及運用辦法》第 3 至 5 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/K0040041.json",
+    "period": "2016-03-31 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "預",
+    "title": "中央社 黃巧雯〈交通罰鍰專款專用回歸道安與執法 最快117年實施〉",
+    "url": "https://github.com/agora0/news/blob/fdeccf9aceccf67a4f72ab1001feb0d31e5cd3d6/_posts/2026-10-02-CNA-交通罰鍰專款專用回歸道安與執法-最快117年實施.html",
+    "period": "2026-10-02",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "修",
+    "title": "中央社 黃巧雯〈交通罰鍰專款專用116年施行 年挹注200億道安資源〉",
+    "url": "https://github.com/agora0/news/blob/b17f57ce549bb275f41926ba1b99a41bbc1aaac1/_posts/_archive/2026-12-16-CNA-交通罰鍰專款專用116年施行-年挹注200億道安資源.html",
+    "period": "2026-12-16",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "統",
+    "title": "交通事故與違規統計整理，列有道安資訊查詢網和警政署年報表 26 欄位出處",
+    "url": "https://github.com/stwater20/fines/blob/862aa284d7025c790a37267ab5f3f20afcc122e6/tools/stats_data.py",
+    "period": "2014–2025，2026-12-09 整理",
+    "kind": "第三方逐年抄錄，近三年三十日死亡列初估，未核官方原表"
+  },
+  {
+    "id": "事",
+    "title": "警政署 A1、A2 交通事故檔年度彙總",
+    "url": "https://github.com/lee851104/life_house/blob/b0f4e2d21d72f95f685fd6f17996d93efd6af76a/reports/年度彙總.csv",
+    "period": "2024、2025 全年",
+    "kind": "第三方依開放資料彙整，按事故與當事人分計"
+  },
+  {
+    "id": "檔",
+    "title": "各月份事故檔的資料期間、案件和當事人清單",
+    "url": "https://github.com/lee851104/life_house/blob/b0f4e2d21d72f95f685fd6f17996d93efd6af76a/reports/資料清單.csv",
+    "period": "2024–2026 部分月份",
+    "kind": "同一資料的檔案清冊，用以排除不完整年度"
+  }
+]

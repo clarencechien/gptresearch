@@ -1,0 +1,44 @@
+[
+  {
+    "id": "稿",
+    "title": "Q291 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/cbecf9921b4a422f34f58d71c90002a86ad6f76a/inbox/q291-food-waste-after-pig-ban.md",
+    "period": "2026-12-24",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "量",
+    "title": "中央社 張雄風〈配合禁用廚餘養豬 環境部籲縣市訂處理費用標準〉",
+    "url": "https://github.com/agora0/news/blob/b17f57ce549bb275f41926ba1b99a41bbc1aaac1/_posts/_archive/2026-12-14-CNA-配合禁用廚餘養豬-環境部籲縣市訂處理費用標準.html",
+    "period": "2026-12-14",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "立",
+    "title": "中央社 曾以寧〈立委關切廚餘送焚化爐 環境部：短暫權宜之計〉",
+    "url": "https://github.com/agora0/news/blob/b17f57ce549bb275f41926ba1b99a41bbc1aaac1/_posts/_archive/2026-12-16-CNA-立委關切廚餘送焚化爐-環境部-短暫權宜之計.html",
+    "period": "2026-12-16",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "變",
+    "title": "中央社 張雄風〈彭啓明：焚化爐處理廚餘尚可負荷 轉型期約1年〉",
+    "url": "https://github.com/agora0/news/blob/b17f57ce549bb275f41926ba1b99a41bbc1aaac1/_posts/_archive/2026-11-22-CNA-彭啓明-焚化爐處理廚餘尚可負荷-轉型期約1年.html",
+    "period": "2026-11-22",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "南",
+    "title": "臺南市政府環保局〈翻轉剩食命運，首座廚餘沼氣發電系統月底運作〉",
+    "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/raw/40854/node_146061.html",
+    "period": "2017-10-19",
+    "kind": "市府公告原頁轉存，當地歷史收運數"
+  },
+  {
+    "id": "滿",
+    "title": "臺南市政府環保局〈推動廚餘回收再利用，廚餘生質能源中心招商〉",
+    "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/raw/40854/node_606526.html",
+    "period": "2018-11-06",
+    "kind": "市府公告原頁轉存，當地歷史收運數"
+  }
+]

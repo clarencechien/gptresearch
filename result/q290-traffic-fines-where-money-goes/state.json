@@ -1,0 +1,11 @@
+{
+  "input": "q290-traffic-fines-where-money-goes.md",
+  "input_sha256": "f7503f35085a18493ffeede45bedfac6b22934a294f2c95c682f9ec02090b922",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-24T16:46:54+00:00",
+  "active_seconds": 207,
+  "batch": 1,
+  "next_review_at": "2026-12-31T16:46:54+00:00"
+}
