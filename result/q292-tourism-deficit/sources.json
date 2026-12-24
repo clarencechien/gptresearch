@@ -75,5 +75,40 @@
     "url": "https://github.com/faryne/tw-stats/blob/9d4b7756451c88c9157854ec2eee896e8909d148/docs/觀光旅館住用率/2024.json",
     "period": "2024",
     "kind": "地方統計資料轉存，全年、百分比"
+  },
+  {
+    "id": "調",
+    "title": "中央社 余曉涵〈114年國旅旅次與支出雙創歷史新高 出國消費首破兆〉",
+    "url": "https://github.com/agora0/news/blob/d7d31a092df04b8a9a0268c75692f276401cc084/_posts/_archive/2026-08-03-CNA-114年國旅旅次與支出雙創歷史新高-出國消費首破兆.html",
+    "period": "2026-08-03",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "訪",
+    "title": "中央社 余曉涵〈出國消費首破兆 學者分析消費意願高〉",
+    "url": "https://github.com/agora0/news/blob/d7d31a092df04b8a9a0268c75692f276401cc084/_posts/_archive/2026-08-04-CNA-出國消費首破兆-學者分析消費意願高.html",
+    "period": "2026-08-04",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "價前",
+    "title": "地方統計《觀光旅館平均房價》全國及分縣市",
+    "url": "https://github.com/faryne/tw-stats/blob/9d4b7756451c88c9157854ec2eee896e8909d148/docs/觀光旅館平均房價/2019.json",
+    "period": "2019",
+    "kind": "地方統計資料轉存，客房總收入除以出租客房數"
+  },
+  {
+    "id": "價三",
+    "title": "地方統計《觀光旅館平均房價》全國及分縣市",
+    "url": "https://github.com/faryne/tw-stats/blob/9d4b7756451c88c9157854ec2eee896e8909d148/docs/觀光旅館平均房價/2023.json",
+    "period": "2023",
+    "kind": "地方統計資料轉存，客房總收入除以出租客房數"
+  },
+  {
+    "id": "價四",
+    "title": "地方統計《觀光旅館平均房價》全國及分縣市",
+    "url": "https://github.com/faryne/tw-stats/blob/9d4b7756451c88c9157854ec2eee896e8909d148/docs/觀光旅館平均房價/2024.json",
+    "period": "2024",
+    "kind": "地方統計資料轉存，客房總收入除以出租客房數"
   }
 ]

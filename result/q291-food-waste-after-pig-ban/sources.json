@@ -61,5 +61,33 @@
     "url": "https://github.com/bamboooofish/today-tender-search/blob/ab0d1e7c06d7bc5cd57d3f034644d95f1bdccbd3/data/archive/2026-12-21.json",
     "period": "2026-12-21",
     "kind": "第三方招標索引，僅供辨識服務範圍"
+  },
+  {
+    "id": "春",
+    "title": "台南市政府《因應116年全國全面禁止廚餘養豬 黃偉哲指示加強從源頭減少廚餘產生》",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/7999d6a5d982215f9197a65bc6787deb43591f6b/docs/data/2026/03/2026-03-11_8801955.json",
+    "period": "2026-03-11",
+    "kind": "市府專案說明全文轉存"
+  },
+  {
+    "id": "夏",
+    "title": "台南市政府《台南強化廢棄物減量與資源循環　黃偉哲：提高資源再利用，減輕焚化爐負擔》",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/7999d6a5d982215f9197a65bc6787deb43591f6b/docs/data/2026/08/2026-08-18_8831303.json",
+    "period": "2026-08-18",
+    "kind": "市府專案說明全文轉存"
+  },
+  {
+    "id": "家",
+    "title": "中央社 張雄風〈家戶每年浪費106個便當 環境部推「剛剛好」惜食〉",
+    "url": "https://github.com/agora0/news/blob/b17f57ce549bb275f41926ba1b99a41bbc1aaac1/_posts/_archive/2026-12-03-CNA-家戶每年浪費106個便當-環境部推-剛剛好-惜食.html",
+    "period": "2026-12-03",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "東",
+    "title": "中央社 盧太城〈台東首座沼氣發電設備動土 不僅廚餘去化還能發電〉",
+    "url": "https://github.com/agora0/news/blob/b17f57ce549bb275f41926ba1b99a41bbc1aaac1/_posts/2026-12-17-CNA-台東首座沼氣發電設備動土-不僅廚餘去化還能發電.html",
+    "period": "2026-12-17",
+    "kind": "具名轉述，已讀全文轉存"
   }
 ]
