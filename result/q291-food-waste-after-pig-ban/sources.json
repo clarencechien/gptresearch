@@ -40,5 +40,26 @@
     "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/raw/40854/node_606526.html",
     "period": "2018-11-06",
     "kind": "市府公告原頁轉存，當地歷史收運數"
+  },
+  {
+    "id": "運",
+    "title": "台南市議會第 3 屆第 1 次臨時會建設第 10 案，市府函復餐飲廚餘去向",
+    "url": "https://github.com/kiang/tncc/blob/4ec41bafa35e980d7f6aa0b855784780f252f183/motions/3/case_ff2f108e-e4c1-4865-bc75-48337818cbdd.json",
+    "period": "2019-02-26",
+    "kind": "地方議事資料轉存"
+  },
+  {
+    "id": "費",
+    "title": "台南市議會第 3 屆第 1 次定期會第 35 案，市府答覆小吃店收費條件",
+    "url": "https://github.com/kiang/tncc/blob/4ec41bafa35e980d7f6aa0b855784780f252f183/motions/3/case_daaf2523-7a57-490f-a7d8-ebd44c6787be.json",
+    "period": "2019 年 5 月議決",
+    "kind": "地方議事資料轉存"
+  },
+  {
+    "id": "標",
+    "title": "政府採購公告彙整，陸軍 GM16110P059 與南投 116-023",
+    "url": "https://github.com/bamboooofish/today-tender-search/blob/ab0d1e7c06d7bc5cd57d3f034644d95f1bdccbd3/data/archive/2026-12-21.json",
+    "period": "2026-12-21",
+    "kind": "第三方招標索引，僅供辨識服務範圍"
   }
 ]

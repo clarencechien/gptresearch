@@ -40,5 +40,40 @@
     "url": "https://github.com/christycarolinee/My_project/blob/277a738913b94c433bb03c3a7e67fb88883e67e7/Christy_s10920605_ML_Tourism.csv",
     "period": "2022 年 1 至 11 月",
     "kind": "統計表 CSV 第三方轉存，僅用於解釋分類"
+  },
+  {
+    "id": "韓十",
+    "title": "韓聯社引韓國文化體育觀光部，10 月外客與前十月市場",
+    "url": "https://github.com/agora0/news/blob/d7d31a092df04b8a9a0268c75692f276401cc084/_posts/_archive/2026-11-26-YNA-韩10月接待外国游客同比增24-连续4个月破200万.html",
+    "period": "2026-11-26",
+    "kind": "通訊社轉述部會統計，全文轉存"
+  },
+  {
+    "id": "韓冬",
+    "title": "韓聯社引韓國文化體育觀光部，11 月外客與累計數字",
+    "url": "https://github.com/agora0/news/blob/d7d31a092df04b8a9a0268c75692f276401cc084/_posts/2026-12-24-YNA-韩今年前11月接待外国游客2115万-同比增21.4.html",
+    "period": "2026-12-24",
+    "kind": "通訊社轉述部會統計，全文轉存"
+  },
+  {
+    "id": "前",
+    "title": "地方統計《觀光旅館住用率》全國及分縣市",
+    "url": "https://github.com/faryne/tw-stats/blob/9d4b7756451c88c9157854ec2eee896e8909d148/docs/觀光旅館住用率/2019.json",
+    "period": "2019",
+    "kind": "地方統計資料轉存，全年、百分比"
+  },
+  {
+    "id": "去",
+    "title": "地方統計《觀光旅館住用率》全國及分縣市",
+    "url": "https://github.com/faryne/tw-stats/blob/9d4b7756451c88c9157854ec2eee896e8909d148/docs/觀光旅館住用率/2023.json",
+    "period": "2023",
+    "kind": "地方統計資料轉存，全年、百分比"
+  },
+  {
+    "id": "住",
+    "title": "地方統計《觀光旅館住用率》全國及分縣市",
+    "url": "https://github.com/faryne/tw-stats/blob/9d4b7756451c88c9157854ec2eee896e8909d148/docs/觀光旅館住用率/2024.json",
+    "period": "2024",
+    "kind": "地方統計資料轉存，全年、百分比"
   }
 ]

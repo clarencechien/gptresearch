@@ -47,5 +47,33 @@
     "url": "https://github.com/lee851104/life_house/blob/b0f4e2d21d72f95f685fd6f17996d93efd6af76a/reports/資料清單.csv",
     "period": "2024–2026 部分月份",
     "kind": "同一資料的檔案清冊，用以排除不完整年度"
+  },
+  {
+    "id": "基",
+    "title": "《道路交通安全基本法》第 3、4、23、24 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/f645b776804b94747ed1b293e04c11792c8fad26/FalVMingLing/K0040079.json",
+    "period": "2023-12-15 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "臺",
+    "title": "台南市議會保安第 12 案與市府書面答覆",
+    "url": "https://github.com/kiang/tncc/blob/4ec41bafa35e980d7f6aa0b855784780f252f183/motions/4/case_da2e8be0-3abf-4805-b803-c74bf4ca3494.json",
+    "period": "2026 年第 4 屆第 8 次定期會",
+    "kind": "地方議事資料轉存"
+  },
+  {
+    "id": "拖",
+    "title": "台南市府答覆議會委外拖吊爭議",
+    "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/data/2016/06/2016-06-07_167656.json",
+    "period": "2016-06-07",
+    "kind": "市政府新聞稿轉存"
+  },
+  {
+    "id": "中",
+    "title": "洪銘駿報導台中 68 處科技執法路口事故與死傷",
+    "url": "https://github.com/gainote/gainote.github.io/blob/6990e2eab1cbcf0e1063f688b43b1604f72ed4f4/_srcs/2025-08-08-taichung_traffic_enforcement_results.md",
+    "period": "2025-08-08",
+    "kind": "具名轉述市警局，全文轉存"
   }
 ]
