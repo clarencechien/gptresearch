@@ -61,5 +61,19 @@
     "url": "https://github.com/am-bean/HELPMed/blob/35b50de8fa5debd1f1ebc2c768496dd3b6ad4cf4/data/main/scenarios.csv",
     "period": "2025 公開版",
     "kind": "作者資料，按作答識別碼核對，僅呈現合計"
+  },
+  {
+    "id": "規",
+    "title": "OpenAI 公開模型行為規範，系統指令與避免迎合章節",
+    "url": "https://github.com/openai/model_spec/blob/38fe813406f7bdcbee07b18a058e90ec09ae117a/model_spec.md",
+    "period": "2026-12-25 查閱版",
+    "kind": "開發者原始規範，第 44、175、3343 行起，非測試報告"
+  },
+  {
+    "id": "境",
+    "title": "Rajpurkar 實驗室，白袍效應研究的實驗配置與版本說明",
+    "url": "https://raw.githubusercontent.com/rajpurkarlab/white-coat-effect/c9a97d6220695b63a27e38997c084e7183520bda/README.md",
+    "period": "2026-12-25 查閱版",
+    "kind": "另一項配對實驗的作者文件，僅核對重現限制"
   }
 ]

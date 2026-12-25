@@ -75,5 +75,33 @@
     "url": "https://github.com/frank890417/taiwan-md/blob/89c6e4bb229dd9f9085877177fe6ea39eb990f39/reports/research/2026-10/data-hub-r6c-democracy-land-life.md",
     "period": "2024、2025 數值線索",
     "kind": "第三方整理，未取得官方原表，供辨識不同版本"
+  },
+  {
+    "id": "麥",
+    "title": "農產品供需資料庫格式，台灣 小麥 供需表，國別 TW",
+    "url": "https://raw.githubusercontent.com/lucas-jesse/agrobasis-usda/623689646da5b46f87f026bde4148b76f08b66df/psd_trigo.csv",
+    "period": "2014–2026 行銷年度，2026 年 10 月存檔",
+    "kind": "第三方保存的美國農業部 PSD 格式 CSV，未直接核官方端點。行銷年度依作物而異"
+  },
+  {
+    "id": "玉",
+    "title": "農產品供需資料庫格式，台灣 玉米 供需表，國別 TW",
+    "url": "https://raw.githubusercontent.com/lucas-jesse/agrobasis-usda/623689646da5b46f87f026bde4148b76f08b66df/psd_grains_corn.csv",
+    "period": "2014–2026 行銷年度，2026 年 10 月存檔",
+    "kind": "第三方保存的美國農業部 PSD 格式 CSV，未直接核官方端點。行銷年度依作物而異"
+  },
+  {
+    "id": "豆",
+    "title": "農產品供需資料庫格式，台灣 黃豆 供需表，國別 TW",
+    "url": "https://raw.githubusercontent.com/lucas-jesse/agrobasis-usda/623689646da5b46f87f026bde4148b76f08b66df/psd_oilseeds.csv",
+    "period": "2014–2026 行銷年度，2026 年 10 月存檔",
+    "kind": "第三方保存的美國農業部 PSD 格式 CSV，未直接核官方端點。行銷年度依作物而異"
+  },
+  {
+    "id": "貿",
+    "title": "中央社 汪淑芬〈前3季農產品貿易逆差107.6億美元 進出口皆美國居首〉",
+    "url": "https://github.com/agora0/news/blob/8fb82468cae85d28bc5dc9762aadb3862076de0f/_posts/2026-12-19-CNA-前3季農產品貿易逆差107.6億美元-進出口皆美國居首.html",
+    "period": "2026-12-19",
+    "kind": "具名轉述，已讀全文轉存"
   }
 ]
