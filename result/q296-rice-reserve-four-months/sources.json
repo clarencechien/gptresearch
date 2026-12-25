@@ -1,0 +1,51 @@
+[
+  {
+    "id": "稿",
+    "title": "Q296 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/e1e28cd860a0cff9e15755d84e55f302f8c93d8a/inbox/q296-rice-reserve-four-months.md",
+    "period": "2026-12-25",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "法",
+    "title": "《糧食管理法》第 4、5-1、8 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/M0030037.json",
+    "period": "2019-07-17 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "標",
+    "title": "《國內稻米安全存量標準》第 1 至 3 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/M0030066.json",
+    "period": "2006-09-25 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "細",
+    "title": "《糧食管理法施行細則》第 3 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/M0030038.json",
+    "period": "2011-09-26 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "部",
+    "title": "中央社汪淑芬〈稻米儲備　陳駿季：116年公糧安全庫存提升至4個月〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/bf1275bf42e58b726fbdd9a68ce241e3170c8b83743353517a80a2916aa34286/feeds/cna_100.md",
+    "period": "2026-12-24",
+    "kind": "具名轉述部長報告，全文轉存，頁內搜尋「稻米儲備」"
+  },
+  {
+    "id": "產",
+    "title": "農業統計年報與糧食平衡表，國內穀物生產量資料轉錄",
+    "url": "https://github.com/zhangmin510/portfolio/blob/409dcb4a22ec1e9cac28a6058798e857a025c03c/sites/china-civ/source-taiwan/grain.json",
+    "period": "2024",
+    "kind": "第三方轉錄，非官方原表"
+  },
+  {
+    "id": "表",
+    "title": "穀物資料整理程式與官方年報工作表編號",
+    "url": "https://github.com/zhangmin510/portfolio/blob/409dcb4a22ec1e9cac28a6058798e857a025c03c/sites/china-civ/source-taiwan/build_grain.py",
+    "period": "2024 年表",
+    "kind": "核對欄位、來源及換算，與「產」同源"
+  }
+]

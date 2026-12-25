@@ -1,0 +1,11 @@
+{
+  "input": "q295-job-subsidies-do-they-work.md",
+  "input_sha256": "0e86cc7e8ea6d5563c80da03b099f1c21796ef75c2319803a7b8dcc1d3b43681",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-25T13:07:13+00:00",
+  "active_seconds": 227,
+  "batch": 1,
+  "next_review_at": "2027-01-01T13:07:13+00:00"
+}

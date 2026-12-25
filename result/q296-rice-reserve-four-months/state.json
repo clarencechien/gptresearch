@@ -1,0 +1,11 @@
+{
+  "input": "q296-rice-reserve-four-months.md",
+  "input_sha256": "915f4a3206d5f1c26cea2042068fc6f6b4ccaecf8d9d9fcd21e6d2be7b4f37f5",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-25T13:07:13+00:00",
+  "active_seconds": 254,
+  "batch": 1,
+  "next_review_at": "2027-01-01T13:07:13+00:00"
+}

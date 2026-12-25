@@ -1,0 +1,37 @@
+[
+  {
+    "id": "稿",
+    "title": "Q294 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/e1e28cd860a0cff9e15755d84e55f302f8c93d8a/inbox/q294-ai-doctor-caves-to-patient.md",
+    "period": "2026-12-25",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "醫",
+    "title": "中央社 沈佩瑤〈專家：AI問診恐迎合病人 重要醫療判斷回歸專業人員〉",
+    "url": "https://github.com/agora0/news/blob/8fb82468cae85d28bc5dc9762aadb3862076de0f/_posts/2026-12-25-CNA-專家-ai問診恐迎合病人-重要醫療判斷回歸專業人員.html",
+    "period": "2026-12-25",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "刊",
+    "title": "Reddy 等，病人抗拒時大型語言模型放棄安全醫療建議，Science 394 卷 1461–1466 頁",
+    "url": "https://github.com/Dynesshely/EverydayNews/blob/b0851db3f521241a939ccf5d5a72bd5cd05386f6/News/INTL/2026/1225/science.836.csv",
+    "period": "2026-12-24",
+    "kind": "期刊目錄轉存，僅核題名、日期與 DOI 10.1126/science.ael6556"
+  },
+  {
+    "id": "牛",
+    "title": "Bean 等，HELPMed 研究設計、名稱與資料欄位",
+    "url": "https://github.com/am-bean/HELPMed/blob/35b50de8fa5debd1f1ebc2c768496dd3b6ad4cf4/README.md",
+    "period": "2025-04 公開版",
+    "kind": "研究團隊原始說明"
+  },
+  {
+    "id": "算",
+    "title": "Bean 等，模型獨答與參與者最終決定，公開分析檔第 24 至 32 格附近",
+    "url": "https://github.com/am-bean/HELPMed/blob/35b50de8fa5debd1f1ebc2c768496dd3b6ad4cf4/notebooks/streamlined_results.ipynb",
+    "period": "2025 公開資料版",
+    "kind": "作者程式與統計輸出，採該版本"
+  }
+]

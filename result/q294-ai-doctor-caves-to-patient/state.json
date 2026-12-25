@@ -1,0 +1,11 @@
+{
+  "input": "q294-ai-doctor-caves-to-patient.md",
+  "input_sha256": "aa0a18b0d6600683aaa5704f6d32ebd314015e8dd408b9bf6be1aa3287c130ac",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-25T13:07:12+00:00",
+  "active_seconds": 228,
+  "batch": 1,
+  "next_review_at": "2027-01-01T13:07:12+00:00"
+}

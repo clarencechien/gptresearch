@@ -1,0 +1,3 @@
+{"question": "十四萬七千多人是哪一筆補助的受益者？", "finding": "這是整體計畫協助再就業人數，未列自主訓練子群。", "checked": ["停", "政"], "changed": true}
+{"question": "新舊措施在何時付錢？", "finding": "自主訓練前段給兩萬，另兩種補助按工作月份給付。上限無法代表人均。", "checked": ["政", "缺"], "changed": false}
+{"question": "跨國研究能證明八小時訓練有效嗎？", "finding": "平均長期改善提供反方理由，不能套作台灣的增量估計。", "checked": ["綜", "停"], "changed": false}
