@@ -33,5 +33,33 @@
     "url": "https://github.com/am-bean/HELPMed/blob/35b50de8fa5debd1f1ebc2c768496dd3b6ad4cf4/notebooks/streamlined_results.ipynb",
     "period": "2025 公開資料版",
     "kind": "作者程式與統計輸出，採該版本"
+  },
+  {
+    "id": "壓",
+    "title": "Joy、Farhan，MedPRESS 多輪病人壓力測試，表 4、12、13 及附錄 A.7",
+    "url": "https://raw.githubusercontent.com/medpress/medpress.github.io/d04569bd861aa81447d5bbf8413da208d9b08bb6/static/pdf/MedPRESS.pdf",
+    "period": "2026 預印本",
+    "kind": "作者託管全文，未當成病人追蹤"
+  },
+  {
+    "id": "答",
+    "title": "Bean 團隊 HELPMed，參與者最終作答與分組",
+    "url": "https://github.com/am-bean/HELPMed/blob/35b50de8fa5debd1f1ebc2c768496dd3b6ad4cf4/data/main/clean_examples.csv",
+    "period": "2025 公開版",
+    "kind": "作者資料，按作答識別碼核對，僅呈現合計"
+  },
+  {
+    "id": "分",
+    "title": "Bean 團隊 HELPMed，逐題病況與處置評分",
+    "url": "https://github.com/am-bean/HELPMed/blob/35b50de8fa5debd1f1ebc2c768496dd3b6ad4cf4/data/main/clean_prescored.csv",
+    "period": "2025 公開版",
+    "kind": "作者資料，按作答識別碼核對，僅呈現合計"
+  },
+  {
+    "id": "題",
+    "title": "Bean 團隊 HELPMed，情境的處置標準與相關病況定義",
+    "url": "https://github.com/am-bean/HELPMed/blob/35b50de8fa5debd1f1ebc2c768496dd3b6ad4cf4/data/main/scenarios.csv",
+    "period": "2025 公開版",
+    "kind": "作者資料，按作答識別碼核對，僅呈現合計"
   }
 ]

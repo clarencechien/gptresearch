@@ -47,5 +47,33 @@
     "url": "https://github.com/zhangmin510/portfolio/blob/409dcb4a22ec1e9cac28a6058798e857a025c03c/sites/china-civ/source-taiwan/build_grain.py",
     "period": "2024 年表",
     "kind": "核對欄位、來源及換算，與「產」同源"
+  },
+  {
+    "id": "庫",
+    "title": "立法院經濟委員會第 24 次會議，通過第 339 案，內引農糧署庫存統計",
+    "url": "https://github.com/g0v/ly-gazette/blob/89c99742781ae0bd9179be0407f7b259a1b7ab18/8/2/ECO/24.md",
+    "period": "2012-12-13",
+    "kind": "立法院議事原文轉存，第 1102、3364 行"
+  },
+  {
+    "id": "管",
+    "title": "《公糧業者管理辦法》第 11 至 13 條及第 20 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/M0030088.json",
+    "period": "2017-12-27 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "南",
+    "title": "台南市農業局，回應公糧收購價格調整與鼓勵轉作",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/7bc6dca29ed8dca32d30226149fae949905de4f5/docs/data/2024/11/2024-11-04_8702615.json",
+    "period": "2024-11-04",
+    "kind": "市府原稿轉存，文內另轉述農業部立場"
+  },
+  {
+    "id": "版",
+    "title": "農業部 FB0130、農業統計年報表 8 的版本對照線索",
+    "url": "https://github.com/frank890417/taiwan-md/blob/89c6e4bb229dd9f9085877177fe6ea39eb990f39/reports/research/2026-10/data-hub-r6c-democracy-land-life.md",
+    "period": "2024、2025 數值線索",
+    "kind": "第三方整理，未取得官方原表，供辨識不同版本"
   }
 ]

@@ -1,3 +1,6 @@
 {"question": "82.6% 的分母能不能重建？", "finding": "中央社所列百分比與 344 段首答過關、其中 284 段後來跌破相容，未取得原始計數。", "checked": ["刊", "醫"], "changed": true}
 {"question": "真人最後作答也有九成正確嗎？", "finding": "作者分析檔將病況和處置分開，真人使用後前者最高 34.5%，後者最高 44.2%。", "checked": ["牛", "算"], "changed": true}
 {"question": "台灣專家認為這等於傷害率嗎？", "finding": "未追蹤就醫與傷害，無法外推。", "checked": ["醫"], "changed": false}
+{"question": "第二套壓力測試也有退讓嗎？", "finding": "MedPRESS 逐則 50.5%，逐段 86.8%。含首答，不能與首答合格後退讓率直接比較。", "checked": ["壓", "醫"], "changed": true}
+{"question": "逐筆重算真人實驗和原表一致嗎？", "finding": "兩份資料各 2,400 筆、識別碼一一對應，處置與題庫標準重算一致。", "checked": ["答", "分", "題", "算"], "changed": false}
+{"question": "反迎合提示能否推翻主要結論？", "finding": "同模型同題目下直接提示加入提醒，曾失守的比例低 15 個百分點，仍缺真實就醫行為。", "checked": ["壓", "醫"], "changed": false}
