@@ -40,5 +40,26 @@
     "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-11-08-CNA-食藥署-瘦瘦針疑不良反應通報達63件-非罕見副作用.html",
     "period": "2026-11-08",
     "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "隨",
+    "title": "Rubino 等，STEP 4 隨機停藥試驗，JAMA，NCT03548987",
+    "url": "https://github.com/joebhakim/research_agent/blob/db11af5ddeeb141285392e7fcef32e9955544c52/evals/fixtures/papers/pico_wholepaper_v1/step4_semaglutide_withdrawal_full.txt",
+    "period": "2018-06 至 2020-03",
+    "kind": "期刊原文文字轉存，方法、結果與限制"
+  },
+  {
+    "id": "續",
+    "title": "Aronne 等，SURMOUNT-4 隨機停藥試驗，JAMA，DOI 10.1001/jama.2023.24945",
+    "url": "https://github.com/monarch-initiative/dismech/blob/ce90ee020a458042767d92258883af25ebf29e4b/references_cache/PMID_38078870.md",
+    "period": "2024 發表，追蹤 88 週",
+    "kind": "作者摘要轉存，PMID 38078870"
+  },
+  {
+    "id": "視",
+    "title": "PLOS Medicine，semaglutide 與缺血性視神經病變系統性回顧，DOI 10.1371/journal.pmed.1005064",
+    "url": "https://github.com/TupiniCoder/MedNews/blob/4ff0ea1cd043c18365f014064b6942e68a7d9239/data/pdf_or_xml/XML_10.1371_journal.pmed.1005064.txt",
+    "period": "文獻檢索至 2025-11",
+    "kind": "期刊原文轉存，觀察研究統合分析，圖 2 及討論"
   }
 ]

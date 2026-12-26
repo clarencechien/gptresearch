@@ -33,5 +33,47 @@
     "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/K0000198.json",
     "period": "2025-05-28 版",
     "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "賠",
+    "title": "《鐵路法》第 46 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/K0030001.json",
+    "period": "2026-01-14 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "規",
+    "title": "《鐵路行車規則》第 60 至 62 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/K0030005.json",
+    "period": "2025-05-02 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "站",
+    "title": "HangYeh，板橋逐班比對輸出",
+    "url": "https://github.com/HangYeh/tra-delay-transfer-analysis/blob/06a5c69eb5aa44d092c4eb7a24756837bdb22898/output/connection_analysis.txt",
+    "period": "2026-01-01 至 07-24",
+    "kind": "研究者公開計算結果"
+  },
+  {
+    "id": "轉",
+    "title": "HangYeh，南下高鐵轉乘情境 CSV",
+    "url": "https://github.com/HangYeh/tra-delay-transfer-analysis/blob/06a5c69eb5aa44d092c4eb7a24756837bdb22898/output/connection_analysis.csv",
+    "period": "2026-01-01 至 07-24",
+    "kind": "研究者公開分組表，重算比率"
+  },
+  {
+    "id": "算",
+    "title": "HangYeh，時刻表配對程式",
+    "url": "https://github.com/HangYeh/tra-delay-transfer-analysis/blob/06a5c69eb5aa44d092c4eb7a24756837bdb22898/src/analyze_connection.py",
+    "period": "2026-01-01 至 07-24",
+    "kind": "作者原始程式，核讀邏輯"
+  },
+  {
+    "id": "錄",
+    "title": "HangYeh，交通部運輸資料流通服務平台資料目錄說明",
+    "url": "https://github.com/HangYeh/tra-delay-transfer-analysis/blob/06a5c69eb5aa44d092c4eb7a24756837bdb22898/docs/data-catalog.md",
+    "period": "資料至 2026-07",
+    "kind": "研究者方法與資料限制"
   }
 ]
