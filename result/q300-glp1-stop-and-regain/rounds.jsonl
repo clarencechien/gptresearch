@@ -1,0 +1,3 @@
+{"question": "停藥一年回升三分之二指什麼？", "finding": "STEP 1 全文按減幅計算，11.6 除以 17.3 約 67%，生活介入同步停止。", "checked": ["停"], "changed": true}
+{"question": "長期使用有可衡量的健康效益嗎？", "finding": "SELECT 中高風險群主要終點相差 1.5 個百分點，不能外推所有自費使用者。", "checked": ["心"], "changed": true}
+{"question": "台灣通報能換算眼部發生率嗎？", "finding": "通報範圍、時間與用藥族群不同，缺人年分母，仍無法比較。", "checked": ["報", "警", "眼"], "changed": false}

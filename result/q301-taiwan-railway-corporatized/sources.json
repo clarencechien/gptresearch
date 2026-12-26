@@ -1,0 +1,37 @@
+[
+  {
+    "id": "稿",
+    "title": "Q301 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/5b1b029c9bb3507645a8479c836a516fcc5fc02c/inbox/q301-taiwan-railway-corporatized.md",
+    "period": "2026-12-26",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "時",
+    "title": "中央社 汪淑芬〈台鐵準點率與賠償 消基會籲建立旅客為中心制度〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-09-07-CNA-台鐵準點率與賠償-消基會籲建立旅客為中心制度.html",
+    "period": "2026-09-07",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "柳",
+    "title": "中央社 張榮祥〈台鐵新自強號第9車廂台南柳營站出軌 1人送醫〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/2026-12-26-CNA-台鐵新自強號第9車廂台南柳營站出軌-1人送醫.html",
+    "period": "2026-12-26",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "車",
+    "title": "中央社 黃巧雯〈台鐵新自強號柳營站出軌 旅客改乘、單線雙向行車〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/2026-12-26-CNA-台鐵新自強號柳營站出軌-旅客改乘-單線雙向行車.html",
+    "period": "2026-12-26",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "法",
+    "title": "《國營臺灣鐵路股份有限公司設置條例》沿革及第 1、2、19、21 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/K0000198.json",
+    "period": "2025-05-28 版",
+    "kind": "法規原文轉存，依所列版本"
+  }
+]

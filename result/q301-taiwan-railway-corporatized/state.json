@@ -1,0 +1,11 @@
+{
+  "input": "q301-taiwan-railway-corporatized.md",
+  "input_sha256": "5b3f2458820019aee8346edb5ec000bb06018e9113a66f6d8132f3616f797b76",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-26T13:00:51+00:00",
+  "active_seconds": 397,
+  "batch": 1,
+  "next_review_at": "2027-01-02T13:00:51+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "input": "q300-glp1-stop-and-regain.md",
+  "input_sha256": "e513559d4ab4f98a69949bca18662b4692bc41737931cfd8b599992095f95876",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-26T13:00:51+00:00",
+  "active_seconds": 228,
+  "batch": 1,
+  "next_review_at": "2027-01-02T13:00:51+00:00"
+}

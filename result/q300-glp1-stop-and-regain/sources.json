@@ -1,0 +1,44 @@
+[
+  {
+    "id": "稿",
+    "title": "Q300 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/5b1b029c9bb3507645a8479c836a516fcc5fc02c/inbox/q300-glp1-stop-and-regain.md",
+    "period": "2026-12-26",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "停",
+    "title": "Wilding 等，STEP 1 停藥後體重及心血管代謝變化，DOI 10.1111/dom.14725",
+    "url": "https://github.com/adarshs02/proofline/blob/66854d8551d09d322b00ca66b2dfcd55e2078144/data/medical/corpus/PMC9542252.xml",
+    "period": "2022，追蹤至 120 週",
+    "kind": "期刊全文 XML 轉存，PMC9542252，表 1、2 與結果段"
+  },
+  {
+    "id": "心",
+    "title": "Lincoff 等，SELECT 心血管結局試驗，DOI 10.1056/NEJMoa2307563",
+    "url": "https://github.com/mahmood726-cyber/meta-harness/blob/49a6d0c30651df8d3a4cc86ec242c111a2f6e9f0/outputs/handover/glp1_reviewerB/sources/PMID_37952131.txt",
+    "period": "2023，平均追蹤 39.8 個月",
+    "kind": "新英格蘭醫學雜誌作者摘要轉存，PMID 37952131"
+  },
+  {
+    "id": "眼",
+    "title": "中央社 沈佩瑤〈瘦瘦針恐傷視神經 食藥署啟動42張藥證安全性再評估〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/2026-12-26-CNA-瘦瘦針恐傷視神經-食藥署啟動42張藥證安全性再評估.html",
+    "period": "2026-12-26",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "警",
+    "title": "中央社 沈佩瑤〈美國要求瘦瘦針加註視神經病變警語 食藥署：啟動安全評估〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-11-11-CNA-美國要求瘦瘦針加註視神經病變警語-食藥署-啟動安全評估.html",
+    "period": "2026-11-11",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "報",
+    "title": "中央社 陳婕翎〈食藥署：瘦瘦針疑不良反應通報達63件 非罕見副作用〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-11-08-CNA-食藥署-瘦瘦針疑不良反應通報達63件-非罕見副作用.html",
+    "period": "2026-11-08",
+    "kind": "具名轉述，已讀全文轉存"
+  }
+]
