@@ -75,5 +75,47 @@
     "url": "https://github.com/HangYeh/tra-delay-transfer-analysis/blob/06a5c69eb5aa44d092c4eb7a24756837bdb22898/docs/data-catalog.md",
     "period": "資料至 2026-07",
     "kind": "研究者方法與資料限制"
+  },
+  {
+    "id": "監",
+    "title": "中央社 黃巧雯〈台鐵今年缺失達百件 涉及車輛維修保養規章、作業紀錄落實〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-11-18-CNA-台鐵今年缺失達百件-涉及車輛維修保養規章-作業紀錄落實.html",
+    "period": "2026-11-18",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "貨",
+    "title": "中央社 黃巧雯〈台鐵貨車雙溪至三貂嶺間出軌 運安會報告揭2肇因〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-08-06-CNA-台鐵貨車雙溪至三貂嶺間出軌-運安會報告揭2肇因.html",
+    "period": "2026-08-06",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "號",
+    "title": "中央社 黃巧雯〈台鐵屏東至南州間號誌故障 影響38列次〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-09-05-CNA-台鐵屏東至南州間號誌故障-影響38列次.html",
+    "period": "2026-09-05",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "雨",
+    "title": "中央社 黃巧雯〈台鐵南迴線枋山至枋野間搶通 26日首班車起恢復正常〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-08-25-CNA-台鐵南迴線枋山至枋野間搶通-26日首班車起恢復正常.html",
+    "period": "2026-08-25",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "漲",
+    "title": "新聞資料庫第 49144 筆〈台鐵票價調漲上路 交長視察籲加強與旅客溝通〉",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-06-23.csv",
+    "period": "2025-06-23",
+    "kind": "同期報導全文轉存，未附署名，僅核對來稿線索，非票價公告"
+  },
+  {
+    "id": "價",
+    "title": "新聞資料庫第 46297 筆〈台鐵票價6/23起調漲 漲幅約26.8% 自強號台北到新左營漲到975元〉",
+    "url": "https://github.com/nickchengtw/stock-llm-neuralprophet/blob/b3fc9f4ad45212b9f862ae7794fdf0c7d4e85dec/data/news/news_2025-04-07.csv",
+    "period": "2025-04-07",
+    "kind": "同期報導全文轉存，未附署名，僅核對來稿線索，非票價公告"
   }
 ]

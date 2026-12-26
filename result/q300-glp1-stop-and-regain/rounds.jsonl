@@ -4,3 +4,6 @@
 {"question": "生活介入不變，仍看得到停藥差距嗎？", "finding": "STEP 4 隨機分組後一組續減，一組回升，補上生活介入同停的限制。", "checked": ["隨", "停"], "changed": true}
 {"question": "換另一種成分也有相同方向嗎？", "finding": "SURMOUNT-4 在另一種成分也見平均回升，轉安慰劑組仍比最初輕 9.9%。", "checked": ["續"], "changed": true}
 {"question": "有眼部風險的絕對差嗎？", "finding": "糖尿病觀察研究估計一年多 0.014 個百分點。確定性偏低，且對照組接受其他藥物。", "checked": ["視", "心"], "changed": true}
+{"question": "1.7 年回到起點是每個人實測嗎？", "finding": "BMJ 原文為整合多種減重藥後的模型推估，平均實際追蹤僅 32 週。", "checked": ["綜"], "changed": true}
+{"question": "有持續治療兩年的對照嗎？", "finding": "STEP 5 的 104 週平均減幅為 15.2% 對 2.6%，但無法證明終身用藥必要。", "checked": ["長"], "changed": true}
+{"question": "台灣健保調整可以核實自費報價嗎？", "finding": "轉述的支付價以支為單位，針對特定糖尿病治療，無法換成一般自費月費。", "checked": ["健", "稿"], "changed": false}

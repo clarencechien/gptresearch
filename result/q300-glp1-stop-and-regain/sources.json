@@ -61,5 +61,26 @@
     "url": "https://github.com/TupiniCoder/MedNews/blob/4ff0ea1cd043c18365f014064b6942e68a7d9239/data/pdf_or_xml/XML_10.1371_journal.pmed.1005064.txt",
     "period": "文獻檢索至 2025-11",
     "kind": "期刊原文轉存，觀察研究統合分析，圖 2 及討論"
+  },
+  {
+    "id": "綜",
+    "title": "West 等，停止減重藥物後的體重回升，BMJ，DOI 10.1136/bmj-2025-085304",
+    "url": "https://github.com/mahmood726-cyber/meta-harness/blob/49a6d0c30651df8d3a4cc86ec242c111a2f6e9f0/cache/comparators/41500720/2026-10-02_kgap_jats.xml",
+    "period": "2026，停藥後追蹤 4 至 104 週",
+    "kind": "期刊全文 XML 轉存，PMID 41500720，圖 1 及敏感度分析"
+  },
+  {
+    "id": "長",
+    "title": "Garvey 等，STEP 5 兩年期試驗，Nature Medicine，NCT03693430",
+    "url": "https://github.com/eyamrog/cl_st2_eyamrog/blob/5e1d43e72e1efbf3ba8ce6e810589cbbd68b7070/cl_st2_ph2_eyamrog/natm/natm000013.txt",
+    "period": "2018-10 至 2019-02 分組，追蹤 104 週",
+    "kind": "期刊原文文字轉存，主要終點與限制"
+  },
+  {
+    "id": "健",
+    "title": "中央社 陳婕翎〈健保放寬糖尿病GLP-1藥物給付 116年上路逾千人受惠〉",
+    "url": "https://github.com/agora0/news/blob/6baec69833e12cf1d96d3af4e550bca9ee277619/_posts/_archive/2026-12-14-CNA-健保放寬糖尿病glp-1藥物給付-116年上路逾千人受惠.html",
+    "period": "2026-12-14",
+    "kind": "具名轉述，已讀全文轉存"
   }
 ]
