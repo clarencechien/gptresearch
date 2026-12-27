@@ -40,5 +40,40 @@
     "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/_archive/2026-12-18-CNA-失聯移工近7年首度由增轉減-越南籍減少最多.html",
     "period": "2026-12-18",
     "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "前",
+    "title": "移民署〈失聯移工按職業別統計表〉IN03182P，2024-12",
+    "url": "https://github.com/8ihc/taiwan-migrant-workers-analysis/blob/e3064131728fc18345314285f3a7afb094ac8046/data/immigration/11312.xls",
+    "period": "2024-12",
+    "kind": "移民署月表 XLS 公開轉存，按欄名核對總計"
+  },
+  {
+    "id": "上",
+    "title": "移民署〈失聯移工按職業別統計表〉IN03182P，2025-03",
+    "url": "https://github.com/8ihc/taiwan-migrant-workers-analysis/blob/e3064131728fc18345314285f3a7afb094ac8046/data/immigration/11403.xls",
+    "period": "2025-03",
+    "kind": "移民署月表 XLS 公開轉存，按欄名核對總計"
+  },
+  {
+    "id": "法",
+    "title": "《就業服務法》第 56、58、59 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/N0090001.json",
+    "period": "2025-01-20 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "期",
+    "title": "《雇主聘僱外國人許可及管理辦法》第 23、24 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/N0090027.json",
+    "period": "2025-12-30 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "查",
+    "title": "中央社 黃麗芸〈移民署跨部會聯防有成 失聯移工年降6752人〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/_archive/2026-12-16-CNA-移民署跨部會聯防有成-失聯移工年降6752人.html",
+    "period": "2026-12-16",
+    "kind": "具名轉述，已讀全文轉存"
   }
 ]

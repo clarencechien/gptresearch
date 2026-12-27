@@ -1,3 +1,6 @@
 {"question": "清除蛋白能停止退化嗎？", "finding": "樂意保組平均分數仍上升，和安慰劑差 0.45 分。", "checked": ["樂"], "changed": true}
 {"question": "另一項試驗是否也有臨床差異？", "finding": "欣智樂主要功能指標與次要失智評分都較少退化。", "checked": ["欣"], "changed": true}
 {"question": "台灣兩件死亡通報已認定原因嗎？", "finding": "食藥署說一件資料不足，一件在評估，均未確定因果。", "checked": ["台"], "changed": true}
+{"question": "量表差距放回更大的證據範圍有多大？", "finding": "9 項試驗的失智評分差約 0.29 分，證據確定性低。不能直接拿個人前後變化門檻判定誰受益。", "checked": ["綜", "樂", "欣"], "changed": true}
+{"question": "所有 17 項都用這兩種藥嗎？", "finding": "兩種藥各只有一項。回顧也按種類設計分組及檢查特定病人條件，不能只看整體值。", "checked": ["綜"], "changed": true}
+{"question": "兩種影像異常風險差能相除嗎？", "finding": "任何水腫和有症狀的水腫分別取自 11 和 2 個試驗，不能改算個人機率。", "checked": ["綜", "欣"], "changed": false}

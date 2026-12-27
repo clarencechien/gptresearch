@@ -40,5 +40,75 @@
     "url": "https://github.com/06danielsms/biores_maia/blob/9fecc1a48fcd40d0de9bfd4e72b2f5d09232d6f8/scripts/data_raw/no_pls/Cochrane/10.1002-14651858.CD002042.pub5-abstract.txt",
     "period": "2021 版",
     "kind": "期刊作者摘要轉存，按原試驗分組與終點"
+  },
+  {
+    "id": "錄",
+    "title": "OpenClinic 公開資料，血庫資料來源和更新說明",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/3395dedcbc25ef76becc07fffbca001b91c12134/README.md",
+    "period": "2026-12-27 擷取",
+    "kind": "資料維護者說明，轉錄自台灣血液基金會"
+  },
+  {
+    "id": "週1",
+    "title": "台灣血液基金會四中心庫存等級，2026-11-01",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/3cc90422d0bc2a1b96a9c80436b0e3b1a6fa1d9b/blood_stock.json",
+    "period": "2026-11-01 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週2",
+    "title": "台灣血液基金會四中心庫存等級，2026-11-08",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/681455be3c1a707f1e352fb829e574ccaf48e660/blood_stock.json",
+    "period": "2026-11-08 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週3",
+    "title": "台灣血液基金會四中心庫存等級，2026-11-15",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/ab6128c0fdc04bbb7c559d40a45493a9140bd6f5/blood_stock.json",
+    "period": "2026-11-15 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週4",
+    "title": "台灣血液基金會四中心庫存等級，2026-11-22",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/556cc89d2ed51435d887b920597381ef140bc4ed/blood_stock.json",
+    "period": "2026-11-22 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週5",
+    "title": "台灣血液基金會四中心庫存等級，2026-11-29",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/4504b7daed6be7acc0a9b1b3a96abbcec88cf13c/blood_stock.json",
+    "period": "2026-11-29 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週6",
+    "title": "台灣血液基金會四中心庫存等級，2026-12-06",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/1243986394ca1e18e37a23b95d95cc7b961a6916/blood_stock.json",
+    "period": "2026-12-06 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週7",
+    "title": "台灣血液基金會四中心庫存等級，2026-12-13",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/ca6f23fe30c403b8e6d95c43890934ea19fa21e9/blood_stock.json",
+    "period": "2026-12-13 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週8",
+    "title": "台灣血液基金會四中心庫存等級，2026-12-20",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/e410b6d3bbc37400198ce847b8b09e7e7e5d96c1/blood_stock.json",
+    "period": "2026-12-20 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "週9",
+    "title": "台灣血液基金會四中心庫存等級，2026-12-27",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/3395dedcbc25ef76becc07fffbca001b91c12134/blood_stock.json",
+    "period": "2026-12-27 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   }
 ]
