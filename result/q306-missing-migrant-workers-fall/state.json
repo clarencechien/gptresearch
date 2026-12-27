@@ -1,0 +1,11 @@
+{
+  "input": "q306-missing-migrant-workers-fall.md",
+  "input_sha256": "56ccc523857d1b6850c4a0ecc319da2fd5d595e7f49bf7bd3389142e37c7bdb2",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-27T13:04:46+00:00",
+  "active_seconds": 282,
+  "batch": 1,
+  "next_review_at": "2027-01-03T13:04:46+00:00"
+}

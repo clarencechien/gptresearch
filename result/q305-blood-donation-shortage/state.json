@@ -1,0 +1,11 @@
+{
+  "input": "q305-blood-donation-shortage.md",
+  "input_sha256": "c0444a234afc9dd0ceb160150931b6aee831c14b47bc92af9328ddeca0d51c3f",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-27T13:04:46+00:00",
+  "active_seconds": 271,
+  "batch": 1,
+  "next_review_at": "2027-01-03T13:04:46+00:00"
+}

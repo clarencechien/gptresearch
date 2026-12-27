@@ -1,0 +1,30 @@
+[
+  {
+    "id": "稿",
+    "title": "Q304 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/8e63b81a608c214cd9b760900457cb5ef363c598/inbox/q304-dementia-antibody-worth-it.md",
+    "period": "2026-12-27",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "樂",
+    "title": "van Dyck 等，Clarity AD，NEJM，PMID 36449413",
+    "url": "https://github.com/monarch-initiative/dismech/blob/9d1fe62ed50c821703fd74d15ba6d7308054a208/references_cache/PMID_36449413.md",
+    "period": "2023 刊出，18 個月",
+    "kind": "期刊作者摘要轉存，按原試驗分組與終點"
+  },
+  {
+    "id": "欣",
+    "title": "Sims 等，TRAILBLAZER-ALZ 2，JAMA，PMID 37459141",
+    "url": "https://github.com/monarch-initiative/dismech/blob/9d1fe62ed50c821703fd74d15ba6d7308054a208/references_cache/PMID_37459141.md",
+    "period": "2023 刊出，76 週",
+    "kind": "期刊作者摘要轉存，按原試驗分組與終點"
+  },
+  {
+    "id": "台",
+    "title": "中央社 陳婕翎〈失智新藥2件死亡通報 食藥署：尚無法判定用藥關聯性〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/2026-12-27-CNA-失智新藥2件死亡通報-食藥署-尚無法判定用藥關聯性.html",
+    "period": "2026-12-27",
+    "kind": "具名轉述，已讀全文轉存"
+  }
+]

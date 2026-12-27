@@ -1,0 +1,3 @@
+{"question": "公布新罰則以前有沒有下降？", "finding": "兩份月表總數相減，第一季已少 271 人。", "checked": ["底", "春"], "changed": true}
+{"question": "降幅是否集中在越南籍？", "finding": "四個主要國籍去年底到十月淨減 6,177 人，其中越南籍減少 5,917 人。", "checked": ["籍", "底"], "changed": true}
+{"question": "新增減少與存量下降是否相同？", "finding": "兩年同期新增相差 5,720 人，不能和年內淨減 6,752 人互換。", "checked": ["增", "署"], "changed": true}

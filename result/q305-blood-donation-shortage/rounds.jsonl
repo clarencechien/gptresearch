@@ -1,0 +1,3 @@
+{"question": "缺血是所有血型一起不足嗎？", "finding": "同日全台 B 型達 7.3 天，台北 A 型及高雄 AB 型卻只剩四天多。", "checked": ["庫", "雨"], "changed": true}
+{"question": "17 至 65 歲涵蓋所有可捐人口嗎？", "finding": "修正條文下限為 16 歲，65 歲以上另有條件。", "checked": ["規"], "changed": true}
+{"question": "能用輸血比例降幅推算省下的袋數嗎？", "finding": "2021 版比較至少一次接受輸血的機率，不能直接推出總血量。", "checked": ["輸"], "changed": true}

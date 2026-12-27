@@ -1,0 +1,44 @@
+[
+  {
+    "id": "稿",
+    "title": "Q306 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/8e63b81a608c214cd9b760900457cb5ef363c598/inbox/q306-missing-migrant-workers-fall.md",
+    "period": "2026-12-27",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "底",
+    "title": "內政部移民署〈失聯移工按職業別統計表〉IN03182P，2025-12",
+    "url": "https://github.com/8ihc/taiwan-migrant-workers-analysis/blob/e3064131728fc18345314285f3a7afb094ac8046/data/immigration/11412.xls",
+    "period": "2025-12",
+    "kind": "移民署月表 XLS 公開轉存，核對表頭、分項及總計"
+  },
+  {
+    "id": "春",
+    "title": "內政部移民署〈失聯移工按職業別統計表〉IN03182P，2026-03",
+    "url": "https://github.com/8ihc/taiwan-migrant-workers-analysis/blob/e3064131728fc18345314285f3a7afb094ac8046/data/immigration/11503.xls",
+    "period": "2026-03",
+    "kind": "移民署月表 XLS 公開轉存，核對表頭、分項及總計"
+  },
+  {
+    "id": "署",
+    "title": "中央社 林長順〈失聯移工下降 移民署：查緝非法仲介與源頭管理成果〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/2026-12-27-CNA-失聯移工下降-移民署-查緝非法仲介與源頭管理成果.html",
+    "period": "2026-12-27",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "增",
+    "title": "中央社 吳欣紜〈失聯移工7年來首度由增轉減 1至11月減少6752人〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/_archive/2026-12-17-CNA-失聯移工7年來首度由增轉減-1至11月減少6752人.html",
+    "period": "2026-12-17",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "籍",
+    "title": "中央社 吳欣紜〈失聯移工近7年首度由增轉減 越南籍減少最多〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/_archive/2026-12-18-CNA-失聯移工近7年首度由增轉減-越南籍減少最多.html",
+    "period": "2026-12-18",
+    "kind": "具名轉述，已讀全文轉存"
+  }
+]

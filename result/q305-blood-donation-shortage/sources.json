@@ -1,0 +1,44 @@
+[
+  {
+    "id": "稿",
+    "title": "Q305 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/8e63b81a608c214cd9b760900457cb5ef363c598/inbox/q305-blood-donation-shortage.md",
+    "period": "2026-12-27",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "庫",
+    "title": "中央社陳婕翎〈台北高雄血庫最低〉，13 時 29 分稿",
+    "url": "https://github.com/a0m6hbm9/test3/blob/e72d75ee40c5f77503c3c6deb2b52b6555084453a3ade7a36693294feeb4e3c2/feeds/cna_100.md",
+    "period": "2026-12-27",
+    "kind": "具名轉述台灣血液基金會及台北捐血中心，全文轉存"
+  },
+  {
+    "id": "雨",
+    "title": "中央社 林巧璉〈南部血庫拉警報A、O型存量低於3天 籲民眾趁雨停挽袖捐血〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/_archive/2026-09-04-CNA-南部血庫拉警報a-o型存量低於3天-籲民眾趁雨停挽袖捐血.html",
+    "period": "2026-09-04",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "青",
+    "title": "中央社 黃巧雯〈20歲以下捐血10年減57% 速食業者送漢堡券號召〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/_archive/2026-09-14-CNA-20歲以下捐血10年減57-速食業者送漢堡券號召.html",
+    "period": "2026-09-14",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "規",
+    "title": "《捐血者健康標準》沿革與第 2、5、6 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/L0020125.json",
+    "period": "2025-07-02 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "輸",
+    "title": "Carson 等，Cochrane 紅血球輸血門檻回顧，CD002042.pub5",
+    "url": "https://github.com/06danielsms/biores_maia/blob/9fecc1a48fcd40d0de9bfd4e72b2f5d09232d6f8/scripts/data_raw/no_pls/Cochrane/10.1002-14651858.CD002042.pub5-abstract.txt",
+    "period": "2021 版",
+    "kind": "期刊作者摘要轉存，按原試驗分組與終點"
+  }
+]
