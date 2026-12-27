@@ -33,5 +33,26 @@
     "url": "https://github.com/monarch-initiative/dismech/blob/9d1fe62ed50c821703fd74d15ba6d7308054a208/references_cache/PMID_41985900.md",
     "period": "2026 年回顧，主要比較 18 個月",
     "kind": "同儕審查原文轉存，PMID 41985900，方法、結果與討論"
+  },
+  {
+    "id": "文",
+    "title": "van Dyck 等，Clarity AD 方法、結果與表 3，DOI 10.1056/NEJMoa2212948",
+    "url": "https://github.com/JomanaAmin/V-RAG/blob/4b79e830d3008963465cf77508d54bb23b73380a/RAG/Medical%20Data/Data%20Pipeline/Extraction/rag_cache/docling_md_clean/ADRD-065.md",
+    "period": "2023，雙盲期 18 個月及安全追蹤",
+    "kind": "NEJM 論文文字轉存，與「樂」同一試驗"
+  },
+  {
+    "id": "廠",
+    "title": "衛采與百健，Clarity AD 資料發表新聞稿中的安全資訊",
+    "url": "https://github.com/eklavyaj/rag/blob/85e361e1182b7dc0c44b5a810693cfa9f6c2dda1/data/scrapes/BIIB/news/Eisai_Presents_New_LEQEMBI_lecanemabirmb_2023-11-03.txt",
+    "period": "2023-11-03",
+    "kind": "藥廠原稿轉存，同一試驗的整數版本，非獨立試驗"
+  },
+  {
+    "id": "保",
+    "title": "中央社 陳婕翎〈拚2035年達「失智友善台灣888」 衛福部研議用藥納健保〉",
+    "url": "https://github.com/agora0/news/blob/5ca9e20d17e702d343622050eb9d8bcc8344eac7/_posts/_archive/2026-10-15-CNA-拚2035年達-失智友善台灣888-衛福部研議用藥納健保.html",
+    "period": "2026-10-15",
+    "kind": "具名轉述，已讀全文轉存"
   }
 ]

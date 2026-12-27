@@ -50,65 +50,135 @@
   },
   {
     "id": "週1",
-    "title": "台灣血液基金會四中心庫存等級，2026-11-01",
+    "title": "庫存 11/01",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/3cc90422d0bc2a1b96a9c80436b0e3b1a6fa1d9b/blood_stock.json",
     "period": "2026-11-01 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週2",
-    "title": "台灣血液基金會四中心庫存等級，2026-11-08",
+    "title": "庫存 11/08",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/681455be3c1a707f1e352fb829e574ccaf48e660/blood_stock.json",
     "period": "2026-11-08 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週3",
-    "title": "台灣血液基金會四中心庫存等級，2026-11-15",
+    "title": "庫存 11/15",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/ab6128c0fdc04bbb7c559d40a45493a9140bd6f5/blood_stock.json",
     "period": "2026-11-15 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週4",
-    "title": "台灣血液基金會四中心庫存等級，2026-11-22",
+    "title": "庫存 11/22",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/556cc89d2ed51435d887b920597381ef140bc4ed/blood_stock.json",
     "period": "2026-11-22 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週5",
-    "title": "台灣血液基金會四中心庫存等級，2026-11-29",
+    "title": "庫存 11/29",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/4504b7daed6be7acc0a9b1b3a96abbcec88cf13c/blood_stock.json",
     "period": "2026-11-29 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週6",
-    "title": "台灣血液基金會四中心庫存等級，2026-12-06",
+    "title": "庫存 12/06",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/1243986394ca1e18e37a23b95d95cc7b961a6916/blood_stock.json",
     "period": "2026-12-06 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週7",
-    "title": "台灣血液基金會四中心庫存等級，2026-12-13",
+    "title": "庫存 12/13",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/ca6f23fe30c403b8e6d95c43890934ea19fa21e9/blood_stock.json",
     "period": "2026-12-13 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週8",
-    "title": "台灣血液基金會四中心庫存等級，2026-12-20",
+    "title": "庫存 12/20",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/e410b6d3bbc37400198ce847b8b09e7e7e5d96c1/blood_stock.json",
     "period": "2026-12-20 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
   },
   {
     "id": "週9",
-    "title": "台灣血液基金會四中心庫存等級，2026-12-27",
+    "title": "庫存 12/27",
     "url": "https://github.com/wilsonwang0713/openclinic-data/blob/3395dedcbc25ef76becc07fffbca001b91c12134/blood_stock.json",
     "period": "2026-12-27 上午 7 時 31 分",
     "kind": "OpenClinic 當日轉存，四中心各四種血型，依資料內更新時間"
+  },
+  {
+    "id": "髖",
+    "title": "Gregersen 等，TRIFE 髖部骨折術後隨機試驗，PMID 25586270",
+    "url": "https://github.com/Marowalker/retrain_w2v/blob/53bfc557ec72762aff57cdeb64cb654b5d126adb/data/pmc_data/non_comm_use.0-9A-B_txt/Acta_Orthop/Acta_Orthop_2015_Jun_13_86(3)_363-372.txt",
+    "period": "2015 刊出，丹麥，術後 90 天",
+    "kind": "期刊全文轉存，DOI 10.3109/17453674.2015.1006980"
+  },
+  {
+    "id": "前1",
+    "title": "庫存 08/30",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/1a0620847001c51ec818a0e4b91138c97db10de1/blood_stock.json",
+    "period": "2026-08-30 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前2",
+    "title": "庫存 09/06",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/173e9067379eee1151c09b70a62c778163ad0882/blood_stock.json",
+    "period": "2026-09-06 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前3",
+    "title": "庫存 09/13",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/67cb6be4fa93cc9b9c81d17599bb92b4095aa6f6/blood_stock.json",
+    "period": "2026-09-13 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前4",
+    "title": "庫存 09/20",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/9c754a07199c9fe56754deafb8020a8071761c73/blood_stock.json",
+    "period": "2026-09-20 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前5",
+    "title": "庫存 09/27",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/cf53b8f8ef11c4730652e0b39debd4634cdd9cdd/blood_stock.json",
+    "period": "2026-09-27 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前6",
+    "title": "庫存 10/04",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/e7b4d0532c688a3a22439c1505b26797ce630831/blood_stock.json",
+    "period": "2026-10-04 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前7",
+    "title": "庫存 10/11",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/a544b4274e4f2b0e7c1ec89e36d304b6541de6af/blood_stock.json",
+    "period": "2026-10-11 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前8",
+    "title": "庫存 10/18",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/21bedc1cee44ab069f3ea7f0845ea5880e8ba106/blood_stock.json",
+    "period": "2026-10-18 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
+  },
+  {
+    "id": "前9",
+    "title": "庫存 10/25",
+    "url": "https://github.com/wilsonwang0713/openclinic-data/blob/3afda503f8ffe0f8a7a6d5832ba0696cd564ad3f/blood_stock.json",
+    "period": "2026-10-25 上午 7 時 31 分",
+    "kind": "OpenClinic 當日轉存，核對來源內更新時間"
   }
 ]
