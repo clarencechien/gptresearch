@@ -1,0 +1,11 @@
+{
+  "input": "q320-surge-pricing-who-gets.md",
+  "input_sha256": "a57f22b7c638f2b4d6f600fc2f865a80867b16cd4005c25be7e21035b0d41676",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-28T16:09:07+00:00",
+  "active_seconds": 439,
+  "batch": 1,
+  "next_review_at": "2027-01-04T16:09:07+00:00"
+}

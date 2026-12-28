@@ -1,0 +1,3 @@
+{"question": "乘客所得 3.57% 是實收嗎？", "finding": "作者摘要明列統一定價對照，屬模型福利。總量與分項差 0.06 個百分點。", "checked": ["模"], "changed": true}
+{"question": "司機實際所得可能下降嗎？", "finding": "英國作者摘要確認觀察到收入下降和等待增加。", "checked": ["英"], "changed": true}
+{"question": "台灣法規能重建每趟分帳嗎？", "finding": "至少保存兩年車資等資料，明列欄位未單列司機匯款。", "checked": ["規", "部"], "changed": true}

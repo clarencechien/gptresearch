@@ -1,0 +1,11 @@
+{
+  "input": "q319-three-bidder-rule.md",
+  "input_sha256": "dbce5361dbe54d74ddde9d3a5637408dbdfca43e3ca6a525cf52bcc4f7942d25",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-28T16:09:07+00:00",
+  "active_seconds": 361,
+  "batch": 1,
+  "next_review_at": "2027-01-04T16:09:07+00:00"
+}

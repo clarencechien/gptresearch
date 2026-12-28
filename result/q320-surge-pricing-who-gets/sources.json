@@ -1,0 +1,58 @@
+[
+  {
+    "id": "稿",
+    "title": "Q320 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/604f69ff9027d219dad1b90cbced56ac7cec7213/inbox/q320-surge-pricing-who-gets.md",
+    "period": "2026-12-28",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "規",
+    "title": "《汽車運輸業管理規則》第 11-1、91 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/K0040003.json",
+    "period": "2026-11-06 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "消",
+    "title": "中央社 吳欣紜〈網路叫車平台納管　消基會籲實質監理動態計價〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/7e59d6206e3891022815ead243b7e1dfabb1a68736e04dcb5f67a01166d2c5ca/feeds/cna_100.md#L1681",
+    "period": "2026-12-28",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "部",
+    "title": "中央社 余曉涵〈消基會籲叫車平台動態計價納監理　交通部：納入機制審議〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/cb5f06d2087c848d98c7acbf7bd35fbec365f01bcafeb92c8405718ac0c62e43/feeds/cna_100.md#L1579",
+    "period": "2026-12-28",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "模",
+    "title": "Juan Camilo Castillo，Who Benefits From Surge Pricing?，Econometrica，DOI 10.3982/ECTA19106",
+    "url": "https://github.com/ledwindra/replication-code-economics/blob/ab9154dbf0b1b32b3bbdf385b727d1c3a2990e44/data/crossref/s-wly-emetrp/10.3982-ecta19106.json",
+    "period": "2025 年刊出",
+    "kind": "作者摘要，取自 Crossref 詮釋資料存檔"
+  },
+  {
+    "id": "英",
+    "title": "Binns 等，Not Even Nice Work If You Can Get It，arXiv 2506.15278v1",
+    "url": "https://github.com/ehijano/rss_fetch/blob/358528cd0949a28365ca9be34cda64138c2b80ca/rss_data/cs.CY/2025-06-18_cs.CY.xml",
+    "period": "2025-06-18",
+    "kind": "arXiv 研究作者摘要存檔，搜尋論文編號"
+  },
+  {
+    "id": "台",
+    "title": "台北市主計處引交通部計程車調查",
+    "url": "https://www-ws.gov.taipei/001/Upload/367/relfile/46908/9335618/46d7fd68-8555-4466-8713-b34be5ac945d.pdf",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "牛",
+    "title": "牛津大學研究說明，時薪和費率待原表核對",
+    "url": "https://www.cs.ox.ac.uk/news/2455-full.html",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  }
+]

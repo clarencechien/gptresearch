@@ -1,0 +1,100 @@
+[
+  {
+    "id": "稿",
+    "title": "Q319 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/604f69ff9027d219dad1b90cbced56ac7cec7213/inbox/q319-three-bidder-rule.md",
+    "period": "2026-12-28",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "法",
+    "title": "全國法規資料庫，政府採購法第 48、50、52、58 條",
+    "url": "https://github.com/iunn-sh/codex-mirror/blob/95b5a7d7dc327fdd281eb9458f7d1b2add4be951/depot/政府採購法.json",
+    "period": "2019-05-22 修正",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "細",
+    "title": "《政府採購法施行細則》第 44、55、56 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/A0030058.json",
+    "period": "2021-07-14 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "修",
+    "title": "中央社 楊堯茹〈工程會啟動採購法修法　擬取消首標3家廠商門檻〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/cb5f06d2087c848d98c7acbf7bd35fbec365f01bcafeb92c8405718ac0c62e43/feeds/cna_100.md#L379",
+    "period": "2026-12-28",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "庫",
+    "title": "政府電子採購網決標公告，ywchiu 教學資料夾，98 份原始頁面",
+    "url": "https://github.com/ywchiu/pythonetl/tree/7225cd209a6eb2a3d31bc2f954b5d4844f4e7c59/gov",
+    "period": "民國 105 年，非隨機樣本",
+    "kind": "網頁原始碼存檔，僅做案例核對"
+  },
+  {
+    "id": "1",
+    "title": "廢棄物清運，決標公告案號 HJC10509",
+    "url": "https://github.com/ywchiu/pythonetl/blob/7225cd209a6eb2a3d31bc2f954b5d4844f4e7c59/gov/51835146.txt",
+    "period": "2016-04-27",
+    "kind": "台灣公開招標最低標，公告原始碼存檔"
+  },
+  {
+    "id": "2",
+    "title": "委託製造甲，決標公告案號 105TFDA-DF-029",
+    "url": "https://github.com/ywchiu/pythonetl/blob/7225cd209a6eb2a3d31bc2f954b5d4844f4e7c59/gov/51835150.txt",
+    "period": "2016-04-15",
+    "kind": "台灣公開招標最低標，公告原始碼存檔"
+  },
+  {
+    "id": "3",
+    "title": "委託製造乙，決標公告案號 105TFDA-DF-027",
+    "url": "https://github.com/ywchiu/pythonetl/blob/7225cd209a6eb2a3d31bc2f954b5d4844f4e7c59/gov/51835151.txt",
+    "period": "2016-04-14",
+    "kind": "台灣公開招標最低標，公告原始碼存檔"
+  },
+  {
+    "id": "4",
+    "title": "食品委驗，決標公告案號 105TFDA-AC-129",
+    "url": "https://github.com/ywchiu/pythonetl/blob/7225cd209a6eb2a3d31bc2f954b5d4844f4e7c59/gov/51835152.txt",
+    "period": "2016-04-19",
+    "kind": "台灣公開招標最低標，公告原始碼存檔"
+  },
+  {
+    "id": "5",
+    "title": "環境清潔，決標公告案號 1050612",
+    "url": "https://github.com/ywchiu/pythonetl/blob/7225cd209a6eb2a3d31bc2f954b5d4844f4e7c59/gov/51835169.txt",
+    "period": "2016-04-26",
+    "kind": "台灣公開招標最低標，公告原始碼存檔"
+  },
+  {
+    "id": "6",
+    "title": "資訊維護，決標公告案號 105-04-12",
+    "url": "https://github.com/ywchiu/pythonetl/blob/7225cd209a6eb2a3d31bc2f954b5d4844f4e7c59/gov/51835247.txt",
+    "period": "2016-04-26",
+    "kind": "台灣公開招標最低標，公告原始碼存檔"
+  },
+  {
+    "id": "公",
+    "title": "公視報導，流標件數與延誤說法",
+    "url": "https://news.pts.org.tw/article/789090",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "捷",
+    "title": "Titl，烏特勒支大學工作論文，來稿所列版本",
+    "url": "https://www.uu.nl/sites/default/files/LEG_USE_WP_23-08%20%282%29.pdf",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "歐",
+    "title": "歐洲審計院第 28/2023 號報告",
+    "url": "https://www.eca.europa.eu/ECAPublications/SR-2023-28/SR-2023-28_EN.pdf",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "input": "q318-enhanced-flu-vaccine-65.md",
+  "input_sha256": "af788c0ecc9710b0aba7c11415191533ac033df4ab299931e7ad488bd7ceaca4",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-28T16:09:06+00:00",
+  "active_seconds": 260,
+  "batch": 1,
+  "next_review_at": "2027-01-04T16:09:06+00:00"
+}

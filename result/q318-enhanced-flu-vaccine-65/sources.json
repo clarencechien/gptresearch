@@ -1,0 +1,44 @@
+[
+  {
+    "id": "稿",
+    "title": "Q318 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/604f69ff9027d219dad1b90cbced56ac7cec7213/inbox/q318-enhanced-flu-vaccine-65.md",
+    "period": "2026-12-28",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "新",
+    "title": "中央社 陳婕翎〈元旦新制加強型流感疫苗擴大接種　調整健保投保金額下限〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/7e59d6206e3891022815ead243b7e1dfabb1a68736e04dcb5f67a01166d2c5ca/feeds/cna_100.md#L1633",
+    "period": "2026-12-28",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "購",
+    "title": "中央社 陳婕翎〈流感疫苗採購逾705萬劑史上最高 首度導入加強型〉",
+    "url": "https://github.com/agora0/news/blob/15671f95997182722046de86d086f6d44fc4aead/_posts/_archive/2026-08-25-CNA-流感疫苗採購逾705萬劑史上最高-首度導入加強型.html",
+    "period": "2026-08-25",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "醫",
+    "title": "台安醫院呂侑穎醫師，長輩要打高劑量流感疫苗嗎？",
+    "url": "https://github.com/Lusnaker0730/luknow/blob/156ffe190200d5aa7eadc7fa928370962a92f9ac/posts/high-dose-flu-vaccine.html",
+    "period": "2026-12-14 更新",
+    "kind": "具名衛教轉述，列有論文索引"
+  },
+  {
+    "id": "合",
+    "title": "賽諾菲公布 FLUNITY-HD 合併分析，原論文 DOI 10.1016/S0140-6736(25)01742-8",
+    "url": "https://github.com/EOCNewsJournal/NewsJournal/blob/9e504374ff1b31bb6021f52a5e82f4bf2bc6a3ec/EOC_News_Journal_20251021.txt",
+    "period": "2025-10-20",
+    "kind": "藥廠新聞稿原文存檔，有商業利益。搜尋 FLUNITY-HD"
+  },
+  {
+    "id": "反",
+    "title": "2026 年統合分析，PMID 42849859",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42849859/",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  }
+]
