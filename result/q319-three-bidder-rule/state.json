@@ -4,8 +4,8 @@
   "model": "gpt-6.2-astra",
   "execution": "Codex 工作階段 · Astra 網路研究",
   "status": "evidence_limited",
-  "finished_at": "2026-12-28T16:14:31+00:00",
-  "active_seconds": 200,
-  "batch": 2,
-  "next_review_at": "2027-01-11T16:14:31+00:00"
+  "finished_at": "2026-12-28T16:19:46+00:00",
+  "active_seconds": 134,
+  "batch": 3,
+  "next_review_at": "2027-01-25T16:19:46+00:00"
 }

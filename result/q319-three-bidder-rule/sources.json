@@ -341,5 +341,75 @@
     "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51240142_103.txt",
     "period": "2014-04-14",
     "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "銀甲",
+    "title": "造幣廠案號 113003714，首次公開招標及更正",
+    "url": "https://github.com/frk618-ship-it/claude/blob/f472833f210e362a5e9f4430bdebf91f7e7185bb/reports/tenders/details/3.47.2_113003714.json",
+    "period": "2024-02-20",
+    "kind": "採購網公告逐欄轉存"
+  },
+  {
+    "id": "銀乙",
+    "title": "中央造幣廠 113145414，四份公告",
+    "url": "https://github.com/frk618-ship-it/claude/blob/f472833f210e362a5e9f4430bdebf91f7e7185bb/reports/tenders/details/3.47.2_113145414.json",
+    "period": "2025-02-18",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "銀丙",
+    "title": "中央造幣廠 114130814，四份公告",
+    "url": "https://github.com/frk618-ship-it/claude/blob/f472833f210e362a5e9f4430bdebf91f7e7185bb/reports/tenders/details/3.47.2_114130814.json",
+    "period": "2025-12-09",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "南1",
+    "title": "台南市停車管理處 PM1090301，第一次公開招標",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/137059ed9300ce87b52cfcd0ec75bcef795cbdd4/docs/data/2020/01/2020-01-21_7621495.json",
+    "period": "2020-01-21",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "南2",
+    "title": "台南市停車管理處 PM1090301，第一次更正",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/137059ed9300ce87b52cfcd0ec75bcef795cbdd4/docs/data/2020/02/2020-02-10_7634738.json",
+    "period": "2020-02-10",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "南3",
+    "title": "台南市停車管理處 PM1090301，第一次結果",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/137059ed9300ce87b52cfcd0ec75bcef795cbdd4/docs/data/2020/02/2020-02-18_7637877.json",
+    "period": "2020-02-18",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "南4",
+    "title": "台南市停車管理處 PM1090301，第二次公開招標",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/137059ed9300ce87b52cfcd0ec75bcef795cbdd4/docs/data/2020/02/2020-02-18_7637893.json",
+    "period": "2020-02-18",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "南5",
+    "title": "台南市停車管理處 PM1090301，第二次結果",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/137059ed9300ce87b52cfcd0ec75bcef795cbdd4/docs/data/2020/02/2020-02-26_7639775.json",
+    "period": "2020-02-26",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "南6",
+    "title": "台南市停車管理處 PM1090301，第三次公開招標",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/137059ed9300ce87b52cfcd0ec75bcef795cbdd4/docs/data/2020/02/2020-02-26_7639777.json",
+    "period": "2020-02-26",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "南7",
+    "title": "台南市停車管理處 PM1090301，第三次結果",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/137059ed9300ce87b52cfcd0ec75bcef795cbdd4/docs/data/2020/03/2020-03-04_7641545.json",
+    "period": "2020-03-04",
+    "kind": "原始文件存檔，依列示版本"
   }
 ]

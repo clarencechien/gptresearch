@@ -61,5 +61,33 @@
     "url": "https://github.com/agora0/news/blob/15671f95997182722046de86d086f6d44fc4aead/_posts/_archive/2026-09-07-CNA-衛福部-長者加強型流感疫苗116年拚增至60萬劑.html",
     "period": "2026-09-07",
     "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "弱",
+    "title": "DANFLU-2 預先規劃的衰弱程度分析，PMID 42753782",
+    "url": "https://github.com/NikoGandon/metis-d0/blob/53a2553b89e2b34428af0e63060661567dd97875/evals/cassettes/955974ed5b3ab6a1ac8ce2c9a13dc327b41bd82b37a222d615ae649c5af11cac.json",
+    "period": "丹麥 2022–23 至 2024–25",
+    "kind": "存檔內的作者摘要，採用 METHODS、FINDINGS、INTERPRETATION 三段。未核期刊全文"
+  },
+  {
+    "id": "丹",
+    "title": "DANFLU-2 主試驗索引，PMID 40888720",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40888720/",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "西",
+    "title": "GALFLU 主試驗索引，PMID 40888694",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40888694/",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "總",
+    "title": "FLUNITY-HD 合併研究索引，PMID 41115437",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41115437/",
+    "period": "依來稿，2026-12-28",
+    "kind": "原站無法直讀，僅列待核線索"
   }
 ]

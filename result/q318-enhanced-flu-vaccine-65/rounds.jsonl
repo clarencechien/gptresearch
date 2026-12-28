@@ -4,3 +4,6 @@
 {"question": "含佐劑疫苗有沒有實際住院證據？", "finding": "有。823 家美國機構試驗，用診斷碼的住院危險比為 0.79。", "checked": ["美"], "changed": true}
 {"question": "哪一款避免更多住院？", "finding": "直接比較論文量的是免疫反應，不能排出臨床名次。", "checked": ["血", "美"], "changed": false}
 {"question": "明年已買好六十萬劑嗎？", "finding": "目前讀到的具名報導有預算條件，還無法當成實績。", "checked": ["預", "購"], "changed": false}
+{"question": "能否把八倍風險當作八倍疫苗效益？", "finding": "按原摘要的分層分子分母核算，8.2 倍比較健康狀況，高風險層的疫苗降幅區間跨零。", "checked": ["弱"], "changed": true}
+{"question": "所有住院的相對降幅較小，絕對效益也較小嗎？", "finding": "不一定。廠商估所有住院約 515 人改打少一例，確診住院按取整值約兩千人。", "checked": ["合", "醫"], "changed": true}
+{"question": "美國指引的 24% 能替台灣重症補來源嗎？", "finding": "該項觀察檢驗確診類流感疾病，仍缺台灣原始重症定義和引文。", "checked": ["美", "購", "新"], "changed": false}

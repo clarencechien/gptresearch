@@ -89,5 +89,33 @@
     "url": "https://github.com/AngelFelizR/nyc-taxi-project/blob/ef7c10132cc34ebf88a82f6eaf99df6e7d04422f/data/README.md",
     "period": "資料說明涵蓋 2022、2023 年",
     "kind": "欄位字典轉存"
+  },
+  {
+    "id": "四",
+    "title": "紐約市行程資料，2020 年 4 月公開節錄",
+    "url": "https://github.com/lykmapipo/NYC-TLC-Trip-Data/blob/c94f0d9e90d3d8507f5fd36df7eb93493db46990/data/trips-data-sample/fhvhv_tripdatasample_2020-04.csv",
+    "period": "2020-04，上車日期涵蓋 30 天",
+    "kind": "TLC 格式行程檔存檔，抽樣法不明"
+  },
+  {
+    "id": "夜",
+    "title": "紐約市行程資料，2021 年元旦凌晨 100 筆",
+    "url": "https://github.com/ctaylr13/workflow-ingest/blob/59963097f70625fd0262008f5fbcb384db9c5133/ch5-spark/head.csv",
+    "period": "2021-01-01，凌晨 0 時",
+    "kind": "TLC 格式檔案開頭樣本，不代表整月"
+  },
+  {
+    "id": "刊",
+    "title": "Binns 等，FAccT 2025 正式會議摘要，DOI 10.1145/3715275.3732099",
+    "url": "https://github.com/mirianfsilva/whose-safety-experiments/blob/b86ee9f0203d8b0be53531b6101424a9fe4834d8/data/facct/2025/papers.csv",
+    "period": "2025",
+    "kind": "論文摘要轉存，搜尋 3732099"
+  },
+  {
+    "id": "時",
+    "title": "l0g，The price of turning down a gig，文中引 FAccT 第 4.1 節",
+    "url": "https://github.com/bluetouff/l0g/blob/a682a59e5b01af6d9570ff976b64febaad4d7962/src/content/posts-en/algorithmic-pay-platform-work.md",
+    "period": "2026-12-06",
+    "kind": "二手轉述，精確時薪未取得論文原表覆核，僅供對照"
   }
 ]
