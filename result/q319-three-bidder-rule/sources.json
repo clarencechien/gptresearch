@@ -96,5 +96,250 @@
     "url": "https://www.eca.europa.eu/ECAPublications/SR-2023-28/SR-2023-28_EN.pdf",
     "period": "依來稿，2026-12-28",
     "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "銀",
+    "title": "中央造幣廠白銀 1,000 公斤，115041314，同案四份公告",
+    "url": "https://github.com/frk618-ship-it/claude/blob/f472833f210e362a5e9f4430bdebf91f7e7185bb/reports/tenders/details/3.47.2_115041314.json",
+    "period": "2026 年 4–5 月",
+    "kind": "政府電子採購網公告逐欄轉存"
+  },
+  {
+    "id": "另",
+    "title": "中央造幣廠 115041314-1，另件限制性招標",
+    "url": "https://github.com/frk618-ship-it/claude/blob/f472833f210e362a5e9f4430bdebf91f7e7185bb/reports/tenders/details/3.47.2_115041314-1.json",
+    "period": "2026-08-17",
+    "kind": "政府電子採購網公告逐欄轉存"
+  },
+  {
+    "id": "北",
+    "title": "Government Transparency Institute 北馬其頓採購價格分析程式",
+    "url": "https://github.com/GovTransparencyInstitue/WB-MK/blob/3134a376c244e553994805c6cfcf82187504e73a/codes/coc_calculations.do",
+    "period": "2022-11-21",
+    "kind": "原作者分析程式"
+  },
+  {
+    "id": "乙",
+    "title": "政府電子採購網網頁，另一批 265 份教學存檔",
+    "url": "https://github.com/ywchiu/DSPCourse/tree/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov",
+    "period": "符合條件者於 2012–2014 年決標",
+    "kind": "公告原始碼，非隨機抽樣"
+  },
+  {
+    "id": "案51099604",
+    "title": "政府電子採購網，案號 1026604961",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51099604_1026604961.txt",
+    "period": "2013-11-11",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51170299",
+    "title": "政府電子採購網，案號 L1331021201",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51170299_L1331021201.txt",
+    "period": "2013-12-25",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51235230",
+    "title": "政府電子採購網，案號 10305",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51235230_10305.txt",
+    "period": "2014-04-15",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239198",
+    "title": "政府電子採購網，案號 103-4-1055",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239198_103.txt",
+    "period": "2014-04-25",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239270",
+    "title": "政府電子採購網，案號 LEB0370001",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239270_LEB0370001.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239272",
+    "title": "政府電子採購網，案號 UBC028F002",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239272_UBC028F002.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239274",
+    "title": "政府電子採購網，案號 UCA028C009",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239274_UCA028C009.txt",
+    "period": "2014-04-25",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239295",
+    "title": "政府電子採購網，案號 FH03007P031",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239295_FH03007P031.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239296",
+    "title": "政府電子採購網，案號 FH03006P029",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239296_FH03006P029.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239319",
+    "title": "政府電子採購網，案號 103-A-09",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239319_103.txt",
+    "period": "2014-04-23",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239331",
+    "title": "政府電子採購網，案號 W10P103017",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239331_W10P103017.txt",
+    "period": "2014-04-22",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239414",
+    "title": "政府電子採購網，案號 103230230128",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239414_103230230128.txt",
+    "period": "2014-04-23",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239447",
+    "title": "政府電子採購網，案號 103H15",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239447_103H15.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239457",
+    "title": "政府電子採購網，案號 1030327",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239457_1030327.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239468",
+    "title": "政府電子採購網，案號 3410300075-S03023",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239468_3410300075.txt",
+    "period": "2014-04-28",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239537",
+    "title": "政府電子採購網，案號 NPM103037",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239537_NPM103037.txt",
+    "period": "2014-04-17",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239575",
+    "title": "政府電子採購網，案號 AASC-103084",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239575_AASC.txt",
+    "period": "2014-04-25",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239724",
+    "title": "政府電子採購網，案號 103B042-F7",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239724_103B042.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239731",
+    "title": "政府電子採購網，案號 103H17",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239731_103H17.txt",
+    "period": "2014-04-22",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239738",
+    "title": "政府電子採購網，案號 3510300082",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239738_3510300082.txt",
+    "period": "2014-04-25",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239749",
+    "title": "政府電子採購網，案號 DEF0342001",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239749_DEF0342001.txt",
+    "period": "2014-04-23",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239765",
+    "title": "政府電子採購網，案號 101001201",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239765_101001201.txt",
+    "period": "2012-12-19",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239844",
+    "title": "政府電子採購網，案號 F103-44",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239844_F103.txt",
+    "period": "2014-04-25",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239913",
+    "title": "政府電子採購網，案號 1180300003",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239913_1180300003.txt",
+    "period": "2014-04-18",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239914",
+    "title": "政府電子採購網，案號 HST10312",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239914_HST10312.txt",
+    "period": "2014-04-23",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239926",
+    "title": "政府電子採購網，案號 EPB103-2-11",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239926_EPB103.txt",
+    "period": "2014-04-24",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51239978",
+    "title": "政府電子採購網，案號 MCA0350002",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51239978_MCA0350002.txt",
+    "period": "2014-04-28",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51240006",
+    "title": "政府電子採購網，案號 GW1030417031",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51240006_GW1030417031.txt",
+    "period": "2014-04-18",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51240035",
+    "title": "政府電子採購網，案號 NTL-lsy1030004",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51240035_NTL.txt",
+    "period": "2014-04-23",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51240132",
+    "title": "政府電子採購網，案號 103-21-23",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51240132_103.txt",
+    "period": "2014-04-14",
+    "kind": "決標公告原始碼存檔"
+  },
+  {
+    "id": "案51240142",
+    "title": "政府電子採購網，案號 103-21-20",
+    "url": "https://github.com/ywchiu/DSPCourse/blob/29707d8754f02ddefb57fdde5b5131d591bbb98f/user/gov/51240142_103.txt",
+    "period": "2014-04-14",
+    "kind": "決標公告原始碼存檔"
   }
 ]

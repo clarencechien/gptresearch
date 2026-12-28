@@ -40,5 +40,26 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42849859/",
     "period": "依來稿，2026-12-28",
     "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "美",
+    "title": "美國疾病管制與預防中心，疫苗諮詢委員會 2022–23 季建議，Older Adults 段及文獻 84、85",
+    "url": "https://github.com/kvmadden/vax-or-fiction-game/blob/a055cfca3bc918498ecf8ec82bc3e2a977465438/content/bank/source-snapshots/cdc-gov-mmwr-volumes-71-rr-rr7101a1.txt",
+    "period": "2022-08-26",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "血",
+    "title": "高劑量與佐劑的隨機免疫反應研究，PMC9786771，圖 1",
+    "url": "https://github.com/choxos/funded-trials/blob/aecb8a91c023767486ffd11d0a599796f928bf0f/pmc_nih/PMC%209786771.xml",
+    "period": "2018 收案，2022 出版",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "預",
+    "title": "中央社 陳婕翎〈衛福部：長者加強型流感疫苗116年拚增至60萬劑〉",
+    "url": "https://github.com/agora0/news/blob/15671f95997182722046de86d086f6d44fc4aead/_posts/_archive/2026-09-07-CNA-衛福部-長者加強型流感疫苗116年拚增至60萬劑.html",
+    "period": "2026-09-07",
+    "kind": "具名轉述，已讀全文轉存"
   }
 ]

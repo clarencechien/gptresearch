@@ -1,3 +1,6 @@
 {"question": "乘客所得 3.57% 是實收嗎？", "finding": "作者摘要明列統一定價對照，屬模型福利。總量與分項差 0.06 個百分點。", "checked": ["模"], "changed": true}
 {"question": "司機實際所得可能下降嗎？", "finding": "英國作者摘要確認觀察到收入下降和等待增加。", "checked": ["英"], "changed": true}
 {"question": "台灣法規能重建每趟分帳嗎？", "finding": "至少保存兩年車資等資料，明列欄位未單列司機匯款。", "checked": ["規", "部"], "changed": true}
+{"question": "台灣要求平台記錄什麼？", "finding": "另有六個月叫車、派遣與可派車資料，可研究媒合，但派遣非完成。", "checked": ["派", "規"], "changed": true}
+{"question": "一年和最高罰鍰的條件為何？", "finding": "第 25 條對應特定委託派遣者，罰鍰上限針對無許可經營。報導與法規日期不同。", "checked": ["派", "路", "日"], "changed": true}
+{"question": "逐趟資料符合固定分帳直覺嗎？", "finding": "紐約公開樣本一千趟裡，107 筆司機報酬高於基本車資，不能用差額直接當利潤。", "checked": ["紐", "欄"], "changed": true}

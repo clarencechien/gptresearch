@@ -1,3 +1,6 @@
 {"question": "台灣開放給誰？", "finding": "擴大限本季尚未接種的 65 歲以上，兩種產品要分開。", "checked": ["購", "新"], "changed": true}
 {"question": "丹麥與西班牙主要終點一致嗎？", "finding": "同看流感或肺炎住院，兩地估計均較低，只有西班牙單獨達顯著。", "checked": ["醫", "合"], "changed": true}
 {"question": "少三成適用所有住院嗎？", "finding": "合併分析的所有住院降幅 2.2%，確診流感才是 31.9%。", "checked": ["醫", "合"], "changed": true}
+{"question": "含佐劑疫苗有沒有實際住院證據？", "finding": "有。823 家美國機構試驗，用診斷碼的住院危險比為 0.79。", "checked": ["美"], "changed": true}
+{"question": "哪一款避免更多住院？", "finding": "直接比較論文量的是免疫反應，不能排出臨床名次。", "checked": ["血", "美"], "changed": false}
+{"question": "明年已買好六十萬劑嗎？", "finding": "目前讀到的具名報導有預算條件，還無法當成實績。", "checked": ["預", "購"], "changed": false}

@@ -54,5 +54,40 @@
     "url": "https://www.cs.ox.ac.uk/news/2455-full.html",
     "period": "依來稿，2026-12-28",
     "kind": "原站無法直讀，僅列待核線索"
+  },
+  {
+    "id": "派",
+    "title": "計程車客運服務業申請核准經營辦法，沿革及第 3、18、25 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/K0040027.json",
+    "period": "2026-11-17 修正",
+    "kind": "原始文件存檔"
+  },
+  {
+    "id": "路",
+    "title": "公路法第 77 條第 3 項",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/K0040001.json",
+    "period": "2026-08-17 版",
+    "kind": "原始文件存檔"
+  },
+  {
+    "id": "日",
+    "title": "中央社 黃巧雯〈網路叫車平台19日起納管 1年內須取得營業執照〉",
+    "url": "https://github.com/agora0/news/blob/15671f95997182722046de86d086f6d44fc4aead/_posts/_archive/2026-11-17-CNA-網路叫車平台19日起納管-1年內須取得營業執照.html",
+    "period": "2026-11-17",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "紐",
+    "title": "紐約市大型派遣業者行程資料，JoeShi 公開樣本，含表頭第 16 行",
+    "url": "https://github.com/JoeShi/data-analytics-tlc/blob/7b192e3bf5f38dea2cfd89921edce2b988bc2133/data/fhvhv_tripdata_2023-08_sample.csv",
+    "period": "2023 年 8 月上車",
+    "kind": "TLC 格式行程檔轉存，非全市母體"
+  },
+  {
+    "id": "欄",
+    "title": "紐約市計程車暨禮車委員會 TLC 行程欄位說明",
+    "url": "https://github.com/AngelFelizR/nyc-taxi-project/blob/ef7c10132cc34ebf88a82f6eaf99df6e7d04422f/data/README.md",
+    "period": "資料說明涵蓋 2022、2023 年",
+    "kind": "欄位字典轉存"
   }
 ]
