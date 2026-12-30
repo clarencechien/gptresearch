@@ -1,3 +1,6 @@
 {"question": "是否能免費換號？", "finding": "本案查證屬實者可申請，須由戶政查無限制。", "checked": ["內", "台"], "changed": true}
 {"question": "外洩戶數能否視作人數？", "finding": "不能。公布 458,986 戶，個別受影響人數未見。", "checked": ["數"], "changed": true}
 {"question": "韓國是否只要外洩就換？", "finding": "須提出受害或有受害之虞等證據，尚無追蹤成效。", "checked": ["韓"], "changed": true}
+{"question": "能通報是否等於每項資料都同步？", "finding": "台南 2013 年表格中，稅務可收統一編號，同期監理僅列戶籍地址。", "checked": ["南"], "changed": true}
+{"question": "醫療不中斷能證實改號後病歷銜接嗎？", "finding": "衛福部說明事件當天運作，未追蹤每件換號後更新。", "checked": ["衛", "內"], "changed": false}
+{"question": "韓國核准後的法定通知送到哪裡？", "finding": "施行令列地方登錄及配號機關，不能據此保證民間帳戶同步。", "checked": ["令", "韓"], "changed": true}

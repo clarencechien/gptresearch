@@ -68,5 +68,12 @@
     "url": "https://www.cochrane.org/evidence/CD005240_motorcycle-rider-training-preventing-road-traffic-crashes",
     "period": "來稿所列版本",
     "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "回",
+    "title": "考科藍，機車騎士駕訓能否預防道路事故，CD005240.pub2",
+    "url": "https://huggingface.co/datasets/FrancophonIA/CochraneTranslations/resolve/3649704c48c72b8d6e4339e7af0c6828477f5955/cochrane-reference-corpus/en/CD005240.pub2.en.xml",
+    "period": "2010 發表，搜尋至 2008-10",
+    "kind": "作者英文結構摘要，存檔"
   }
 ]

@@ -54,5 +54,26 @@
     "url": "https://udn.com/news/story/6885/9576316",
     "period": "來稿所列版本",
     "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "典",
+    "title": "Bastani 等，實驗設計與變數說明",
+    "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/README.md",
+    "period": "土耳其高中數學，作者 2025 年論文資料",
+    "kind": "作者公開說明"
+  },
+  {
+    "id": "數",
+    "title": "Bastani 等，學生各場次作答成績",
+    "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/final_data.csv",
+    "period": "土耳其高中數學，作者 2025 年論文資料",
+    "kind": "作者公開原始資料"
+  },
+  {
+    "id": "算",
+    "title": "作者分析程式，樣本篩選與分派效果",
+    "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/main_analysis.R",
+    "period": "土耳其高中數學，作者 2025 年論文資料",
+    "kind": "原始程式"
   }
 ]

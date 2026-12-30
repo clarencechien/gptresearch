@@ -47,5 +47,26 @@
     "url": "https://www.segye.com/view/20240516516206",
     "period": "來稿所列版本",
     "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "衛",
+    "title": "中央社 沈佩瑤〈MyData資安事件　衛福部：暫不受影響、醫療不中斷〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/defb5c3d50fa2c046c433c1e8e202eb3369d653d20f153683719a6309d86e71b/feeds/cna_100.md#L1599",
+    "period": "2026-12-30",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "南",
+    "title": "台南市民政局，戶籍異動跨機關通報業務對照表",
+    "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/raw/40854/node_143780.html",
+    "period": "2013-08-07",
+    "kind": "地方政府公告存檔，歷史範例"
+  },
+  {
+    "id": "令",
+    "title": "韓國住民登錄法施行令第 12 條之 5、之 6",
+    "url": "https://github.com/legalize-kr/legalize-kr/blob/2700563ef0940478d972127a7a2c7f54d0708444/kr/주민등록법/시행령.md#L632-L642",
+    "period": "2026-10-29 施行版",
+    "kind": "韓文法規原文轉存"
   }
 ]

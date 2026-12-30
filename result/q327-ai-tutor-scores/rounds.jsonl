@@ -1,3 +1,6 @@
 {"question": "19 校測驗可直接問 AI 嗎？", "finding": "作者明列現場監考，考試改善，活動與滿意度未變。", "checked": ["校"], "changed": true}
 {"question": "馬里蘭降幅適用全體嗎？", "finding": "具名演講將負 0.37 列於相同課程的班級比較，保留範圍。", "checked": ["馬", "稿馬"], "changed": true}
 {"question": "117.55 億是否家教單一預算？", "finding": "包括教師與學習環境，分項數額未核。", "checked": ["台"], "changed": true}
+{"question": "3,255 筆是否代表同樣多人？", "finding": "作者資料去重後共 943 位，依程式排除資優班後為 839 位。", "checked": ["典", "數", "算"], "changed": true}
+{"question": "練習領先能保留嗎？", "finding": "基本版練習原始平均高 18.986 分，獨立測驗低約 3.45 分。", "checked": ["數", "算"], "changed": true}
+{"question": "可以當成台灣長期成效嗎？", "finding": "當堂測驗、未校正平均，不能推到台灣或延後考試。", "checked": ["數", "台", "稿台"], "changed": false}

@@ -54,5 +54,33 @@
     "url": "https://www.eco-business.com/news/taiwan-hits-fine-particle-goal-turns-focus-to-ozone-and-ultrafine-pollution",
     "period": "來稿所列版本",
     "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "粒",
+    "title": "台灣空氣品質再分析，PM2.5 月平均矩陣",
+    "url": "https://github.com/kuotunyu/air-quality/blob/4e8424124532f171e64e65480cf60dcdd2d74eaf/web/public/data/l0/pm25.json",
+    "period": "擷取 2019–2025",
+    "kind": "環境測站資料經第三方整理，固定版本"
+  },
+  {
+    "id": "氧",
+    "title": "台灣空氣品質再分析，臭氧 月平均矩陣",
+    "url": "https://github.com/kuotunyu/air-quality/blob/4e8424124532f171e64e65480cf60dcdd2d74eaf/web/public/data/l0/o3.json",
+    "period": "擷取 2019–2025",
+    "kind": "環境測站資料經第三方整理，固定版本"
+  },
+  {
+    "id": "美",
+    "title": "AirNow，臭氧與活動指引",
+    "url": "https://github.com/ourclimatehealth/CHAPIchat/blob/3216ca73ae1736c064396b389216e77bb0704aba/data/Air%20Quality%20Guide%20for%20Ozone%20.txt#L23-L50",
+    "period": "美國指引，依存檔版本",
+    "kind": "官方指引轉存"
+  },
+  {
+    "id": "南",
+    "title": "台南市環保局，空品提醒",
+    "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/raw/40854/node_144612.html",
+    "period": "2018-02-14",
+    "kind": "地方政府公告存檔"
   }
 ]

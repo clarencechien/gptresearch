@@ -1,3 +1,6 @@
 {"question": "兩個全國數字矛盾嗎？", "finding": "7% 講平均，近九成講站日，期間也不同。", "checked": ["年"], "changed": true}
 {"question": "當下 PM2.5 能代表 AQI 嗎？", "finding": "新店微粒小時值從 18 降至 17，AQI 卻從 65 升至 140。", "checked": ["晨", "午"], "changed": true}
 {"question": "例子能重現全國六年趨勢嗎？", "finding": "兩個時點只支持欄位判讀，不能估全國長期成因。", "checked": ["年", "晨", "午"], "changed": false}
+{"question": "同一測站能看出兩種污染物分歧嗎？", "finding": "固定三站，微粒首尾都降，臭氧兩站微升、一站微降。", "checked": ["粒", "氧"], "changed": true}
+{"question": "資料足以重建全國升幅嗎？", "finding": "504 個月均值皆可用，缺 2026 年與全國計算規則。", "checked": ["粒", "氧", "年"], "changed": false}
+{"question": "指引怎麼把即時警示換成行動？", "finding": "對讀 AirNow 臭氧指引與台南歷史公告，兩者都提示敏感族群依當下狀況調整活動。", "checked": ["美", "南"], "changed": true}

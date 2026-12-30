@@ -1,3 +1,6 @@
 {"question": "36% 可追到哪一版？", "finding": "2025 年市府回覆指統計至 2024 年，另有較早 20% 版本。", "checked": ["南", "早", "高"], "changed": true}
 {"question": "兩項元旦措施都上路嗎？", "finding": "駕訓加時暫緩，投保獎勵另案試辦。", "checked": ["延", "九", "保"], "changed": true}
 {"question": "可以推估每千名孩子少幾人肇事嗎？", "finding": "需基準和可比較的騎乘暴露量，公開答覆並未列明。", "checked": ["南", "世"], "changed": false}
+{"question": "23 項是否全用隨機分派？", "finding": "已讀作者摘要，隨機試驗僅 3 項，14 項為世代研究。", "checked": ["回"], "changed": true}
+{"question": "回顧涵蓋澳洲那項試驗嗎？", "finding": "搜尋早於該試驗，不能重複計為相互支持。", "checked": ["回", "澳"], "changed": false}
+{"question": "事故減少還有其他解釋嗎？", "finding": "強制課程可能減少上路，警方與自報也各有漏記。台灣個人里程仍缺。", "checked": ["回", "南"], "changed": true}

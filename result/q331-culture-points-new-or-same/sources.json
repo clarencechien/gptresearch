@@ -68,5 +68,19 @@
     "url": "https://www.vie-publique.fr/files/rapport/pdf/296619.pdf",
     "period": "來稿所列版本",
     "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "舊",
+    "title": "義大利政府 18app 商家問答",
+    "url": "https://github.com/italia/18app-esercenti-docs/blob/5b8f50d1492e4adaff9cde737acc459c6069165c/rst/faq-esercenti.rst#L9-L25",
+    "period": "2017 年滿 18 歲者",
+    "kind": "義大利政府文件"
+  },
+  {
+    "id": "新",
+    "title": "義大利第 225 號命令，第 2、3 條",
+    "url": "https://github.com/legalize-dev/legalize-it/blob/47e4fb9548c3cd7b67e011ed5eb393fc70efedcf/it/24G00013.md#L89-L107",
+    "period": "2023-12-29",
+    "kind": "法規原文轉存"
   }
 ]

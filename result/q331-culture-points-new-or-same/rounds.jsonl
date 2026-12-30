@@ -1,3 +1,6 @@
 {"question": "年度金額能辨識新增消費嗎？", "finding": "四筆皆為累計，欠自付與未補貼情況。", "checked": ["春", "秋", "冬", "年"], "changed": true}
 {"question": "法國仍僅有預印本嗎？", "finding": "作者已列 2026 期刊版，問卷發現依活動不同。", "checked": ["法", "資"], "changed": true}
 {"question": "地方加碼能否直接當實驗？", "finding": "指定地區有交通與資源差異，不能直接比較總額。", "checked": ["加", "年"], "changed": false}
+{"question": "領取人數可否跨季相加？", "finding": "三期各為累計人數，年底前超過 154 萬人。", "checked": ["春", "秋", "冬"], "changed": true}
+{"question": "義大利券能改領現金嗎？", "finding": "舊制商家問答限定商品和本人使用，不能找現。", "checked": ["舊"], "changed": true}
+{"question": "後來仍按單一年齡發券嗎？", "finding": "後續法令分設家庭門檻與成績門檻，不能拿新制替舊研究分組。", "checked": ["新", "舊", "義"], "changed": true}
