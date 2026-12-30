@@ -1,0 +1,3 @@
+{"question": "兩個全國數字矛盾嗎？", "finding": "7% 講平均，近九成講站日，期間也不同。", "checked": ["年"], "changed": true}
+{"question": "當下 PM2.5 能代表 AQI 嗎？", "finding": "新店微粒小時值從 18 降至 17，AQI 卻從 65 升至 140。", "checked": ["晨", "午"], "changed": true}
+{"question": "例子能重現全國六年趨勢嗎？", "finding": "兩個時點只支持欄位判讀，不能估全國長期成因。", "checked": ["年", "晨", "午"], "changed": false}

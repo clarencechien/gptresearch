@@ -1,0 +1,58 @@
+[
+  {
+    "id": "稿",
+    "title": "Q327 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/c767a92f6980e6ab8e3d24f4f85afb7691f29b09/inbox/q327-ai-tutor-scores.md",
+    "period": "2026-12-29",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "台",
+    "title": "中央社 王揚宇〈教師節向老師致謝 總統：AI人才方舟計畫投入117億〉",
+    "url": "https://github.com/agora0/news/blob/fe3d0710e77d1db9a70b080061617464b3e05f05/_posts/_archive/2026-09-28-CNA-教師節向老師致謝-總統-ai人才方舟計畫投入117億.html",
+    "period": "2026-09-28",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "校",
+    "title": "教師設計 AI 工具，跨 19 校隨機試驗，arXiv 2611.19099v1",
+    "url": "https://github.com/qhduan/cn-chat-arxiv/blob/0e3d1a751e1363b566abc319f0edcece4501bbcb/papers/26/11/2611.19099.json",
+    "period": "2026，三學期",
+    "kind": "作者英文摘要節錄，預印本，末段不全"
+  },
+  {
+    "id": "英",
+    "title": "Shulman，英國數學家教試驗的研究分工與互動筆數",
+    "url": "https://github.com/ari-shu/map/blob/a4d9a1f785d31b7fb1f4ee541acb94856af1f335/cv/research/LearnLM%20RCT.md",
+    "period": "2026",
+    "kind": "參與研究者自述，Eedi 與 Google 團隊"
+  },
+  {
+    "id": "馬",
+    "title": "馬里蘭大學 Bill Pugh 演講，轉述 Liu、Sweet、Chen 等研究",
+    "url": "https://github.com/billpugh/talks/blob/c7febbbc2aa2502c76098e793ad850edd972eaa6/2026-12-11-UMD/slides.html",
+    "period": "2026-12-11",
+    "kind": "具名轉述，研究為工作論文"
+  },
+  {
+    "id": "稿馬",
+    "title": "馬里蘭工作論文 26-1598",
+    "url": "https://edworkingpapers.com/ai26-1598",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "稿英",
+    "title": "LearnLM 與 Eedi 技術報告",
+    "url": "https://services.google.com/fh/files/misc/learnlm_oct26.pdf",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "稿台",
+    "title": "因材網與 e 度通過率，中央社轉載",
+    "url": "https://udn.com/news/story/6885/9576316",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  }
+]

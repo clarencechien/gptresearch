@@ -1,0 +1,11 @@
+{
+  "input": "q327-ai-tutor-scores.md",
+  "input_sha256": "1946c7fe094e61d18e704df7aec4dc9fc4b6774e54c13c4c68b54245d64ffeef",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-30T12:52:14+00:00",
+  "active_seconds": 254,
+  "batch": 1,
+  "next_review_at": "2027-01-06T12:52:14+00:00"
+}

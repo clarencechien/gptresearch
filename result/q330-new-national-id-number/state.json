@@ -1,0 +1,11 @@
+{
+  "input": "q330-new-national-id-number.md",
+  "input_sha256": "023d338b2f0f9c8746082b73ea07afef00cd2a40280485820cb9b1c25f4010bf",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-30T12:52:14+00:00",
+  "active_seconds": 276,
+  "batch": 1,
+  "next_review_at": "2027-01-06T12:52:14+00:00"
+}

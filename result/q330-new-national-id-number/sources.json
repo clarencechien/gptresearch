@@ -1,0 +1,51 @@
+[
+  {
+    "id": "稿",
+    "title": "Q330 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/c767a92f6980e6ab8e3d24f4f85afb7691f29b09/inbox/q330-new-national-id-number.md",
+    "period": "2026-12-30",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "內",
+    "title": "中央社 吳書緯〈MyData資安事件　內政部：個資外洩民眾可變更身分證字號〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/0b9cd403b81f120595c553a158c27018e9f5e869f4b47c37ecdd40b81d983b31/feeds/cna_100.md#L193",
+    "period": "2026-12-30",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "數",
+    "title": "中央社 趙敏雅〈MyData系統逾45萬戶資料恐被駭　你的個資是否外洩？查詢看這裡〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/974c6347c229d6ae586fffc6bb7cb5a3e7937d3cd55a492656485ff79c349ef6/feeds/cna_100.md#L971",
+    "period": "2026-12-30",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "台",
+    "title": "《國民身分證及戶口名簿格式內容製發相片影像檔建置管理辦法》第 5、6、6-1 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/D0030030.json",
+    "period": "2024-10-18 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "韓",
+    "title": "韓國住民登錄法第 7 條之 4、之 5",
+    "url": "https://github.com/legalize-kr/legalize-kr/blob/2700563ef0940478d972127a7a2c7f54d0708444/kr/주민등록법/법률.md#L88-L125",
+    "period": "2025-07-22 施行版",
+    "kind": "韓文法規原文轉存"
+  },
+  {
+    "id": "判",
+    "title": "台北高等行政法院 112 年度訴字第 1114 號報導",
+    "url": "https://www.cna.com.tw/news/asoc/202601150303.aspx",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "統",
+    "title": "韓國申請與核准量，世界日報",
+    "url": "https://www.segye.com/view/20240516516206",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  }
+]

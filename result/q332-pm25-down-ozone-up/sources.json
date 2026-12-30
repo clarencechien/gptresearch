@@ -1,0 +1,58 @@
+[
+  {
+    "id": "稿",
+    "title": "Q332 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/c767a92f6980e6ab8e3d24f4f85afb7691f29b09/inbox/q332-pm25-down-ozone-up.md",
+    "period": "2026-12-30",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "年",
+    "title": "中央社 汪淑芬〈環境部：PM2.5年平均濃度降　臭氧近6年平均值升7%〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/0b9cd403b81f120595c553a158c27018e9f5e869f4b47c37ecdd40b81d983b31/feeds/cna_100.md#L1659",
+    "period": "2026-12-30",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "晨",
+    "title": "環境部空氣品質指標逐站資料，kisaragi-hiu 存檔",
+    "url": "https://github.com/kisaragi-hiu/aqi-mirror/blob/17c1e20a4261464355061101a38edfca01922956/data/20220915T000000%2B0800.json",
+    "period": "2022-09-15 00 時",
+    "kind": "政府逐站數值及欄位存檔"
+  },
+  {
+    "id": "午",
+    "title": "環境部空氣品質指標逐站資料，kisaragi-hiu 存檔",
+    "url": "https://github.com/kisaragi-hiu/aqi-mirror/blob/17c1e20a4261464355061101a38edfca01922956/data/20220915T160000%2B0800.json",
+    "period": "2022-09-15 16 時",
+    "kind": "政府逐站數值及欄位存檔"
+  },
+  {
+    "id": "中",
+    "title": "Chen 等，台灣臭氧變化，PMID 34426202",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34426202/",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "健",
+    "title": "健保世代研究，PMID 40187338",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40187338/",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "綜",
+    "title": "Atkinson 等，BMJ Open，PMID 26908518",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26908518/",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  },
+  {
+    "id": "前",
+    "title": "Eco-Business 轉述 2025 年資料",
+    "url": "https://www.eco-business.com/news/taiwan-hits-fine-particle-goal-turns-focus-to-ozone-and-ultrafine-pollution",
+    "period": "來稿所列版本",
+    "kind": "原站本次連線受限，數字待核"
+  }
+]

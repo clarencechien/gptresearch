@@ -1,0 +1,11 @@
+{
+  "input": "q326-motorcycle-training-crashes.md",
+  "input_sha256": "e4779a891bed58a9c6c3474b9f431a50dc66ad68313e7b05c1396233742ab269",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-30T12:52:13+00:00",
+  "active_seconds": 212,
+  "batch": 1,
+  "next_review_at": "2027-01-06T12:52:13+00:00"
+}

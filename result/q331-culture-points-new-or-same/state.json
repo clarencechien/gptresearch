@@ -1,0 +1,11 @@
+{
+  "input": "q331-culture-points-new-or-same.md",
+  "input_sha256": "3fc75ba6fa276308123b4b765d150f76d374e881806e42cee69368a5fe251f4b",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2026-12-30T12:52:14+00:00",
+  "active_seconds": 299,
+  "batch": 1,
+  "next_review_at": "2027-01-06T12:52:14+00:00"
+}
