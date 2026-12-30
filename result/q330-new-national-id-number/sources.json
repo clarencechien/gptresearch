@@ -68,5 +68,26 @@
     "url": "https://github.com/legalize-kr/legalize-kr/blob/2700563ef0940478d972127a7a2c7f54d0708444/kr/주민등록법/시행령.md#L632-L642",
     "period": "2026-10-29 施行版",
     "kind": "韓文法規原文轉存"
+  },
+  {
+    "id": "卡",
+    "title": "《全民健康保險保險憑證製發及存取資料管理辦法》第 3、4、14 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/790de9582021ffeba71fdab86d765269287b7d37/FalVMingLing/L0060029.json",
+    "period": "2023-01-04 版",
+    "kind": "法規原文轉存"
+  },
+  {
+    "id": "證",
+    "title": "韓國住民登錄法施行令第 12 條之 3",
+    "url": "https://github.com/legalize-kr/legalize-kr/blob/2700563ef0940478d972127a7a2c7f54d0708444/kr/주민등록법/시행령.md#L588-L602",
+    "period": "2026-10-29 施行版",
+    "kind": "韓文法規原文轉存"
+  },
+  {
+    "id": "花",
+    "title": "中央社 李先鳳〈假冒戶政詐騙套取個資 花蓮市戶政所籲提高警覺〉",
+    "url": "https://github.com/agora0/2604/blob/79c036a4ff477d5db3acec2f59385a676ea3c826/_posts/2026-04-16-CNA-假冒戶政詐騙套取個資-花蓮市戶政所籲提高警覺.html",
+    "period": "2026-04-16",
+    "kind": "具名轉述，已讀全文轉存"
   }
 ]

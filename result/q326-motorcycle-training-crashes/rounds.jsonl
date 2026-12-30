@@ -4,3 +4,6 @@
 {"question": "23 項是否全用隨機分派？", "finding": "已讀作者摘要，隨機試驗僅 3 項，14 項為世代研究。", "checked": ["回"], "changed": true}
 {"question": "回顧涵蓋澳洲那項試驗嗎？", "finding": "搜尋早於該試驗，不能重複計為相互支持。", "checked": ["回", "澳"], "changed": false}
 {"question": "事故減少還有其他解釋嗎？", "finding": "強制課程可能減少上路，警方與自報也各有漏記。台灣個人里程仍缺。", "checked": ["回", "南"], "changed": true}
+{"question": "能從澳洲作者摘要確認事故結果嗎？", "finding": "核實兩次追蹤、完成率與調整勝算比。未測到降低，不能斷言等效。", "checked": ["試", "澳"], "changed": true}
+{"question": "領補助增加代表課程效果變強嗎？", "finding": "補助人數增約 48.4%，無同批里程與事故比較。", "checked": ["九", "南", "高"], "changed": false}
+{"question": "用死亡人數代替每里程風險可以嗎？", "finding": "美國官方兩種降幅不同，機車死傷方向也不同。台灣校正效果仍缺。", "checked": ["美", "南", "回"], "changed": false}

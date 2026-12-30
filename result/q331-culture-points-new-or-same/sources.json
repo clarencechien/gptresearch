@@ -82,5 +82,26 @@
     "url": "https://github.com/legalize-dev/legalize-it/blob/47e4fb9548c3cd7b67e011ed5eb393fc70efedcf/it/24G00013.md#L89-L107",
     "period": "2023-12-29",
     "kind": "法規原文轉存"
+  },
+  {
+    "id": "南",
+    "title": "台南市文化局，文化幣消費類別與青年席次",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/d75806f61dc83842347b864151ef755919f570a3/docs/data/2024/06/2024-06-12_8642936.json",
+    "period": "2024-06-12",
+    "kind": "原始文件存檔，依列示版本"
+  },
+  {
+    "id": "額",
+    "title": "法國 pass Culture，歷代額度設定",
+    "url": "https://github.com/pass-culture/pass-culture-main/blob/1dae9e609c975b4155b11df6b426a16ca3906752/api/src/pcapi/core/finance/conf.py#L32-L38",
+    "period": "平台程式固定版本",
+    "kind": "營運方原始程式"
+  },
+  {
+    "id": "測",
+    "title": "法國 pass Culture，額度發放測試",
+    "url": "https://github.com/pass-culture/pass-culture-main/blob/1dae9e609c975b4155b11df6b426a16ca3906752/api/tests/core/finance/test_deposit_api.py#L124-L169",
+    "period": "舊制與 2025-03-03 測試情境",
+    "kind": "營運方測試程式"
   }
 ]

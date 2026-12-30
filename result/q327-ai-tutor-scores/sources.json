@@ -75,5 +75,33 @@
     "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/main_regressions/main_analysis.R",
     "period": "土耳其高中數學，作者 2025 年論文資料",
     "kind": "原始程式"
+  },
+  {
+    "id": "刊",
+    "title": "Keefe Reuther 教育週報，轉述英國 LearnLM 與 Eedi 數學試驗",
+    "url": "https://github.com/keefereuther/quarto_website/blob/88ca2a96082370835d34fcd126137b24e35bc764/docs/newsletter/issues/2026-12-07.qmd#L55-L59",
+    "period": "2026-12-07",
+    "kind": "二手轉述，技術報告未經同儕審查"
+  },
+  {
+    "id": "到",
+    "title": "Bastani 等，課堂出席分析資料",
+    "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/additional_results/df_attendance.dta",
+    "period": "作者 2025 論文附檔",
+    "kind": "作者資料，與主成績檔分開計算"
+  },
+  {
+    "id": "碼",
+    "title": "Bastani 等，出席分析程式",
+    "url": "https://github.com/obastani/GenAICanHarmLearning/blob/2f63dae1a01d51453826fe07ef5cf6678e339588/additional_results/perception_heterogeneity_hhi_attendance.do#L32-L39",
+    "period": "作者 2025 論文附檔",
+    "kind": "原始程式"
+  },
+  {
+    "id": "南",
+    "title": "台南市教育局，因材網學習扶助與使用時間",
+    "url": "https://github.com/kiang/www.tainan.gov.tw/blob/d75806f61dc83842347b864151ef755919f570a3/docs/data/2025/10/2025-10-02_8771463.json",
+    "period": "2025-10-02",
+    "kind": "原始文件存檔，依列示版本"
   }
 ]

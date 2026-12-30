@@ -31,22 +31,22 @@
     "id": "中",
     "title": "Chen 等，台灣臭氧變化，PMID 34426202",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34426202/",
-    "period": "來稿所列版本",
-    "kind": "原站本次連線受限，數字待核"
+    "period": "2021",
+    "kind": "論文原站索引，已另讀作者摘要存檔"
   },
   {
     "id": "健",
     "title": "健保世代研究，PMID 40187338",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40187338/",
-    "period": "來稿所列版本",
-    "kind": "原站本次連線受限，數字待核"
+    "period": "2025",
+    "kind": "論文原站索引，已另讀作者摘要存檔"
   },
   {
     "id": "綜",
     "title": "Atkinson 等，BMJ Open，PMID 26908518",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26908518/",
-    "period": "來稿所列版本",
-    "kind": "原站本次連線受限，數字待核"
+    "period": "2016",
+    "kind": "論文原站索引，已另讀作者摘要存檔"
   },
   {
     "id": "前",
@@ -82,5 +82,33 @@
     "url": "https://github.com/kiang/old.tainan.gov.tw/blob/addaef85c39727c352d490c6fbc9980307778420/raw/40854/node_144612.html",
     "period": "2018-02-14",
     "kind": "地方政府公告存檔"
+  },
+  {
+    "id": "研",
+    "title": "Chen 等，台灣臭氧長期變化，PMID 34426202",
+    "url": "https://huggingface.co/datasets/MedRAG/pubmed/resolve/33da3593d5756bc04c8909f170003c0b14197957/chunk/pubmed23n1099.jsonl",
+    "period": "2021 年發表",
+    "kind": "PubMed 作者摘要存檔，定位 pubmed23n1099_85"
+  },
+  {
+    "id": "保",
+    "title": "台灣臭氧與高血壓、糖尿病及慢性腎病進程，PMID 40187338",
+    "url": "https://huggingface.co/datasets/janbakker/pubmed26/blob/8dc356017993c810fe1968e55dedfc8418fd9478/data-00003-of-00085.arrow",
+    "period": "2006–2021，2025 年發表",
+    "kind": "PubMed 作者摘要存檔，依 PMID 定位"
+  },
+  {
+    "id": "回",
+    "title": "Atkinson 等，長期臭氧與死亡的世代研究統合分析，PMID 26908518",
+    "url": "https://huggingface.co/datasets/MedRAG/pubmed/resolve/33da3593d5756bc04c8909f170003c0b14197957/chunk/pubmed23n0859.jsonl",
+    "period": "2016 年發表，搜尋至 2015 年",
+    "kind": "PubMed 作者摘要存檔，定位 pubmed23n0859_8367"
+  },
+  {
+    "id": "化",
+    "title": "美國國家大氣研究中心，日照下的一氧化氮和臭氧反應",
+    "url": "https://github.com/NCAR/CheMPAS-A-Docs/blob/6885f1afd4aafb2f5cf72e886c55e62fb16d465e/docs/tutorial/03-chapman-nox.md",
+    "period": "依所引版本",
+    "kind": "大氣化學教學草稿，僅核對反應式"
   }
 ]

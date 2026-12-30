@@ -4,3 +4,6 @@
 {"question": "領取人數可否跨季相加？", "finding": "三期各為累計人數，年底前超過 154 萬人。", "checked": ["春", "秋", "冬"], "changed": true}
 {"question": "義大利券能改領現金嗎？", "finding": "舊制商家問答限定商品和本人使用，不能找現。", "checked": ["舊"], "changed": true}
 {"question": "後來仍按單一年齡發券嗎？", "finding": "後續法令分設家庭門檻與成績門檻，不能拿新制替舊研究分組。", "checked": ["新", "舊", "義"], "changed": true}
+{"question": "台南七類消費比例相加是否等於百分之百？", "finding": "合計 99.01%，剩餘 0.99 個百分點未說明，原值列示。", "checked": ["南"], "changed": true}
+{"question": "當地青年上座可直接當新增比例嗎？", "finding": "有 93 場與席次資料，未辨認首次進場及無補貼時也會入場的人。", "checked": ["南", "加"], "changed": false}
+{"question": "法國帳戶數和入帳能否互換？", "finding": "平台可建立零額度帳戶，18 歲的額度也分版本，仍不能推估台灣多買幾本書。", "checked": ["額", "測", "法"], "changed": false}

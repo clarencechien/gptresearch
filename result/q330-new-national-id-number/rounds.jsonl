@@ -4,3 +4,6 @@
 {"question": "能通報是否等於每項資料都同步？", "finding": "台南 2013 年表格中，稅務可收統一編號，同期監理僅列戶籍地址。", "checked": ["南"], "changed": true}
 {"question": "醫療不中斷能證實改號後病歷銜接嗎？", "finding": "衛福部說明事件當天運作，未追蹤每件換號後更新。", "checked": ["衛", "內"], "changed": false}
 {"question": "韓國核准後的法定通知送到哪裡？", "finding": "施行令列地方登錄及配號機關，不能據此保證民間帳戶同步。", "checked": ["令", "韓"], "changed": true}
+{"question": "換領健保卡的失效時點能確定嗎？", "finding": "身分資料變更應申請換發，取得換領新卡時舊卡註銷。", "checked": ["卡", "內"], "changed": true}
+{"question": "換號能完全阻擋假冒戶政的電話嗎？", "finding": "花蓮案例出現在本案之前，詐騙者可直接索取資料，換號不足以驗證來電身分。", "checked": ["花", "數"], "changed": true}
+{"question": "韓國核准統計能證實減少損失嗎？", "finding": "施行令區分外洩及受害風險證明，進入申請程序已經過選擇，仍無事後對照。", "checked": ["證", "韓", "統"], "changed": false}

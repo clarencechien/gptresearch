@@ -59,15 +59,15 @@
     "id": "澳",
     "title": "Ivers 等，澳洲新手機車道路訓練，PMID 26513335",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26513335/",
-    "period": "來稿所列版本",
-    "kind": "原站本次連線受限，數字待核"
+    "period": "2016",
+    "kind": "原站索引，另以作者摘要存檔核對"
   },
   {
     "id": "綜",
     "title": "考科藍機車駕訓研究回顧，CD005240",
     "url": "https://www.cochrane.org/evidence/CD005240_motorcycle-rider-training-preventing-road-traffic-crashes",
-    "period": "來稿所列版本",
-    "kind": "原站本次連線受限，數字待核"
+    "period": "2010",
+    "kind": "原站索引，另以作者摘要存檔核對"
   },
   {
     "id": "回",
@@ -75,5 +75,19 @@
     "url": "https://huggingface.co/datasets/FrancophonIA/CochraneTranslations/resolve/3649704c48c72b8d6e4339e7af0c6828477f5955/cochrane-reference-corpus/en/CD005240.pub2.en.xml",
     "period": "2010 發表，搜尋至 2008-10",
     "kind": "作者英文結構摘要，存檔"
+  },
+  {
+    "id": "試",
+    "title": "Ivers 等，澳洲新手道路訓練隨機試驗，PMID 26513335",
+    "url": "https://huggingface.co/datasets/MedRAG/pubmed/resolve/33da3593d5756bc04c8909f170003c0b14197957/chunk/pubmed23n0847.jsonl",
+    "period": "2010-05 至 2012-10 招募，追蹤至一年",
+    "kind": "PubMed 作者摘要存檔，定位 pubmed23n0847_4321"
+  },
+  {
+    "id": "美",
+    "title": "美國公路交通安全總署，DOT HS 813 791，道路事故概況",
+    "url": "https://github.com/datasets/us-road-deaths/blob/ae6f72c0321b38c0bd2bcbbb7bc44650b70744ff/archive/nhtsa-overview-2024-dot-hs-813791.txt",
+    "period": "2023 與 2024 年，2026 年 4 月公布",
+    "kind": "官方報告文字轉存"
   }
 ]
