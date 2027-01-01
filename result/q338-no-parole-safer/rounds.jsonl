@@ -1,3 +1,6 @@
 {"question": "目前是什麼法律狀態？", "finding": "現行法逾期仍須審查。12 月 30 日併審未續會，草案非現行規定。", "checked": ["法", "政", "審"], "changed": true}
 {"question": "期滿與假釋的監督差在哪？", "finding": "第 93 條規定假釋中付保護管束。第 79 條區分無期和有期。", "checked": ["法"], "changed": true}
 {"question": "較長刑期和取消假釋會有同樣效果嗎？", "finding": "美國準實驗顯示兩者方向可能不同，台灣缺同口徑分組追蹤。", "checked": ["喬", "法", "人"], "changed": true}
+{"question": "假釋者和期滿者可以直接比嗎？", "finding": "第 116 條列出在監表現等事前審查因素，兩群人可能一開始就不同。", "checked": ["監", "法"], "changed": true}
+{"question": "撤銷都是因為新的犯罪嗎？", "finding": "保安處分執行法另有重大違規報請撤銷的途徑。", "checked": ["管"], "changed": true}
+{"question": "改追蹤期間能差多少？", "finding": "美國資料 25,835 人中，第一年有 7,724 人再被捕，三年共 14,904 人。只有假釋者，不能推台灣效果。", "checked": ["檔", "讀"], "changed": true}

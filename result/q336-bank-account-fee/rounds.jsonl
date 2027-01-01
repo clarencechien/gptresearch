@@ -1,3 +1,6 @@
 {"question": "原訂日期仍有效嗎？", "finding": "12 月 29 日具名採訪證實尚無收費時程。一般戶改列免收依來稿引述的 30 日公告，原頁未直讀。", "checked": ["監", "行", "稿"], "changed": true}
 {"question": "金管會要求什麼？", "finding": "官員指出醒目揭露與六十日前告知兩項原則，並提醒勸誘問題。", "checked": ["監"], "changed": true}
 {"question": "舊案是否可以當作每戶成本？", "finding": "台灣質詢未具名或列成本。香港同業有不同收法，不宜把定價當成本。", "checked": ["院", "港"], "changed": true}
+{"question": "台灣有哪一筆成本能找到付款者？", "finding": "要保機構按規定向存保公司繳費，2% 是準備金目標。", "checked": ["存"], "changed": true}
+{"question": "其他收入會影響帳戶免月費條件嗎？", "finding": "Capital One 在交換費受限時改掉無條件免費帳戶，另有其他銀行提出多種因應。", "checked": ["資", "五"], "changed": true}
+{"question": "收入落差全由小額戶填補嗎？", "finding": "U.S. Bancorp 的報告呈現其他收入抵銷，無法證實台灣單一客群負擔。", "checked": ["美", "五", "監"], "changed": false}

@@ -47,5 +47,33 @@
     "url": "https://hakusyo1.moj.go.jp/jp/67/nfm/n67_2_5_2_3_2.html",
     "period": "來稿列 2010 年出獄，追蹤十年",
     "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "監",
+    "title": "《監獄行刑法》第 115 至 119 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/7a7a9dfd1b76f914511f6cfd5c447da43b0fce54/laws/監獄行刑法.md",
+    "period": "2020-01-15 版",
+    "kind": "法規原文轉存"
+  },
+  {
+    "id": "管",
+    "title": "《保安處分執行法》第 74 條之 2、之 3",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/7a7a9dfd1b76f914511f6cfd5c447da43b0fce54/laws/保安處分執行法.md",
+    "period": "2022-02-18 版",
+    "kind": "法規原文轉存"
+  },
+  {
+    "id": "檔",
+    "title": "美國司法研究院 NIJ，喬治亞州假釋資料全檔",
+    "url": "https://github.com/apwheele/TabularRecid/blob/4a7efefe0f344073c8c7bc7798b6551bd980ba65/data/NIJ_s_Recidivism_Challenge_Full_Dataset.csv",
+    "period": "2013–2015 年出獄，各追蹤三年",
+    "kind": "公開資料固定轉存，僅統計全體合計"
+  },
+  {
+    "id": "讀",
+    "title": "Andrew P. Wheeler，喬治亞州資料的樣本與各年分母",
+    "url": "https://github.com/apwheele/TabularRecid/blob/4a7efefe0f344073c8c7bc7798b6551bd980ba65/paper.md#L28",
+    "period": "NIJ 2022 全檔，資料與方法段",
+    "kind": "研究者對資料定義的說明"
   }
 ]

@@ -40,5 +40,33 @@
     "url": "https://github.com/hk-archive/appledaily-source-html-2019/blob/d27a3ab25ccac4956140fda6882de262fd8a3347/20190620/F5XQCC5TRJBQVF4SXFJUGR3GDU/index.html",
     "period": "2019-06-20",
     "kind": "具名轉述，報紙全文存檔"
+  },
+  {
+    "id": "存",
+    "title": "《存款保險條例》第 14 至 16 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/7a7a9dfd1b76f914511f6cfd5c447da43b0fce54/laws/存款保險條例.md",
+    "period": "2015-02-04 版",
+    "kind": "法規轉存"
+  },
+  {
+    "id": "資",
+    "title": "Capital One，Gary Perlin 回答分行定價問題",
+    "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/301056-capital-one-financials-ceo-discusses-q3-2011-results-earnings-call-transcript.txt#L114",
+    "period": "2011-10-20 法說會",
+    "kind": "公司主管發言，逐字稿轉存"
+  },
+  {
+    "id": "五",
+    "title": "Fifth Third Bancorp，交換費上限與因應",
+    "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/300858-fifth-third-bancorps-ceo-discusses-q3-2011-results-earnings-call-transcript.txt#L47",
+    "period": "2011-10-20 法說會",
+    "kind": "公司主管發言，逐字稿轉存"
+  },
+  {
+    "id": "美",
+    "title": "U.S. Bancorp，第四季收入變動說明",
+    "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/320367-u-s-bancorps-ceo-discusses-q4-2011-results-earnings-call-transcript.txt",
+    "period": "2011 第四季，2012-01-18 說明",
+    "kind": "公司法說會逐字稿轉存"
   }
 ]
