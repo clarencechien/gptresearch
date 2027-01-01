@@ -64,7 +64,7 @@
   },
   {
     "id": "檔",
-    "title": "美國司法研究院 NIJ，喬治亞州假釋資料全檔",
+    "title": "美國國家司法研究院 NIJ，喬治亞州假釋資料全檔",
     "url": "https://github.com/apwheele/TabularRecid/blob/4a7efefe0f344073c8c7bc7798b6551bd980ba65/data/NIJ_s_Recidivism_Challenge_Full_Dataset.csv",
     "period": "2013–2015 年出獄，各追蹤三年",
     "kind": "公開資料固定轉存，僅統計全體合計"
@@ -75,5 +75,61 @@
     "url": "https://github.com/apwheele/TabularRecid/blob/4a7efefe0f344073c8c7bc7798b6551bd980ba65/paper.md#L28",
     "period": "NIJ 2022 全檔，資料與方法段",
     "kind": "研究者對資料定義的說明"
+  },
+  {
+    "id": "釋",
+    "title": "司法院釋字第 584 號理由書，引法務部調查會報告",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/司法院大法官/2004/釋字第584號.md",
+    "period": "2004-09-17",
+    "kind": "司法院原文轉存，取統計定義"
+  },
+  {
+    "id": "錄",
+    "title": "法務部統計處，監獄出獄與撤銷假釋資料集目錄",
+    "url": "https://github.com/caasi/tw-odc/blob/b7ea6d81d57c1d80999a9e949d07689bfaeda585/rjsd_moj_gov_tw_a650641a/manifest.json",
+    "period": "2027-01-01 檢視",
+    "kind": "資料目錄存檔，只以欄名確認統計主題"
+  },
+  {
+    "id": "表",
+    "title": "監獄假釋出獄人數按罪名分，G01305",
+    "url": "https://www.rjsd.moj.gov.tw/rjsdweb/OpenData.ashx?code=G01305",
+    "period": "資料集 39430",
+    "kind": "法務部下載頁，本次未讀到數值"
+  },
+  {
+    "id": "教",
+    "title": "Alsan 等，密西根郡立看守所教育計畫，DOI 10.1093/qje/qjaf005",
+    "url": "https://github.com/ledwindra/replication-code-economics/blob/ab9154dbf0b1b32b3bbdf385b727d1c3a2990e44/data/crossref/s-oup-qjecon/10.1093-qje-qjaf005.json",
+    "period": "2025，QJE 140 卷第 2 期",
+    "kind": "期刊作者摘要，Crossref 存檔"
+  },
+  {
+    "id": "隔",
+    "title": "Humphries 等，監禁與再犯，DOI 10.1093/qje/qjaf040",
+    "url": "https://github.com/ledwindra/replication-code-economics/blob/ab9154dbf0b1b32b3bbdf385b727d1c3a2990e44/data/crossref/s-oup-qjecon/10.1093-qje-qjaf040.json",
+    "period": "2025，QJE 140 卷第 4 期",
+    "kind": "期刊作者摘要，Crossref 存檔"
+  },
+  {
+    "id": "初",
+    "title": "Kuziemko，提前釋放與社會成本，NBER 13380",
+    "url": "https://github.com/ledwindra/nber/blob/f66bee61eab0a798a92ec8f8af3231e5e6e47e5b/data/nber/13380.json",
+    "period": "2007-09",
+    "kind": "研究者工作論文摘要存檔，與期刊版有關"
+  },
+  {
+    "id": "權",
+    "title": "台權會網站，兩年再犯統計討論",
+    "url": "https://www.tahr.org.tw/news/2016/",
+    "period": "2017，來稿引用",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "以",
+    "title": "IZA 18076，以色列提前釋放研究",
+    "url": "https://ideas.repec.org/p/iza/izadps/dp18076.html",
+    "period": "2025，工作論文待核",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
   }
 ]

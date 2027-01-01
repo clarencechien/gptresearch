@@ -68,5 +68,40 @@
     "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/320367-u-s-bancorps-ceo-discusses-q4-2011-results-earnings-call-transcript.txt",
     "period": "2011 第四季，2012-01-18 說明",
     "kind": "公司法說會逐字稿轉存"
+  },
+  {
+    "id": "揭",
+    "title": "金融消費者保護法第 10 條",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/7a7a9dfd1b76f914511f6cfd5c447da43b0fce54/laws/金融消費者保護法.md",
+    "period": "2023-12-06 修正版",
+    "kind": "法規原文轉存"
+  },
+  {
+    "id": "薪",
+    "title": "Chase Total Checking 個人支票帳戶服務費條件",
+    "url": "https://github.com/1127152834/bill-gen/blob/2069467f11a19af24e1a09dd6c22557cd1418f50/knowledge/raw/chase-personal-checking.txt",
+    "period": "2026-10-30 擷取",
+    "kind": "美國銀行產品頁文字轉存"
+  },
+  {
+    "id": "匯",
+    "title": "香港滙豐，財富管理及個人銀行服務費率表，綜合戶口",
+    "url": "https://github.com/goodtam8/QA-For-table-and-graph/blob/1f39e828388e06d16312d23091861f1e1f778643/hsbc.md#L541",
+    "period": "2023-11-01 版",
+    "kind": "銀行費率表文字轉存，歷史資料"
+  },
+  {
+    "id": "聯",
+    "title": "美國聯準會，簽帳金融卡交換費管制研究",
+    "url": "https://www.federalreserve.gov/econres/feds/the-impact-of-price-controls-in-two-sided-markets-evidence-from-us-debit-card-interchange-fee-regulation.htm",
+    "period": "來稿所列研究",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "聞",
+    "title": "香港滙豐，取消低額結存費新聞稿",
+    "url": "https://www.about.hsbc.com.hk/-/media/hong-kong/zh-hk/news-and-media/190619-below-balance-fee-chi.pdf",
+    "period": "2019-06-19",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
   }
 ]

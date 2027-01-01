@@ -4,3 +4,6 @@
 {"question": "台灣有哪一筆成本能找到付款者？", "finding": "要保機構按規定向存保公司繳費，2% 是準備金目標。", "checked": ["存"], "changed": true}
 {"question": "其他收入會影響帳戶免月費條件嗎？", "finding": "Capital One 在交換費受限時改掉無條件免費帳戶，另有其他銀行提出多種因應。", "checked": ["資", "五"], "changed": true}
 {"question": "收入落差全由小額戶填補嗎？", "finding": "U.S. Bancorp 的報告呈現其他收入抵銷，無法證實台灣單一客群負擔。", "checked": ["美", "五", "監"], "changed": false}
+{"question": "六十天是否直接寫在金消法第 10 條？", "finding": "該條規範締約說明，六十天來自銀行局對另函的解釋。", "checked": ["揭", "監"], "changed": true}
+{"question": "同樣餘額是否必然支付相同月費？", "finding": "美國產品的電子入帳及連結帳戶也可免收，支持須先看計價規則。", "checked": ["薪"], "changed": false}
+{"question": "海外費率能推回台灣每戶的補貼嗎？", "finding": "香港歷史費率確實按身分及往來總值區分，但缺在台客群收支。", "checked": ["匯", "港", "行"], "changed": false}

@@ -32,7 +32,7 @@
     "title": "台北地方法院，錢櫃林森店團體訴訟新聞稿",
     "url": "https://www.judicial.gov.tw/tw/cp-1888-1679405-dc833-1.html",
     "period": "2026-12-31",
-    "kind": "原站連線受限，依來稿引文，待獨立核對"
+    "kind": "來稿附法院新聞稿摘錄，原頁未能再次開啟。金額另對中央社"
   },
   {
     "id": "訴",
@@ -57,7 +57,7 @@
   },
   {
     "id": "費",
-    "title": "《民事訴訟法》第 78、79、91 條",
+    "title": "民事訴訟法第 77 條之 13、第 78、79、91 至 93、440 條",
     "url": "https://github.com/kong0107/mojLawSplitJSON/blob/4e4ea803ddb30c2febb1b147ce6a6794ae189a7a/FalVMingLing/B0010001.json",
     "period": "2023-11-29 版",
     "kind": "法規原文轉存，依所列版本"
@@ -72,8 +72,64 @@
   {
     "id": "和",
     "title": "最高法院 108 年度台上字第 1542 號民事判決",
-    "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPSV%2C108%2C%E5%8F%B0%E4%B8%8A%2C1542%2C20191030%2C1",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2019/108年度台上字第1542號民事判決.md",
     "period": "2019-10-30",
     "kind": "另案裁判原文轉存"
+  },
+  {
+    "id": "舊",
+    "title": "《臺灣高等法院民事訴訟、強制執行費用提高徵收額數標準》第 2 條，2021 起訴時適用版本",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/b7a5032d8a33552a4907720ad92a8dedc42a9f69/FalVMingLing/B0010054.json",
+    "period": "2012-05-01 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "基",
+    "title": "《民事訴訟法》第 77 條之 13，2021 起訴時歷史存本",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/724edb0e60b20df987f42793b06b09fcfe00ce18/FalVMingLing/B0010001.json",
+    "period": "2018-11-28 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "今",
+    "title": "《臺灣高等法院民事訴訟與非訟事件及強制執行費用提高徵收額數標準》第 2、7 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/4e4ea803ddb30c2febb1b147ce6a6794ae189a7a/FalVMingLing/B0010054.json",
+    "period": "2024-12-30 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "健",
+    "title": "最高法院 113 年度台上字第 481 號，健身房消費團訟",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2025/113年度台上字第481號民事判決.md",
+    "period": "2025-08-06",
+    "kind": "裁判原文轉存"
+  },
+  {
+    "id": "仙",
+    "title": "八仙塵爆另案，最高法院 112 年度台上字第 871 號",
+    "url": "https://github.com/lexifina/taiwan-law-caselaw/blob/23e145472389478edce9d45c45b8b56abfa8bb6b/最高法院/2024/112年度台上字第871號民事判決.md",
+    "period": "2024-07-26",
+    "kind": "個別民事事件裁判原文轉存，非團訟"
+  },
+  {
+    "id": "八",
+    "title": "聯合報，八仙兩批團訟進度",
+    "url": "https://udn.com/news/story/7321/9656871",
+    "period": "2026-07-29",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "早",
+    "title": "公視，錢櫃火災和解與刑事一審",
+    "url": "https://news.pts.org.tw/article/695279",
+    "period": "2024-05-15",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "會",
+    "title": "公視，亞力山大會員團訟",
+    "url": "https://news.pts.org.tw/article/567931",
+    "period": "2022-02-17",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
   }
 ]
