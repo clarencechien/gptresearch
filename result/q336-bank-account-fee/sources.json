@@ -1,0 +1,44 @@
+[
+  {
+    "id": "稿",
+    "title": "Q336 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/f95957521e72f648419286bea2161c0a4e86c95d/inbox/q336-bank-account-fee.md",
+    "period": "2027-01-01",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "監",
+    "title": "中央社 蘇思云〈渣打銀公告帳戶管理費引討論　金管會緊盯2大原則〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/a2a7c5fa2891dde3dcaae8f81f3042824c146ffc3f62953c560efcbe77eee183/feeds/cna_100.md#L925",
+    "period": "2026-12-29",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "行",
+    "title": "台灣渣打，帳戶管理費公告",
+    "url": "https://www.sc.com/tw/latest-announcement/account-management-fee-announcement-20261230/",
+    "period": "2026-12-30",
+    "kind": "來稿 1 月 1 日核對的銀行公告，本次原頁連線受限"
+  },
+  {
+    "id": "舊",
+    "title": "數位時代，渣打收費沿革與往來資產",
+    "url": "https://www.bnext.com.tw/article/93682/standard-chartered-account-maintenance-fee-2027",
+    "period": "2026-12-29",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "院",
+    "title": "立法院第七屆第三會期第五次會議議事錄，張顯耀案",
+    "url": "https://github.com/thewayiam/twly_fileHandler/blob/b5757657621710cc7293f3825202e4c0a0f3051d/vote/meeting_minutes/第07屆第03會期第05次會議.txt#L371",
+    "period": "2009-03-20、03-24",
+    "kind": "議事錄原文轉存"
+  },
+  {
+    "id": "港",
+    "title": "香港《蘋果日報》黃珮琳，〈中銀渣打恒生未跟減〉",
+    "url": "https://github.com/hk-archive/appledaily-source-html-2019/blob/d27a3ab25ccac4956140fda6882de262fd8a3347/20190620/F5XQCC5TRJBQVF4SXFJUGR3GDU/index.html",
+    "period": "2019-06-20",
+    "kind": "具名轉述，報紙全文存檔"
+  }
+]

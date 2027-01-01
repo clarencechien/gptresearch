@@ -1,0 +1,11 @@
+{
+  "input": "q336-bank-account-fee.md",
+  "input_sha256": "4f33632f3000cd264dc3396fc22662316757a514edbb4bb6012aa47b6056b3dc",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2027-01-01T10:34:38+00:00",
+  "active_seconds": 409,
+  "batch": 1,
+  "next_review_at": "2027-01-08T10:34:38+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "input": "q338-no-parole-safer.md",
+  "input_sha256": "e2ace3be13a3cc6e326afd3ed5960e7d697380687205891a043a31382a035d38",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2027-01-01T10:34:39+00:00",
+  "active_seconds": 280,
+  "batch": 1,
+  "next_review_at": "2027-01-08T10:34:39+00:00"
+}

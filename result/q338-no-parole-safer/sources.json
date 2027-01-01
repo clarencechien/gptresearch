@@ -1,0 +1,51 @@
+[
+  {
+    "id": "稿",
+    "title": "Q338 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/f95957521e72f648419286bea2161c0a4e86c95d/inbox/q338-no-parole-safer.md",
+    "period": "2027-01-01",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "法",
+    "title": "《中華民國刑法》第 77、79、93 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/4e4ea803ddb30c2febb1b147ce6a6794ae189a7a/FalVMingLing/C0000001.json",
+    "period": "2026-11-20 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "政",
+    "title": "中央社 賴于榛〈政院：已提修法聚焦重大犯罪不得假釋　研議擴大適用〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/60ba5b4dc8afa54a1878e3ff7995b03a11bb82dce782155e6ce64031e455e6da/feeds/cna_100.md#L307",
+    "period": "2026-12-24",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "審",
+    "title": "中央社 許維庭〈立院審假釋門檻修法　綠促開公聽會藍白主張直接審查〉",
+    "url": "https://github.com/a0m6hbm9/test3/blob/43cde21ce4e9dfffc8f7167b7b246b33a8557b5ff855136de8f51b3d89d4c316/feeds/cna_100.md#L237",
+    "period": "2026-12-30",
+    "kind": "具名轉述，中央社全文存檔"
+  },
+  {
+    "id": "喬",
+    "title": "Kuziemko，喬治亞州刑期與假釋，QJE 128 卷第 1 期，DOI 10.1093/qje/qjs052",
+    "url": "https://github.com/ledwindra/replication-code-economics/blob/ab9154dbf0b1b32b3bbdf385b727d1c3a2990e44/data/crossref/s-oup-qjecon/10.1093-qje-qjs052.json",
+    "period": "2013-02",
+    "kind": "期刊作者摘要，Crossref 固定存檔"
+  },
+  {
+    "id": "人",
+    "title": "TVBS 轉述法務部近十年殺人罪受刑人分析",
+    "url": "https://news.tvbs.com.tw/local/4069036",
+    "period": "2026-12-22",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "日",
+    "title": "日本法務省，犯罪白書再入監統計",
+    "url": "https://hakusyo1.moj.go.jp/jp/67/nfm/n67_2_5_2_3_2.html",
+    "period": "來稿列 2010 年出獄，追蹤十年",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  }
+]

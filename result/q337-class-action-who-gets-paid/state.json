@@ -1,0 +1,11 @@
+{
+  "input": "q337-class-action-who-gets-paid.md",
+  "input_sha256": "6aee638fd4dad3c7a09e7d5b7699f71d8e329127ca96b5b53971729721a1f446",
+  "model": "gpt-6.2-astra",
+  "execution": "Codex 工作階段 · Astra 網路研究",
+  "status": "evidence_limited",
+  "finished_at": "2027-01-01T10:34:39+00:00",
+  "active_seconds": 64,
+  "batch": 1,
+  "next_review_at": "2027-01-08T10:34:39+00:00"
+}

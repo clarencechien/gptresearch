@@ -1,0 +1,44 @@
+[
+  {
+    "id": "稿",
+    "title": "Q337 問題與待查說法（原稿）",
+    "url": "https://github.com/clarencechien/gptresearch/blob/f95957521e72f648419286bea2161c0a4e86c95d/inbox/q337-class-action-who-gets-paid.md",
+    "period": "2027-01-01",
+    "kind": "來稿，未核說法只供對照"
+  },
+  {
+    "id": "報",
+    "title": "中央社 李念庭〈錢櫃大火案團訟求償3.5億 一審判賠3662萬餘元〉",
+    "url": "https://github.com/agora0/news/blob/e7f9ef55ddadbd2bd04b1ac2d4332592be5d6244/_posts/2026-12-31-CNA-錢櫃大火案團訟求償3.5億-一審判賠3662萬餘元.html",
+    "period": "2026-12-31",
+    "kind": "具名轉述，已讀全文轉存"
+  },
+  {
+    "id": "法",
+    "title": "《消費者保護法》第 49 至 52 條",
+    "url": "https://github.com/kong0107/mojLawSplitJSON/blob/4e4ea803ddb30c2febb1b147ce6a6794ae189a7a/FalVMingLing/J0170001.json",
+    "period": "2015-06-17 版",
+    "kind": "法規原文轉存，依所列版本"
+  },
+  {
+    "id": "對",
+    "title": "《消費者保護法》團體訴訟條文對讀本",
+    "url": "https://github.com/chiayikawa/taiwan-laws-md/blob/7a7a9dfd1b76f914511f6cfd5c447da43b0fce54/laws/消費者保護法.md",
+    "period": "2015-06-17 修正版",
+    "kind": "同一法規另一存本"
+  },
+  {
+    "id": "院",
+    "title": "台北地方法院，錢櫃林森店團體訴訟新聞稿",
+    "url": "https://www.judicial.gov.tw/tw/cp-1888-1679405-dc833-1.html",
+    "period": "2026-12-31",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  },
+  {
+    "id": "訴",
+    "title": "公視，消基會提起團體訴訟",
+    "url": "https://news.pts.org.tw/article/509668",
+    "period": "2021-01-20",
+    "kind": "原站連線受限，依來稿引文，待獨立核對"
+  }
+]
